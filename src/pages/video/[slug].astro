@@ -13,7 +13,7 @@ const ld = { '@context': 'https://schema.org', '@type': 'VideoObject', name: i.t
 ---
 <Base title={`${i.title} — реклама ${i.brand}`} description={desc} image={img} type="video.other" jsonld={ld} crumbs={[['Главная', '/'], ['Видео', '/video/'], [i.brand, `/brendy/${slug(i.brand)}/`], [i.title, Astro.url.pathname]]}>
   <div class="art"><div><div class="art-h"><span class="tagc">Видео · {i.industry} · {i.country}</span><h1 set:html={ty(i.title)} />{i.dek && <p class="dek" set:html={ty(i.dek)} />}</div>
-    <button class="player" type="button" data-yt={i.yt} aria-label={`Смотреть ролик ${i.title}`}><img src={img} alt={`Кадр из ролика ${i.title}`} width="480" height="360"><span class="go">Смотреть ролик</span></button>
+    <button class="player" type="button" data-yt={i.yt} aria-label={`Смотреть ролик ${i.title}`}><img src={img.replace(/\.jpg$/, "-1280.webp")} alt={`Кадр из ролика ${i.title}`} width="1280" height="720" fetchpriority="high"><span class="go">Смотреть ролик</span></button>
     <div class="prose">{i.awards && <p><b>Награды:</b> {i.awards}</p>}<p class="src">Ролик на YouTube: <a href={`https://www.youtube.com/watch?v=${i.yt}`} target="_blank" rel="noopener">канал {i.channel}</a>{(i.sources || []).length > 0 && <>. Источники: {i.sources.map((u, k) => <>{k > 0 && ', '}<a href={u} target="_blank" rel="noopener">{host(u)}</a></>)}</>}</p></div></div>
     <aside class="side"><div class="box"><h3>Кто сделал</h3><div class="credits">
       <div><span class="k">Бренд</span><span><a href={`/brendy/${slug(i.brand)}/`}>{i.brand}</a></span></div>

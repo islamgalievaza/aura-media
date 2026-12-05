@@ -16,8 +16,9 @@ for p in pages:
     s = open(p, encoding="utf-8").read()
     if "http-equiv=\"refresh\"" in s:  # страницы-переадресации
         continue
-    if "<title>" not in s: errors.append(f"нет <title>: /{p}")
-    if "<h1" not in s and not p.startswith("404"): errors.append(f"нет заголовка h1: /{p}")
+    fragment = p.startswith("f/")  # куски ленты для подгрузки — без шапки, только ссылки проверяем
+    if not fragment and "<title>" not in s: errors.append(f"нет <title>: /{p}")
+    if not fragment and "<h1" not in s and not p.startswith("404"): errors.append(f"нет заголовка h1: /{p}")
     for h in set(re.findall(r'(?:href|src)="(/[^"#?]*)', s)):
         f = h.lstrip("/")
         if not (os.path.exists(f) or os.path.exists(os.path.join(f, "index.html"))):

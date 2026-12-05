@@ -22,7 +22,7 @@ export default defineConfig({
   redirects: { '/ceny/': '/stati/skolko-stoit-snyat-reklamnyj-rolik/' },
   integrations: [
     sitemap({
-      filter: (page) => !page.includes('/404') && !page.includes('/poisk/'),
+      filter: (page) => !page.includes('/404') && !page.includes('/poisk/') && !page.includes('/f/'),
       serialize: (item) => {
         const p = new URL(item.url).pathname;
         const d = LASTMOD[p];

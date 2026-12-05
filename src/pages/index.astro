@@ -1,13 +1,8 @@
 ---
 import Base from '../layouts/Base.astro'; import Cover from '../components/Cover.astro'; import Mini from '../components/Mini.astro'; import Meta from '../components/Meta.astro'; import Feed from '../components/Feed.astro'; import Aside from '../components/Aside.astro'; import VCard from '../components/VCard.astro'; import { ty } from '../lib/typo.js';
-import { ITEMS, url, tagOf, isPick, TG } from '../lib/data.js';
+import { ITEMS, url, tagOf, isPick, TG } from '../lib/data.js'; import { homeParts } from '../lib/feeds.js';
 const { list = ITEMS, title = 'Aura Media', description = 'Реклама, бренды и продакшен Центральной Азии: база роликов с создателями, разборы кампаний, рынок, фестивали, цены на продакшен.', heading = 'Aura Media: реклама, бренды и продакшен Центральной Азии' } = Astro.props;
-const lead = list.find((i) => i.type === 'video' && /Гран-при/.test(i.awards || '')) || list.find((i) => i.img) || list[0];
-const col = list.find((i) => i.kind === 'opinion');
-const picks = list.filter((i) => i !== lead && i !== col && ((i.awards && /бронза|gold|золото/i.test(i.awards)) || /Гран-при|агентство года|Cannes|Spikes/i.test(i.title)));
-const top = [...(col ? [col] : []), ...picks].slice(0, 4);
-const rest = list.filter((i) => i !== lead && !top.includes(i));
-const vids = list.filter((i) => i.type === 'video');
+const { lead, top, rest, vids } = homeParts(list);
 ---
 <Base title={title} description={description} jsonld={{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Aura Media', url: 'https://auramedia.uz/', potentialAction: { '@type': 'SearchAction', target: 'https://auramedia.uz/poisk/?q={q}', 'query-input': 'required name=q' } }}>
   {heading && <h1 style="position:absolute;left:-9999px">{heading}</h1>}
@@ -16,7 +11,7 @@ const vids = list.filter((i) => i.type === 'video');
   <section class="blk"><div class="blk-h"><h2>Главное</h2></div><div class="row4">{top.map((i) => <Mini i={i} />)}</div></section>
   <section class="band"><div><h2>Рынок рекламы Центральной Азии за 2 минуты</h2><p>Утром новости, днём ролик дня, в пятницу разбор недели. В Telegram.</p></div><a class="btn light" href={TG} target="_blank" rel="noopener">Подписаться</a></section>
   <div class="split"><div><div class="tabs" role="tablist"><button role="tab" type="button" aria-selected="true" data-t="new">Свежее</button><button role="tab" type="button" aria-selected="false" data-t="pick">Выбор редакции</button></div>
-    <div class="tabpanel" data-panel="new"><Feed list={rest} videos={vids} /></div>
-    <div class="tabpanel" data-panel="pick" hidden><Feed list={rest.filter(isPick)} carousels={false} /></div></div>
+    <div class="tabpanel" data-panel="new"><Feed list={rest} videos={vids} feed="home" /></div>
+    <div class="tabpanel" data-panel="pick" hidden><Feed list={rest.filter(isPick)} carousels={false} feed="home-pick" /></div></div>
     <Aside list={list} /></div>
 </Base>

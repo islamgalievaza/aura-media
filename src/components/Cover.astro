@@ -1,8 +1,12 @@
 ---
-// Обложка карточки: превью ролика или кадр-обложка материала (поле image). Текстовых плашек больше нет.
-const { i, eager = false } = Astro.props;
-const img = i.image || i.img || null;
+// Обложка карточки: превью ролика или кадр-обложка (поле image). Лёгкие WebP 640/1280 (tools/images.py), JPG — запасной.
+const { i, eager = false, sizes = '(max-width: 640px) 92vw, 420px' } = Astro.props;
+const src = i.image || i.img || null;
+const base = src && src.endsWith('.jpg') ? src.slice(0, -4) : null;
 ---
-{img
-  ? <span class="cov"><img src={img} alt="" loading={eager ? 'eager' : 'lazy'} width="1280" height="720" decoding="async">{i.type === 'video' && <span class="play" aria-hidden="true"></span>}</span>
+{src
+  ? <span class="cov">{base
+      ? <img src={`${base}-640.webp`} srcset={`${base}-640.webp 640w, ${base}-1280.webp 1280w`} sizes={eager ? '(max-width: 900px) 100vw, 860px' : sizes} alt="" loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'} decoding={eager ? 'sync' : 'async'} width="1280" height="720">
+      : <img src={src} alt="" loading={eager ? 'eager' : 'lazy'} width="1280" height="720">}
+      {i.type === 'video' && <span class="play" aria-hidden="true"></span>}</span>
   : <span class="cov c-panel"></span>}

@@ -20,6 +20,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Лёгкие картинки WebP (если добавили новые)
+        run: python3 tools/images.py
       - run: npx astro build
       - name: Проверка сайта (битые ссылки, пропавшие страницы) — при ошибке сайт не выкладывается
         run: python3 tools/check.py

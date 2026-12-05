@@ -96,17 +96,21 @@ const ld = crumbs ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList
     lb.addEventListener('click', (e) => { if (e.target === lb) close(); });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !lb.hidden) close(); });
   })();
-  // бесконечная лента: показываем по 10 материалов, остальные открываем при прокрутке
-  document.querySelectorAll('[data-feed]').forEach((feed) => {
-    const step = 10; let shown = step;
-    const items = () => [...feed.querySelectorAll(':scope > .post, :scope > .carousel')];
-    const btn = feed.nextElementSibling?.matches('.morebtn') ? feed.nextElementSibling : null;
-    const apply = () => { let n = 0; items().forEach((el) => { if (el.classList.contains('post')) n++; el.classList.toggle('hid', n > shown); if (el.classList.contains('carousel')) el.hidden = n >= shown; }); if (btn) btn.hidden = n <= shown; };
-    apply();
-    if (btn) {
-      btn.addEventListener('click', () => { shown += step; apply(); });
-      new IntersectionObserver((es) => { if (es[0].isIntersecting && !btn.hidden) { shown += step; apply(); } }, { rootMargin: '500px' }).observe(btn);
-    }
+  // бесконечная лента: следующие куски берутся с /f/<лента>/<n>/ по кнопке и автоматически при прокрутке
+  document.querySelectorAll('.morebtn[data-feed-src]').forEach((btn) => {
+    const feed = btn.previousElementSibling; let busy = false;
+    const more = async () => {
+      if (busy || btn.hidden) return; busy = true;
+      const n = +btn.dataset.next;
+      try {
+        const html = await (await fetch(`/f/${btn.dataset.feedSrc}/${n}/`)).text();
+        feed.insertAdjacentHTML('beforeend', html);
+        btn.dataset.next = String(n + 1);
+        if (n + 1 > +btn.dataset.pages) btn.hidden = true;
+      } catch (e) {} finally { busy = false; }
+    };
+    btn.addEventListener('click', more);
+    new IntersectionObserver((es) => { if (es[0].isIntersecting) more(); }, { rootMargin: '800px' }).observe(btn);
   });
   // вкладки «Свежее / Выбор редакции»
   document.querySelectorAll('.tabs').forEach((tabs) => tabs.addEventListener('click', (e) => {

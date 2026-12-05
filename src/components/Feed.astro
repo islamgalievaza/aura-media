@@ -1,12 +1,20 @@
 ---
+// Лента: первые PAGE материалов сразу, дальше — подгрузка кусками с /f/<feed>/<n>/ (кнопка + автоподгрузка при прокрутке).
 import Post from './Post.astro'; import VCard from './VCard.astro';
-import { ITEMS } from '../lib/data.js';
-const { list, carousels = true, videos = ITEMS.filter((i) => i.type === 'video') } = Astro.props;
+import { ITEMS } from '../lib/data.js'; import { PAGE } from '../lib/feeds.js';
+const { list, carousels = true, videos = ITEMS.filter((i) => i.type === 'video'), feed = null, page = 1, fragment = false } = Astro.props;
+const start = (page - 1) * PAGE;
+const slice = feed ? list.slice(start, start + PAGE) : list;
 const blocks = [];
-list.forEach((it, k) => { blocks.push({ it }); if (carousels && k % 20 === 9 && videos.length) { const off = (Math.floor(k / 20) * 8) % videos.length; blocks.push({ car: videos.slice(off, off + 8) }); } });
+slice.forEach((it, k) => { const n = start + k; blocks.push({ it }); if (carousels && n % 20 === 9 && videos.length) { const off = (Math.floor(n / 20) * 8) % videos.length; blocks.push({ car: videos.slice(off, off + 8) }); } });
+const pages = feed ? Math.ceil(list.length / PAGE) : 1;
 ---
-<div data-feed>
-  {blocks.map((b) => b.it ? <Post i={b.it} /> : <div class="carousel"><div class="blk-h"><h2>Видео региона</h2><a class="more" href="/video/">Вся база роликов</a></div><div class="track">{b.car.map((v) => <VCard i={v} />)}</div></div>)}
-</div>
-<button class="btn sm morebtn" type="button" hidden>Показать ещё</button>
-{!list.length && <p class="empty">Здесь пока пусто</p>}
+{fragment
+  ? blocks.map((b) => b.it ? <Post i={b.it} /> : <div class="carousel"><div class="blk-h"><h2>Видео региона</h2><a class="more" href="/video/">Вся база роликов</a></div><div class="track">{b.car.map((v) => <VCard i={v} />)}</div></div>)
+  : <>
+      <div data-feed>
+        {blocks.map((b) => b.it ? <Post i={b.it} /> : <div class="carousel"><div class="blk-h"><h2>Видео региона</h2><a class="more" href="/video/">Вся база роликов</a></div><div class="track">{b.car.map((v) => <VCard i={v} />)}</div></div>)}
+      </div>
+      {feed && pages > 1 && <button class="btn sm morebtn" type="button" data-feed-src={feed} data-next="2" data-pages={pages}>Показать ещё</button>}
+      {!list.length && <p class="empty">Здесь пока пусто</p>}
+    </>}

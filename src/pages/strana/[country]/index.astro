@@ -8,5 +8,5 @@ const IN = { 'Узбекистан': 'Узбекистана', 'Казахста
 ---
 <Base title={`Реклама ${IN}`} description={`Реклама ${IN}: ролики брендов с создателями, кампании, ребрендинги, фестивали и рынок.`} crumbs={[['Главная', '/'], [name, Astro.url.pathname]]}>
   <div class="ph"><h1>Реклама {IN}</h1><p>{list.filter((i) => i.type === 'video').length} роликов и {list.filter((i) => i.type !== 'video').length} материалов о рекламе, брендах и продакшене.</p></div>
-  <div class="split" style="margin-top:12px"><div><Feed list={list} videos={list.filter((i) => i.type === 'video')} /></div><Aside list={list} people={PEOPLE.filter(f)} /></div>
+  <div class="split" style="margin-top:12px"><div><Feed list={list} videos={list.filter((i) => i.type === 'video')} feed={`c-${Astro.params.country}`} /></div><Aside list={list} people={PEOPLE.filter(f)} /></div>
 </Base>
