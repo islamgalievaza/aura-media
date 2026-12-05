@@ -1,7 +1,7 @@
 ---
 import Cover from './Cover.astro';
-import { url, short } from '../lib/data.js';
+import { url, short } from '../lib/data.js'; import { ty } from '../lib/typo.js';
 const { i } = Astro.props;
 const by = i.agency ? short(i.agency) : i.production ? short(i.production) : '';
 ---
-<a class="vc" href={url(i)} data-ind={i.industry} data-year={i.year}><Cover i={i} /><span class="tagc">{i.industry}{i.year && ` · ${i.year}`}</span><h3>{i.title}</h3><span class="by">{i.brand}{by && ` · ${by}`}</span></a>
+<a class="vc" href={url(i)} data-ind={i.industry} data-year={i.year} data-yt={i.yt} data-title={i.title}><Cover i={i} /><span class="tagc">{i.industry}{i.year && ` · ${i.year}`}</span><h3 set:html={ty(i.title)} /><span class="by">{i.brand}{by && ` · ${by}`}</span></a>

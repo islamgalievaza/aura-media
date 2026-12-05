@@ -1,4 +1,5 @@
 ---
+import { ty } from '../../lib/typo.js';
 import Base from '../../layouts/Base.astro';
 import { PEOPLE, ITEMS, url, tagOf, host } from '../../lib/data.js';
 export function getStaticPaths() { return PEOPLE.map((p) => ({ params: { slug: p.slug }, props: { p } })); }

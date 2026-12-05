@@ -1,9 +1,8 @@
 ---
-import { COV, hash } from '../lib/data.js';
+// Обложка карточки: превью ролика или кадр-обложка материала (поле image). Текстовых плашек больше нет.
 const { i, eager = false } = Astro.props;
-const words = (t) => { const w = t.replace(/[«»"]/g, '').split(/\s+/); return w.slice(0, 2).join(' ') + (w[2] ? '<br><i>' + w.slice(2, 4).join(' ') + '</i>' : ''); };
-const img = i.img || null;
+const img = i.image || i.img || null;
 ---
 {img
-  ? <span class="cov"><img src={img} alt="" loading={eager ? 'eager' : 'lazy'} width="480" height="360">{i.type === 'video' && <span class="play" aria-hidden="true"></span>}</span>
-  : <span class={`cov t ${i.cover || COV[hash(i.id) % COV.length]}`}><span class="cc">{i.country === 'Центральная Азия' ? 'ЦА' : i.country}</span><span class="w" set:html={i.word || words(i.title)} /></span>}
+  ? <span class="cov"><img src={img} alt="" loading={eager ? 'eager' : 'lazy'} width="1280" height="720" decoding="async">{i.type === 'video' && <span class="play" aria-hidden="true"></span>}</span>
+  : <span class="cov c-panel"></span>}

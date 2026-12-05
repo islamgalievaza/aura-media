@@ -73,7 +73,29 @@ const ld = crumbs ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList
     <div class="legal"><span>© 2026 Aura Media · издание Aura Agency</span><span>Данные из открытых источников, у каждого материала — ссылка</span></div>
   </div>
 </footer>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Просмотр ролика"><button class="lb-x" id="lb-x" type="button" aria-label="Закрыть">×</button><div class="lb-in"><div class="lb-frame" id="lb-frame"></div><div class="lb-bar"><b id="lb-t"></b><a id="lb-a" href="/">Кто сделал →</a></div></div></div>
 <script>
+  // ролики играют прямо на сайте: клик по карточке ролика открывает плеер поверх страницы (ссылка на страницу ролика остаётся для поиска)
+  (() => {
+    const lb = document.getElementById('lb'), fr = document.getElementById('lb-frame');
+    const close = () => { lb.hidden = true; fr.replaceChildren(); document.body.style.overflow = ''; };
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest && e.target.closest('a[data-yt]');
+      if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      const f = document.createElement('iframe');
+      f.src = `https://www.youtube-nocookie.com/embed/${a.dataset.yt}?autoplay=1&rel=0&playsinline=1`;
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.title = a.dataset.title || 'Ролик';
+      fr.replaceChildren(f);
+      document.getElementById('lb-t').textContent = a.dataset.title || '';
+      document.getElementById('lb-a').href = a.getAttribute('href');
+      lb.hidden = false; document.body.style.overflow = 'hidden';
+      try { window.amGoal && amGoal('video_play', { yt: a.dataset.yt }); } catch {}
+    });
+    document.getElementById('lb-x').addEventListener('click', close);
+    lb.addEventListener('click', (e) => { if (e.target === lb) close(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !lb.hidden) close(); });
+  })();
   // бесконечная лента: показываем по 10 материалов, остальные открываем при прокрутке
   document.querySelectorAll('[data-feed]').forEach((feed) => {
     const step = 10; let shown = step;

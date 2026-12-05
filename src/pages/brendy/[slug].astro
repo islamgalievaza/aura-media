@@ -1,4 +1,5 @@
 ---
+import { ty } from '../../lib/typo.js';
 import Base from '../../layouts/Base.astro'; import Feed from '../../components/Feed.astro';
 import { BRANDS, brandItems, PEOPLE } from '../../lib/data.js';
 export function getStaticPaths() { return BRANDS.map((b) => ({ params: { slug: b.slug }, props: { b } })); }

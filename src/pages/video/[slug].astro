@@ -1,4 +1,5 @@
 ---
+import { ty } from '../../lib/typo.js';
 import Base from '../../layouts/Base.astro'; import Mini from '../../components/Mini.astro';
 import { ITEMS, related, slug, splitNames, makers, host, TG_INBOX as TG } from '../../lib/data.js';
 export function getStaticPaths() { return ITEMS.filter((i) => i.type === 'video').map((i) => ({ params: { slug: i.id.replace(/^video-/, '') }, props: { i } })); }
@@ -11,7 +12,7 @@ const desc = (i.dek || `Рекламный ролик ${i.brand}`).slice(0, 160)
 const ld = { '@context': 'https://schema.org', '@type': 'VideoObject', name: i.title, description: desc, thumbnailUrl: [`https://i.ytimg.com/vi/${i.yt}/hqdefault.jpg`], embedUrl: `https://www.youtube.com/embed/${i.yt}`, contentUrl: `https://www.youtube.com/watch?v=${i.yt}`, ...(i.year ? { uploadDate: `${i.year}-01-01` } : {}) };
 ---
 <Base title={`${i.title} — реклама ${i.brand}`} description={desc} image={img} type="video.other" jsonld={ld} crumbs={[['Главная', '/'], ['Видео', '/video/'], [i.brand, `/brendy/${slug(i.brand)}/`], [i.title, Astro.url.pathname]]}>
-  <div class="art"><div><div class="art-h"><span class="tagc">Видео · {i.industry} · {i.country}</span><h1>{i.title}</h1>{i.dek && <p class="dek">{i.dek}</p>}</div>
+  <div class="art"><div><div class="art-h"><span class="tagc">Видео · {i.industry} · {i.country}</span><h1 set:html={ty(i.title)} />{i.dek && <p class="dek" set:html={ty(i.dek)} />}</div>
     <button class="player" type="button" data-yt={i.yt} aria-label={`Смотреть ролик ${i.title}`}><img src={img} alt={`Кадр из ролика ${i.title}`} width="480" height="360"><span class="go">Смотреть ролик</span></button>
     <div class="prose">{i.awards && <p><b>Награды:</b> {i.awards}</p>}<p class="src">Ролик на YouTube: <a href={`https://www.youtube.com/watch?v=${i.yt}`} target="_blank" rel="noopener">канал {i.channel}</a>{(i.sources || []).length > 0 && <>. Источники: {i.sources.map((u, k) => <>{k > 0 && ', '}<a href={u} target="_blank" rel="noopener">{host(u)}</a></>)}</>}</p></div></div>
     <aside class="side"><div class="box"><h3>Кто сделал</h3><div class="credits">

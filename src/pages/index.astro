@@ -1,5 +1,5 @@
 ---
-import Base from '../layouts/Base.astro'; import Cover from '../components/Cover.astro'; import Mini from '../components/Mini.astro'; import Meta from '../components/Meta.astro'; import Feed from '../components/Feed.astro'; import Aside from '../components/Aside.astro';
+import Base from '../layouts/Base.astro'; import Cover from '../components/Cover.astro'; import Mini from '../components/Mini.astro'; import Meta from '../components/Meta.astro'; import Feed from '../components/Feed.astro'; import Aside from '../components/Aside.astro'; import VCard from '../components/VCard.astro'; import { ty } from '../lib/typo.js';
 import { ITEMS, url, tagOf, isPick, TG } from '../lib/data.js';
 const { list = ITEMS, title = 'Aura Media', description = 'Реклама, бренды и продакшен Центральной Азии: база роликов с создателями, разборы кампаний, рынок, фестивали, цены на продакшен.', heading = 'Aura Media: реклама, бренды и продакшен Центральной Азии' } = Astro.props;
 const lead = list.find((i) => i.type === 'video' && /Гран-при/.test(i.awards || '')) || list.find((i) => i.img) || list[0];
@@ -11,7 +11,8 @@ const vids = list.filter((i) => i.type === 'video');
 ---
 <Base title={title} description={description} jsonld={{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Aura Media', url: 'https://auramedia.uz/', potentialAction: { '@type': 'SearchAction', target: 'https://auramedia.uz/poisk/?q={q}', 'query-input': 'required name=q' } }}>
   {heading && <h1 style="position:absolute;left:-9999px">{heading}</h1>}
-  <section class="hero"><a href={url(lead)}><Cover i={lead} eager /></a><div><span class="tagc">{tagOf(lead)}</span><a href={url(lead)}><h2 style="font-size:clamp(30px,3.6vw,52px);margin:12px 0">{lead.title}</h2></a><p class="dek">{lead.dek}</p><div style="margin-top:12px"><Meta i={lead} /></div></div></section>
+  <section class="hero"><a href={url(lead)} data-yt={lead.type === "video" ? lead.yt : undefined} data-title={lead.title}><Cover i={lead} eager /></a><div><span class="tagc">{tagOf(lead)}</span><a href={url(lead)} data-yt={lead.type === "video" ? lead.yt : undefined} data-title={lead.title}><h2 style="font-size:clamp(30px,3.6vw,52px);margin:12px 0" set:html={ty(lead.title)} /></a><p class="dek" set:html={ty(lead.dek)} /><div style="margin-top:12px"><Meta i={lead} /></div></div></section>
+  <section class="blk vreg"><div class="blk-h"><h2>Видео региона</h2><a class="more" href="/video/">Все {vids.length} роликов</a></div><div class="track big">{vids.filter((v) => v !== lead).slice(0, 12).map((v) => <VCard i={v} />)}</div></section>
   <section class="blk"><div class="blk-h"><h2>Главное</h2></div><div class="row4">{top.map((i) => <Mini i={i} />)}</div></section>
   <section class="band"><div><h2>Рынок рекламы Центральной Азии за 2 минуты</h2><p>Утром новости, днём ролик дня, в пятницу разбор недели. В Telegram.</p></div><a class="btn light" href={TG} target="_blank" rel="noopener">Подписаться</a></section>
   <div class="split"><div><div class="tabs" role="tablist"><button role="tab" type="button" aria-selected="true" data-t="new">Свежее</button><button role="tab" type="button" aria-selected="false" data-t="pick">Выбор редакции</button></div>

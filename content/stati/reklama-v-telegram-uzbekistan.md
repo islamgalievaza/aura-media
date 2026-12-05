@@ -9,6 +9,10 @@ cover: "c-panel"
 word: "Telegram<br><i>посевы</i>"
 title: "Реклама в Telegram-каналах Узбекистана: посевы, Telegram Ads и как не слить бюджет"
 dek: "Telegram в Узбекистане — главный медиаканал. Как покупать рекламу в каналах и что проверить до оплаты."
+cover_video: "-1m3HC1qVeU"
+image: "/covers/reklama-v-telegram-uzbekistan.jpg"
+image_credit: "Кадр: реклама Click — «Перевод денег по воздуху в Click Boom!»"
+image_video: "click-perevod-deneg-po-vozduhu-v-click-boom--1m3"
 ---
 <p>В Узбекистане Telegram — это и новости, и магазин, и бизнес-чат. Поэтому бренды покупают рекламу в каналах так же активно, как раньше покупали эфир на ТВ. Обзор рынка Ledokol Group называет рекламную экосистему Telegram одной из самых быстрорастущих в стране.</p>
 <h2>Два способа купить рекламу</h2>
