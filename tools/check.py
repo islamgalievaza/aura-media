@@ -16,6 +16,8 @@ for p in pages:
     s = open(p, encoding="utf-8").read()
     if "http-equiv=\"refresh\"" in s:  # страницы-переадресации
         continue
+    if p.startswith(("yandex_", "google")):  # файлы подтверждения поисковиков
+        continue
     fragment = p.startswith("f/")  # куски ленты для подгрузки — без шапки, только ссылки проверяем
     if not fragment and "<title>" not in s: errors.append(f"нет <title>: /{p}")
     if not fragment and "<h1" not in s and not p.startswith("404"): errors.append(f"нет заголовка h1: /{p}")
