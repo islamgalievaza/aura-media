@@ -1,0 +1,36 @@
+# Автовыкладка Aura Media: при каждом push в main — сборка Astro и выкладка в ветку gh-pages (GitHub Pages, auramedia.uz).
+# Включить: скопировать в .github/workflows/deploy.yml и запушить (нужен токен с правом workflow).
+name: Выкладка сайта
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx astro build
+      - run: echo "auramedia.uz" > dist/CNAME
+      - uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: gh-pages
+          force_orphan: true
+          user_name: aura-media-bot
+          user_email: aura-media-bot@users.noreply.github.com
+      - name: Сообщить Яндексу и Bing (IndexNow)
+        run: |
+          sleep 60
+          python3 tools/indexnow.py || true
