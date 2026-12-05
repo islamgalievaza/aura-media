@@ -1,5 +1,5 @@
 # Автовыкладка Aura Media: при каждом push в main — сборка Astro и выкладка в ветку gh-pages (GitHub Pages, auramedia.uz).
-# Включить: скопировать в .github/workflows/deploy.yml и запушить (нужен токен с правом workflow).
+# Включено 05.12.2026.
 name: Выкладка сайта
 on:
   push:
@@ -21,6 +21,8 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npx astro build
+      - name: Проверка сайта (битые ссылки, пропавшие страницы) — при ошибке сайт не выкладывается
+        run: python3 tools/check.py
       - run: echo "auramedia.uz" > dist/CNAME
       - uses: peaceiris/actions-gh-pages@v4
         with:

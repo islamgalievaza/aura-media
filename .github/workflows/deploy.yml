@@ -21,6 +21,8 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npx astro build
+      - name: Проверка сайта (битые ссылки, пропавшие страницы) — при ошибке сайт не выкладывается
+        run: python3 tools/check.py
       - run: echo "auramedia.uz" > dist/CNAME
       - uses: peaceiris/actions-gh-pages@v4
         with:
