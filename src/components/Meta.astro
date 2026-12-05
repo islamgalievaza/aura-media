@@ -1,0 +1,7 @@
+---
+import { fdate, short } from '../lib/data.js';
+const { i } = Astro.props;
+---
+<span class="meta">{i.type === 'video'
+  ? <><span>{i.brand}</span>{i.year && <span>{i.year}</span>}{i.agency && <span>{short(i.agency)}</span>}</>
+  : <>{i.author && <span>{i.author}</span>}<span>{fdate(i.date)}</span><span>{i.country}</span>{i.minutes && <span>{i.minutes} минут</span>}</>}</span>

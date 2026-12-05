@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aura Media · согласование</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@1,9..144,500&display=swap">
+<style>
+:root{--ink:#111418;--ink2:#3a4150;--muted:rgba(17,20,24,.58);--line:rgba(17,20,24,.1);--bg:#f4f7fb;--card:#fff;--brand:#004aad;--brand-soft:#e4ecf8;--cream:#f5efe2;--ok:#1f7a4d;--warn:#9a5b00}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Inter Tight",system-ui,-apple-system,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;padding:18px max(16px,env(safe-area-inset-left)) 140px max(16px,env(safe-area-inset-right))}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;color:var(--muted)}
+.pill{display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:99px;background:var(--brand-soft);color:var(--brand);font-weight:600;font-size:12px}
+.pill.ok{background:#e3f3ea;color:var(--ok)}.pill.warn{background:#fbf0dc;color:var(--warn)}
+h1{font-size:28px;line-height:1.15;letter-spacing:-.02em;margin:14px 0 8px}
+.imgs{display:grid;gap:8px;margin:14px 0}
+.imgs img{width:100%;border-radius:14px;display:block}
+.body{display:grid;gap:14px}
+.body h2{font-size:22px;line-height:1.2;margin:10px 0 0}
+.body p,.body ul{margin:0}
+.body ul{padding-left:20px;display:grid;gap:6px}
+.body blockquote{margin:0;padding:4px 0 4px 16px;border-left:3px solid var(--brand);font-family:"Fraunces",Georgia,serif;font-style:italic;font-size:20px;line-height:1.35}
+.body a{color:var(--brand)}
+.body table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto;background:#fff;border-radius:12px}
+.body th,.body td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}
+.cm{margin-top:24px;background:var(--cream);border-radius:16px;padding:16px;display:grid;gap:10px}
+.cm h3{margin:0;font-size:15px}
+.cm p{margin:0;font-size:15px}
+.cm small{color:var(--muted)}
+.bar{position:fixed;left:0;right:0;bottom:0;background:rgba(244,247,251,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-left)) calc(10px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-right))}
+.bar .row{max-width:720px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+button{font:inherit;border:0;border-radius:12px;height:48px;font-weight:600;font-size:15px;cursor:pointer}
+.b-ok{background:var(--brand);color:#fff}.b-edit{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}.b-cm{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.sheet{max-width:720px;margin:0 auto 8px;display:grid;gap:8px}
+.sheet[hidden]{display:none}
+textarea{width:100%;min-height:96px;border-radius:12px;border:1px solid var(--line);padding:12px;font:inherit;font-size:16px;resize:vertical;background:#fff}
+.msg{text-align:center;color:var(--muted);padding:40px 0}
+.toast{max-width:720px;margin:0 auto 8px;text-align:center;font-size:14px;font-weight:600;color:var(--ok)}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"><p class="msg">Загружаю материал…</p></div>
+<div class="bar" id="bar" hidden>
+  <div class="toast" id="toast" hidden></div>
+  <div class="sheet" id="sheet" hidden><textarea id="txt" placeholder="Что поправить или что добавить"></textarea><button class="b-ok" id="send" type="button">Отправить</button></div>
+  <div class="row"><button class="b-ok" id="ok" type="button">✅ ОК</button><button class="b-edit" id="edit" type="button">✏️ На правку</button><button class="b-cm" id="cm" type="button">💬 Коммент</button></div>
+</div>
+<script>
+const API = 'https://pfdiblftrpeqjabuppcw.supabase.co/functions/v1/aura-review';
+const tg = window.Telegram?.WebApp; tg?.ready(); tg?.expand();
+const id = new URLSearchParams(location.search).get('id');
+const H = { 'x-init-data': tg?.initData || '', 'content-type': 'application/json' };
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+let mode = null;
+async function load() {
+  const r = await fetch(`${API}?api=draft&id=${encodeURIComponent(id)}`, { headers: H });
+  const d = await r.json();
+  if (!r.ok) { $('#app').innerHTML = `<p class="msg">${esc(d.error || 'Не удалось открыть')}</p>`; return; }
+  const cls = d.status === 'published' || d.status === 'approved' ? 'ok' : d.status === 'needs_edit' ? 'warn' : '';
+  const imgs = [...(d.images || []), ...(d.photo_url ? [d.photo_url] : [])];
+  const body = d.body_html || (d.text_html || '').replace(/\n/g, '<br>');
+  $('#app').innerHTML = `<div class="top"><span>${esc(d.kindLabel)}</span><span class="pill ${cls}">${esc(d.statusLabel)}</span></div>
+    <h1>${esc(d.title)}</h1>${imgs.length ? `<div class="imgs">${imgs.map((u) => `<img src="${esc(u)}" alt="">`).join('')}</div>` : ''}
+    <div class="body">${body}</div>
+    ${(d.comments || []).length ? `<div class="cm"><h3>Комментарии</h3>${d.comments.map((c) => `<p>${c.mode === 'edit' ? '✏️' : '💬'} ${esc(c.text)}<br><small>${new Date(c.at).toLocaleString('ru-RU')}</small></p>`).join('')}</div>` : ''}`;
+  $('#bar').hidden = d.status === 'published';
+}
+async function act(action, text) {
+  const r = await fetch(`${API}?api=action`, { method: 'POST', headers: H, body: JSON.stringify({ id, action, text }) });
+  const d = await r.json();
+  $('#toast').hidden = false; $('#toast').textContent = d.message || d.error;
+  $('#sheet').hidden = true; mode = null; tg?.HapticFeedback?.notificationOccurred(r.ok ? 'success' : 'error');
+  await load();
+}
+$('#ok').onclick = () => act('ok');
+$('#edit').onclick = () => { mode = 'edit'; $('#sheet').hidden = false; $('#txt').placeholder = 'Что поправить'; $('#txt').focus(); };
+$('#cm').onclick = () => { mode = 'comment'; $('#sheet').hidden = false; $('#txt').placeholder = 'Ваш комментарий'; $('#txt').focus(); };
+$('#send').onclick = () => { const t = $('#txt').value.trim(); if (t) { act(mode, t); $('#txt').value = ''; } };
+if (!id) $('#app').innerHTML = '<p class="msg">Откройте материал из бота</p>'; else load();
+</script>
+</body>
+</html>

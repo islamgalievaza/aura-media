@@ -1,0 +1,7 @@
+---
+import Cover from './Cover.astro';
+import { url, short } from '../lib/data.js';
+const { i } = Astro.props;
+const by = i.agency ? short(i.agency) : i.production ? short(i.production) : '';
+---
+<a class="vc" href={url(i)} data-ind={i.industry} data-year={i.year}><Cover i={i} /><span class="tagc">{i.industry}{i.year && ` · ${i.year}`}</span><h3>{i.title}</h3><span class="by">{i.brand}{by && ` · ${by}`}</span></a>

@@ -1,0 +1,30 @@
+---
+// Яндекс Метрика + цели. Ничего не рендерит, пока METRIKA_ID не задан (src/lib/analytics.js).
+// Цели: tg_channel (подписка на канал), tg_inbox (прислать работу), agency (переход на сайт Aura Agency),
+// video_play (запуск ролика), youtube (переход на YouTube), source (переход к источнику), calc (пользуются калькулятором),
+// search (поиск по сайту), country (переключение страны).
+import { METRIKA_ID } from '../lib/analytics.js';
+---
+{METRIKA_ID && (
+  <>
+    <script is:inline define:vars={{ id: METRIKA_ID }}>
+      (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js','ym');
+      ym(id,'init',{ssr:true,clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true,trackHash:false});
+      window.amGoal=function(g,p){try{ym(id,'reachGoal',g,Object.assign({page:location.pathname},p||{}))}catch(e){}};
+      document.addEventListener('click',function(ev){
+        var t=ev.target; if(!t.closest) return;
+        if(t.closest('.player')){amGoal('video_play');return;}
+        var a=t.closest('a[href]'); if(!a) return; var h=a.href;
+        if(/t\.me\/auramedia_asia\?direct/.test(h)) amGoal('tg_inbox');
+        else if(/t\.me\/auramedia_asia/.test(h)) amGoal('tg_channel');
+        else if(/theaura-agency\.uz/.test(h)) amGoal('agency',{to:h});
+        else if(/youtube\.com|youtu\.be/.test(h)) amGoal('youtube');
+        else if(a.closest('.cbar')) amGoal('country',{to:a.getAttribute('href')});
+        else if(a.closest('.src')) amGoal('source',{to:h});
+      },true);
+      var once=false; document.addEventListener('input',function(ev){ if(!once && ev.target.closest && ev.target.closest('#cf')){once=true; amGoal('calc');} });
+      var st; document.addEventListener('input',function(ev){ if(ev.target.id==='q'){clearTimeout(st); st=setTimeout(function(){amGoal('search',{q:ev.target.value.slice(0,60)})},1500);} });
+    </script>
+    <noscript><div><img src={`https://mc.yandex.ru/watch/${METRIKA_ID}`} style="position:absolute;left:-9999px" alt="" /></div></noscript>
+  </>
+)}

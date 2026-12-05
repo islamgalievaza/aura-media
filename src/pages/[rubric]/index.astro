@@ -1,0 +1,11 @@
+---
+import Base from '../../layouts/Base.astro'; import Feed from '../../components/Feed.astro'; import Aside from '../../components/Aside.astro';
+import { ITEMS, RUBRICS, rubOf } from '../../lib/data.js';
+export function getStaticPaths() { return Object.keys(RUBRICS).map((rubric) => ({ params: { rubric } })); }
+const { rubric } = Astro.params; const R = RUBRICS[rubric];
+const list = ITEMS.filter((i) => i.type !== 'video' && rubOf(i) === R.name);
+---
+<Base title={R.name} description={R.desc} crumbs={[['Главная', '/'], [R.name, `/${rubric}/`]]}>
+  <div class="ph"><h1>{R.name}</h1><p>{R.desc}</p></div>
+  <div class="split" style="margin-top:12px"><div><Feed list={list} /></div><Aside list={list} /></div>
+</Base>

@@ -1,0 +1,6 @@
+---
+import Cover from './Cover.astro';
+import { url, tagOf } from '../lib/data.js';
+const { i } = Astro.props;
+---
+<a class="mini" href={url(i)}><Cover i={i} /><span class="tagc">{tagOf(i)}</span><h3>{i.title}</h3></a>

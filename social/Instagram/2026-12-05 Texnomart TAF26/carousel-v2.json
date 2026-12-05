@@ -1,0 +1,6 @@
+{ "out": "slides-v2", "slides": [
+  {"type":"wcover","image":"cover.jpg","pos":"38% center","title":"Texnomart: реклама размером с телефон на огромном билборде","sub":"Агентство 605 · Гран-при TAF!26"},
+  {"type":"photo","image":"maxres1.jpg"},
+  {"type":"photo","image":"maxres2.jpg"},
+  {"type":"photo","image":"maxres3.jpg"}
+]}

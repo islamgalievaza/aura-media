@@ -1,0 +1,97 @@
+---
+import '@fontsource/inter-tight/400.css';
+import '@fontsource/inter-tight/500.css';
+import '@fontsource/inter-tight/600.css';
+import '@fontsource/inter-tight/700.css';
+import '@fontsource/fraunces/500-italic.css';
+import '../styles/global.css';
+import { TG, TG_INBOX, liveCountries } from '../lib/data.js';
+import Analytics from '../components/Analytics.astro';
+
+interface Props { title: string; description: string; image?: string; type?: string; jsonld?: object; lang?: string; noindex?: boolean; current?: string; crumbs?: [string, string][]; }
+const { title, description, image = '/img/og-image.jpg', type = 'website', jsonld, lang = 'ru', noindex = false, current = '', crumbs } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const fullTitle = title === 'Aura Media' ? 'Aura Media — реклама, бренды и продакшен Центральной Азии' : `${title} — Aura Media`;
+const NAV = [['/kampanii/', 'Кампании'], ['/video/', 'Видео'], ['/brending/', 'Брендинг'], ['/digital/', 'Digital'], ['/rynok/', 'Рынок'], ['/festivali/', 'Фестивали'], ['/industriya/', 'Индустрия'], ['/brendy/', 'Бренды'], ['/lyudi/', 'Люди'], ['/gidy/', 'Гиды'], ['/ceny/', 'Цены'], ['/en/production-uzbekistan/', 'Production']];
+const path = Astro.url.pathname;
+const ld = crumbs ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbs.map(([n, u], k) => ({ '@type': 'ListItem', position: k + 1, name: n, item: new URL(u, Astro.site).href })) } : null;
+---
+<!doctype html>
+<html lang={lang}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{fullTitle}</title>
+  <meta name="description" content={description}>
+  <link rel="canonical" href={canonical}>
+  {noindex ? <meta name="robots" content="noindex,follow"> : <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">}
+  <link rel="icon" href="/img/favicon.png">
+  <link rel="sitemap" href="/sitemap-index.xml">
+  <meta property="og:site_name" content="Aura Media">
+  <meta property="og:type" content={type}>
+  <meta property="og:title" content={title}>
+  <meta property="og:description" content={description}>
+  <meta property="og:url" content={canonical}>
+  <meta property="og:image" content={new URL(image, Astro.site).href}>
+  <meta name="twitter:card" content="summary_large_image">
+  {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+  {ld && <script type="application/ld+json" set:html={JSON.stringify(ld)} />}
+  <link rel="alternate" type="application/rss+xml" title="Aura Media" href="/rss.xml">
+  <Analytics />
+</head>
+<body>
+<header class="hdr">
+  <div class="wrap">
+    <div class="hdr-top">
+      <a class="logo" href="/" aria-label="Aura Media, главная"><img src="/img/aura-word-dark.png" alt="AURA" width="96" height="24"><span>media</span></a>
+      <nav class="nav" aria-label="Рубрики">
+        {NAV.map(([h, n]) => <a href={h} aria-current={path.startsWith(h) || current === h ? 'page' : undefined}>{n}</a>)}
+      </nav>
+      <div class="tools">
+        <a class="icon-btn" href="/poisk/" aria-label="Поиск"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
+        <a class="icon-btn" href={TG} target="_blank" rel="noopener">Telegram</a>
+      </div>
+    </div>
+    <nav class="cbar" aria-label="Страна">
+      <a class="cbtn" href="/" aria-pressed={!path.startsWith('/strana/') ? 'true' : 'false'}>Все страны</a>
+      {liveCountries.map(([s, n]) => <a class="cbtn" href={`/strana/${s}/`} aria-pressed={path.startsWith(`/strana/${s}/`) ? 'true' : 'false'}>{n}</a>)}
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  {crumbs && <nav class="crumbs" aria-label="Навигация">{crumbs.map(([n, u], k) => k < crumbs.length - 1 ? <span><a href={u}>{n}</a></span> : <span>{n}</span>)}</nav>}
+  <slot />
+</main>
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div style="display:grid;gap:14px;align-content:start"><a class="logo" href="/"><img src="/img/aura-word-light.png" alt="AURA" width="100" height="25"><span>media</span></a><p style="font-size:14px;max-width:38ch">Реклама, бренды и продакшен Центральной Азии.</p></div>
+      <div><h4>Рубрики</h4><a href="/kampanii/">Кампании</a><a href="/video/">Видео</a><a href="/brending/">Брендинг</a><a href="/rynok/">Рынок</a><a href="/festivali/">Фестивали</a><a href="/mnenie/">Мнение</a></div>
+      <div><h4>Справочник</h4><a href="/brendy/">Бренды</a><a href="/lyudi/">Люди</a><a href="/kto-snimaet/">Кто снимает рекламу</a><a href="/ceny/">Цены на продакшен</a><a href="/kalkulyator/">Калькулятор сметы</a><a href="/en/production-uzbekistan/">Production in Uzbekistan</a></div>
+      <div><h4>Aura Media</h4><a href="/o-redakcii/">О редакции</a><a href="/aura-agency/">Кейсы Aura Agency</a><a href={TG_INBOX} target="_blank" rel="noopener">Прислать новость или ролик</a></div>
+    </div>
+    <div class="legal"><span>© 2026 Aura Media · издание Aura Agency</span><span>Данные из открытых источников, у каждого материала — ссылка</span></div>
+  </div>
+</footer>
+<script>
+  // бесконечная лента: показываем по 10 материалов, остальные открываем при прокрутке
+  document.querySelectorAll('[data-feed]').forEach((feed) => {
+    const step = 10; let shown = step;
+    const items = () => [...feed.querySelectorAll(':scope > .post, :scope > .carousel')];
+    const btn = feed.nextElementSibling?.matches('.morebtn') ? feed.nextElementSibling : null;
+    const apply = () => { let n = 0; items().forEach((el) => { if (el.classList.contains('post')) n++; el.classList.toggle('hid', n > shown); if (el.classList.contains('carousel')) el.hidden = n >= shown; }); if (btn) btn.hidden = n <= shown; };
+    apply();
+    if (btn) {
+      btn.addEventListener('click', () => { shown += step; apply(); });
+      new IntersectionObserver((es) => { if (es[0].isIntersecting && !btn.hidden) { shown += step; apply(); } }, { rootMargin: '500px' }).observe(btn);
+    }
+  });
+  // вкладки «Свежее / Выбор редакции»
+  document.querySelectorAll('.tabs').forEach((tabs) => tabs.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-t]'); if (!b) return;
+    tabs.querySelectorAll('button').forEach((x) => x.setAttribute('aria-selected', String(x === b)));
+    document.querySelectorAll('.tabpanel').forEach((p) => { p.hidden = p.dataset.panel !== b.dataset.t; });
+  }));
+</script>
+</body>
+</html>

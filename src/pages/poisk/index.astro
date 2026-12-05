@@ -1,0 +1,14 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+<Base title="Поиск" description="Поиск по роликам, брендам, агентствам и новостям Aura Media." noindex>
+  <div class="ph"><h1>Поиск</h1><div class="search"><input id="q" type="search" placeholder="Бренд, агентство, кампания" aria-label="Поиск по Aura Media" autocomplete="off"></div></div>
+  <div id="sr" class="list" style="margin-top:12px"></div>
+  <script>
+    const q = document.getElementById('q'), sr = document.getElementById('sr'); let D = [];
+    const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+    fetch('/search.json').then((r) => r.json()).then((d) => { D = d; const p = new URLSearchParams(location.search).get('q'); if (p) { q.value = p; run(); } });
+    const run = () => { const t = q.value.trim().toLowerCase(); const L = t.length < 2 ? [] : D.filter((i) => (i.t + ' ' + i.s).toLowerCase().includes(t)).slice(0, 50); sr.innerHTML = L.map((i) => `<a href="${i.u}"><span class="tagc">${esc(i.g)}</span><b>${esc(i.t)}</b></a>`).join('') || (t.length > 1 ? '<p class="empty">Ничего не нашли</p>' : ''); };
+    q.addEventListener('input', run); q.focus();
+  </script>
+</Base>

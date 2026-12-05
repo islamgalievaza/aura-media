@@ -1,0 +1,15 @@
+---
+import Base from '../../layouts/Base.astro'; import Mini from '../../components/Mini.astro'; import Cover from '../../components/Cover.astro';
+import { ITEMS, related, slug, fdate, rubOf, rubSlug, host, url, tagOf } from '../../lib/data.js';
+export function getStaticPaths() { return ITEMS.filter((i) => i.type === 'news').map((i) => ({ params: { slug: i.id }, props: { i } })); }
+const { i } = Astro.props; const rel = related(i); const r = rubOf(i); const rs = rubSlug(r);
+const ld = { '@context': 'https://schema.org', '@type': 'NewsArticle', headline: i.title, description: i.dek.slice(0, 160), datePublished: i.date, inLanguage: 'ru', publisher: { '@type': 'Organization', name: 'Aura Media' }, isBasedOn: i.sources };
+---
+<Base title={i.title} description={i.dek.slice(0, 160)} type="article" jsonld={ld} crumbs={[['Главная', '/'], [r, rs ? `/${rs}/` : '/'], [i.title, Astro.url.pathname]]}>
+  <div class="art"><div><div class="art-h"><span class="tagc">{r} · {i.country}</span><h1>{i.title}</h1><div class="meta"><span>{fdate(i.date)}</span><span>Редакция Aura Media</span></div></div>
+    <div class="prose"><p>{i.dek}</p>
+      {(i.brands || []).length > 0 && <div class="chips">{i.brands.map((b) => <a class="pill" href={`/brendy/${slug(b)}/`}>{b}</a>)}</div>}
+      {(i.sources || []).length > 0 && <p class="src">Источники: {i.sources.map((u, k) => <>{k > 0 && ', '}<a href={u} target="_blank" rel="noopener">{host(u)}</a></>)}</p>}</div></div>
+    <aside class="side"><div class="box"><h3>Читайте также</h3><div class="list">{rel.map((x) => <a href={url(x)}><span class="tagc">{tagOf(x)}</span><b>{x.title}</b></a>)}</div></div>
+      <div class="box blue"><h3>Сколько стоит реклама</h3><p>Ориентир по открытым ценам студий за минуту.</p><a class="btn light sm" href="/kalkulyator/">Калькулятор сметы</a></div></aside></div>
+</Base>

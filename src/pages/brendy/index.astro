@@ -1,0 +1,9 @@
+---
+import Base from '../../layouts/Base.astro';
+import { BRANDS } from '../../lib/data.js';
+const L = [...BRANDS].sort((a, b) => a.name.localeCompare(b.name, 'ru'));
+---
+<Base title="Бренды Центральной Азии" description={`${L.length} брендов Узбекистана, Казахстана и Кыргызстана: их реклама, ребрендинги, кампании и новости.`} crumbs={[['Главная', '/'], ['Бренды', '/brendy/']]}>
+  <div class="ph"><h1>Бренды</h1><p>{L.length} брендов Центральной Азии: их реклама, ребрендинги, кампании и новости в одном месте. Число — сколько материалов о бренде на Aura Media.</p></div>
+  <div class="az" style="margin-top:24px">{L.map((b) => <a href={`/brendy/${b.slug}/`}><span>{b.name}</span><small>{b.count}</small></a>)}</div>
+</Base>

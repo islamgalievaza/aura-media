@@ -1,0 +1,11 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { PRODUCTION as P, host, AGENCY } from '../../../lib/data.js';
+---
+<Base lang="en" title="Shoot in Uzbekistan: production service guide" description="Filming in Uzbekistan: 10–25% cash rebate, permits, drones, visas, seasons, UNESCO locations and recent foreign productions. Sourced and updated." crumbs={[['Aura Media', '/'], ['Production in Uzbekistan', '/en/production-uzbekistan/']]}>
+  <div class="ph"><span class="tagc">Production service guide · updated {P.updated}</span><h1>Shoot in Uzbekistan</h1><p>Rebates, permits, drones, seasons and locations for foreign agencies and production companies. Every fact links to its source.</p></div>
+  {P.sections.map((s) => <section class="blk"><div class="blk-h"><h2>{s.h}</h2></div><div class="feat">{s.items.map(([t, u]) => <div class="f"><p>{t}</p><a href={u} target="_blank" rel="noopener">{host(u)}</a></div>)}</div></section>)}
+  <section class="blk"><div class="blk-h"><h2>UNESCO-listed and signature locations</h2></div><div class="feat">{P.locations.map(([n, t, u]) => <div class="f"><h3>{n}</h3><p>{t}</p><a href={u} target="_blank" rel="noopener">{host(u)}</a></div>)}</div></section>
+  <section class="blk"><div class="blk-h"><h2>Recently shot in Uzbekistan</h2></div><div class="az">{P.shot_here.map(([n, c, l, u]) => <a href={u} target="_blank" rel="noopener"><span><b style="font-weight:600">{n}</b><br><small>{c} · {l}</small></span></a>)}</div></section>
+  <section class="band"><div><h2>Need a local partner?</h2><p>Strategy, creative direction and production in Uzbekistan, including white label for agencies.</p></div><a class="btn light" href={AGENCY} target="_blank" rel="noopener">Aura Agency</a></section>
+</Base>

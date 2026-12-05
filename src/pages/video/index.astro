@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro'; import VCard from '../../components/VCard.astro';
+import { ITEMS } from '../../lib/data.js';
+const V = ITEMS.filter((i) => i.type === 'video');
+const inds = [...new Set(V.map((v) => v.industry).filter(Boolean))].sort();
+const years = [...new Set(V.map((v) => v.year).filter(Boolean))].sort((a, b) => b - a);
+---
+<Base title="Реклама Центральной Азии: база роликов" description={`${V.length} рекламных роликов Узбекистана, Казахстана и Кыргызстана: кто заказал, какое агентство придумало, какой продакшен снял.`} crumbs={[['Главная', '/'], ['Видео', '/video/']]}>
+  <div class="ph"><h1>Видео</h1><p>{V.length} рекламных роликов Центральной Азии. У каждого указано, кто заказал, какое агентство придумало, какой продакшен снял и кто режиссёр, если это есть в открытых источниках.</p>
+    <div class="chips" id="fi"><button class="chip" type="button" aria-pressed="true" data-i="">Все отрасли</button>{inds.map((x) => <button class="chip" type="button" aria-pressed="false" data-i={x}>{x}</button>)}</div>
+    <div class="chips" id="fy"><button class="chip" type="button" aria-pressed="true" data-y="">Все годы</button>{years.map((x) => <button class="chip" type="button" aria-pressed="false" data-y={x}>{x}</button>)}</div></div>
+  <div class="grid" id="vg" style="margin-top:24px">{V.map((i) => <VCard i={i} />)}</div>
+  <p class="empty" id="ve" hidden>Нет роликов под этот фильтр</p>
+  <script>
+    let ind = '', yr = '';
+    const run = () => { let n = 0; document.querySelectorAll('#vg .vc').forEach((c) => { const ok = (!ind || c.dataset.ind === ind) && (!yr || c.dataset.year === yr); c.classList.toggle('hid', !ok); if (ok) n++; }); document.getElementById('ve').hidden = n > 0; };
+    const bind = (id, attr, set) => document.getElementById(id).addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; set(b.dataset[attr]); document.querySelectorAll(`#${id} button`).forEach((x) => x.setAttribute('aria-pressed', String(x === b))); run(); });
+    bind('fi', 'i', (v) => (ind = v)); bind('fy', 'y', (v) => (yr = v));
+  </script>
+</Base>

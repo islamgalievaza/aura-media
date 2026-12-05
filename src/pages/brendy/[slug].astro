@@ -1,0 +1,11 @@
+---
+import Base from '../../layouts/Base.astro'; import Feed from '../../components/Feed.astro';
+import { BRANDS, brandItems, PEOPLE } from '../../lib/data.js';
+export function getStaticPaths() { return BRANDS.map((b) => ({ params: { slug: b.slug }, props: { b } })); }
+const { b } = Astro.props; const L = brandItems(b.name); const v = L.filter((i) => i.type === 'video').length;
+const ppl = PEOPLE.filter((p) => p.brand.includes(b.name) || b.name.includes(p.brand));
+---
+<Base title={`Реклама ${b.name}`} description={`Реклама ${b.name}: ${v} роликов с создателями, кампании и новости бренда на Aura Media.`} crumbs={[['Главная', '/'], ['Бренды', '/brendy/'], [b.name, Astro.url.pathname]]}>
+  <div class="ph"><span class="tagc">Бренд</span><h1>{b.name}</h1><p>{v} роликов и {L.length - v} материалов на Aura Media.</p>{ppl.length > 0 && <div class="chips">{ppl.map((p) => <a class="pill" href={`/lyudi/${p.slug}/`}>{p.name} · {p.role}</a>)}</div>}</div>
+  <Feed list={L} carousels={false} />
+</Base>

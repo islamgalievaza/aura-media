@@ -1,0 +1,214 @@
+// Aura Media — согласование материалов в боте @auramedia_press_bot.
+// Claude присылает черновик (api=submit) → бот шлёт его Азамату с кнопками ОК / На правку / Комментарий / Открыть полностью.
+// ОК по посту для Telegram → публикация в @auramedia_asia. ОК по Instagram → готовый пакет (картинки + подпись) для ручной выкладки.
+// ОК по статье → статус approved, на сайт выкладывает Claude. Все решения и комментарии лежат в aura.drafts.
+import postgres from "npm:postgres@3.4.4";
+
+const sql = postgres(Deno.env.get("SUPABASE_DB_URL")!, { prepare: false });
+const TOKEN = Deno.env.get("AURA_TG_TOKEN")!;
+const MINIAPP = "https://islamgalievaza.github.io/aura-review/";
+const CORS = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "content-type, x-init-data, x-aura-secret", "Access-Control-Allow-Methods": "GET, POST, OPTIONS" };
+const json = (d: unknown, s = 200) => new Response(JSON.stringify(d), { status: s, headers: { ...CORS, "Content-Type": "application/json" } });
+
+async function tg(method: string, body: Record<string, unknown>) {
+  const r = await fetch(`https://api.telegram.org/bot${TOKEN}/${method}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+  const j = await r.json();
+  if (!j.ok) console.error(method, j.description);
+  return j;
+}
+async function setting(key: string): Promise<string | null> {
+  const r = await sql`select value from aura.settings where key = ${key}`;
+  return r[0]?.value ?? null;
+}
+async function setSetting(key: string, value: string | null) {
+  if (value === null) await sql`delete from aura.settings where key = ${key}`;
+  else await sql`insert into aura.settings(key, value) values (${key}, ${value}) on conflict (key) do update set value = excluded.value`;
+}
+const reviewers = async () => (await setting("reviewers") ?? "").split(",").map((s) => s.trim()).filter(Boolean);
+const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const KIND: Record<string, string> = { telegram: "Пост в Telegram", instagram: "Пост в Instagram", article: "Статья на сайт" };
+const STATUS: Record<string, string> = { sent: "ждёт решения", approved: "согласовано", published: "опубликовано", needs_edit: "на правке", rejected: "отклонено" };
+
+function keyboard(d: any) {
+  return { inline_keyboard: [
+    [{ text: "✅ ОК", callback_data: `ok:${d.id}` }, { text: "✏️ На правку", callback_data: `edit:${d.id}` }],
+    [{ text: "💬 Комментарий", callback_data: `cmt:${d.id}` }, { text: "📖 Открыть полностью", web_app: { url: `${MINIAPP}?id=${encodeURIComponent(d.id)}` } }],
+  ] };
+}
+
+async function sendReview(d: any, only?: string[]) {
+  const head = `📝 <b>На согласование</b> · ${KIND[d.kind]}\n\n<b>${esc(d.title)}</b>\n\n`;
+  let preview = d.kind === "article" ? (d.text_html || "") + "\n\nПолный текст — кнопка «Открыть полностью»." : d.text_html || "";
+  if ((head + preview).length > 3800) preview = preview.slice(0, 3500) + "…\n\nДальше — «Открыть полностью».";
+  if (!only) await sql`update aura.drafts set review_msgs = '[]' where id = ${d.id}`;
+  for (const chat of only ?? await reviewers()) {
+    if (d.kind === "instagram" && d.images?.length) {
+      await tg("sendMediaGroup", { chat_id: chat, media: d.images.slice(0, 10).map((u: string) => ({ type: "photo", media: u })) });
+    } else if (d.photo_url) {
+      await tg("sendPhoto", { chat_id: chat, photo: d.photo_url });
+    }
+    const m = await tg("sendMessage", { chat_id: chat, text: head + preview, parse_mode: "HTML", link_preview_options: { is_disabled: true }, reply_markup: keyboard(d) });
+    if (m.ok) await sql`update aura.drafts set review_chat_id = ${chat}, review_message_id = ${m.result.message_id},
+      review_msgs = review_msgs || ${sql.json([{ chat: Number(chat), mid: m.result.message_id }])} where id = ${d.id}`;
+  }
+}
+
+// одинаково обновляем кнопки у всех, кому пришёл материал (Азамат, Диёра)
+async function finishButtons(d: any, label: string, url?: string) {
+  const fresh = await getDraft(d.id);
+  const kb = url ? { inline_keyboard: [[{ text: label, url }]] } : { inline_keyboard: [[{ text: label, callback_data: "noop" }]] };
+  for (const r of fresh?.review_msgs ?? []) await tg("editMessageReplyMarkup", { chat_id: r.chat, message_id: r.mid, reply_markup: kb });
+}
+const nameOf = (f: any) => [f?.first_name, f?.last_name].filter(Boolean).join(" ") || f?.username || "Кто-то";
+async function notifyOthers(except: string, text: string) {
+  for (const c of await reviewers()) if (c !== except) await tg("sendMessage", { chat_id: c, text, parse_mode: "HTML" });
+}
+
+async function approve(d: any, chat: string | number): Promise<string> {
+  if (d.status === "published") return "Уже опубликовано";
+  if (d.kind === "telegram") {
+    const channel = (await setting("channel"))!;
+    const text = d.text_html || `<b>${esc(d.title)}</b>`;
+    const m = d.photo_url && text.length <= 1024
+      ? await tg("sendPhoto", { chat_id: channel, photo: d.photo_url, caption: text, parse_mode: "HTML" })
+      : await tg("sendMessage", { chat_id: channel, text, parse_mode: "HTML", link_preview_options: d.photo_url ? { url: d.photo_url, show_above_text: true } : { is_disabled: !d.link } });
+    if (!m.ok) return "Не получилось опубликовать: " + m.description;
+    await sql`update aura.drafts set status = 'published', published_message_id = ${m.result.message_id}, updated_at = now() where id = ${d.id}`;
+    const url = `https://t.me/${channel.replace("@", "")}/${m.result.message_id}`;
+    await finishButtons(d, "✅ Опубликовано — открыть", url);
+    return "Опубликовано в канале";
+  }
+  await sql`update aura.drafts set status = 'approved', updated_at = now() where id = ${d.id}`;
+  if (d.kind === "instagram") {
+    await finishButtons(d, "✅ Согласовано");
+    await tg("sendMessage", { chat_id: chat, text: `📲 <b>Готово для Instagram</b>\nКартинки — выше, сохраните их в галерею. Подпись — следующим сообщением, нажмите на неё, чтобы скопировать.`, parse_mode: "HTML" });
+    await tg("sendMessage", { chat_id: chat, text: `<code>${esc((d.text_html || "").replace(/<[^>]+>/g, ""))}</code>`, parse_mode: "HTML" });
+    return "Согласовано, пакет для Instagram в чате";
+  }
+  await finishButtons(d, "✅ Согласовано, выложу на сайт");
+  return "Статья согласована";
+}
+
+async function addComment(d: any, text: string, mode: "edit" | "comment") {
+  const c = { at: new Date().toISOString(), mode, text };
+  if (mode === "edit") await sql`update aura.drafts set status = 'needs_edit', comments = comments || ${sql.json([c])}, updated_at = now() where id = ${d.id}`;
+  else await sql`update aura.drafts set comments = comments || ${sql.json([c])}, updated_at = now() where id = ${d.id}`;
+  if (mode === "edit") await finishButtons(d, "✏️ На правке — пришлю новую версию");
+}
+const getDraft = async (id: string) => (await sql`select * from aura.drafts where id = ${id}`)[0];
+
+// проверка подписи мини-приложения Telegram
+async function hmac(key: ArrayBuffer | Uint8Array, data: string) {
+  const k = await crypto.subtle.importKey("raw", key, { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  return new Uint8Array(await crypto.subtle.sign("HMAC", k, new TextEncoder().encode(data)));
+}
+async function miniUser(initData: string | null): Promise<string | null> {
+  if (!initData) return null;
+  const p = new URLSearchParams(initData); const hash = p.get("hash"); p.delete("hash");
+  const check = [...p.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([k, v]) => `${k}=${v}`).join("\n");
+  const secret = await hmac(new TextEncoder().encode("WebAppData"), TOKEN);
+  const sig = [...await hmac(secret, check)].map((b) => b.toString(16).padStart(2, "0")).join("");
+  if (sig !== hash) return null;
+  if (Date.now() / 1000 - Number(p.get("auth_date")) > 86400) return null;
+  const id = String(JSON.parse(p.get("user") || "{}").id || "");
+  return (await reviewers()).includes(id) ? id : null;
+}
+
+async function onUpdate(u: any) {
+  const cq = u.callback_query;
+  if (cq) {
+    const chat = String(cq.message?.chat?.id ?? cq.from.id);
+    if (!(await reviewers()).includes(String(cq.from.id))) return tg("answerCallbackQuery", { callback_query_id: cq.id, text: "Нет доступа" });
+    const [act, id] = String(cq.data).split(":");
+    if (act === "noop") return tg("answerCallbackQuery", { callback_query_id: cq.id });
+    const d = await getDraft(id);
+    if (!d) return tg("answerCallbackQuery", { callback_query_id: cq.id, text: "Черновик не найден" });
+    if (act === "ok") {
+      const res = await approve(d, chat);
+      await notifyOthers(chat, `✅ ${esc(nameOf(cq.from))}: «${esc(d.title)}» — ${res.toLowerCase()}.`);
+      return tg("answerCallbackQuery", { callback_query_id: cq.id, text: res, show_alert: false });
+    }
+    await setSetting(`await:${chat}`, `${act === "edit" ? "edit" : "comment"}|${id}`);
+    await tg("answerCallbackQuery", { callback_query_id: cq.id });
+    return tg("sendMessage", { chat_id: chat, text: act === "edit" ? `✏️ Что поправить в «${d.title}»? Напишите одним сообщением.` : `💬 Комментарий к «${d.title}»:`, reply_markup: { force_reply: true, input_field_placeholder: "Ваш комментарий" } });
+  }
+  const m = u.message;
+  if (!m?.text) return;
+  const chat = String(m.chat.id);
+  if (!(await reviewers()).includes(String(m.from.id))) {
+    const code = m.text.split(" ")[1];
+    if (m.text.startsWith("/start") && code && code === await setting("invite_code")) {
+      const list = await reviewers(); list.push(String(m.from.id));
+      await setSetting("reviewers", list.join(","));
+      await tg("sendMessage", { chat_id: chat, text: `Добро пожаловать в редакцию Aura Media, ${esc(m.from.first_name || "")}!\n\nСюда приходят посты и статьи на согласование: ✅ ОК, ✏️ На правку, 💬 Комментарий, 📖 Открыть полностью. Сейчас пришлю всё, что ждёт решения.`, parse_mode: "HTML" });
+      await notifyOthers(String(m.from.id), `👋 ${esc(nameOf(m.from))} подключилась к согласованию.`);
+      const open = await sql`select * from aura.drafts where status in ('sent','needs_edit') order by created_at`;
+      for (const d of open) await sendReview(d, [String(m.from.id)]);
+      return;
+    }
+    return tg("sendMessage", { chat_id: chat, text: "Это служебный бот редакции Aura Media. Новости — в канале @auramedia_asia." });
+  }
+  if (m.text.startsWith("/start") || m.text === "/help") {
+    return tg("sendMessage", { chat_id: chat, text: "Сюда приходят материалы Aura Media на согласование.\n\n✅ ОК — публикую (Telegram) или готовлю пакет (Instagram, сайт)\n✏️ На правку — напишите, что поменять\n💬 Комментарий — заметка без остановки\n📖 Открыть полностью — читать в мини-приложении\n\n/status — что ждёт решения" });
+  }
+  if (m.text === "/status") {
+    const rows = await sql`select id, title, kind, status from aura.drafts where status in ('sent','needs_edit') order by created_at desc limit 20`;
+    return tg("sendMessage", { chat_id: chat, text: rows.length ? rows.map((r: any) => `• ${STATUS[r.status]} — ${esc(r.title)}`).join("\n") : "Сейчас ничего не ждёт решения.", parse_mode: "HTML" });
+  }
+  const wait = await setting(`await:${chat}`);
+  if (wait) {
+    const [mode, id] = wait.split("|");
+    const d = await getDraft(id);
+    await setSetting(`await:${chat}`, null);
+    if (d) {
+      await addComment(d, `${nameOf(m.from)}: ${m.text}`, mode as "edit" | "comment");
+      await notifyOthers(chat, `${mode === "edit" ? "✏️" : "💬"} ${esc(nameOf(m.from))} о «${esc(d.title)}»: ${esc(m.text)}`);
+      return tg("sendMessage", { chat_id: chat, text: mode === "edit" ? "Принял, отправил на правку. Пришлю новую версию." : "Комментарий записал." });
+    }
+  }
+  return tg("sendMessage", { chat_id: chat, text: "Чтобы оставить комментарий, нажмите кнопку под материалом." });
+}
+
+Deno.serve(async (req) => {
+  if (req.method === "OPTIONS") return new Response("ok", { headers: CORS });
+  const url = new URL(req.url);
+  const api = url.searchParams.get("api");
+  try {
+    if (!api) {
+      if (req.headers.get("x-telegram-bot-api-secret-token") !== await setting("webhook_secret")) return new Response("forbidden", { status: 403 });
+      await onUpdate(await req.json());
+      return new Response("ok");
+    }
+    // служебный доступ Claude: отправка и список черновиков
+    if (api === "submit" || api === "list") {
+      if (req.headers.get("x-aura-secret") !== await setting("submit_secret")) return json({ error: "forbidden" }, 403);
+      if (api === "list") return json(await sql`select id, kind, title, status, comments, published_message_id, updated_at from aura.drafts order by created_at desc limit 100`);
+      const b = await req.json();
+      await sql`insert into aura.drafts (id, kind, title, text_html, body_html, photo_url, images, link, status)
+        values (${b.id}, ${b.kind}, ${b.title}, ${b.text_html ?? null}, ${b.body_html ?? null}, ${b.photo_url ?? null}, ${sql.json(b.images ?? [])}, ${b.link ?? null}, 'sent')
+        on conflict (id) do update set kind = excluded.kind, title = excluded.title, text_html = excluded.text_html, body_html = excluded.body_html,
+          photo_url = excluded.photo_url, images = excluded.images, link = excluded.link, status = 'sent', updated_at = now()`;
+      await sendReview(await getDraft(b.id));
+      return json({ ok: true });
+    }
+    // мини-приложение
+    const user = await miniUser(req.headers.get("x-init-data"));
+    if (!user) return json({ error: "Откройте из Telegram-бота" }, 401);
+    if (api === "draft") {
+      const d = await getDraft(url.searchParams.get("id") || "");
+      return d ? json({ ...d, statusLabel: STATUS[d.status], kindLabel: KIND[d.kind] }) : json({ error: "Не найдено" }, 404);
+    }
+    if (api === "action") {
+      const b = await req.json(); const d = await getDraft(b.id);
+      if (!d) return json({ error: "Не найдено" }, 404);
+      if (b.action === "ok") return json({ ok: true, message: await approve(d, user) });
+      if (!String(b.text || "").trim()) return json({ error: "Напишите текст" }, 400);
+      await addComment(d, String(b.text).trim(), b.action === "edit" ? "edit" : "comment");
+      return json({ ok: true, message: b.action === "edit" ? "Отправлено на правку" : "Комментарий записан" });
+    }
+    return json({ error: "unknown" }, 400);
+  } catch (e) {
+    console.error(e);
+    return api ? json({ error: "Ошибка сервера" }, 500) : new Response("ok");
+  }
+});

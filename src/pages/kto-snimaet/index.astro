@@ -1,0 +1,8 @@
+---
+import Base from '../../layouts/Base.astro';
+import { MAKERS } from '../../lib/data.js';
+---
+<Base title="Кто снимает рекламу в Центральной Азии" description="Справочник рекламных агентств, продакшенов и режиссёров Узбекистана, Казахстана и Кыргызстана по титрам роликов." crumbs={[['Главная', '/'], ['Кто снимает рекламу', '/kto-snimaet/']]}>
+  <div class="ph"><h1>Кто снимает рекламу</h1><p>Агентства, продакшены и режиссёры из титров роликов и открытых источников. Это справочник, а не рейтинг: порядок по алфавиту, число — сколько работ в нашей базе.</p></div>
+  <div class="az" style="margin-top:24px">{MAKERS.map((x) => <a href={`/kto-snimaet/${x.slug}/`}><span>{x.name}<br><small>{x.m ? [...x.m.roles].join(', ') : x.info?.type}</small></span><small>{x.m?.items.length}</small></a>)}</div>
+</Base>
