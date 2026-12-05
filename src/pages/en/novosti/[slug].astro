@@ -1,0 +1,7 @@
+---
+// en версия; сама страница — src/views/News.astro
+import View from '../../../views/News.astro';
+import { routes } from '../../../lib/routes.js';
+export function getStaticPaths() { return routes.news('en'); }
+---
+<View {...Astro.props} />

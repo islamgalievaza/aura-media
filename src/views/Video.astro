@@ -1,0 +1,33 @@
+---
+import { ty } from '../lib/typo.js';
+import Base from '../layouts/Base.astro'; import Mini from '../components/Mini.astro';
+import { slug, splitNames, host, TG_INBOX as TG } from '../lib/data.js'; import { ctx } from '../lib/page.js'; import { langsOf } from '../lib/routes.js';
+const { D, t, lang } = ctx(Astro);
+const { i } = Astro.props;
+const rel = D.related(i);
+const img = i.img;
+const people = (s) => s ? s.split(/(;|,(?![^()]*\)))/).filter((p) => p && p !== ';' && p !== ',').map((p) => { const n = splitNames(p)[0]; return { t: p.trim(), href: n && D.makers[n] ? D.L(`/kto-snimaet/${slug(n)}/`) : null }; }) : null;
+const rows = [[D.w('Агентство'), people(i.agency)], [D.w('Продакшен'), people(i.production)], [D.w('Режиссёр'), people(i.director)]];
+const desc = (i.dek || t.adVideoOf(i.brand)).slice(0, 160);
+const ld = { '@context': 'https://schema.org', '@type': 'VideoObject', name: i.title, description: desc, inLanguage: lang, thumbnailUrl: [`https://i.ytimg.com/vi/${i.yt}/hqdefault.jpg`], embedUrl: `https://www.youtube.com/embed/${i.yt}`, contentUrl: `https://www.youtube.com/watch?v=${i.yt}`, ...(i.year ? { uploadDate: `${i.year}-01-01` } : {}) };
+const brandUrl = D.L(`/brendy/${slug(i.brand)}/`);
+---
+<Base title={`${i.title} — ${t.adOf(i.brand)}`} description={desc} image={img} type="video.other" jsonld={ld} langs={langsOf(i.id)} crumbs={[[t.home, D.L('/')], [t.video, D.L('/video/')], [i.brand, brandUrl], [i.title, Astro.url.pathname]]}>
+  <div class="art"><div><div class="art-h"><span class="tagc">{t.video} · {D.w(i.industry)} · {D.w(i.country)}</span><h1 set:html={ty(i.title)} />{i.dek && <p class="dek" set:html={ty(i.dek)} />}</div>
+    <button class="player" type="button" data-yt={i.yt} aria-label={`${t.watch}: ${i.title}`}><img src={img.replace(/\.jpg$/, "-1280.webp")} alt={t.frameOf(i.title)} width="1280" height="720" fetchpriority="high"><span class="go">{t.watch}</span></button>
+    <div class="prose">{i.awards && <p><b>{t.awards}:</b> {i.awards}</p>}<p class="src">{t.ytChannel}: <a href={`https://www.youtube.com/watch?v=${i.yt}`} target="_blank" rel="noopener">{t.channel} {i.channel}</a>{(i.sources || []).length > 0 && <>. {t.sources}: {i.sources.map((u, k) => <>{k > 0 && ', '}<a href={u} target="_blank" rel="noopener">{host(u)}</a></>)}</>}</p></div></div>
+    <aside class="side"><div class="box"><h3>{t.whoMade}</h3><div class="credits">
+      <div><span class="k">{t.brand}</span><span><a href={brandUrl}>{i.brand}</a></span></div>
+      {rows.map(([k, v]) => <div><span class="k">{k}</span><span>{v ? v.map((p, n) => <>{n > 0 && ', '}{p.href ? <a href={p.href}>{p.t}</a> : p.t}</>) : <span class="meta">{t.notStated}</span>}</span></div>)}
+      <div><span class="k">{t.year}</span><span>{i.year || '—'}</span></div></div></div>
+      <div class="box cream"><h3>{t.didYou}</h3><p style="font-size:14px">{t.didYouP}</p><a class="btn sm" href={TG} target="_blank" rel="noopener">{t.add}</a></div></aside></div>
+  <section class="blk"><div class="blk-h"><h2>{t.moreTopic}</h2></div><div class="row4">{rel.map((r) => <Mini i={r} />)}</div></section>
+  <script>
+    document.querySelectorAll('.player').forEach((b) => b.addEventListener('click', () => {
+      const f = document.createElement('iframe');
+      f.src = `https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0`;
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.title = b.getAttribute('aria-label');
+      b.replaceChildren(f);
+    }, { once: true }));
+  </script>
+</Base>

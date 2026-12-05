@@ -1,0 +1,7 @@
+---
+// uz версия; сама страница — src/views/Person.astro
+import View from '../../../views/Person.astro';
+import { routes } from '../../../lib/routes.js';
+export function getStaticPaths() { return routes.person('uz'); }
+---
+<View {...Astro.props} />

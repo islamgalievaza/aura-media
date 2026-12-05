@@ -1,0 +1,7 @@
+---
+// en версия; сама страница — src/views/Brand.astro
+import View from '../../../views/Brand.astro';
+import { routes } from '../../../lib/routes.js';
+export function getStaticPaths() { return routes.brand('en'); }
+---
+<View {...Astro.props} />

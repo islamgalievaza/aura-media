@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro'; import Feed from '../components/Feed.astro'; import { ctx } from '../lib/page.js'; import { langsBrand } from '../lib/routes.js';
+const { D, t } = ctx(Astro);
+const { b } = Astro.props; const L = D.brandItems(b.name); const v = L.filter((i) => i.type === 'video').length;
+const ppl = D.PEOPLE.filter((p) => p.brand_ru.includes(b.name) || b.name.includes(p.brand_ru));
+---
+<Base title={t.brandPage(b.name)} description={t.brandPageDesc(b.name, v)} langs={langsBrand(b.slug)} crumbs={[[t.home, D.L('/')], [t.brands, D.L('/brendy/')], [b.name, Astro.url.pathname]]}>
+  <div class="ph"><span class="tagc">{t.brand}</span><h1>{b.name}</h1><p>{t.brandPageLead(v, L.length - v)}</p>{ppl.length > 0 && <div class="chips">{ppl.map((p) => <a class="pill" href={D.L(`/lyudi/${p.slug}/`)}>{p.name} · {p.role}</a>)}</div>}</div>
+  <Feed list={L} carousels={false} />
+</Base>

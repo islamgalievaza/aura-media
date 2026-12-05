@@ -1,0 +1,7 @@
+---
+// en версия; сама страница — src/views/Video.astro
+import View from '../../../views/Video.astro';
+import { routes } from '../../../lib/routes.js';
+export function getStaticPaths() { return routes.video('en'); }
+---
+<View {...Astro.props} />

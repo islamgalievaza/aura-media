@@ -1,8 +1,5 @@
 ---
-import Base from '../../layouts/Base.astro';
-import { PEOPLE } from '../../lib/data.js';
+// русская версия; сама страница — src/views/People.astro
+import View from '../../views/People.astro';
 ---
-<Base title="Люди: основатели брендов Центральной Азии" description="Основатели и руководители брендов Узбекистана, Казахстана и Кыргызстана: как они строили компании и что делали с маркетингом." crumbs={[['Главная', '/'], ['Люди', '/lyudi/']]}>
-  <div class="ph"><h1>Люди</h1><p>Основатели и руководители брендов Центральной Азии: как они строили компании и что делали с маркетингом.</p></div>
-  <div class="ppl" style="margin-top:24px">{PEOPLE.map((p) => <a class="pc" href={`/lyudi/${p.slug}/`}><span class="av">{p.name.split(' ').map((w) => w[0]).join('').slice(0, 2)}</span><span class="tagc">{p.brand} · {p.country}</span><h3>{p.name}</h3><span class="meta">{p.role}</span><p>{p.bio}</p></a>)}</div>
-</Base>
+<View {...Astro.props} />

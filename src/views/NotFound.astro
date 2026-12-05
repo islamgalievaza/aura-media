@@ -1,0 +1,7 @@
+---
+import Base from '../layouts/Base.astro'; import { ctx } from '../lib/page.js';
+const { D, t } = ctx(Astro);
+---
+<Base title={t.nf} description={t.nfDesc} noindex langs={[]}>
+  <div class="ph"><h1>{t.nf}</h1><p><a class="more" href={D.L('/')}>{t.toHome}</a> {t.orTry} <a class="more" href={D.L('/poisk/')}>{t.search.toLowerCase()}</a>.</p></div>
+</Base>

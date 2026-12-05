@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro'; import { ctx } from '../lib/page.js';
+const { D, t } = ctx(Astro); const c = t.calc;
+---
+<Base title={t.calcTitle} description={t.calcDesc} crumbs={[[t.home, D.L('/')], [t.calc, D.L('/kalkulyator/')]]}>
+  <div class="ph"><h1>{t.calcH}</h1><p>{t.calcLead}</p></div>
+  <form class="calc" id="cf" onsubmit="return false" data-t={JSON.stringify({ o: c.o, p: c.p })}><div class="fs"><div class="field"><span class="fl">{c.what}</span><div class="opts" id="o-type"></div></div><div class="field"><label for="days">{c.days}: <b id="dv">1</b></label><input type="range" id="days" min="1" max="6" value="1"></div><div class="field"><span class="fl">{c.cast}</span><div class="opts" id="o-cast"></div></div><div class="field"><span class="fl">{c.loc}</span><div class="opts" id="o-loc"></div></div><div class="field"><span class="fl">{c.gfx}</span><div class="opts" id="o-gfx"></div></div><div class="field"><span class="fl">{c.time}</span><div class="opts" id="o-time"></div></div></div>
+  <div class="res" aria-live="polite"><span class="note">{c.unit}</span><div class="sum" id="sum">—</div><ul id="bd"></ul><a class="btn blue" href={D.L('/stati/brif-dlya-prodakshena/')}>{c.brief}</a><span class="note">{c.note}</span></div></form>
+  <script>
+    const $ = (s) => document.querySelector(s);
+    const { o: O, p: P } = JSON.parse($('#cf').dataset.t);
+    const T = { type: [['reels', O.reels, [2, 10], 1], ['image', O.image, [12, 60], 1], ['tv', O.tv, [30, 120], 1.15], ['series', O.series, [40, 150], 1.1]], cast: [['0', O.c0, [0, 0]], ['1', O.c1, [2, 8]], ['3', O.c3, [6, 20]], ['crowd', O.crowd, [12, 35]]], loc: [['1', O.l1, [0, 0]], ['2', O.l2, [2, 8]], ['4', O.l4, [8, 30]]], gfx: [['0', O.g0, [0, 0]], ['s', O.gs, [1, 3]], ['m', O.gm, [5, 12]], ['3d', O.g3, [20, 40]]], time: [['n', O.tn, 1], ['f', O.tf, 1.25]] };
+    const DAY = { reels: [1, 4], image: [6, 18], tv: [10, 25], series: [8, 22] };
+    const op = (id, k, l, d) => ($(id).innerHTML = l.map((o) => `<input type="radio" name="${k}" id="${k}-${o[0]}" value="${o[0]}"${o[0] === d ? ' checked' : ''}><label for="${k}-${o[0]}">${o[1]}</label>`).join(''));
+    op('#o-type', 'type', T.type, 'image'); op('#o-cast', 'cast', T.cast, '1'); op('#o-loc', 'loc', T.loc, '1'); op('#o-gfx', 'gfx', T.gfx, 's'); op('#o-time', 'time', T.time, 'n');
+    const val = (k) => document.querySelector(`input[name="${k}"]:checked`).value;
+    const run = () => { const t = T.type.find((o) => o[0] === val('type')), c = T.cast.find((o) => o[0] === val('cast')), l = T.loc.find((o) => o[0] === val('loc')), g = T.gfx.find((o) => o[0] === val('gfx')), tm = T.time.find((o) => o[0] === val('time')); const d = +$('#days').value; $('#dv').textContent = d; const dd = DAY[t[0]];
+      const parts = [[P[0], t[2]], [P[1], [dd[0] * (d - 1), dd[1] * (d - 1)]], [P[2], c[2]], [P[3], l[2]], [P[4], g[2]]]; const k = t[3] * tm[2]; let lo = 0, hi = 0; parts.forEach((p) => { lo += p[1][0]; hi += p[1][1]; });
+      $('#sum').textContent = Math.round(lo * k) + '–' + Math.round(hi * k); $('#bd').innerHTML = parts.filter((p) => p[1][1] > 0).map((p) => `<li><span>${p[0]}</span><span>${Math.round(p[1][0] * k)}–${Math.round(p[1][1] * k)}</span></li>`).join('') + (tm[2] > 1 ? `<li><span>${P[5]}</span><span>×1,25</span></li>` : ''); };
+    $('#cf').addEventListener('input', run); run();
+  </script>
+</Base>

@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro'; import Cover from '../components/Cover.astro'; import { ty } from '../lib/typo.js';
+import { rubOf, rubSlug } from '../lib/data.js'; import { ctx } from '../lib/page.js'; import { langsOf } from '../lib/routes.js';
+const { D, t, lang } = ctx(Astro);
+const { i } = Astro.props; const rel = D.related(i); const r = rubOf(i); const rs = rubSlug(r);
+const ld = { '@context': 'https://schema.org', '@type': i.kind === 'opinion' ? 'OpinionNewsArticle' : 'Article', headline: i.title, description: i.dek, datePublished: i.date, inLanguage: lang, author: i.author ? { '@type': 'Person', name: i.author, jobTitle: i.author_role } : { '@type': 'Organization', name: 'Aura Media' }, publisher: { '@type': 'Organization', name: 'Aura Media' } };
+---
+<Base title={i.title} description={i.dek} type="article" jsonld={ld} langs={langsOf(i.id)} crumbs={[[t.home, D.L('/')], [D.w(r), D.L(rs ? `/${rs}/` : '/gidy/')], [i.title, Astro.url.pathname]]}>
+  <div class="art"><div><div class="art-h"><span class="tagc">{D.w(r)} · {D.w(i.country)}</span><h1 set:html={ty(i.title)} /><p class="dek" set:html={ty(i.dek)} /><div class="meta"><span>{D.fdate(i.date)}</span><span>{i.author ? `${i.author} · ${i.author_role}` : t.editorial}</span><span>{i.minutes} {t.minutes}</span></div></div>
+    <figure class="figc"><Cover i={i} eager />{i.image_credit && lang === 'ru' && <figcaption>{i.image_video ? <a href={`/video/${i.image_video}/`}>{i.image_credit}</a> : i.image_credit}</figcaption>}</figure>
+    <div class="prose" set:html={D.fixLinks(i.body)} /></div>
+    <aside class="side"><div class="box"><h3>{t.readAlso}</h3><div class="list">{rel.map((x) => <a href={D.url(x)}><span class="tagc">{D.tagOf(x)}</span><b>{x.title}</b></a>)}</div></div>
+      <div class="box blue"><h3>{t.costH}</h3><p>{t.costP}</p><a class="btn light sm" href={D.L('/kalkulyator/')}>{t.calc}</a></div></aside></div>
+</Base>

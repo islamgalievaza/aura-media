@@ -1,32 +1,7 @@
 ---
-import { ty } from '../../lib/typo.js';
-import Base from '../../layouts/Base.astro'; import Mini from '../../components/Mini.astro';
-import { ITEMS, related, slug, splitNames, makers, host, TG_INBOX as TG } from '../../lib/data.js';
-export function getStaticPaths() { return ITEMS.filter((i) => i.type === 'video').map((i) => ({ params: { slug: i.id.replace(/^video-/, '') }, props: { i } })); }
-const { i } = Astro.props;
-const rel = related(i);
-const img = i.img;
-const people = (s) => s ? s.split(/(;|,(?![^()]*\)))/).filter((p) => p && p !== ';' && p !== ',').map((p) => { const n = splitNames(p)[0]; return { t: p.trim(), href: n && makers[n] ? `/kto-snimaet/${slug(n)}/` : null }; }) : null;
-const rows = [['Агентство', people(i.agency)], ['Продакшен', people(i.production)], ['Режиссёр', people(i.director)]];
-const desc = (i.dek || `Рекламный ролик ${i.brand}`).slice(0, 160);
-const ld = { '@context': 'https://schema.org', '@type': 'VideoObject', name: i.title, description: desc, thumbnailUrl: [`https://i.ytimg.com/vi/${i.yt}/hqdefault.jpg`], embedUrl: `https://www.youtube.com/embed/${i.yt}`, contentUrl: `https://www.youtube.com/watch?v=${i.yt}`, ...(i.year ? { uploadDate: `${i.year}-01-01` } : {}) };
+// русская версия; сама страница — src/views/Video.astro
+import View from '../../views/Video.astro';
+import { routes } from '../../lib/routes.js';
+export function getStaticPaths() { return routes.video('ru'); }
 ---
-<Base title={`${i.title} — реклама ${i.brand}`} description={desc} image={img} type="video.other" jsonld={ld} crumbs={[['Главная', '/'], ['Видео', '/video/'], [i.brand, `/brendy/${slug(i.brand)}/`], [i.title, Astro.url.pathname]]}>
-  <div class="art"><div><div class="art-h"><span class="tagc">Видео · {i.industry} · {i.country}</span><h1 set:html={ty(i.title)} />{i.dek && <p class="dek" set:html={ty(i.dek)} />}</div>
-    <button class="player" type="button" data-yt={i.yt} aria-label={`Смотреть ролик ${i.title}`}><img src={img.replace(/\.jpg$/, "-1280.webp")} alt={`Кадр из ролика ${i.title}`} width="1280" height="720" fetchpriority="high"><span class="go">Смотреть ролик</span></button>
-    <div class="prose">{i.awards && <p><b>Награды:</b> {i.awards}</p>}<p class="src">Ролик на YouTube: <a href={`https://www.youtube.com/watch?v=${i.yt}`} target="_blank" rel="noopener">канал {i.channel}</a>{(i.sources || []).length > 0 && <>. Источники: {i.sources.map((u, k) => <>{k > 0 && ', '}<a href={u} target="_blank" rel="noopener">{host(u)}</a></>)}</>}</p></div></div>
-    <aside class="side"><div class="box"><h3>Кто сделал</h3><div class="credits">
-      <div><span class="k">Бренд</span><span><a href={`/brendy/${slug(i.brand)}/`}>{i.brand}</a></span></div>
-      {rows.map(([k, v]) => <div><span class="k">{k}</span><span>{v ? v.map((p, n) => <>{n > 0 && ', '}{p.href ? <a href={p.href}>{p.t}</a> : p.t}</>) : <span class="meta">не указано в открытых источниках</span>}</span></div>)}
-      <div><span class="k">Год</span><span>{i.year || '—'}</span></div></div></div>
-      <div class="box cream"><h3>Вы делали этот ролик?</h3><p style="font-size:14px">Пришлите имена команды, и мы добавим их в карточку.</p><a class="btn sm" href={TG} target="_blank" rel="noopener">Дополнить</a></div></aside></div>
-  <section class="blk"><div class="blk-h"><h2>Ещё по теме</h2></div><div class="row4">{rel.map((r) => <Mini i={r} />)}</div></section>
-  <script>
-    document.querySelectorAll('.player').forEach((b) => b.addEventListener('click', () => {
-      const f = document.createElement('iframe');
-      f.src = `https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0`;
-      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.title = b.getAttribute('aria-label');
-      b.replaceChildren(f);
-    }, { once: true }));
-  </script>
-</Base>
+<View {...Astro.props} />

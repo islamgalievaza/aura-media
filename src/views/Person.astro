@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro'; import { host } from '../lib/data.js'; import { ctx } from '../lib/page.js'; import { langsOf } from '../lib/routes.js';
+const { D, t, lang } = ctx(Astro);
+const { p } = Astro.props;
+const L = D.ITEMS.filter((i) => p.brand_ru.split(/,\s*/).some((b) => i.brand === b || (i.brands || []).includes(b)));
+const ld = { '@context': 'https://schema.org', '@type': 'Person', name: p.name, jobTitle: p.role, worksFor: { '@type': 'Organization', name: p.brand }, sameAs: p.source_urls };
+---
+<Base title={`${p.name}, ${p.brand}`} description={p.bio.slice(0, 160)} type="profile" jsonld={ld} langs={langsOf(p.id, 'people')} crumbs={[[t.home, D.L('/')], [t.people, D.L('/lyudi/')], [p.name, Astro.url.pathname]]}>
+  <div class="art"><div><div class="art-h"><span class="tagc">{t.people} · {D.w(p.country)}</span><h1>{p.name}</h1><p class="dek">{p.role}, {p.brand}</p></div>
+    <div class="prose"><p>{p.bio}</p><p class="src">{t.sources}: {(p.source_urls || []).map((u, k) => <>{k > 0 && ', '}<a href={u} target="_blank" rel="noopener">{host(u)}</a></>)}</p></div></div>
+    <aside class="side"><div class="box"><h3>{t.aboutBrand}</h3><div class="list">{L.slice(0, 6).map((r) => <a href={D.url(r)}><span class="tagc">{D.tagOf(r)}</span><b>{r.title}</b></a>)}{!L.length && <p class="meta">{t.none}</p>}</div></div></aside></div>
+</Base>

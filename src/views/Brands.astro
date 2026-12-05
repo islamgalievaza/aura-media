@@ -1,0 +1,9 @@
+---
+import Base from '../layouts/Base.astro'; import { ctx } from '../lib/page.js';
+const { D, t } = ctx(Astro);
+const L = [...D.BRANDS].sort((a, b) => a.name.localeCompare(b.name, 'ru'));
+---
+<Base title={t.brandsTitle} description={t.brandsDesc(L.length)} crumbs={[[t.home, D.L('/')], [t.brands, D.L('/brendy/')]]}>
+  <div class="ph"><h1>{t.brands}</h1><p>{t.brandsLead(L.length)}</p></div>
+  <div class="az" style="margin-top:24px">{L.map((b) => <a href={D.L(`/brendy/${b.slug}/`)}><span>{b.name}</span><small>{b.count}</small></a>)}</div>
+</Base>

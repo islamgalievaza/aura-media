@@ -1,0 +1,9 @@
+---
+import Base from '../layouts/Base.astro'; import VCard from '../components/VCard.astro'; import { host } from '../lib/data.js'; import { ctx } from '../lib/page.js'; import { langsMaker } from '../lib/routes.js';
+const { D, t } = ctx(Astro);
+const { x } = Astro.props; const role = D.roles(x);
+---
+<Base title={t.makerTitle(x.name)} description={x.info?.known_for?.slice(0, 160) || t.makerDesc(x.name, role)} langs={langsMaker(x.slug)} crumbs={[[t.home, D.L('/')], [t.makers, D.L('/kto-snimaet/')], [x.name, Astro.url.pathname]]}>
+  <div class="ph"><span class="tagc">{role}</span><h1>{x.name}</h1>{x.info && <><p>{x.info.known_for}</p><p class="src">{t.sources}: {(x.info.source_urls || []).map((u, k) => <>{k > 0 && ', '}<a href={u} target="_blank" rel="noopener">{host(u)}</a></>)}</p></>}</div>
+  {x.m ? <div class="grid" style="margin-top:24px">{x.m.items.map((id) => <VCard i={D.BY[id]} />)}</div> : <p class="empty">{t.noMakerVideos}</p>}
+</Base>

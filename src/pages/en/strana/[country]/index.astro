@@ -1,0 +1,7 @@
+---
+// en версия; сама страница — src/views/Country.astro
+import View from '../../../../views/Country.astro';
+import { routes } from '../../../../lib/routes.js';
+export function getStaticPaths() { return routes.country('en'); }
+---
+<View {...Astro.props} />

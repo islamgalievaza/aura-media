@@ -257,3 +257,36 @@ p,.dek,.dk{text-wrap:pretty}
 .lb-bar b{font-weight:600;font-size:17px;min-width:0}
 .lb-bar a{color:#8fb4ff;font-size:15px;white-space:nowrap}
 .lb-x{position:absolute;top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));width:44px;height:44px;border-radius:50%;border:0;background:#fff;font-size:22px;cursor:pointer}
+/* ===== телефон (проверено на 375 px) ===== */
+.cbtn{display:inline-flex;align-items:center;flex:none;line-height:1}
+.chip{display:inline-flex;align-items:center;line-height:1}
+.lang{display:inline-flex;gap:2px;background:#fff;border-radius:10px;padding:3px;height:38px;align-items:center;flex:none}
+.lang a{font-size:12px;font-weight:600;letter-spacing:.04em;padding:0 8px;height:32px;display:inline-flex;align-items:center;border-radius:8px;color:var(--ink2)}
+.lang a[aria-current]{background:var(--ink);color:#fff}
+@media (max-width:640px){
+  .hdr{position:relative;top:auto}
+  .hdr-top{gap:8px;padding-top:8px}
+  .logo img{width:84px;height:auto}
+  .tools .tg{display:none}
+  .nav{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
+  .nav a{padding:8px 8px;font-size:12px}
+  .cbar{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
+  .hero{gap:14px}
+  .hero .dek{font-size:16px}
+  /* «Главное» — компактные строки: картинка слева, заголовок справа */
+  .row4{gap:14px}
+  .mini{grid-template-columns:120px minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:12px;row-gap:4px}
+  .mini .cov{grid-row:1/3;aspect-ratio:16/11;border-radius:10px}
+  .mini h3{font-size:15px}
+  .mini .cov .play{transform:scale(.7);transform-origin:left bottom;left:6px;bottom:6px}
+  /* фильтры — одной прокручиваемой строкой */
+  .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-20px;padding-right:20px}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:none}
+  .track.big{grid-auto-columns:78%}
+  .track{grid-auto-columns:70%}
+  .post{gap:12px;padding:18px 0}
+  .band{margin-top:32px}
+  .split{margin-top:32px}
+  .lb-in{width:100vw}
+}

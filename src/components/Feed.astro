@@ -1,8 +1,9 @@
 ---
 // Лента: первые PAGE материалов сразу, дальше — подгрузка кусками с /f/<feed>/<n>/ (кнопка + автоподгрузка при прокрутке).
 import Post from './Post.astro'; import VCard from './VCard.astro';
-import { ITEMS } from '../lib/data.js'; import { PAGE } from '../lib/feeds.js';
-const { list, carousels = true, videos = ITEMS.filter((i) => i.type === 'video'), feed = null, page = 1, fragment = false } = Astro.props;
+import { PAGE } from '../lib/feeds.js'; import { ctx } from '../lib/page.js';
+const { D, t } = ctx(Astro);
+const { list, carousels = true, videos = D.ITEMS.filter((i) => i.type === 'video'), feed = null, page = 1, fragment = false } = Astro.props;
 const start = (page - 1) * PAGE;
 const slice = feed ? list.slice(start, start + PAGE) : list;
 const blocks = [];
@@ -10,11 +11,11 @@ slice.forEach((it, k) => { const n = start + k; blocks.push({ it }); if (carouse
 const pages = feed ? Math.ceil(list.length / PAGE) : 1;
 ---
 {fragment
-  ? blocks.map((b) => b.it ? <Post i={b.it} /> : <div class="carousel"><div class="blk-h"><h2>Видео региона</h2><a class="more" href="/video/">Вся база роликов</a></div><div class="track">{b.car.map((v) => <VCard i={v} />)}</div></div>)
+  ? blocks.map((b) => b.it ? <Post i={b.it} /> : <div class="carousel"><div class="blk-h"><h2>{t.videoRegion}</h2><a class="more" href={D.L('/video/')}>{t.videoBase}</a></div><div class="track">{b.car.map((v) => <VCard i={v} />)}</div></div>)
   : <>
       <div data-feed>
-        {blocks.map((b) => b.it ? <Post i={b.it} /> : <div class="carousel"><div class="blk-h"><h2>Видео региона</h2><a class="more" href="/video/">Вся база роликов</a></div><div class="track">{b.car.map((v) => <VCard i={v} />)}</div></div>)}
+        {blocks.map((b) => b.it ? <Post i={b.it} /> : <div class="carousel"><div class="blk-h"><h2>{t.videoRegion}</h2><a class="more" href={D.L('/video/')}>{t.videoBase}</a></div><div class="track">{b.car.map((v) => <VCard i={v} />)}</div></div>)}
       </div>
-      {feed && pages > 1 && <button class="btn sm morebtn" type="button" data-feed-src={feed} data-next="2" data-pages={pages}>Показать ещё</button>}
-      {!list.length && <p class="empty">Здесь пока пусто</p>}
+      {feed && pages > 1 && <button class="btn sm morebtn" type="button" data-feed-src={D.L(`/f/${feed}/`)} data-next="2" data-pages={pages}>{t.more}</button>}
+      {!list.length && <p class="empty">{t.empty}</p>}
     </>}

@@ -1,6 +1,5 @@
 ---
-import Base from '../layouts/Base.astro';
+// русская версия; сама страница — src/views/NotFound.astro
+import View from '../views/NotFound.astro';
 ---
-<Base title="Страница не найдена" description="Такой страницы нет на Aura Media." noindex>
-  <div class="ph"><h1>Страница не найдена</h1><p><a class="more" href="/">На главную</a> или попробуйте <a class="more" href="/poisk/">поиск</a>.</p></div>
-</Base>
+<View {...Astro.props} />

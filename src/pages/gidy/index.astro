@@ -1,9 +1,5 @@
 ---
-import Base from '../../layouts/Base.astro'; import Cover from '../../components/Cover.astro';
-import { ITEMS, rubOf } from '../../lib/data.js';
-const L = ITEMS.filter((i) => i.type === 'article');
+// русская версия; сама страница — src/views/Guides.astro
+import View from '../../views/Guides.astro';
 ---
-<Base title="Гиды для заказчика рекламы" description="Как заказывать рекламу, брендинг и продакшен в Центральной Азии: цены, брифы, выбор агентства. Для маркетинг-директоров и владельцев бизнеса." crumbs={[['Главная', '/'], ['Гиды', '/gidy/']]}>
-  <div class="ph"><h1>Гиды</h1><p>Как заказывать рекламу, брендинг и продакшен в Центральной Азии. Для маркетинг-директоров и владельцев бизнеса.</p></div>
-  <div class="grid" style="margin-top:24px">{L.map((i) => <a class="vc" href={`/stati/${i.id}/`}><Cover i={i} /><span class="tagc">{rubOf(i)}</span><h3>{i.title}</h3><span class="by">{i.minutes} минут</span></a>)}</div>
-</Base>
+<View {...Astro.props} />

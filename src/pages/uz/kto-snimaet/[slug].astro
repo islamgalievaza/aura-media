@@ -1,0 +1,7 @@
+---
+// uz версия; сама страница — src/views/Maker.astro
+import View from '../../../views/Maker.astro';
+import { routes } from '../../../lib/routes.js';
+export function getStaticPaths() { return routes.maker('uz'); }
+---
+<View {...Astro.props} />

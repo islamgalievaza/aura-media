@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro'; import Feed from '../components/Feed.astro'; import Aside from '../components/Aside.astro';
+import { rubOf } from '../lib/data.js'; import { ctx } from '../lib/page.js';
+const { D, t } = ctx(Astro);
+const { rubric } = Astro.params; const R = D.RUBRICS[rubric];
+const list = D.ITEMS.filter((i) => i.type !== 'video' && rubOf(i) === R.name);
+---
+<Base title={R.title} description={R.desc} crumbs={[[t.home, D.L('/')], [R.title, D.L(`/${rubric}/`)]]}>
+  <div class="ph"><h1>{R.title}</h1><p>{R.desc}</p></div>
+  <div class="split" style="margin-top:12px"><div><Feed list={list} feed={`r-${rubric}`} /></div><Aside list={list} /></div>
+</Base>

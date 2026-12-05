@@ -1,15 +1,7 @@
 ---
-import Base from '../../layouts/Base.astro'; import Cover from '../../components/Cover.astro';
-import { ty } from '../../lib/typo.js';
-import { ITEMS, related, fdate, rubOf, rubSlug, url, tagOf, fixLinks } from '../../lib/data.js';
-export function getStaticPaths() { return ITEMS.filter((i) => i.type === 'article').map((i) => ({ params: { slug: i.id }, props: { i } })); }
-const { i } = Astro.props; const rel = related(i); const r = rubOf(i); const rs = rubSlug(r);
-const ld = { '@context': 'https://schema.org', '@type': i.kind === 'opinion' ? 'OpinionNewsArticle' : 'Article', headline: i.title, description: i.dek, datePublished: i.date, inLanguage: 'ru', author: i.author ? { '@type': 'Person', name: i.author, jobTitle: i.author_role } : { '@type': 'Organization', name: 'Aura Media' }, publisher: { '@type': 'Organization', name: 'Aura Media' } };
+// русская версия; сама страница — src/views/Article.astro
+import View from '../../views/Article.astro';
+import { routes } from '../../lib/routes.js';
+export function getStaticPaths() { return routes.article('ru'); }
 ---
-<Base title={i.title} description={i.dek} type="article" jsonld={ld} crumbs={[['Главная', '/'], [r, rs ? `/${rs}/` : '/gidy/'], [i.title, Astro.url.pathname]]}>
-  <div class="art"><div><div class="art-h"><span class="tagc">{r} · {i.country}</span><h1 set:html={ty(i.title)} /><p class="dek" set:html={ty(i.dek)} /><div class="meta"><span>{fdate(i.date)}</span><span>{i.author ? `${i.author} · ${i.author_role}` : 'Редакция Aura Media'}</span><span>{i.minutes} минут</span></div></div>
-    <figure class="figc"><Cover i={i} eager />{i.image_credit && <figcaption>{i.image_video ? <a href={`/video/${i.image_video}/`}>{i.image_credit}</a> : i.image_credit}</figcaption>}</figure>
-    <div class="prose" set:html={fixLinks(i.body)} /></div>
-    <aside class="side"><div class="box"><h3>Читайте также</h3><div class="list">{rel.map((x) => <a href={url(x)}><span class="tagc">{tagOf(x)}</span><b>{x.title}</b></a>)}</div></div>
-      <div class="box blue"><h3>Сколько стоит реклама</h3><p>Ориентир по открытым ценам студий за минуту.</p><a class="btn light sm" href="/kalkulyator/">Калькулятор сметы</a></div></aside></div>
-</Base>
+<View {...Astro.props} />

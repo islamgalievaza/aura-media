@@ -1,0 +1,8 @@
+---
+// Кусок ленты для подгрузки (без шапки и подвала). В карту сайта не попадает.
+import Feed from '../../../../components/Feed.astro';
+import { routes } from '../../../../lib/routes.js';
+export function getStaticPaths() { return routes.feed('en'); }
+const { f, p } = Astro.props;
+---
+<Feed list={f.list} videos={f.videos} carousels={f.carousels} feed={Astro.params.feed} page={p} fragment />

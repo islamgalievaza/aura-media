@@ -22,13 +22,15 @@ export default defineConfig({
   redirects: { '/ceny/': '/stati/skolko-stoit-snyat-reklamnyj-rolik/' },
   integrations: [
     sitemap({
+      // три языка: русская версия без приставки, узбекская /uz/, английская /en/ — в карте сайта связаны через hreflang
+      i18n: { defaultLocale: 'ru', locales: { ru: 'ru', uz: 'uz', en: 'en' } },
       filter: (page) => !page.includes('/404') && !page.includes('/poisk/') && !page.includes('/f/'),
       serialize: (item) => {
         const p = new URL(item.url).pathname;
-        const d = LASTMOD[p];
+        const d = LASTMOD[p.replace(/^\/(uz|en)(?=\/)/, '')];
         item.lastmod = d && d.length === 10 ? d : BUILD;
         item.changefreq = d ? 'monthly' : 'daily';
-        item.priority = p === '/' ? 1 : d ? 0.7 : 0.8;
+        item.priority = ['/', '/uz/', '/en/'].includes(p) ? 1 : d ? 0.7 : 0.8;
         return item;
       },
     }),

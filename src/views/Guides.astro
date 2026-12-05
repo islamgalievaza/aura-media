@@ -1,0 +1,9 @@
+---
+import Base from '../layouts/Base.astro'; import Cover from '../components/Cover.astro'; import { ctx } from '../lib/page.js';
+const { D, t } = ctx(Astro);
+const L = D.ITEMS.filter((i) => i.type === 'article');
+---
+<Base title={t.guidesTitle} description={t.guidesDesc} crumbs={[[t.home, D.L('/')], [t.guides, D.L('/gidy/')]]}>
+  <div class="ph"><h1>{t.guides}</h1><p>{t.guidesLead}</p></div>
+  <div class="grid" style="margin-top:24px">{L.map((i) => <a class="vc" href={D.url(i)}><Cover i={i} /><span class="tagc">{D.tagOf(i)}</span><h3>{i.title}</h3><span class="by">{i.minutes} {t.minutes}</span></a>)}</div>
+</Base>

@@ -1,10 +1,11 @@
 ---
-import { topBrands, PEOPLE, slug, ITEMS } from '../lib/data.js';
-const { list = ITEMS, people = PEOPLE } = Astro.props;
-const top = topBrands(list);
+import { slug } from '../lib/data.js'; import { ctx } from '../lib/page.js';
+const { D, t } = ctx(Astro);
+const { list = D.ITEMS, people = D.PEOPLE } = Astro.props;
+const top = D.topBrands(list);
 ---
 <aside class="aside">
-  <div class="box"><h3>Бренды в фокусе <small>по числу материалов<br>на Aura Media</small></h3><div class="rank">{top.map(([b, c], k) => <a href={`/brendy/${slug(b)}/`}><span class="n">{k + 1}</span><b>{b}</b><span class="c">{c}</span></a>)}</div><a class="more" href="/brendy/">Все бренды</a></div>
-  <div class="box blue"><h3>Сколько стоит ролик</h3><p>Открытые цены студий Ташкента: от 1–2 млн сум у небольших студий до 93 млн сум у крупных.</p><a class="btn light sm" href="/kalkulyator/">Посчитать смету</a></div>
-  <div class="box"><h3>Люди</h3><div class="list">{people.slice(0, 4).map((p) => <a href={`/lyudi/${p.slug}/`}><b>{p.name}</b><span class="meta">{p.brand}</span></a>)}</div><a class="more" href="/lyudi/">Все профили</a></div>
+  <div class="box"><h3>{t.brandFocus} <small set:html={t.brandFocusSub} /></h3><div class="rank">{top.map(([b, c], k) => <a href={D.L(`/brendy/${slug(b)}/`)}><span class="n">{k + 1}</span><b>{b}</b><span class="c">{c}</span></a>)}</div><a class="more" href={D.L('/brendy/')}>{t.allBrands}</a></div>
+  <div class="box blue"><h3>{t.costRoll}</h3><p>{t.costRollP}</p><a class="btn light sm" href={D.L('/kalkulyator/')}>{t.countCost}</a></div>
+  {people.length > 0 && <div class="box"><h3>{t.people}</h3><div class="list">{people.slice(0, 4).map((p) => <a href={D.L(`/lyudi/${p.slug}/`)}><b>{p.name}</b><span class="meta">{p.brand}</span></a>)}</div><a class="more" href={D.L('/lyudi/')}>{t.allProfiles}</a></div>}
 </aside>

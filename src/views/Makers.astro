@@ -1,0 +1,8 @@
+---
+import Base from '../layouts/Base.astro'; import { ctx } from '../lib/page.js';
+const { D, t } = ctx(Astro);
+---
+<Base title={t.makersTitle} description={t.makersDesc} crumbs={[[t.home, D.L('/')], [t.makers, D.L('/kto-snimaet/')]]}>
+  <div class="ph"><h1>{t.makers}</h1><p>{t.makersLead}</p></div>
+  <div class="az" style="margin-top:24px">{D.MAKERS.map((x) => <a href={D.L(`/kto-snimaet/${x.slug}/`)}><span>{x.name}<br><small>{D.roles(x)}</small></span><small>{x.m?.items.length}</small></a>)}</div>
+</Base>

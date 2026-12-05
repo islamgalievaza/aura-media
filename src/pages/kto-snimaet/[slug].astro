@@ -1,10 +1,7 @@
 ---
-import Base from '../../layouts/Base.astro'; import VCard from '../../components/VCard.astro';
-import { MAKERS, BY, host } from '../../lib/data.js';
-export function getStaticPaths() { return MAKERS.map((x) => ({ params: { slug: x.slug }, props: { x } })); }
-const { x } = Astro.props; const role = x.m ? [...x.m.roles].join(', ') : x.info?.type || '';
+// русская версия; сама страница — src/views/Maker.astro
+import View from '../../views/Maker.astro';
+import { routes } from '../../lib/routes.js';
+export function getStaticPaths() { return routes.maker('ru'); }
 ---
-<Base title={`${x.name}: реклама и работы`} description={x.info?.known_for?.slice(0, 160) || `${x.name} — ${role}. Рекламные работы в базе Aura Media.`} crumbs={[['Главная', '/'], ['Кто снимает рекламу', '/kto-snimaet/'], [x.name, Astro.url.pathname]]}>
-  <div class="ph"><span class="tagc">{role}</span><h1>{x.name}</h1>{x.info && <><p>{x.info.known_for}</p><p class="src">Источники: {(x.info.source_urls || []).map((u, k) => <>{k > 0 && ', '}<a href={u} target="_blank" rel="noopener">{host(u)}</a></>)}</p></>}</div>
-  {x.m ? <div class="grid" style="margin-top:24px">{x.m.items.map((id) => <VCard i={BY[id]} />)}</div> : <p class="empty">Ролики этой команды пока не добавлены в базу.</p>}
-</Base>
+<View {...Astro.props} />

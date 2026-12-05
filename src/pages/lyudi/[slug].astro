@@ -1,14 +1,7 @@
 ---
-import { ty } from '../../lib/typo.js';
-import Base from '../../layouts/Base.astro';
-import { PEOPLE, ITEMS, url, tagOf, host } from '../../lib/data.js';
-export function getStaticPaths() { return PEOPLE.map((p) => ({ params: { slug: p.slug }, props: { p } })); }
-const { p } = Astro.props;
-const L = ITEMS.filter((i) => p.brand.split(/,\s*/).some((b) => i.brand === b || (i.brands || []).includes(b)));
-const ld = { '@context': 'https://schema.org', '@type': 'Person', name: p.name, jobTitle: p.role, worksFor: { '@type': 'Organization', name: p.brand }, sameAs: p.source_urls };
+// русская версия; сама страница — src/views/Person.astro
+import View from '../../views/Person.astro';
+import { routes } from '../../lib/routes.js';
+export function getStaticPaths() { return routes.person('ru'); }
 ---
-<Base title={`${p.name}, ${p.brand}`} description={p.bio.slice(0, 160)} type="profile" jsonld={ld} crumbs={[['Главная', '/'], ['Люди', '/lyudi/'], [p.name, Astro.url.pathname]]}>
-  <div class="art"><div><div class="art-h"><span class="tagc">Люди · {p.country}</span><h1>{p.name}</h1><p class="dek">{p.role}, {p.brand}</p></div>
-    <div class="prose"><p>{p.bio}</p><p class="src">Источники: {(p.source_urls || []).map((u, k) => <>{k > 0 && ', '}<a href={u} target="_blank" rel="noopener">{host(u)}</a></>)}</p></div></div>
-    <aside class="side"><div class="box"><h3>Материалы о бренде</h3><div class="list">{L.slice(0, 6).map((r) => <a href={url(r)}><span class="tagc">{tagOf(r)}</span><b>{r.title}</b></a>)}{!L.length && <p class="meta">Пока нет</p>}</div></div></aside></div>
-</Base>
+<View {...Astro.props} />

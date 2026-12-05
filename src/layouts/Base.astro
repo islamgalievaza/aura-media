@@ -5,15 +5,23 @@ import '@fontsource/inter-tight/600.css';
 import '@fontsource/inter-tight/700.css';
 import '@fontsource/fraunces/500-italic.css';
 import '../styles/global.css';
-import { TG, TG_INBOX, liveCountries } from '../lib/data.js';
+import { TG, TG_INBOX } from '../lib/data.js';
+import { LANGS, LANG_NAMES, L, bare } from '../lib/i18n.js'; import { ctx } from '../lib/page.js';
 import Analytics from '../components/Analytics.astro';
 
-interface Props { title: string; description: string; image?: string; type?: string; jsonld?: object; lang?: string; noindex?: boolean; current?: string; crumbs?: [string, string][]; }
-const { title, description, image = '/img/og-image.jpg', type = 'website', jsonld, lang = 'ru', noindex = false, current = '', crumbs } = Astro.props;
+interface Props { title: string; description: string; image?: string; type?: string; jsonld?: object; lang?: string; noindex?: boolean; current?: string; crumbs?: [string, string][]; langs?: string[]; }
+const { lang, D, t } = ctx(Astro);
+const { title, description, image = '/img/og-image.jpg', type = 'website', jsonld, noindex = false, current = '', crumbs, langs = LANGS } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
-const fullTitle = title === 'Aura Media' ? 'Aura Media — реклама, бренды и продакшен Центральной Азии' : `${title} — Aura Media`;
-const NAV = [['/kampanii/', 'Кампании'], ['/video/', 'Видео'], ['/brending/', 'Брендинг'], ['/digital/', 'Digital'], ['/rynok/', 'Рынок'], ['/festivali/', 'Фестивали'], ['/industriya/', 'Индустрия'], ['/brendy/', 'Бренды'], ['/lyudi/', 'Люди'], ['/gidy/', 'Гиды'], ['/ceny/', 'Цены'], ['/en/production-uzbekistan/', 'Production']];
+const fullTitle = title === 'Aura Media' ? `Aura Media — ${t.tagline}` : `${title} — Aura Media`;
+const R = D.RUBRICS;
+const NAV = [['/kampanii/', R.kampanii.title], ['/video/', t.video], ['/brending/', R.brending.title], ['/digital/', R.digital.title], ['/rynok/', R.rynok.title], ['/festivali/', R.festivali.title], ['/industriya/', R.industriya.title], ['/brendy/', t.brands], ['/lyudi/', t.people], ['/gidy/', t.guides], [lang === 'ru' ? '/ceny/' : '/stati/skolko-stoit-snyat-reklamnyj-rolik/', t.prices], ['/en/production-uzbekistan/', t.production]].map(([h, n]) => [L(lang, h), n]);
 const path = Astro.url.pathname;
+const base = bare(path);
+const isProd = path.startsWith('/en/production-uzbekistan');
+// адреса этой же страницы на других языках (если перевода нет — ведём на главную языка)
+const alt = Object.fromEntries(LANGS.map((l) => [l, isProd ? (l === 'en' ? path : L(l, '/')) : langs.includes(l) ? L(l, base) : L(l, '/')]));
+const OGL = { ru: 'ru_RU', uz: 'uz_UZ', en: 'en_US' };
 const ld = crumbs ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbs.map(([n, u], k) => ({ '@type': 'ListItem', position: k + 1, name: n, item: new URL(u, Astro.site).href })) } : null;
 ---
 <!doctype html>
@@ -25,6 +33,9 @@ const ld = crumbs ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList
   <meta name="description" content={description}>
   <link rel="canonical" href={canonical}>
   {noindex ? <meta name="robots" content="noindex,follow"> : <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">}
+  {!noindex && !isProd && langs.map((l) => <link rel="alternate" hreflang={l} href={new URL(alt[l], Astro.site).href}>)}
+  {!noindex && !isProd && langs.includes('ru') && <link rel="alternate" hreflang="x-default" href={new URL(alt.ru, Astro.site).href}>}
+  <meta property="og:locale" content={OGL[lang]}>
   <link rel="icon" href="/img/favicon.png">
   <link rel="sitemap" href="/sitemap-index.xml">
   <meta property="og:site_name" content="Aura Media">
@@ -36,44 +47,45 @@ const ld = crumbs ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList
   <meta name="twitter:card" content="summary_large_image">
   {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
   {ld && <script type="application/ld+json" set:html={JSON.stringify(ld)} />}
-  <link rel="alternate" type="application/rss+xml" title="Aura Media" href="/rss.xml">
+  {lang === 'ru' && <link rel="alternate" type="application/rss+xml" title="Aura Media" href="/rss.xml">}
   <Analytics />
 </head>
 <body>
 <header class="hdr">
   <div class="wrap">
     <div class="hdr-top">
-      <a class="logo" href="/" aria-label="Aura Media, главная"><img src="/img/aura-word-dark.png" alt="AURA" width="96" height="24"><span>media</span></a>
-      <nav class="nav" aria-label="Рубрики">
+      <a class="logo" href={L(lang, '/')} aria-label={`Aura Media, ${t.home}`}><img src="/img/aura-word-dark.png" alt="AURA" width="96" height="24"><span>media</span></a>
+      <nav class="nav" aria-label={t.rubrics}>
         {NAV.map(([h, n]) => <a href={h} aria-current={path.startsWith(h) || current === h ? 'page' : undefined}>{n}</a>)}
       </nav>
       <div class="tools">
-        <a class="icon-btn" href="/poisk/" aria-label="Поиск"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
-        <a class="icon-btn" href={TG} target="_blank" rel="noopener">Telegram</a>
+        <nav class="lang" aria-label={t.lang}>{LANGS.map((l) => <a href={alt[l]} hreflang={l} lang={l} aria-current={l === lang ? 'true' : undefined}>{LANG_NAMES[l]}</a>)}</nav>
+        <a class="icon-btn" href={L(lang, '/poisk/')} aria-label={t.search}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
+        <a class="icon-btn tg" href={TG} target="_blank" rel="noopener">Telegram</a>
       </div>
     </div>
-    <nav class="cbar" aria-label="Страна">
-      <a class="cbtn" href="/" aria-pressed={!path.startsWith('/strana/') ? 'true' : 'false'}>Все страны</a>
-      {liveCountries.map(([s, n]) => <a class="cbtn" href={`/strana/${s}/`} aria-pressed={path.startsWith(`/strana/${s}/`) ? 'true' : 'false'}>{n}</a>)}
+    <nav class="cbar" aria-label={t.country}>
+      <a class="cbtn" href={L(lang, '/')} aria-pressed={!base.startsWith('/strana/') ? 'true' : 'false'}>{t.allCountries}</a>
+      {D.liveCountries.map(([s, n]) => <a class="cbtn" href={L(lang, `/strana/${s}/`)} aria-pressed={base.startsWith(`/strana/${s}/`) ? 'true' : 'false'}>{D.w(n)}</a>)}
     </nav>
   </div>
 </header>
 <main class="wrap">
-  {crumbs && <nav class="crumbs" aria-label="Навигация">{crumbs.map(([n, u], k) => k < crumbs.length - 1 ? <span><a href={u}>{n}</a></span> : <span>{n}</span>)}</nav>}
+  {crumbs && <nav class="crumbs" aria-label="Breadcrumbs">{crumbs.map(([n, u], k) => k < crumbs.length - 1 ? <span><a href={u}>{n}</a></span> : <span>{n}</span>)}</nav>}
   <slot />
 </main>
 <footer>
   <div class="wrap">
     <div class="ft">
-      <div style="display:grid;gap:14px;align-content:start"><a class="logo" href="/"><img src="/img/aura-word-light.png" alt="AURA" width="100" height="25"><span>media</span></a><p style="font-size:14px;max-width:38ch">Реклама, бренды и продакшен Центральной Азии.</p></div>
-      <div><h4>Рубрики</h4><a href="/kampanii/">Кампании</a><a href="/video/">Видео</a><a href="/brending/">Брендинг</a><a href="/rynok/">Рынок</a><a href="/festivali/">Фестивали</a><a href="/mnenie/">Мнение</a></div>
-      <div><h4>Справочник</h4><a href="/brendy/">Бренды</a><a href="/lyudi/">Люди</a><a href="/kto-snimaet/">Кто снимает рекламу</a><a href="/ceny/">Цены на продакшен</a><a href="/kalkulyator/">Калькулятор сметы</a><a href="/en/production-uzbekistan/">Production in Uzbekistan</a></div>
-      <div><h4>Aura Media</h4><a href="/o-redakcii/">О редакции</a><a href="/aura-agency/">Кейсы Aura Agency</a><a href={TG_INBOX} target="_blank" rel="noopener">Прислать новость или ролик</a></div>
+      <div style="display:grid;gap:14px;align-content:start"><a class="logo" href={L(lang, '/')}><img src="/img/aura-word-light.png" alt="AURA" width="100" height="25"><span>media</span></a><p style="font-size:14px;max-width:38ch">{t.taglineFull}</p></div>
+      <div><h4>{t.rubrics}</h4><a href={L(lang, '/kampanii/')}>{R.kampanii.title}</a><a href={L(lang, '/video/')}>{t.video}</a><a href={L(lang, '/brending/')}>{R.brending.title}</a><a href={L(lang, '/rynok/')}>{R.rynok.title}</a><a href={L(lang, '/festivali/')}>{R.festivali.title}</a><a href={L(lang, '/mnenie/')}>{R.mnenie.title}</a></div>
+      <div><h4>{t.directory}</h4><a href={L(lang, '/brendy/')}>{t.brands}</a><a href={L(lang, '/lyudi/')}>{t.people}</a><a href={L(lang, '/kto-snimaet/')}>{t.makers}</a><a href={L(lang, lang === 'ru' ? '/ceny/' : '/stati/skolko-stoit-snyat-reklamnyj-rolik/')}>{t.pricesLong}</a><a href={L(lang, '/kalkulyator/')}>{t.calc}</a><a href="/en/production-uzbekistan/">Production in Uzbekistan</a></div>
+      <div><h4>Aura Media</h4><a href={L(lang, '/o-redakcii/')}>{t.about}</a><a href={L(lang, '/aura-agency/')}>{t.cases}</a><a href={TG_INBOX} target="_blank" rel="noopener">{t.send}</a></div>
     </div>
-    <div class="legal"><span>© 2026 Aura Media · издание Aura Agency</span><span>Данные из открытых источников, у каждого материала — ссылка</span></div>
+    <div class="legal"><span>{t.legal1}</span><span>{t.legal2}</span></div>
   </div>
 </footer>
-<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Просмотр ролика"><button class="lb-x" id="lb-x" type="button" aria-label="Закрыть">×</button><div class="lb-in"><div class="lb-frame" id="lb-frame"></div><div class="lb-bar"><b id="lb-t"></b><a id="lb-a" href="/">Кто сделал →</a></div></div></div>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label={t.videoView}><button class="lb-x" id="lb-x" type="button" aria-label={t.close}>×</button><div class="lb-in"><div class="lb-frame" id="lb-frame"></div><div class="lb-bar"><b id="lb-t"></b><a id="lb-a" href="/">{t.whoMade} →</a></div></div></div>
 <script>
   // ролики играют прямо на сайте: клик по карточке ролика открывает плеер поверх страницы (ссылка на страницу ролика остаётся для поиска)
   (() => {
@@ -85,7 +97,7 @@ const ld = crumbs ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList
       e.preventDefault();
       const f = document.createElement('iframe');
       f.src = `https://www.youtube-nocookie.com/embed/${a.dataset.yt}?autoplay=1&rel=0&playsinline=1`;
-      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.title = a.dataset.title || 'Ролик';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.title = a.dataset.title || 'Video';
       fr.replaceChildren(f);
       document.getElementById('lb-t').textContent = a.dataset.title || '';
       document.getElementById('lb-a').href = a.getAttribute('href');
@@ -103,7 +115,7 @@ const ld = crumbs ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList
       if (busy || btn.hidden) return; busy = true;
       const n = +btn.dataset.next;
       try {
-        const html = await (await fetch(`/f/${btn.dataset.feedSrc}/${n}/`)).text();
+        const html = await (await fetch(`${btn.dataset.feedSrc}${n}/`)).text();
         feed.insertAdjacentHTML('beforeend', html);
         btn.dataset.next = String(n + 1);
         if (n + 1 > +btn.dataset.pages) btn.hidden = true;

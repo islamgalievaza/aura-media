@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro'; import Cover from '../components/Cover.astro'; import { ty } from '../lib/typo.js';
+import { slug, rubOf, rubSlug, host } from '../lib/data.js'; import { ctx } from '../lib/page.js'; import { langsOf } from '../lib/routes.js';
+const { D, t, lang } = ctx(Astro);
+const { i } = Astro.props; const rel = D.related(i); const r = rubOf(i); const rs = rubSlug(r);
+const ld = { '@context': 'https://schema.org', '@type': 'NewsArticle', headline: i.title, description: i.dek.slice(0, 160), datePublished: i.date, inLanguage: lang, publisher: { '@type': 'Organization', name: 'Aura Media' }, isBasedOn: i.sources };
+---
+<Base title={i.title} description={i.dek.slice(0, 160)} type="article" jsonld={ld} langs={langsOf(i.id)} crumbs={[[t.home, D.L('/')], [D.w(r), D.L(rs ? `/${rs}/` : '/')], [i.title, Astro.url.pathname]]}>
+  <div class="art"><div><div class="art-h"><span class="tagc">{D.w(r)} · {D.w(i.country)}</span><h1 set:html={ty(i.title)} /><div class="meta"><span>{D.fdate(i.date)}</span><span>{t.editorial}</span></div></div>
+    <figure class="figc"><Cover i={i} eager />{i.image_credit && lang === 'ru' && <figcaption>{i.image_video ? <a href={`/video/${i.image_video}/`}>{i.image_credit}</a> : i.image_credit}</figcaption>}</figure>
+    <div class="prose"><p>{i.dek}</p>
+      {(i.brands || []).length > 0 && <div class="chips">{i.brands.map((b) => <a class="pill" href={D.L(`/brendy/${slug(b)}/`)}>{b}</a>)}</div>}
+      {(i.sources || []).length > 0 && <p class="src">{t.sources}: {i.sources.map((u, k) => <>{k > 0 && ', '}<a href={u} target="_blank" rel="noopener">{host(u)}</a></>)}</p>}</div></div>
+    <aside class="side"><div class="box"><h3>{t.readAlso}</h3><div class="list">{rel.map((x) => <a href={D.url(x)}><span class="tagc">{D.tagOf(x)}</span><b>{x.title}</b></a>)}</div></div>
+      <div class="box blue"><h3>{t.costH}</h3><p>{t.costP}</p><a class="btn light sm" href={D.L('/kalkulyator/')}>{t.calc}</a></div></aside></div>
+</Base>

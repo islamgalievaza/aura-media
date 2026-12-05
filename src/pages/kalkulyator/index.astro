@@ -1,20 +1,5 @@
 ---
-import Base from '../../layouts/Base.astro';
+// русская версия; сама страница — src/views/Calc.astro
+import View from '../../views/Calc.astro';
 ---
-<Base title="Калькулятор сметы рекламного ролика" description="Посчитайте ориентир стоимости рекламного ролика в Ташкенте: формат, съёмочные дни, актёры, локации, графика. По открытым ценам студий." crumbs={[['Главная', '/'], ['Калькулятор сметы', '/kalkulyator/']]}>
-  <div class="ph"><h1>Калькулятор сметы ролика</h1><p>Ориентир по открытым ценам студий Ташкента и практике рынка. Это не оферта: точную смету продакшен считает по брифу.</p></div>
-  <form class="calc" id="cf" onsubmit="return false"><div class="fs"><div class="field"><span class="fl">Что снимаем</span><div class="opts" id="o-type"></div></div><div class="field"><label for="days">Съёмочных дней: <b id="dv">1</b></label><input type="range" id="days" min="1" max="6" value="1"></div><div class="field"><span class="fl">Люди в кадре</span><div class="opts" id="o-cast"></div></div><div class="field"><span class="fl">Локации</span><div class="opts" id="o-loc"></div></div><div class="field"><span class="fl">Графика</span><div class="opts" id="o-gfx"></div></div><div class="field"><span class="fl">Сроки</span><div class="opts" id="o-time"></div></div></div>
-  <div class="res" aria-live="polite"><span class="note">Ориентир, млн сум</span><div class="sum" id="sum">—</div><ul id="bd"></ul><a class="btn blue" href="/stati/brif-dlya-prodakshena/">Подготовить бриф</a><span class="note">Цены «от» на Prom.uz, Glotr.uz и у Woodlime на 05.12.2026: ролик от 1–2,4 млн сум у небольших студий, от 12 млн у профессиональных, до 93 млн у крупных; 2D-анимация 20 с от 5 млн, 3D от 20 млн.</span></div></form>
-  <script>
-    const $ = (s) => document.querySelector(s);
-    const T = { type: [['reels', 'Вертикальный 15–30 с', [2, 10], 1], ['image', 'Имиджевый 30 с', [12, 60], 1], ['tv', 'ТВ 30+15+6 с', [30, 120], 1.15], ['series', 'Серия из 3', [40, 150], 1.1]], cast: [['0', 'Без актёров', [0, 0]], ['1', '1–2 актёра', [2, 8]], ['3', '3–6 актёров', [6, 20]], ['crowd', 'Массовка', [12, 35]]], loc: [['1', 'Одна', [0, 0]], ['2', '2–3', [2, 8]], ['4', '4+ или выезд', [8, 30]]], gfx: [['0', 'Нет', [0, 0]], ['s', 'Титры', [1, 3]], ['m', 'Моушн 2D', [5, 12]], ['3d', '3D', [20, 40]]], time: [['n', 'Обычные', 1], ['f', 'До 2 недель', 1.25]] };
-    const DAY = { reels: [1, 4], image: [6, 18], tv: [10, 25], series: [8, 22] };
-    const op = (id, k, l, d) => ($(id).innerHTML = l.map((o) => `<input type="radio" name="${k}" id="${k}-${o[0]}" value="${o[0]}"${o[0] === d ? ' checked' : ''}><label for="${k}-${o[0]}">${o[1]}</label>`).join(''));
-    op('#o-type', 'type', T.type, 'image'); op('#o-cast', 'cast', T.cast, '1'); op('#o-loc', 'loc', T.loc, '1'); op('#o-gfx', 'gfx', T.gfx, 's'); op('#o-time', 'time', T.time, 'n');
-    const val = (k) => document.querySelector(`input[name="${k}"]:checked`).value;
-    const run = () => { const t = T.type.find((o) => o[0] === val('type')), c = T.cast.find((o) => o[0] === val('cast')), l = T.loc.find((o) => o[0] === val('loc')), g = T.gfx.find((o) => o[0] === val('gfx')), tm = T.time.find((o) => o[0] === val('time')); const d = +$('#days').value; $('#dv').textContent = d; const dd = DAY[t[0]];
-      const parts = [['Идея, препродакшен, съёмка, пост', t[2]], ['Доп. съёмочные дни', [dd[0] * (d - 1), dd[1] * (d - 1)]], ['Люди в кадре', c[2]], ['Локации', l[2]], ['Графика', g[2]]]; const k = t[3] * tm[2]; let lo = 0, hi = 0; parts.forEach((p) => { lo += p[1][0]; hi += p[1][1]; });
-      $('#sum').textContent = Math.round(lo * k) + '–' + Math.round(hi * k); $('#bd').innerHTML = parts.filter((p) => p[1][1] > 0).map((p) => `<li><span>${p[0]}</span><span>${Math.round(p[1][0] * k)}–${Math.round(p[1][1] * k)}</span></li>`).join('') + (tm[2] > 1 ? '<li><span>Срочность</span><span>×1,25</span></li>' : ''); };
-    $('#cf').addEventListener('input', run); run();
-  </script>
-</Base>
+<View {...Astro.props} />

@@ -1,0 +1,8 @@
+---
+import Base from '../layouts/Base.astro'; import { ctx } from '../lib/page.js';
+const { D, t } = ctx(Astro);
+---
+<Base title={t.about} description={t.aboutDesc} crumbs={[[t.home, D.L('/')], [t.about, D.L('/o-redakcii/')]]}>
+  <div class="ph"><h1>{t.about}</h1><p>{t.aboutLead}</p></div>
+  <div class="feat" style="margin-top:24px">{t.aboutF.map(([h, p]) => <div class="f"><h3>{h}</h3><p>{p}</p></div>)}</div>
+</Base>

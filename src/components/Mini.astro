@@ -1,6 +1,5 @@
 ---
-import Cover from './Cover.astro';
-import { url, tagOf } from '../lib/data.js'; import { ty } from '../lib/typo.js';
-const { i } = Astro.props;
+import Cover from './Cover.astro'; import { ty } from '../lib/typo.js'; import { ctx } from '../lib/page.js';
+const { i } = Astro.props; const { D } = ctx(Astro);
 ---
-<a class="mini" href={url(i)} data-yt={i.type === 'video' ? i.yt : undefined} data-title={i.type === 'video' ? i.title : undefined}><Cover i={i} /><span class="tagc">{tagOf(i)}</span><h3 set:html={ty(i.title)} /></a>
+<a class="mini" href={D.url(i)} data-yt={i.type === 'video' ? i.yt : undefined} data-title={i.type === 'video' ? i.title : undefined}><Cover i={i} /><span class="tagc">{D.tagOf(i)}</span><h3 set:html={ty(i.title)} /></a>

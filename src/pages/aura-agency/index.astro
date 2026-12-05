@@ -1,9 +1,5 @@
 ---
-import Base from '../../layouts/Base.astro';
-import { AGENCY } from '../../lib/data.js';
-const C = [['Buchen', 'Исследование, стратегия и серия роликов для бренда сухих смесей. +30% к конверсии.', '/img/buchen-dream.jpg'], ['Medicalka', 'Стратегия и кампания: 100 блогеров за 2 месяца.', '/img/medicalka-case.jpg'], ['PURÈ by LIIL', 'Редизайн логотипа и айдентики бьюти-бренда.', '/img/pure-after.jpg']];
+// русская версия; сама страница — src/views/Cases.astro
+import View from '../../views/Cases.astro';
 ---
-<Base title="Кейсы Aura Agency" description="Работы агентства Aura Agency, которое издаёт Aura Media." crumbs={[['Главная', '/'], ['Кейсы Aura Agency', '/aura-agency/']]}>
-  <div class="ph"><h1>Кейсы Aura Agency</h1><p>Работы агентства, которое издаёт Aura Media. Полные кейсы — на сайте агентства.</p></div>
-  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:24px">{C.map(([n, t, img]) => <a class="vc" href={`${AGENCY}/#cases`} target="_blank" rel="noopener"><span class="cov"><img src={img} alt={n} loading="lazy"></span><h3>{n}</h3><span class="by">{t}</span><span class="more">theaura-agency.uz</span></a>)}</div>
-</Base>
+<View {...Astro.props} />

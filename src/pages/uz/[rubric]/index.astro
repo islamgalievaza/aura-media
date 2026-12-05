@@ -1,0 +1,7 @@
+---
+// uz версия; сама страница — src/views/Rubric.astro
+import View from '../../../views/Rubric.astro';
+import { routes } from '../../../lib/routes.js';
+export function getStaticPaths() { return routes.rubric('uz'); }
+---
+<View {...Astro.props} />
