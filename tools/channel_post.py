@@ -1,13 +1,13 @@
 """Публикация в Telegram-канал Aura Media (t.me/auramedia_asia) через бота @auramedia_press_bot.
 Запуск: python3 -I tools/channel_post.py "<очередь.json>" [--only id1,id2] [--dry]
-Каждый пост: {"id", "text" (HTML Telegram), "photo": путь к картинке относительно папки Медиа-портал или null, "pin": true/false}.
-Отправленные id пишутся в Соцсети/Telegram/Отправлено.json — повторно не уходят. Ключ из ~/.auramedia_tg_key, не печатается.
+Каждый пост: {"id", "text" (HTML Telegram), "photo": путь к картинке относительно корня репозитория или null, "pin": true/false}.
+Отправленные id пишутся в social/Telegram/Отправлено.json — повторно не уходят. Ключ из ~/.auramedia_tg_key, не печатается.
 Публиковать только после «да» Азамата.
 """
 import json, sys, pathlib, uuid, urllib.request, re
 CHAT = "@auramedia_asia"
-ROOT = pathlib.Path(__file__).resolve().parents[2]          # Медиа-портал/
-SENT = ROOT / "Соцсети" / "Telegram" / "Отправлено.json"
+ROOT = pathlib.Path(__file__).resolve().parents[1]          # корень репозитория aura-media
+SENT = ROOT / "social" / "Telegram" / "Отправлено.json"
 TOKEN = (pathlib.Path.home() / ".auramedia_tg_key").read_text().strip()
 API = f"https://api.telegram.org/bot{TOKEN}/"
 
