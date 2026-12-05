@@ -1,0 +1,16 @@
+# Черновики для соцсетей: всё, что лежит в social/queue/*.json, после публикации (push) уходит в бот согласования @auramedia_press_bot.
+# Бот сам читает публичный репозиторий — ключей не нужно. Повторно один и тот же черновик не отправляется.
+name: Черновики в бот
+on:
+  push:
+    branches: [main]
+    paths: ['social/queue/**']
+  workflow_dispatch:
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Отправить новые черновики в бот
+        run: |
+          sleep 20
+          curl -sf -X POST "https://pfdiblftrpeqjabuppcw.supabase.co/functions/v1/aura-review?api=sync"

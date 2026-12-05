@@ -169,6 +169,42 @@ async function onUpdate(u: any) {
   return tg("sendMessage", { chat_id: chat, text: "Чтобы оставить комментарий, нажмите кнопку под материалом." });
 }
 
+const REPO = "islamgalievaza/aura-media";
+const RAW = `https://raw.githubusercontent.com/${REPO}/main/`;
+async function sha(s: string) {
+  return [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s)))].map((b) => b.toString(16).padStart(2, "0")).join("").slice(0, 16);
+}
+const joinPath = (dir: string, p: string) => {
+  const parts = (dir + "/" + p).split("/"); const out: string[] = [];
+  for (const x of parts) { if (!x || x === ".") continue; if (x === "..") out.pop(); else out.push(x); }
+  return out.join("/");
+};
+async function syncQueue() {
+  const list = await (await fetch(`https://api.github.com/repos/${REPO}/contents/social/queue?ref=main`, { headers: { "User-Agent": "aura-review" } })).json();
+  if (!Array.isArray(list)) return { ok: false, error: "очередь не найдена" };
+  const done: string[] = [];
+  for (const f of list.filter((x: any) => x.name.endsWith(".json"))) {
+    const text = await (await fetch(RAW + f.path + `?t=${Date.now()}`)).text();
+    let drafts: any[]; try { drafts = JSON.parse(text); } catch { continue; }
+    for (const b of drafts) {
+      if (!b?.id || !b?.kind || !b?.title) continue;
+      if (b.kind === "telegram" && !(b.photo || b.photo_url)) continue; // в Telegram — только с картинкой
+      const url = (p?: string) => !p ? null : p.startsWith("http") ? p : RAW + encodeURI(joinPath("social/queue", p));
+      const d = { ...b, photo_url: url(b.photo) ?? b.photo_url ?? null, images: (b.images || []).map((x: string) => url(x)) };
+      const h = await sha(JSON.stringify(d));
+      const cur = await getDraft(d.id);
+      if (cur && (cur.src_hash === h || cur.status === "published" || cur.status === "approved")) continue;
+      await sql`insert into aura.drafts (id, kind, title, text_html, body_html, photo_url, images, link, status, src_hash)
+        values (${d.id}, ${d.kind}, ${d.title}, ${d.text_html ?? null}, ${d.body_html ?? null}, ${d.photo_url}, ${sql.json(d.images)}, ${d.link ?? null}, 'sent', ${h})
+        on conflict (id) do update set kind = excluded.kind, title = excluded.title, text_html = excluded.text_html, body_html = excluded.body_html,
+          photo_url = excluded.photo_url, images = excluded.images, link = excluded.link, status = 'sent', src_hash = excluded.src_hash, updated_at = now()`;
+      await sendReview(await getDraft(d.id));
+      done.push(d.id);
+    }
+  }
+  return { ok: true, sent: done };
+}
+
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response("ok", { headers: CORS });
   const url = new URL(req.url);
@@ -191,6 +227,9 @@ Deno.serve(async (req) => {
       await sendReview(await getDraft(b.id));
       return json({ ok: true });
     }
+    // очередь из репозитория: редакторы кладут черновики в social/queue/*.json и публикуют (push),
+    // GitHub дёргает api=sync, функция сама читает публичный репозиторий. Ключей у редакторов не нужно.
+    if (api === "sync") return json(await syncQueue());
     // мини-приложение
     const user = await miniUser(req.headers.get("x-init-data"));
     if (!user) return json({ error: "Откройте из Telegram-бота" }, 401);
