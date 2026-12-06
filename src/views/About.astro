@@ -1,8 +1,10 @@
 ---
-import Base from '../layouts/Base.astro'; import { ctx } from '../lib/page.js';
-const { D, t } = ctx(Astro);
+import Base from '../layouts/Base.astro'; import { ctx } from '../lib/page.js'; import { AUTHORS } from '../lib/data.js';
+const { D, t, lang } = ctx(Astro);
 ---
 <Base title={t.about} description={t.aboutDesc} crumbs={[[t.home, D.L('/')], [t.about, D.L('/o-redakcii/')]]}>
   <div class="ph"><h1>{t.about}</h1><p>{t.aboutLead}</p></div>
   <div class="feat" style="margin-top:24px">{t.aboutF.map(([h, p]) => <div class="f"><h3>{h}</h3><p>{p}</p></div>)}</div>
+  <h2 style="margin-top:32px">{t.authorsH}</h2>
+  <div class="list" style="margin-top:12px">{Object.entries(AUTHORS).map(([ru, a]) => <a href={D.L(`/avtory/${a.slug}/`)}><b>{lang === 'ru' ? ru : a[lang]}</b><span class="meta">{a.role}</span></a>)}</div>
 </Base>

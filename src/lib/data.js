@@ -21,6 +21,11 @@ for (const lang of Object.keys(TRMD)) for (const k of Object.keys(TRMD[lang])) {
 const tr = (lang, kind, f) => (lang === 'ru' ? {} : TRJ[lang]?.[kind]?.[f] || null);
 
 export const SITE_NAME = 'Aura Media';
+// авторы колонок и аналитики: имя в статье (по-русски) → страница автора и написание на других языках
+export const AUTHORS = {
+  'Диёра Камилова': { slug: 'diyora-kamilova', uz: 'Diyora Kamilova', en: 'Diyora Kamilova', role: 'CEO/CMO Aura Agency' },
+  'Азамат Исламгалиев': { slug: 'azamat-islamgaliev', uz: 'Azamat Islamgaliyev', en: 'Azamat Islamgaliev', role: 'CMO Aura Media' },
+};
 export const TG = 'https://t.me/auramedia_asia';
 export const TG_INBOX = 'https://t.me/auramedia_asia?direct';
 export const AGENCY = 'https://theaura-agency.uz';
@@ -46,7 +51,7 @@ function build(lang) {
   const keep = (i) => ({ ...i, title_ru: i.title, dek_ru: i.dek });
   const videos = VIDEOS.map((v) => { const x = tr(lang, 'video', v.f); return x && { ...keep(v), ...x }; }).filter(Boolean);
   const news = NEWS.map((n) => { const x = tr(lang, 'novosti', n.f); return x && { ...keep(n), ...x }; }).filter(Boolean);
-  const arts = ARTICLES.map((a) => { const x = lang === 'ru' ? {} : TRMD[lang]?.[a.f]; return x && { ...keep(a), ...x, author: a.author && lang !== 'ru' ? 'Diyora Kamilova' : a.author }; }).filter(Boolean);
+  const arts = ARTICLES.map((a) => { const x = lang === 'ru' ? {} : TRMD[lang]?.[a.f]; return x && { ...keep(a), ...x, author: a.author && lang !== 'ru' ? (AUTHORS[a.author]?.[lang] || a.author) : a.author, author_ru: a.author }; }).filter(Boolean);
   const ITEMS = [...videos, ...news, ...arts].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
   const PEOPLE = PEOPLE_RAW.map((p) => { const x = tr(lang, 'lyudi', p.f); return x && { ...p, ...x, brand_ru: p.brand, slug: p.f }; }).filter(Boolean);
   const AGENCIES = AGENCIES_RAW.map((a) => { const x = tr(lang, 'agentstva', a.f); return x && { ...a, ...x }; }).filter(Boolean);
@@ -88,7 +93,8 @@ function build(lang) {
     const more = ITEMS.filter((x) => x !== i && !same.includes(x) && (i.type === 'video' ? x.industry === i.industry : rubOf(x) === rubOf(i)));
     return [...same, ...more].slice(0, n);
   };
-  return { lang, t, L: (p) => L(lang, p), w: (s) => w(lang, s), ITEMS, PEOPLE, AGENCIES, PRODUCTION: PRODUCTION_RAW, RUBRICS, liveCountries, url, BY, fixLinks, fdate, tagOf, BRANDS, brandItems, topBrands, brandCount, makers, MAKERS, agencyInfo, roles, related };
+  const byAuthor = (ru) => ITEMS.filter((i) => i.author_ru === ru);
+  return { lang, t, byAuthor, L: (p) => L(lang, p), w: (s) => w(lang, s), ITEMS, PEOPLE, AGENCIES, PRODUCTION: PRODUCTION_RAW, RUBRICS, liveCountries, url, BY, fixLinks, fdate, tagOf, BRANDS, brandItems, topBrands, brandCount, makers, MAKERS, agencyInfo, roles, related };
 }
 
 export const DB = { ru: build('ru'), uz: build('uz'), en: build('en') };

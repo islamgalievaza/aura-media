@@ -1,0 +1,6 @@
+---
+import View from '../../../views/Author.astro';
+import { authorRoutes } from '../../../lib/routes.js';
+export function getStaticPaths() { return authorRoutes(); }
+---
+<View {...Astro.props} />

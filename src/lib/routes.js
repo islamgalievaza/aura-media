@@ -16,3 +16,5 @@ export const langsOf = (id, kind = 'items') => Object.keys(DB).filter((l) => kin
 export const langsBrand = (slug) => Object.keys(DB).filter((l) => DB[l].BRANDS.some((b) => b.slug === slug));
 export const langsMaker = (slug) => Object.keys(DB).filter((l) => DB[l].MAKERS.some((b) => b.slug === slug));
 export { inCountry };
+import { AUTHORS } from './data.js';
+export const authorRoutes = () => Object.entries(AUTHORS).map(([ru, a]) => ({ params: { slug: a.slug }, props: { ru } }));

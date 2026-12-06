@@ -54,6 +54,9 @@ export const RUB_TEXT = {
 // надписи интерфейса
 export const T = {
   ru: {
+    social: 'Реклама в соцсетях', socialTitle: 'Реклама брендов Центральной Азии в Instagram и Facebook', socialDesc: 'Новые рекламные кампании брендов Узбекистана, Казахстана и Кыргызстана в Instagram и Facebook: что запускают, сколько объявлений в эфире, разбор редакции.',
+    socialLead: 'Новые кампании крупнейших брендов региона в Instagram и Facebook — с разбором: что продают, каким приёмом и для кого.', onAir: (n) => `${n} в эфире`, newWeek: (n) => `новых за неделю: ${n}`, since: 'с', openAd: 'Открыть в библиотеке Meta', socialNote: 'Данные — открытая библиотека рекламы Meta. Охваты и бюджеты Meta не раскрывает.', socialEmpty: 'Данные появятся после первого сбора.',
+    analysisH: 'Разбор редакции', authorsH: 'Авторы', authorArts: 'Материалы автора',
     radar: 'Радар рекламы', radarTitle: 'Радар рекламы Центральной Азии: новые ролики брендов и просмотры', radarDesc: 'Что выпустили бренды Узбекистана, Казахстана и Кыргызстана на YouTube: новые ролики, просмотры и что растёт быстрее всего. Обновляется каждые 2 часа.',
     radarLead: (c) => `Следим за YouTube-каналами ${c} брендов, агентств и продакшенов региона. Новые ролики, просмотры и рост — автоматически, каждые 2 часа.`,
     radarNew: 'Новое', radarTop: 'Больше всего просмотров за 7 дней', radarGrow: 'Растут прямо сейчас', radarUpd: 'Обновлено', radarViews: 'просмотров', radarAll: 'Все', radarBrands: 'Бренды', radarMakers: 'Агентства и продакшены',
@@ -88,6 +91,9 @@ export const T = {
       p: ['Идея, препродакшен, съёмка, пост', 'Доп. съёмочные дни', 'Люди в кадре', 'Локации', 'Графика', 'Срочность'] },
   },
   uz: {
+    social: 'Ijtimoiy tarmoqlarda reklama', socialTitle: 'Markaziy Osiyo brendlarining Instagram va Facebook’dagi reklamasi', socialDesc: 'Oʻzbekiston, Qozogʻiston va Qirgʻiziston brendlarining Instagram va Facebook’dagi yangi reklama kampaniyalari: nima ishga tushirilmoqda, qancha eʼlon efirda, tahririyat tahlili.',
+    socialLead: 'Mintaqadagi yirik brendlarning Instagram va Facebook’dagi yangi kampaniyalari — tahlil bilan: nima sotilmoqda, qaysi usulda va kim uchun.', onAir: (n) => `efirda ${n} ta`, newWeek: (n) => `hafta ichida yangi: ${n}`, since: 'dan', openAd: 'Meta kutubxonasida ochish', socialNote: 'Maʼlumotlar — Meta’ning ochiq reklama kutubxonasi. Qamrov va byudjetlarni Meta oshkor qilmaydi.', socialEmpty: 'Maʼlumotlar birinchi yigʻishdan keyin paydo boʻladi.',
+    analysisH: 'Tahririyat tahlili', authorsH: 'Mualliflar', authorArts: 'Muallif materiallari',
     radar: 'Reklama radari', radarTitle: 'Markaziy Osiyo reklama radari: brendlarning yangi roliklari va koʻrishlar', radarDesc: 'Oʻzbekiston, Qozogʻiston va Qirgʻiziston brendlari YouTube’da nima chiqardi: yangi roliklar, koʻrishlar va eng tez oʻsayotganlar. Har 2 soatda yangilanadi.',
     radarLead: (c) => `Mintaqadagi ${c} ta brend, agentlik va prodakshnning YouTube kanallarini kuzatamiz. Yangi roliklar, koʻrishlar va oʻsish — avtomatik, har 2 soatda.`,
     radarNew: 'Yangi', radarTop: '7 kunda eng koʻp koʻrilgan', radarGrow: 'Hozir oʻsayotganlar', radarUpd: 'Yangilandi', radarViews: 'koʻrish', radarAll: 'Hammasi', radarBrands: 'Brendlar', radarMakers: 'Agentlik va prodakshnlar',
@@ -122,6 +128,9 @@ export const T = {
       p: ['Gʻoya, preprodakshn, suratga olish, post', 'Qoʻshimcha suratga olish kunlari', 'Kadrdagi odamlar', 'Lokatsiyalar', 'Grafika', 'Shoshilinchlik'] },
   },
   en: {
+    social: 'Social ads', socialTitle: 'Central Asian brands’ advertising on Instagram and Facebook', socialDesc: 'New ad campaigns from brands in Uzbekistan, Kazakhstan and Kyrgyzstan on Instagram and Facebook: what they launch, how many ads are live, and our take.',
+    socialLead: 'New Instagram and Facebook campaigns from the region’s biggest brands — with analysis: what they sell, which device they use and who it is for.', onAir: (n) => `${n} live`, newWeek: (n) => `new this week: ${n}`, since: 'since', openAd: 'Open in Meta Ad Library', socialNote: 'Data: Meta’s public Ad Library. Meta does not disclose reach or spend.', socialEmpty: 'Data will appear after the first collection.',
+    analysisH: 'Editor’s take', authorsH: 'Authors', authorArts: 'By this author',
     radar: 'Ad radar', radarTitle: 'Central Asia ad radar: new brand commercials and views', radarDesc: 'What brands in Uzbekistan, Kazakhstan and Kyrgyzstan released on YouTube: new commercials, views and what is growing fastest. Updated every 2 hours.',
     radarLead: (c) => `We track the YouTube channels of ${c} brands, agencies and production companies in the region. New commercials, views and growth — automatically, every 2 hours.`,
     radarNew: 'New', radarTop: 'Most viewed in 7 days', radarGrow: 'Growing right now', radarUpd: 'Updated', radarViews: 'views', radarAll: 'All', radarBrands: 'Brands', radarMakers: 'Agencies & production',

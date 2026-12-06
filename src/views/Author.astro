@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro'; import Post from '../components/Post.astro'; import { AUTHORS } from '../lib/data.js'; import { ctx } from '../lib/page.js';
+const { D, t, lang } = ctx(Astro);
+const { ru } = Astro.props; const A = AUTHORS[ru]; const name = lang === 'ru' ? ru : A[lang];
+const L = D.byAuthor(ru);
+const ld = { '@context': 'https://schema.org', '@type': 'Person', name, jobTitle: A.role, worksFor: { '@type': 'Organization', name: A.role.includes('Agency') ? 'Aura Agency' : 'Aura Media' }, url: new URL(D.L(`/avtory/${A.slug}/`), 'https://auramedia.uz').href };
+---
+<Base title={`${name} — ${A.role}`} description={`${name}, ${A.role}. ${t.authorArts}: ${L.length}.`} type="profile" jsonld={ld} crumbs={[[t.home, D.L('/')], [t.authorsH, D.L('/o-redakcii/')], [name, Astro.url.pathname]]}>
+  <div class="ph"><span class="tagc">{t.authorsH}</span><h1>{name}</h1><p>{A.role}</p></div>
+  <h2 style="margin-top:24px">{t.authorArts}</h2>
+  <div>{L.map((i) => <Post i={i} />)}</div>
+  {!L.length && <p class="empty">{t.empty}</p>}
+</Base>

@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro'; import { AGENCY } from '../lib/data.js'; import { metaBrands, META_DATE } from '../lib/meta.js'; import { ctx } from '../lib/page.js';
+const { D, t, lang } = ctx(Astro);
+const B = metaBrands();
+const countries = [...new Set(B.map((b) => b.country))];
+const titleOf = (a) => a.title || a.body || a.page_name;
+---
+<Base title={t.social} description={t.socialDesc} crumbs={[[t.home, D.L('/')], [t.social, D.L('/reklama-v-socsetyah/')]]}>
+  <div class="ph"><h1>{t.socialTitle}</h1><p>{t.socialLead}</p>{META_DATE && <p class="meta">{t.radarUpd}: {D.fdate(META_DATE)}</p>}
+    {countries.length > 1 && <div class="chips" id="sc"><button class="chip" type="button" aria-pressed="true" data-c="">{t.radarAll}</button>{countries.map((c) => <button class="chip" type="button" aria-pressed="false" data-c={c}>{D.w(c)}</button>)}</div>}</div>
+  {!B.length && <p class="empty">{t.socialEmpty}</p>}
+  <div class="sbr">{B.map((b) => { const n = b.notes[b.notes.length - 1]; return (
+    <article class="sb" data-country={b.country}>
+      <div class="sb-h"><h2>{b.brand}</h2><span class="tagc">{D.w(b.country)}</span><span class="pill">{t.onAir(b.ads.length)}</span>{b.fresh > 0 && <span class="pill blue">{t.newWeek(b.fresh)}</span>}</div>
+      {n && <p class="sb-note"><b>{t.analysisH}.</b> {n[lang] || n.ru}</p>}
+      <ul class="sb-ads">{b.ads.slice(0, 5).map((a) => <li><a href={a.snapshot_url} target="_blank" rel="noopener nofollow">{titleOf(a)}</a><span class="meta">{t.since} {D.fdate(a.started)}</span></li>)}</ul>
+    </article>); })}</div>
+  <div class="box blue" style="margin-top:28px"><h3>{t.radarCta}</h3><p>{t.radarCtaP}</p><a class="btn light sm" href={AGENCY} target="_blank" rel="noopener">{t.radarCtaBtn}</a></div>
+  <p class="meta" style="margin-top:14px">{t.socialNote}</p>
+  <script>
+    const sc = document.getElementById('sc');
+    sc && sc.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; const c = b.dataset.c;
+      sc.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      document.querySelectorAll('.sb').forEach((x) => x.classList.toggle('hid', !!c && x.dataset.country !== c)); });
+  </script>
+</Base>
