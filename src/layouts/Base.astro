@@ -11,7 +11,7 @@ import Analytics from '../components/Analytics.astro';
 
 interface Props { title: string; description: string; image?: string; type?: string; jsonld?: object; lang?: string; noindex?: boolean; current?: string; crumbs?: [string, string][]; langs?: string[]; }
 const { lang, D, t } = ctx(Astro);
-const { title, description, image = '/img/og-image.jpg', type = 'website', jsonld, noindex = false, current = '', crumbs, langs = LANGS } = Astro.props;
+const { title, description, image = '/img/og-aura-media.jpg', type = 'website', jsonld, noindex = false, current = '', crumbs, langs = LANGS } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const fullTitle = title === 'Aura Media' ? `Aura Media — ${t.tagline}` : `${title} — Aura Media`;
 const R = D.RUBRICS;
@@ -36,7 +36,7 @@ const ld = crumbs ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList
   {!noindex && !isProd && langs.map((l) => <link rel="alternate" hreflang={l} href={new URL(alt[l], Astro.site).href}>)}
   {!noindex && !isProd && langs.includes('ru') && <link rel="alternate" hreflang="x-default" href={new URL(alt.ru, Astro.site).href}>}
   <meta property="og:locale" content={OGL[lang]}>
-  <link rel="icon" href="/img/favicon.png">
+  <link rel="icon" href="/img/favicon-aura-media.png">
   <link rel="sitemap" href="/sitemap-index.xml">
   <meta property="og:site_name" content="Aura Media">
   <meta property="og:type" content={type}>
