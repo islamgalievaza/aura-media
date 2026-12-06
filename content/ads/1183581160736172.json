@@ -24,5 +24,7 @@
  "cta": "В магазин",
  "link_domain": "kaspi.kz",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1183581160736172.webp",
- "catalog": true
+ "catalog": true,
+ "video_src": null,
+ "video_exp": null
 }

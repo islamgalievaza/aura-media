@@ -19,9 +19,11 @@
  ],
  "format": "carousel",
  "catalog": true,
- "body": "Билет Актобе-1 - Шалкар KZT1,092",
+ "body": "Билет Шалкар - Актобе-1 KZT1,092",
  "title": null,
  "cta": "Подробнее",
  "link_domain": "freedombank.onelink.me",
- "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1490055219596000.webp"
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1490055219596000.webp",
+ "video_src": null,
+ "video_exp": null
 }

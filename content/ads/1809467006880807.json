@@ -19,9 +19,11 @@
  ],
  "format": "carousel",
  "catalog": true,
- "body": "Билет Шымкент - Кызылорда KZT4,775",
+ "body": "Билет Шымкент - Алматы KZT6,308",
  "title": null,
  "cta": "Подробнее",
  "link_domain": "freedombank.onelink.me",
- "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1809467006880807.webp"
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1809467006880807.webp",
+ "video_src": null,
+ "video_exp": null
 }
