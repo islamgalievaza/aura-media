@@ -84,7 +84,7 @@ def make_media(cid, cr):
             dur = subprocess.run(["ffprobe" if FF == "ffmpeg" else FF.replace("ffmpeg", "ffprobe"), "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(src)], capture_output=True, text=True).stdout.strip()
             out["duration"] = round(float(dur)) if dur else None
             # полный ролик сохраняем во временную папку для загрузки на YouTube
-            keep = pathlib.Path(tempfile.gettempdir()) / f"aura-ad-{cid}.mp4"; keep.write_bytes(src.read_bytes()); out["_video_file"] = str(keep)
+            keep = pathlib.Path.home() / ".local/aura-pw/videos" / f"aura-ad-{cid}.mp4"; keep.parent.mkdir(parents=True, exist_ok=True); keep.write_bytes(src.read_bytes()); out["_video_file"] = str(keep)
     return out
 
 def yt_upload(path, c):
