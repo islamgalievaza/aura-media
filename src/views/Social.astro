@@ -11,7 +11,7 @@ const titleOf = (a) => a.title || a.body || a.page_name;
   {!B.length && <p class="empty">{t.socialEmpty}</p>}
   <div class="sbr">{B.map((b) => { const n = b.notes[b.notes.length - 1]; return (
     <article class="sb" data-country={b.country}>
-      <div class="sb-h"><h2>{b.brand}</h2><span class="tagc">{D.w(b.country)}</span><span class="pill">{t.onAir(b.ads.length)}</span>{b.fresh > 0 && <span class="pill blue">{t.newWeek(b.fresh)}</span>}</div>
+      <div class="sb-h"><h2>{b.brand}</h2><span class="tagc">{D.w(b.country)}</span><span class="pill">{t.onAir(b.total)}</span>{b.fresh > 0 && <span class="pill blue">{t.newWeek(b.fresh)}</span>}</div>
       {n && <p class="sb-note"><b>{t.analysisH}.</b> {n[lang] || n.ru}</p>}
       <ul class="sb-ads">{b.ads.slice(0, 5).map((a) => <li><a href={a.snapshot_url} target="_blank" rel="noopener nofollow">{titleOf(a)}</a><span class="meta">{t.since} {D.fdate(a.started)}</span></li>)}</ul>
     </article>); })}</div>
