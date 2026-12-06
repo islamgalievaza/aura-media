@@ -15,7 +15,7 @@ const { title, description, image = '/img/og-image.jpg', type = 'website', jsonl
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const fullTitle = title === 'Aura Media' ? `Aura Media — ${t.tagline}` : `${title} — Aura Media`;
 const R = D.RUBRICS;
-const NAV = [['/kampanii/', R.kampanii.title], ['/video/', t.video], ['/vitrina/', t.vitrina], ['/brending/', R.brending.title], ['/digital/', R.digital.title], ['/rynok/', R.rynok.title], ['/festivali/', R.festivali.title], ['/industriya/', R.industriya.title], ['/brendy/', t.brands], ['/lyudi/', t.people], ['/gidy/', t.guides], [lang === 'ru' ? '/ceny/' : '/stati/skolko-stoit-snyat-reklamnyj-rolik/', t.prices], ['/en/production-uzbekistan/', t.production]].map(([h, n]) => [L(lang, h), n]);
+const NAV = [['/lenta/', t.lenta], ['/kampanii/', R.kampanii.title], ['/video/', t.video], ['/vitrina/', t.vitrina], ['/brending/', R.brending.title], ['/digital/', R.digital.title], ['/rynok/', R.rynok.title], ['/festivali/', R.festivali.title], ['/industriya/', R.industriya.title], ['/brendy/', t.brands], ['/lyudi/', t.people], ['/gidy/', t.guides], [lang === 'ru' ? '/ceny/' : '/stati/skolko-stoit-snyat-reklamnyj-rolik/', t.prices], ['/en/production-uzbekistan/', t.production]].map(([h, n]) => [L(lang, h), n]);
 const path = Astro.url.pathname;
 const base = bare(path);
 const isProd = path.startsWith('/en/production-uzbekistan');

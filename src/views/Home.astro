@@ -1,9 +1,11 @@
 ---
 import Base from '../layouts/Base.astro'; import Cover from '../components/Cover.astro'; import Mini from '../components/Mini.astro'; import Meta from '../components/Meta.astro'; import Feed from '../components/Feed.astro'; import Aside from '../components/Aside.astro'; import VCard from '../components/VCard.astro'; import { ty } from '../lib/typo.js';
-import { TG, isPick } from '../lib/data.js'; import { homeParts } from '../lib/feeds.js'; import { ctx } from '../lib/page.js';
+import { TG, AGENCY } from '../lib/data.js'; import { homeParts } from '../lib/feeds.js'; import { ctx } from '../lib/page.js';
 const { D, t, lang } = ctx(Astro);
 const list = D.ITEMS;
 const { lead, top, rest, vids } = homeParts(list);
+// на главной — только свежие материалы, вся лента живёт на /lenta/, чтобы главная заканчивалась и вела к воронке
+const FRESH = 6;
 const site = new URL(D.L('/'), 'https://auramedia.uz').href;
 ---
 <Base title="Aura Media" description={t.homeDesc} jsonld={{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Aura Media', url: site, inLanguage: lang, potentialAction: { '@type': 'SearchAction', target: new URL(D.L('/poisk/'), site).href + '?q={q}', 'query-input': 'required name=q' } }}>
@@ -11,9 +13,15 @@ const site = new URL(D.L('/'), 'https://auramedia.uz').href;
   <section class="hero"><a href={D.url(lead)} data-yt={lead.type === "video" ? lead.yt : undefined} data-title={lead.title}><Cover i={lead} eager /></a><div><span class="tagc">{D.tagOf(lead)}</span><a href={D.url(lead)} data-yt={lead.type === "video" ? lead.yt : undefined} data-title={lead.title}><h2 style="font-size:clamp(30px,3.6vw,52px);margin:12px 0" set:html={ty(lead.title)} /></a><p class="dek" set:html={ty(lead.dek)} /><div style="margin-top:12px"><Meta i={lead} /></div></div></section>
   <section class="blk vreg"><div class="blk-h"><h2>{t.videoRegion}</h2><a class="more" href={D.L('/video/')}>{t.allVideos(vids.length)}</a></div><div class="track big">{vids.filter((v) => v !== lead).slice(0, 12).map((v) => <VCard i={v} />)}</div></section>
   {top.length > 0 && <section class="blk"><div class="blk-h"><h2>{t.main}</h2></div><div class="row4">{top.map((i) => <Mini i={i} />)}</div></section>}
-  <section class="band"><div><h2>{t.bandH}</h2><p>{t.bandP}</p></div><a class="btn light" href={TG} target="_blank" rel="noopener">{t.subscribe}</a></section>
-  <div class="split"><div><div class="tabs" role="tablist"><button role="tab" type="button" aria-selected="true" data-t="new">{t.fresh}</button><button role="tab" type="button" aria-selected="false" data-t="pick">{t.picks}</button></div>
-    <div class="tabpanel" data-panel="new"><Feed list={rest} videos={vids} feed="home" /></div>
-    <div class="tabpanel" data-panel="pick" hidden><Feed list={rest.filter(isPick)} carousels={false} feed="home-pick" /></div></div>
+  <div class="split"><div><div class="blk-h"><h2>{t.fresh}</h2><a class="more" href={D.L('/lenta/')}>{t.allFeed} →</a></div>
+    <Feed list={rest.slice(0, FRESH)} carousels={false} />
+    <a class="btn feedall" href={D.L('/lenta/')}>{t.allFeed} →</a></div>
     <Aside list={list} /></div>
+  <section class="funnel" aria-labelledby="funnel-h"><div class="funnel-h"><h2 id="funnel-h">{t.funnelH}</h2><p>{t.funnelP}</p></div>
+    <ol class="steps">
+      <li><span class="sn">1</span><h3>{t.f1H}</h3><p>{t.f1P(vids.length)}</p><a class="btn sm" href={D.L('/video/')}>{t.f1B}</a></li>
+      <li><span class="sn">2</span><h3>{t.f2H}</h3><p>{t.f2P}</p><a class="btn sm" href={D.L('/kalkulyator/')}>{t.f2B}</a></li>
+      <li class="go"><span class="sn">3</span><h3>{t.f3H}</h3><p>{t.f3P}</p><a class="btn light sm" href={`${AGENCY}/?utm_source=auramedia&utm_medium=home_funnel`} target="_blank" rel="noopener">{t.f3B} →</a></li>
+    </ol></section>
+  <section class="band"><div><h2>{t.bandH}</h2><p>{t.bandP}</p></div><a class="btn light" href={TG} target="_blank" rel="noopener">{t.subscribe}</a></section>
 </Base>

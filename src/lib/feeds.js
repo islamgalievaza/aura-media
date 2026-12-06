@@ -14,8 +14,9 @@ export function homeParts(list) {
 export function allFeeds(lang = 'ru') {
   const D = DB[lang]; const F = {};
   const h = homeParts(D.ITEMS);
-  F['home'] = { list: h.rest, videos: h.vids, carousels: true };
-  F['home-pick'] = { list: h.rest.filter(isPick), carousels: false };
+  // «Вся лента» (/lenta/): все материалы подряд
+  F['all'] = { list: D.ITEMS, videos: h.vids, carousels: true };
+  F['all-pick'] = { list: D.ITEMS.filter(isPick), carousels: false };
   for (const [k, R] of Object.entries(D.RUBRICS)) F['r-' + k] = { list: D.ITEMS.filter((i) => i.type !== 'video' && rubOf(i) === R.name), carousels: true };
   for (const [s, name] of D.liveCountries) { const l = D.ITEMS.filter(inCountry(name)); F['c-' + s] = { list: l, videos: l.filter((i) => i.type === 'video'), carousels: true }; }
   return F;

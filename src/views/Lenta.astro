@@ -1,0 +1,15 @@
+---
+// «Вся лента»: все материалы с подгрузкой при прокрутке. Вынесено с главной, чтобы главная заканчивалась и читатель доходил до футера.
+import Base from '../layouts/Base.astro'; import Feed from '../components/Feed.astro'; import Aside from '../components/Aside.astro';
+import { isPick } from '../lib/data.js'; import { ctx } from '../lib/page.js';
+const { D, t } = ctx(Astro);
+const list = D.ITEMS;
+const vids = list.filter((i) => i.type === 'video');
+---
+<Base title={t.lentaTitle} description={t.lentaDesc} crumbs={[[t.home, D.L('/')], [t.lenta, D.L('/lenta/')]]}>
+  <div class="ph"><h1>{t.lenta}</h1><p>{t.lentaLead}</p></div>
+  <div class="split"><div><div class="tabs" role="tablist"><button role="tab" type="button" aria-selected="true" data-t="new">{t.fresh}</button><button role="tab" type="button" aria-selected="false" data-t="pick">{t.picks}</button></div>
+    <div class="tabpanel" data-panel="new"><Feed list={list} videos={vids} feed="all" /></div>
+    <div class="tabpanel" data-panel="pick" hidden><Feed list={list.filter(isPick)} carousels={false} feed="all-pick" /></div></div>
+    <Aside list={list} /></div>
+</Base>
