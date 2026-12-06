@@ -1,0 +1,41 @@
+#!/usr/bin/env python3
+"""«Ролик дня» для автовыкладки в Telegram (задача по расписанию aura-video-of-day).
+
+  python3 -I tools/auto_video_day.py pick        — выбрать следующий ролик, сделать обложку 1280×720, напечатать факты (JSON)
+  python3 -I tools/auto_video_day.py done <slug> — отметить ролик как опубликованный
+
+Порядок: сначала ролики с наградами и известным агентством, потом свежие по году. Уже опубликованные —
+social/auto/posted.json. Обложка: social/auto/video-day/<дата>/tg/*.png (шаблон wcover, как в ручных постах)."""
+import datetime, json, glob, pathlib, subprocess, sys, urllib.request
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+POSTED = ROOT / "social/auto/posted.json"
+posted = json.loads(POSTED.read_text()) if POSTED.exists() else {"videos": []}
+
+def videos():
+    for f in sorted(glob.glob(str(ROOT / "content/video/*.json"))):
+        v = json.load(open(f, encoding="utf-8")); v["slug"] = pathlib.Path(f).stem; yield v
+
+def score(v):
+    return (bool(v.get("awards")), bool(v.get("agency")), bool(v.get("dek")), v.get("year") or 0)
+
+cmd = sys.argv[1] if len(sys.argv) > 1 else "pick"
+if cmd == "done":
+    posted["videos"].append(sys.argv[2]); POSTED.write_text(json.dumps(posted, ensure_ascii=False, indent=1)); print("отмечен:", sys.argv[2]); sys.exit()
+left = [v for v in videos() if v["slug"] not in posted["videos"] and v["yt"] not in posted["videos"]]
+if not left: sys.exit("все ролики базы уже были — нужен новый материал")
+v = max(left, key=score)
+day = ROOT / "social/auto/video-day" / datetime.date.today().isoformat(); day.mkdir(parents=True, exist_ok=True)
+img = day / "cover.jpg"
+for q in ("maxresdefault", "maxres2", "sddefault", "hqdefault"):
+    try:
+        b = urllib.request.urlopen(f"https://i.ytimg.com/vi/{v['yt']}/{q}.jpg", timeout=20).read()
+        if len(b) > 5000: img.write_bytes(b); break
+    except Exception: pass
+by = [x for x in (v.get("agency"), v.get("production")) if x]
+sub = (("Агентство " + by[0].split("(")[0].strip()) if by else v["brand"]) + (f" · {v['awards'].split(';')[0].strip()}" if v.get("awards") else "")
+spec = {"out": "tg", "size": [1280, 720], "slides": [{"type": "wcover", "image": "cover.jpg", "title": f"{v['brand']}: {v['title']}"[:90], "sub": sub[:70]}]}
+(day / "cover-spec.json").write_text(json.dumps(spec, ensure_ascii=False))
+subprocess.run(["node", str(ROOT / "tools/ig_carousel.mjs"), str(day / "cover-spec.json")], check=True, cwd=ROOT, capture_output=True)
+png = sorted((day / "tg").glob("*.png"))[0]
+print(json.dumps({**{k: v.get(k) for k in ("slug", "title", "brand", "industry", "country", "year", "dek", "agency", "production", "director", "awards", "sources", "yt", "channel")},
+                  "url": f"https://auramedia.uz/video/{v['slug']}/", "cover": str(png), "cover_title_used": spec["slides"][0]["title"], "left_after": len(left) - 1}, ensure_ascii=False, indent=1))

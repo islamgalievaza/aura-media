@@ -1,9 +1,11 @@
 # Автовыкладка Aura Media: при каждом push в main — сборка Astro и выкладка в ветку gh-pages (GitHub Pages, auramedia.uz).
-# Включено 05.12.2026.
+# Включено 05.12.2026. С 06.12 — ещё и каждые 2 часа: свежие данные «Радара рекламы» (tools/radar.py).
 name: Выкладка сайта
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '15 */2 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -20,6 +22,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Радар рекламы — свежие ролики брендов и просмотры с YouTube
+        run: python3 tools/radar.py || echo "радар не обновился, собираю с прошлыми данными"
       - name: Лёгкие картинки WebP (если добавили новые)
         run: |
           command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
@@ -37,6 +41,7 @@ jobs:
           user_name: aura-media-bot
           user_email: aura-media-bot@users.noreply.github.com
       - name: Сообщить Яндексу и Bing (IndexNow)
+        if: github.event_name != 'schedule'
         run: |
           sleep 60
           python3 tools/indexnow.py || true

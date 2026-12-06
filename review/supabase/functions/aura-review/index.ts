@@ -216,10 +216,33 @@ Deno.serve(async (req) => {
       return new Response("ok");
     }
     // служебный доступ Claude: отправка и список черновиков
-    if (api === "submit" || api === "list") {
+    if (api === "submit" || api === "list" || api === "publish" || api === "notify") {
       if (req.headers.get("x-aura-secret") !== await setting("submit_secret")) return json({ error: "forbidden" }, 403);
       if (api === "list") return json(await sql`select id, kind, title, status, comments, published_message_id, updated_at from aura.drafts order by created_at desc limit 100`);
       const b = await req.json();
+      // сообщение обоим редакторам (еженедельный отчёт, «что вышло сегодня»)
+      if (api === "notify") {
+        for (const c of await reviewers()) await tg("sendMessage", { chat_id: c, text: b.text_html, parse_mode: "HTML", link_preview_options: { is_disabled: true } });
+        return json({ ok: true });
+      }
+      // автовыкладка без согласования (разрешено Азаматом 06.12 только для «Ролика дня» из проверенной базы):
+      // сразу в канал, в базе черновиков — как опубликованный, редакторам — уведомление со ссылкой
+      if (api === "publish") {
+        if (b.kind !== "telegram" || !b.photo_url) return json({ error: "только telegram с картинкой" }, 400);
+        const prev = await getDraft(b.id);
+        if (prev?.status === "published") return json({ ok: true, already: true });
+        await sql`insert into aura.drafts (id, kind, title, text_html, photo_url, link, status)
+          values (${b.id}, 'telegram', ${b.title}, ${b.text_html}, ${b.photo_url}, ${b.link ?? null}, 'approved')
+          on conflict (id) do update set title = excluded.title, text_html = excluded.text_html, photo_url = excluded.photo_url, updated_at = now()`;
+        const d = await getDraft(b.id);
+        const msg = await approve(d, 0);
+        const fresh = await getDraft(b.id);
+        if (fresh?.status !== "published") return json({ error: msg }, 500);
+        const channel = (await setting("channel"))!;
+        const link = `https://t.me/${channel.replace("@", "")}/${fresh.published_message_id}`;
+        for (const c of await reviewers()) await tg("sendMessage", { chat_id: c, text: `🤖 Автовыкладка: «${esc(b.title)}» — ${link}`, parse_mode: "HTML" });
+        return json({ ok: true, url: link });
+      }
       await sql`insert into aura.drafts (id, kind, title, text_html, body_html, photo_url, images, link, status)
         values (${b.id}, ${b.kind}, ${b.title}, ${b.text_html ?? null}, ${b.body_html ?? null}, ${b.photo_url ?? null}, ${sql.json(b.images ?? [])}, ${b.link ?? null}, 'sent')
         on conflict (id) do update set kind = excluded.kind, title = excluded.title, text_html = excluded.text_html, body_html = excluded.body_html,

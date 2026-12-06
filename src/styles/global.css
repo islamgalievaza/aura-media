@@ -290,3 +290,7 @@ p,.dek,.dk{text-wrap:pretty}
   .split{margin-top:32px}
   .lb-in{width:100vw}
 }
+.rad .by b{color:var(--ink)}
+.rad .up{color:#0a7d3e;font-weight:600}
+.rad h3{font-size:15px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+@media (max-width:640px){.rad{grid-template-columns:1fr 1fr;gap:12px}.rad h3{font-size:13.5px}.rad .tagc{font-size:10.5px}}

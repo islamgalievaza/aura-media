@@ -4,6 +4,8 @@
   python3 -I tools/review.py send <черновики.json>   — отправить (картинки загружаются в репозиторий aura-review/media)
   python3 -I tools/review.py status                    — что согласовано, что на правке, комментарии
   python3 -I tools/review.py miniapp                   — выложить мини-приложение (miniapp/index.html)
+  python3 -I tools/review.py publish <пост.json>       — сразу в канал, без согласования (только «Ролик дня» из базы)
+  python3 -I tools/review.py notify "<html-текст>"     — сообщение обоим редакторам в бот
 
 Черновик: {"id", "kind": telegram|instagram|article, "title", "text_html" (HTML Telegram), "body_html" (для статьи),
            "photo": путь к картинке (telegram), "images": [пути] (instagram), "link"}
@@ -69,6 +71,14 @@ def main():
             if d.get("images"): d["images"] = [media(x, f.parent) for x in d["images"]]
             wait_public([u for u in [d.get("photo_url"), *d.get("images", [])] if u and u.startswith(PAGES)])
             print(d["id"], "→", call("submit", d))
+    elif cmd == "publish":
+        f = pathlib.Path(sys.argv[2]).resolve()
+        for d in json.loads(f.read_text(encoding="utf-8")):
+            if d.get("photo"): d["photo_url"] = media(d.pop("photo"), f.parent)
+            wait_public([d["photo_url"]] if d.get("photo_url", "").startswith(PAGES) else [])
+            print(d["id"], "→", call("publish", d))
+    elif cmd == "notify":
+        print(call("notify", {"text_html": sys.argv[2]}))
     elif cmd == "status":
         for d in call("list"):
             print(f'{d["status"]:11} {d["kind"]:9} {d["id"]}: {d["title"]}')

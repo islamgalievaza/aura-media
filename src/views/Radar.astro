@@ -1,0 +1,41 @@
+---
+// Радар рекламы: данные — content/radar/latest.json (tools/radar.py, каждые 2 часа на GitHub).
+import Base from '../layouts/Base.astro'; import { AGENCY, TG_INBOX } from '../lib/data.js'; import { ctx } from '../lib/page.js';
+import data from '../../content/radar/latest.json';
+const { D, t, lang } = ctx(Astro);
+const now = new Date(data.updated + 'Z').getTime();
+const hours = (v) => Math.max(0, Math.round((now - new Date(v.published + 'Z').getTime()) / 36e5));
+const fmt = (n) => n >= 1e6 ? (n / 1e6).toFixed(1).replace('.0', '') + (lang === 'en' ? 'M' : lang === 'uz' ? ' mln' : ' млн') : n >= 1e3 ? Math.round(n / 1e3) + (lang === 'en' ? 'K' : lang === 'uz' ? ' ming' : ' тыс') : String(n);
+const V = data.videos;
+const lists = [
+  ['new', t.radarNew, V.slice(0, 48)],
+  ['top', t.radarTop, V.filter((v) => hours(v) <= 168).sort((a, b) => b.views - a.views).slice(0, 30)],
+  ['grow', t.radarGrow, V.filter((v) => v.delta > 0).sort((a, b) => b.delta - a.delta).slice(0, 30)],
+].filter(([, , l]) => l.length);
+const countries = [...new Set(V.map((v) => v.country))];
+const href = (v) => (v.slug ? D.L(`/video/${v.slug}/`) : `https://www.youtube.com/watch?v=${v.yt}`);
+const upd = new Date(now).toLocaleString(lang === 'en' ? 'en-GB' : lang === 'uz' ? 'uz-Latn' : 'ru-RU', { timeZone: 'Asia/Tashkent', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
+---
+<Base title={t.radar} description={t.radarDesc} crumbs={[[t.home, D.L('/')], [t.radar, D.L('/radar/')]]}>
+  <div class="ph"><h1>{t.radarTitle}</h1><p>{t.radarLead(data.channels)}</p><p class="meta">{t.radarUpd}: {upd}</p>
+    <div class="chips" id="rc"><button class="chip" type="button" aria-pressed="true" data-c="">{t.radarAll}</button>{countries.map((c) => <button class="chip" type="button" aria-pressed="false" data-c={c}>{D.w(c)}</button>)}<button class="chip" type="button" aria-pressed="false" data-k="brand">{t.radarBrands}</button><button class="chip" type="button" aria-pressed="false" data-k="maker">{t.radarMakers}</button></div></div>
+  <div class="tabs" role="tablist" style="margin-top:18px">{lists.map(([k, n], i) => <button role="tab" type="button" aria-selected={i === 0 ? 'true' : 'false'} data-t={k}>{n}</button>)}</div>
+  {lists.map(([k, , l], i) => <div class="tabpanel" data-panel={k} hidden={i > 0}><div class="grid rad" style="margin-top:16px">{l.map((v) =>
+    <a class="vc" href={href(v)} data-yt={v.yt} data-title={v.title} data-country={v.country} data-kind={v.kind} target={v.slug ? undefined : '_blank'} rel={v.slug ? undefined : 'noopener'}>
+      <span class="cov"><img src={`https://i.ytimg.com/vi/${v.yt}/mqdefault.jpg`} alt="" loading="lazy" width="320" height="180"><span class="play" aria-hidden="true"></span></span>
+      <span class="tagc">{v.brand || v.channel} · {D.w(v.country)}</span><h3>{v.title}</h3>
+      <span class="by"><b>{fmt(v.views)}</b> {t.radarViews}{v.delta > 0 && <span class="up"> +{fmt(v.delta)}</span>} · {t.ago(hours(v))}</span></a>)}</div></div>)}
+  <p class="empty" id="re" hidden>{t.empty}</p>
+  <div class="split" style="margin-top:36px;grid-template-columns:1fr 1fr">
+    <div class="box blue"><h3>{t.radarCta}</h3><p>{t.radarCtaP}</p><a class="btn light sm" href={AGENCY} target="_blank" rel="noopener">{t.radarCtaBtn}</a></div>
+    <div class="box"><h3>{t.radarMissing}</h3><p>{t.radarMissingP}</p><a class="btn sm" href={TG_INBOX} target="_blank" rel="noopener">Telegram</a></div></div>
+  <p class="meta" style="margin-top:16px">{t.radarNote}</p>
+  <script>
+    let c = '', k = '';
+    const run = () => document.querySelectorAll('.rad .vc').forEach((x) => x.classList.toggle('hid', !!((c && x.dataset.country !== c) || (k && x.dataset.kind !== k))));
+    document.getElementById('rc').addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return;
+      if (b.dataset.k !== undefined) { k = k === b.dataset.k ? '' : b.dataset.k; } else { c = b.dataset.c; k = ''; }
+      document.querySelectorAll('#rc button').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.k !== undefined ? x.dataset.k === k : x.dataset.c === c)));
+      run(); });
+  </script>
+</Base>

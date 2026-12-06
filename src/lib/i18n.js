@@ -54,6 +54,10 @@ export const RUB_TEXT = {
 // надписи интерфейса
 export const T = {
   ru: {
+    radar: 'Радар рекламы', radarTitle: 'Радар рекламы Центральной Азии: новые ролики брендов и просмотры', radarDesc: 'Что выпустили бренды Узбекистана, Казахстана и Кыргызстана на YouTube: новые ролики, просмотры и что растёт быстрее всего. Обновляется каждые 2 часа.',
+    radarLead: (c) => `Следим за YouTube-каналами ${c} брендов, агентств и продакшенов региона. Новые ролики, просмотры и рост — автоматически, каждые 2 часа.`,
+    radarNew: 'Новое', radarTop: 'Больше всего просмотров за 7 дней', radarGrow: 'Растут прямо сейчас', radarUpd: 'Обновлено', radarViews: 'просмотров', radarAll: 'Все', radarBrands: 'Бренды', radarMakers: 'Агентства и продакшены',
+    radarMissing: 'Вашего бренда нет в радаре?', radarMissingP: 'Пришлите ссылку на YouTube-канал, и мы добавим его.', radarCta: 'Хотите ролик, который соберёт такие просмотры?', radarCtaP: 'Aura Agency делает рекламу для брендов Центральной Азии: стратегия, идея, продакшен.', radarCtaBtn: 'Aura Agency', radarNote: 'Данные — публичные счётчики YouTube. Это не рейтинг агентств: просмотры зависят и от бюджета на продвижение.', ago: (h) => h < 1 ? 'только что' : h < 24 ? `${h} ч назад` : `${Math.floor(h / 24)} дн назад`,
     tagline: 'реклама, бренды и продакшен Центральной Азии', taglineFull: 'Реклама, бренды и продакшен Центральной Азии.',
     homeDesc: 'Реклама, бренды и продакшен Центральной Азии: база роликов с создателями, разборы кампаний, рынок, фестивали, цены на продакшен.',
     home: 'Главная', search: 'Поиск', allCountries: 'Все страны', rubrics: 'Рубрики', country: 'Страна', directory: 'Справочник', brands: 'Бренды', people: 'Люди', makers: 'Кто снимает рекламу', prices: 'Цены', pricesLong: 'Цены на продакшен', calc: 'Калькулятор сметы', about: 'О редакции', cases: 'Кейсы Aura Agency', send: 'Прислать новость или ролик', guides: 'Гиды', video: 'Видео', production: 'Production',
@@ -84,6 +88,10 @@ export const T = {
       p: ['Идея, препродакшен, съёмка, пост', 'Доп. съёмочные дни', 'Люди в кадре', 'Локации', 'Графика', 'Срочность'] },
   },
   uz: {
+    radar: 'Reklama radari', radarTitle: 'Markaziy Osiyo reklama radari: brendlarning yangi roliklari va koʻrishlar', radarDesc: 'Oʻzbekiston, Qozogʻiston va Qirgʻiziston brendlari YouTube’da nima chiqardi: yangi roliklar, koʻrishlar va eng tez oʻsayotganlar. Har 2 soatda yangilanadi.',
+    radarLead: (c) => `Mintaqadagi ${c} ta brend, agentlik va prodakshnning YouTube kanallarini kuzatamiz. Yangi roliklar, koʻrishlar va oʻsish — avtomatik, har 2 soatda.`,
+    radarNew: 'Yangi', radarTop: '7 kunda eng koʻp koʻrilgan', radarGrow: 'Hozir oʻsayotganlar', radarUpd: 'Yangilandi', radarViews: 'koʻrish', radarAll: 'Hammasi', radarBrands: 'Brendlar', radarMakers: 'Agentlik va prodakshnlar',
+    radarMissing: 'Brendingiz radarda yoʻqmi?', radarMissingP: 'YouTube kanal havolasini yuboring, qoʻshamiz.', radarCta: 'Shunday koʻrishlar yigʻadigan rolik kerakmi?', radarCtaP: 'Aura Agency Markaziy Osiyo brendlari uchun reklama qiladi: strategiya, gʻoya, prodakshn.', radarCtaBtn: 'Aura Agency', radarNote: 'Maʼlumotlar — YouTube’ning ochiq hisoblagichlari. Bu agentliklar reytingi emas: koʻrishlar reklama byudjetiga ham bogʻliq.', ago: (h) => h < 1 ? 'hozirgina' : h < 24 ? `${h} soat oldin` : `${Math.floor(h / 24)} kun oldin`,
     tagline: 'Markaziy Osiyo reklamasi, brendlari va prodakshni', taglineFull: 'Markaziy Osiyo reklamasi, brendlari va prodakshni.',
     homeDesc: 'Markaziy Osiyo reklamasi, brendlari va prodakshni: mualliflari koʻrsatilgan roliklar bazasi, kampaniyalar tahlili, bozor, festivallar, prodakshn narxlari.',
     home: 'Bosh sahifa', search: 'Qidiruv', allCountries: 'Barcha davlatlar', rubrics: 'Rubrikalar', country: 'Davlat', directory: 'Maʼlumotnoma', brands: 'Brendlar', people: 'Odamlar', makers: 'Reklamani kim suratga oladi', prices: 'Narxlar', pricesLong: 'Prodakshn narxlari', calc: 'Smeta kalkulyatori', about: 'Tahririyat haqida', cases: 'Aura Agency keyslari', send: 'Yangilik yoki rolik yuborish', guides: 'Qoʻllanmalar', video: 'Video', production: 'Production',
@@ -114,6 +122,10 @@ export const T = {
       p: ['Gʻoya, preprodakshn, suratga olish, post', 'Qoʻshimcha suratga olish kunlari', 'Kadrdagi odamlar', 'Lokatsiyalar', 'Grafika', 'Shoshilinchlik'] },
   },
   en: {
+    radar: 'Ad radar', radarTitle: 'Central Asia ad radar: new brand commercials and views', radarDesc: 'What brands in Uzbekistan, Kazakhstan and Kyrgyzstan released on YouTube: new commercials, views and what is growing fastest. Updated every 2 hours.',
+    radarLead: (c) => `We track the YouTube channels of ${c} brands, agencies and production companies in the region. New commercials, views and growth — automatically, every 2 hours.`,
+    radarNew: 'New', radarTop: 'Most viewed in 7 days', radarGrow: 'Growing right now', radarUpd: 'Updated', radarViews: 'views', radarAll: 'All', radarBrands: 'Brands', radarMakers: 'Agencies & production',
+    radarMissing: 'Your brand is not on the radar?', radarMissingP: 'Send us a link to the YouTube channel and we will add it.', radarCta: 'Want a commercial that gets views like these?', radarCtaP: 'Aura Agency makes advertising for Central Asian brands: strategy, idea, production.', radarCtaBtn: 'Aura Agency', radarNote: 'Data: public YouTube counters. Not an agency ranking: views also depend on paid promotion.', ago: (h) => h < 1 ? 'just now' : h < 24 ? `${h}h ago` : `${Math.floor(h / 24)}d ago`,
     tagline: 'advertising, brands and production in Central Asia', taglineFull: 'Advertising, brands and production in Central Asia.',
     homeDesc: 'Advertising, brands and production in Central Asia: a database of commercials with credits, campaign breakdowns, market news, festivals and production prices.',
     home: 'Home', search: 'Search', allCountries: 'All countries', rubrics: 'Sections', country: 'Country', directory: 'Directory', brands: 'Brands', people: 'People', makers: 'Who makes the ads', prices: 'Prices', pricesLong: 'Production prices', calc: 'Budget calculator', about: 'About us', cases: 'Aura Agency cases', send: 'Send us news or a commercial', guides: 'Guides', video: 'Video', production: 'Production',
