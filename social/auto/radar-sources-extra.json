@@ -1,0 +1,870 @@
+[
+ {
+  "name": "Kaspi.kz",
+  "id": "UClatNLsHQYQ00TCT3Nfse6w",
+  "kind": "brand",
+  "brand": "Kaspi.kz",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Kaspi Pay",
+  "id": "UCtv4q1YF1ypn5rz8UCLycbQ",
+  "kind": "brand",
+  "brand": "Kaspi.kz",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Kcell KZ",
+  "id": "UCf82xVMvPnoRV180_lW-zCw",
+  "kind": "brand",
+  "brand": "Kcell",
+  "country": "Казахстан"
+ },
+ {
+  "name": "activ kz",
+  "id": "UC1wbC0ABL4wu_1YTg-ZDpoQ",
+  "kind": "brand",
+  "brand": "activ",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Банк ЦентрКредит",
+  "id": "UCeUz5a37YYSzKrUl4ZpQvPg",
+  "kind": "brand",
+  "brand": "Bank CenterCredit",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Bank RBK",
+  "id": "UCW_EQi87wa6ELgYXjmmoG6A",
+  "kind": "brand",
+  "brand": "Bank RBK",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Отбасы Банк",
+  "id": "UCEehsItjnHv_XEVDvwKadtA",
+  "kind": "brand",
+  "brand": "Otbasy Bank",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Технодом",
+  "id": "UCF-HjvMMvgnhXhO4shk9i9Q",
+  "kind": "brand",
+  "brand": "Technodom",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Sulpak",
+  "id": "UC47QWOSky2RBr-mCrw_GpMQ",
+  "kind": "brand",
+  "brand": "Sulpak",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Forte | Bank | Kazakhstan",
+  "id": "UCVidKk5XkEUviZ8CC6Xcxnw",
+  "kind": "brand",
+  "brand": "ForteBank",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Halyk Market",
+  "id": "UC-p-ZB9HlLsgHgOkfPKuf0g",
+  "kind": "brand",
+  "brand": "Halyk Market",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Halyk Insurance",
+  "id": "UCvns98cVWv4_ope83fBfR9w",
+  "kind": "brand",
+  "brand": "Halyk Insurance",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Home Credit Bank Kazakhstan",
+  "id": "UC7sQ2D9nckv5RiWw-bjzZ1w",
+  "kind": "brand",
+  "brand": "Home Credit Bank",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Bereke Bank",
+  "id": "UCBhcdkmAj4A8W7imxgVa4WQ",
+  "kind": "brand",
+  "brand": "Bereke Bank",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Казахтелеком",
+  "id": "UCaZOd2T1DcuT7Mg-aFQi2Og",
+  "kind": "brand",
+  "brand": "Kazakhtelecom",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Mechta | Мечта",
+  "id": "UCv2XP3AYeHvpgbzgEwaMjWg",
+  "kind": "brand",
+  "brand": "Mechta",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Magnum Қазақстандағы №1 желі",
+  "id": "UCmFrCseUUVpOuQR648jNZjA",
+  "kind": "brand",
+  "brand": "Magnum",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Astana Motors",
+  "id": "UCaOm4jgg7lKvB5mtz3zIbzg",
+  "kind": "brand",
+  "brand": "Astana Motors",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Toyota Kazakhstan",
+  "id": "UC9hfwMY7R21c7wmiq3tIuWg",
+  "kind": "brand",
+  "brand": "Toyota Kazakhstan",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Kia Qazaqstan",
+  "id": "UCfKy5o3ZBWQzUXdfi6s7Tmw",
+  "kind": "brand",
+  "brand": "Kia Qazaqstan",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Chery Kazakhstan",
+  "id": "UCHTKl7dAT9EzldkhBMrL47Q",
+  "kind": "brand",
+  "brand": "Chery Kazakhstan",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Haval Motor Kazakhstan",
+  "id": "UCjTMF4mJnbnD2Zm39OosnIw",
+  "kind": "brand",
+  "brand": "Haval Kazakhstan",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Kolesa KZ",
+  "id": "UC1oPXX7TVaQS2Be5vy3NktA",
+  "kind": "brand",
+  "brand": "Kolesa.kz",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Krisha KZ — Официальный канал",
+  "id": "UCwRTPCE3dGzd6w3BKSQRPxQ",
+  "kind": "brand",
+  "brand": "Krisha.kz",
+  "country": "Казахстан"
+ },
+ {
+  "name": "OLX Казахстан",
+  "id": "UCae4JdFJQAGB2874BkSYDYA",
+  "kind": "brand",
+  "brand": "OLX Kazakhstan",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Altyn Bank",
+  "id": "UCnRuykIBYtw8c9AS_UL36pw",
+  "kind": "brand",
+  "brand": "Altyn Bank",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Eurasian Bank",
+  "id": "UCfoPR4AE1Ii_o55lyE4gXSg",
+  "kind": "brand",
+  "brand": "Eurasian Bank",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Freedom Broker Kazakhstan",
+  "id": "UC72PQ_jRLUKbJmrWC8R6sqQ",
+  "kind": "brand",
+  "brand": "Freedom Broker",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Сеть аптек БИОСФЕРА",
+  "id": "UCBfCO9TONTArr8sSfuT4s_g",
+  "kind": "brand",
+  "brand": "Биосфера",
+  "country": "Казахстан"
+ },
+ {
+  "name": "BAZIS-A Наслаждайтесь жизнью!",
+  "id": "UCBXfzCSL3CvOOmePy-qCs6g",
+  "kind": "brand",
+  "brand": "Bazis-A",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Sensata Group",
+  "id": "UCSoC9yOptHrz48cyH2N4SHg",
+  "kind": "brand",
+  "brand": "Sensata Group",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Exclusive Qurylys",
+  "id": "UC0wvPcli_1Bh0xTzBvXYI8w",
+  "kind": "brand",
+  "brand": "Exclusive Qurylys",
+  "country": "Казахстан"
+ },
+ {
+  "name": "PEPSI Kazakhstan",
+  "id": "UCd3m6zOU0agIaCYU8A1pSKg",
+  "kind": "brand",
+  "brand": "Pepsi",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Coca-Cola Kazakhstan",
+  "id": "UCf87qTczHiWB49FTssO9wzQ",
+  "kind": "brand",
+  "brand": "Coca-Cola",
+  "country": "Казахстан"
+ },
+ {
+  "name": "EFES KAZAKHSTAN",
+  "id": "UC_tetuBKZV_pnkk0WqEStLw",
+  "kind": "brand",
+  "brand": "Efes Kazakhstan",
+  "country": "Казахстан"
+ },
+ {
+  "name": "BurgerKing Kazakhstan",
+  "id": "UCoITV4kXXN8F4Fpf8Ri5npQ",
+  "kind": "brand",
+  "brand": "Burger King",
+  "country": "Казахстан"
+ },
+ {
+  "name": "KFC Kazakhstan",
+  "id": "UCJMN8LPUt2mSs1Kq2cZilUA",
+  "kind": "brand",
+  "brand": "KFC",
+  "country": "Казахстан"
+ },
+ {
+  "name": "HARDEES KAZAKHSTAN",
+  "id": "UCOLHIiCswdXcPkz7XRi7lQQ",
+  "kind": "brand",
+  "brand": "Hardee's",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Dodo Pizza Kazakhstan",
+  "id": "UCnCiA_fQPJ58iWVTMPU56mQ",
+  "kind": "brand",
+  "brand": "Dodo Pizza",
+  "country": "Казахстан"
+ },
+ {
+  "name": "LOTTE Rakhat",
+  "id": "UCPVMpnX6japKoJ-y_BxgduQ",
+  "kind": "brand",
+  "brand": "Lotte Rakhat",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Шин-Лайн Казахстан",
+  "id": "UCmto98A3NmzJ9SEcPe9iMrA",
+  "kind": "brand",
+  "brand": "Shin-Line",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Airba Fresh",
+  "id": "UCoieUGoeq_6O931iuUkZ2Gw",
+  "kind": "brand",
+  "brand": "Airba Fresh",
+  "country": "Казахстан"
+ },
+ {
+  "name": "inDrive",
+  "id": "UCq2g8ncbYfSmdoj1gcuJCDw",
+  "kind": "brand",
+  "brand": "inDrive",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Coffee Boom 2010",
+  "id": "UCTAi5SJu7O9VdNz40wLN1sA",
+  "kind": "brand",
+  "brand": "Coffee Boom",
+  "country": "Казахстан"
+ },
+ {
+  "name": "STONE PRODUCTION",
+  "id": "UCAy4AqMtKA4o8XK0ljufPMw",
+  "kind": "maker",
+  "brand": null,
+  "country": "Казахстан"
+ },
+ {
+  "name": "Sintez Studio",
+  "id": "UCT1JTpeE7oU_IoUU4XHsQUA",
+  "kind": "maker",
+  "brand": null,
+  "country": "Казахстан"
+ },
+ {
+  "name": "Black and White Production",
+  "id": "UC3p3ChyInov--NqKPqi_YUQ",
+  "kind": "maker",
+  "brand": null,
+  "country": "Казахстан"
+ },
+ {
+  "name": "BAG Production Almaty",
+  "id": "UCRKMTqVguZqQWHGEzDvy0rw",
+  "kind": "maker",
+  "brand": null,
+  "country": "Казахстан"
+ },
+ {
+  "name": "Cheeese Agency. Almaty, Kazakhstan.",
+  "id": "UC2B8aaryqtm2jhPrlZ90PGQ",
+  "kind": "maker",
+  "brand": null,
+  "country": "Казахстан"
+ },
+ {
+  "name": "PANPRO Agency",
+  "id": "UCNa_xXQ0IGq4wMy4cIYdmaA",
+  "kind": "maker",
+  "brand": null,
+  "country": "Казахстан"
+ },
+ {
+  "name": "BVP studio",
+  "id": "UC99kdH43GbcJVmlNRChfwfA",
+  "kind": "maker",
+  "brand": null,
+  "country": "Казахстан"
+ },
+ {
+  "name": "Beeline Uzbekistan",
+  "id": "UCNs2pdNJbkPYDQt8PSOWC4w",
+  "kind": "brand",
+  "brand": "Beeline Uzbekistan",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Mobiuz",
+  "id": "UCJiXAs7BAskTj6tctyAyWsA",
+  "kind": "brand",
+  "brand": "Mobiuz",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "SQBUZ",
+  "id": "UC3DYBsBUvAUv-_5NBPf81uw",
+  "kind": "brand",
+  "brand": "SQB",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "texnomart",
+  "id": "UCGw_HBeZjzj0FhxQb_-FhWw",
+  "kind": "brand",
+  "brand": "Texnomart",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "BYD Uzbekistan",
+  "id": "UCDT-oxup6FkOEvzCw3xVVaQ",
+  "kind": "brand",
+  "brand": "BYD Uzbekistan",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Hyundai Uzbekistan",
+  "id": "UCL4jHGLwPo5DK7iYmE7lDcg",
+  "kind": "brand",
+  "brand": "Hyundai Uzbekistan",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Hayot Bank",
+  "id": "UCB9IezL0Uwl_0XSUtdsLAJg",
+  "kind": "brand",
+  "brand": "Hayot Bank",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Freedom Broker Uzbekistan",
+  "id": "UCFrrnhjJfamPFz-0ytMEqOg",
+  "kind": "brand",
+  "brand": "Freedom Broker",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "payme",
+  "id": "UCA7N-BF5RIiVJO1vhbcIVjw",
+  "kind": "brand",
+  "brand": "Payme",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Paynet",
+  "id": "UCURs-iwbWzFI6N-JfBJFhVg",
+  "kind": "brand",
+  "brand": "Paynet",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "JSCB HamkorBank",
+  "id": "UC6fuOwkhzBiHxYakybJLcvg",
+  "kind": "brand",
+  "brand": "Hamkorbank",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Asakabank",
+  "id": "UCT7DTE7blqyxc7WgzaNrrBA",
+  "kind": "brand",
+  "brand": "Asakabank",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "AloqaBank",
+  "id": "UCrIoUGOmqMtxpClP86bjgNg",
+  "kind": "brand",
+  "brand": "Aloqabank",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "The National Bank of Uzbekistan",
+  "id": "UCzk2HMigb00cDveVojzCjrg",
+  "kind": "brand",
+  "brand": "NBU",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Anorbank",
+  "id": "UCc-hJd7m_k-GEncnn9xJ5uQ",
+  "kind": "brand",
+  "brand": "Anorbank",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Orient Finans Bank",
+  "id": "UCKezgePub37Bosm-FULPqjQ",
+  "kind": "brand",
+  "brand": "Orient Finans Bank",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "TuronBank Media",
+  "id": "UCEW6Lgz6c0UaRMWODqrm8Fw",
+  "kind": "brand",
+  "brand": "Turonbank",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Ipak Yuli Bank",
+  "id": "UCMinusLfeqFThqjuC3MUYiw",
+  "kind": "brand",
+  "brand": "Ipak Yo'li Bank",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Tenge Bank",
+  "id": "UCB-JB-MsGv4sy7dFuRnEX7g",
+  "kind": "brand",
+  "brand": "Tenge Bank",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "MKBANK",
+  "id": "UC2mceJucYMnLiMjOEsGBoag",
+  "kind": "brand",
+  "brand": "Mikrokreditbank",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "JSC \"Octobank\"",
+  "id": "UChsnWtGY1Uiw0DvLDZZdT5w",
+  "kind": "brand",
+  "brand": "Octobank",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Garant bank",
+  "id": "UCiS9ORr_vLiPq5q0kTGuEXQ",
+  "kind": "brand",
+  "brand": "Garant Bank",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Poytaxt Bank",
+  "id": "UCZrxuzfAI-uycs_UhYH7n6g",
+  "kind": "brand",
+  "brand": "Poytaxt Bank",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Alif Uzbekistan",
+  "id": "UCUPoc9tXQfnihmPJ-k1q1kA",
+  "kind": "brand",
+  "brand": "Alif",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "xazna",
+  "id": "UCUBY_oGZf5X7yu5j-A6F4cg",
+  "kind": "brand",
+  "brand": "Xazna",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "ideastore",
+  "id": "UCsk-BK8wn-oFKXCeIaR3G3w",
+  "kind": "brand",
+  "brand": "Idea",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Asaxiy",
+  "id": "UC0UaPm4AlSkAU7U88H8jhhQ",
+  "kind": "brand",
+  "brand": "Asaxiy",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "ZOOD Uzbekistan",
+  "id": "UC4rS1FMGEJwGRsFZX195I4g",
+  "kind": "brand",
+  "brand": "ZOOD",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Samsung Uzbekistan",
+  "id": "UCGEJRb8Hv52uNcRDa-ZFX5A",
+  "kind": "brand",
+  "brand": "Samsung Uzbekistan",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Pepsi Uzbekistan",
+  "id": "UCR-rjFd9GcFIM1PtJ5FjTLg",
+  "kind": "brand",
+  "brand": "Pepsi",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Chortoq Mineral Water",
+  "id": "UCEuUVLgDKbpHQuYkdoYbbhA",
+  "kind": "brand",
+  "brand": "Chortoq",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "KFC in Uzbekistan",
+  "id": "UCuBqmoPuL1pi4YUucMol0rw",
+  "kind": "brand",
+  "brand": "KFC",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Uzum Tezkor",
+  "id": "UCxLtZsRmrlfDhOsM9wF2gwA",
+  "kind": "brand",
+  "brand": "Uzum Tezkor",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Uzum Nasiya",
+  "id": "UC-QAJfzh5mJb5cndgJdGNDA",
+  "kind": "brand",
+  "brand": "Uzum Nasiya",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "GWM Uzbekistan",
+  "id": "UCSi0nF5ReUQkX8ebhTXmuQQ",
+  "kind": "brand",
+  "brand": "GWM (Haval)",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "LADA Uzbekistan",
+  "id": "UCfOE2itIk-45TWJJVP1eZxg",
+  "kind": "brand",
+  "brand": "LADA Uzbekistan",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Jetour Uzbekistan",
+  "id": "UCyzNfK6blc4HQStgTW5lMTw",
+  "kind": "brand",
+  "brand": "Jetour Uzbekistan",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Mercedes-Benz Uzbekistan",
+  "id": "UCn_AicP-ZzGxgPMPbkGqQ5g",
+  "kind": "brand",
+  "brand": "Mercedes-Benz Uzbekistan",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Golden House",
+  "id": "UCcKZe-zV3TWjmrfGWrl-1uw",
+  "kind": "brand",
+  "brand": "Golden House",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Ness Development",
+  "id": "UCltU6rekJ6ILPn5LLG5Ng9Q",
+  "kind": "brand",
+  "brand": "Ness Development",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "IMZO",
+  "id": "UCWslZnIoji-1CoO9aAxN8oQ",
+  "kind": "brand",
+  "brand": "Imzo",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "«Dori-Darmon» AK",
+  "id": "UCMn2ZSd6U9_7C56HQawFRmw",
+  "kind": "brand",
+  "brand": "Dori-Darmon",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "GRANDPHARM",
+  "id": "UCfGMV6ZI4upQe6iOA3oOfUQ",
+  "kind": "brand",
+  "brand": "Grand Pharm",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "MA'NO Branding",
+  "id": "UCY9dziqPHlWL_4iH8nEN4WA",
+  "kind": "maker",
+  "brand": null,
+  "country": "Узбекистан"
+ },
+ {
+  "name": "MEGA Kyrgyzstan",
+  "id": "UCT5cofd5Fbl5GbSmX-JODKg",
+  "kind": "brand",
+  "brand": "MEGA (MegaCom)",
+  "country": "Кыргызстан"
+ },
+ {
+  "name": "Beeline Кыргызстан",
+  "id": "UCFfbciGMeZbl6rL69VOC2gQ",
+  "kind": "brand",
+  "brand": "Beeline Kyrgyzstan",
+  "country": "Кыргызстан"
+ },
+ {
+  "name": "MBANK",
+  "id": "UCK2F_g3EKOJ8p1SrNW3ZDBA",
+  "kind": "brand",
+  "brand": "MBANK",
+  "country": "Кыргызстан"
+ },
+ {
+  "name": "BAKAI BANK",
+  "id": "UCtBl3AnKSehsmCHXRLVQplQ",
+  "kind": "brand",
+  "brand": "Bakai Bank",
+  "country": "Кыргызстан"
+ },
+ {
+  "name": "KICB",
+  "id": "UCA8B0T5uVp3ZKON8ZpvqHjQ",
+  "kind": "brand",
+  "brand": "KICB",
+  "country": "Кыргызстан"
+ },
+ {
+  "name": "DOSCREDOBANK",
+  "id": "UCSsEgftP35_KpdWNQqFxO7Q",
+  "kind": "brand",
+  "brand": "Doscredobank",
+  "country": "Кыргызстан"
+ },
+ {
+  "name": "Simbank",
+  "id": "UCItVqu2yMMdu9vNAS0jtpDA",
+  "kind": "brand",
+  "brand": "Simbank",
+  "country": "Кыргызстан"
+ },
+ {
+  "name": "O! Dengi",
+  "id": "UCEhUoY85pEC4QxUh0UadIJw",
+  "kind": "brand",
+  "brand": "O!Dengi",
+  "country": "Кыргызстан"
+ },
+ {
+  "name": "НПС Элкарт",
+  "id": "UCu8iUzAyc9Tv8Y0R2e7BuYg",
+  "kind": "brand",
+  "brand": "Элкарт",
+  "country": "Кыргызстан"
+ },
+ {
+  "name": "ОАО Кыргызтелеком",
+  "id": "UCKuPfOkbc-KOIuBkZYK412Q",
+  "kind": "brand",
+  "brand": "Kyrgyztelecom",
+  "country": "Кыргызстан"
+ },
+ {
+  "name": "Шоро / Shoro",
+  "id": "UC1Y_i_KHXcmhIpjAr6hpi_g",
+  "kind": "brand",
+  "brand": "Shoro",
+  "country": "Кыргызстан"
+ },
+ {
+  "name": "Coca-Cola Kyrgyzstan",
+  "id": "UCiRvawkHZljB_K2DQMP6zyQ",
+  "kind": "brand",
+  "brand": "Coca-Cola",
+  "country": "Кыргызстан"
+ },
+ {
+  "name": "PEPSI Kyrgyzstan",
+  "id": "UCku2AS0PqlBBU0FJfb_BT1w",
+  "kind": "brand",
+  "brand": "Pepsi",
+  "country": "Кыргызстан"
+ },
+ {
+  "name": "KFC - КЫРГЫЗСТАН",
+  "id": "UC3VpDKowAz42tQYrgHPQ6UQ",
+  "kind": "brand",
+  "brand": "KFC",
+  "country": "Кыргызстан"
+ },
+ {
+  "name": "Dodo Pizza Kyrgyzstan",
+  "id": "UCG3mPXUAKnaA6gpF4x1GXOA",
+  "kind": "brand",
+  "brand": "Dodo Pizza",
+  "country": "Кыргызстан"
+ },
+ {
+  "name": "Строительная компания Авангард Стиль",
+  "id": "UC30AnJxDl4DpciV_LhBDQRg",
+  "kind": "brand",
+  "brand": "Avangard Style",
+  "country": "Кыргызстан"
+ },
+ {
+  "name": "Строительная компания ROYAL",
+  "id": "UCpTqbwsumilE7UX1LM1Lpgw",
+  "kind": "brand",
+  "brand": "Royal",
+  "country": "Кыргызстан"
+ },
+ {
+  "name": "Lights Creative Group",
+  "id": "UCuChWKfFcZo_1Ly5lfvIgrg",
+  "kind": "maker",
+  "brand": null,
+  "country": "Кыргызстан"
+ },
+ {
+  "name": "JOMOKCHU production studio",
+  "id": "UCr1tygTnnUlXtzOExpdZOOQ",
+  "kind": "maker",
+  "brand": null,
+  "country": "Кыргызстан"
+ },
+ {
+  "name": "МегаФон Таджикистан",
+  "id": "UCj11aLtzahWv5MI6iMAoc5w",
+  "kind": "brand",
+  "brand": "MegaFon Tajikistan",
+  "country": "Таджикистан"
+ },
+ {
+  "name": "Zet-Mobile",
+  "id": "UCCyZJiWOBSIU4I_VAc70Lfg",
+  "kind": "brand",
+  "brand": "Zet-Mobile",
+  "country": "Таджикистан"
+ },
+ {
+  "name": "MyBabilon",
+  "id": "UCkqg-4WJ7ZSEyhL5JGM-QJw",
+  "kind": "brand",
+  "brand": "Babilon",
+  "country": "Таджикистан"
+ },
+ {
+  "name": "Эсхата",
+  "id": "UC4YZCL_H_QVPT7g36fd86HA",
+  "kind": "brand",
+  "brand": "Eskhata Bank",
+  "country": "Таджикистан"
+ },
+ {
+  "name": "Alif",
+  "id": "UCIxsoNNcNriGiNziF_bVSzQ",
+  "kind": "brand",
+  "brand": "Alif",
+  "country": "Таджикистан"
+ },
+ {
+  "name": "Dushanbe City Bank",
+  "id": "UCPvghMnexiV_cifd2HGiNDg",
+  "kind": "brand",
+  "brand": "Dushanbe City Bank",
+  "country": "Таджикистан"
+ },
+ {
+  "name": "Спитамен Банк",
+  "id": "UCEGu3F4kpjcZctg4NQvKrVQ",
+  "kind": "brand",
+  "brand": "Spitamen Bank",
+  "country": "Таджикистан"
+ },
+ {
+  "name": "IMON INTERNATIONAL",
+  "id": "UC3m2ng-xLR0sNvnzD3In48g",
+  "kind": "brand",
+  "brand": "IMON International",
+  "country": "Таджикистан"
+ },
+ {
+  "name": "Somon Air",
+  "id": "UCijAk_zETS0qIdJqowC2n1g",
+  "kind": "brand",
+  "brand": "Somon Air",
+  "country": "Таджикистан"
+ },
+ {
+  "name": "Coca-Cola Tajikistan",
+  "id": "UC4-aqvZXPEJphKl-BnmNeYg",
+  "kind": "brand",
+  "brand": "Coca-Cola",
+  "country": "Таджикистан"
+ }
+]

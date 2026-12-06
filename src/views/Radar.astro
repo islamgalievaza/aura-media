@@ -17,7 +17,7 @@ const href = (v) => (v.slug ? D.L(`/video/${v.slug}/`) : `https://www.youtube.co
 const upd = new Date(now).toLocaleString(lang === 'en' ? 'en-GB' : lang === 'uz' ? 'uz-Latn' : 'ru-RU', { timeZone: 'Asia/Tashkent', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
 ---
 <Base title={t.radar} description={t.radarDesc} crumbs={[[t.home, D.L('/')], [t.radar, D.L('/radar/')]]}>
-  <div class="ph"><h1>{t.radarTitle}</h1><p>{t.radarLead(data.channels)}</p><p class="meta">{t.radarUpd}: {upd}</p>
+  <div class="ph"><h1>{t.radarTitle}</h1><p class="meta">{t.radarUpd}: {upd}</p>
     <div class="chips" id="rc"><button class="chip" type="button" aria-pressed="true" data-c="">{t.radarAll}</button>{countries.map((c) => <button class="chip" type="button" aria-pressed="false" data-c={c}>{D.w(c)}</button>)}<button class="chip" type="button" aria-pressed="false" data-k="brand">{t.radarBrands}</button><button class="chip" type="button" aria-pressed="false" data-k="maker">{t.radarMakers}</button></div></div>
   <div class="tabs" role="tablist" style="margin-top:18px">{lists.map(([k, n], i) => <button role="tab" type="button" aria-selected={i === 0 ? 'true' : 'false'} data-t={k}>{n}</button>)}</div>
   {lists.map(([k, , l], i) => <div class="tabpanel" data-panel={k} hidden={i > 0}><div class="grid rad" style="margin-top:16px">{l.map((v) =>
