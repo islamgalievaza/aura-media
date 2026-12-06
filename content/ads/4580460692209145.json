@@ -1,0 +1,30 @@
+{
+ "id": "4580460692209145",
+ "brand": "Kaspi.kz",
+ "page_id": "183379858402224",
+ "country": "Казахстан",
+ "instagram": "@kaspi.kz",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1161225116276935"
+ ],
+ "versions": 1,
+ "start": "2026-12-03",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "body": "Кішкентай тентектер тоңбасын🧸\nKaspi Магазинде балаңызға ыңғайлы әрі жылы күртешелер мен қалың  мамықты күртешелерді таңдаңыз. 40% дейін жеңілдік пен 0-0-12 бөліп төлеу бар!",
+ "title": "Поиск | Kaspi Магазин",
+ "cta": "В магазин",
+ "link_domain": "l.kaspi.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/4580460692209145.webp",
+ "catalog": true
+}

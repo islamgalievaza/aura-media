@@ -54,6 +54,9 @@ export const RUB_TEXT = {
 // надписи интерфейса
 export const T = {
   ru: {
+    vitrinaCta: 'Нужна реклама, которую досматривают до конца? Aura Agency: стратегия, идея, продакшен.',
+    vitrina: 'Витрина рекламы', vitrinaTitle: 'Витрина рекламы: новые кампании брендов Центральной Азии в Instagram и Facebook', vitrinaDesc: 'Ролики и объявления брендов Узбекистана, Казахстана и Кыргызстана в Instagram и Facebook: смотрите прямо на Aura Media, с текстом, датой запуска и разбором.',
+    days: (n) => `${n} ${n % 10 === 1 && n % 100 !== 11 ? 'день' : [2, 3, 4].includes(n % 10) && ![12, 13, 14].includes(n % 100) ? 'дня' : 'дней'}`, onAirFrom: 'В эфире с', versions: 'Версий', button: 'Кнопка', platforms: 'Площадки', fmtVideo: 'Видео', fmtImage: 'Картинка', fmtCarousel: 'Карусель', sortNew: 'Сначала новые', sortLong: 'Сначала долгожители', allFormats: 'Все форматы', moreBrand: 'Все кампании бренда', ended: 'Снято с эфира', watchMeta: 'Источник: библиотека рекламы Meta',
     social: 'Реклама в соцсетях', socialTitle: 'Реклама брендов Центральной Азии в Instagram и Facebook', socialDesc: 'Новые рекламные кампании брендов Узбекистана, Казахстана и Кыргызстана в Instagram и Facebook: что запускают, сколько объявлений в эфире, разбор редакции.',
     socialLead: 'Новые кампании крупнейших брендов региона в Instagram и Facebook — с разбором: что продают, каким приёмом и для кого.', onAir: (n) => `${n} в эфире`, newWeek: (n) => `новых за неделю: ${n}`, since: 'с', openAd: 'Открыть в библиотеке Meta', socialNote: 'Данные — открытая библиотека рекламы Meta. Охваты и бюджеты Meta не раскрывает.', socialEmpty: 'Данные появятся после первого сбора.',
     analysisH: 'Разбор редакции', authorsH: 'Авторы', authorArts: 'Материалы автора',
@@ -91,6 +94,9 @@ export const T = {
       p: ['Идея, препродакшен, съёмка, пост', 'Доп. съёмочные дни', 'Люди в кадре', 'Локации', 'Графика', 'Срочность'] },
   },
   uz: {
+    vitrinaCta: 'Oxirigacha koʻriladigan reklama kerakmi? Aura Agency: strategiya, gʻoya, prodakshn.',
+    vitrina: 'Reklama vitrinasi', vitrinaTitle: 'Reklama vitrinasi: Markaziy Osiyo brendlarining Instagram va Facebook’dagi yangi kampaniyalari', vitrinaDesc: 'Oʻzbekiston, Qozogʻiston va Qirgʻiziston brendlarining Instagram va Facebook’dagi roliklari va eʼlonlari: matn, ishga tushgan sana va tahlil bilan — toʻgʻridan-toʻgʻri Aura Media’da.',
+    days: (n) => `${n} kun`, onAirFrom: 'Efirda', versions: 'Versiyalar', button: 'Tugma', platforms: 'Platformalar', fmtVideo: 'Video', fmtImage: 'Rasm', fmtCarousel: 'Karusel', sortNew: 'Avval yangilari', sortLong: 'Avval uzoq turganlari', allFormats: 'Barcha formatlar', moreBrand: 'Brendning barcha kampaniyalari', ended: 'Efirdan olingan', watchMeta: 'Manba: Meta reklama kutubxonasi',
     social: 'Ijtimoiy tarmoqlarda reklama', socialTitle: 'Markaziy Osiyo brendlarining Instagram va Facebook’dagi reklamasi', socialDesc: 'Oʻzbekiston, Qozogʻiston va Qirgʻiziston brendlarining Instagram va Facebook’dagi yangi reklama kampaniyalari: nima ishga tushirilmoqda, qancha eʼlon efirda, tahririyat tahlili.',
     socialLead: 'Mintaqadagi yirik brendlarning Instagram va Facebook’dagi yangi kampaniyalari — tahlil bilan: nima sotilmoqda, qaysi usulda va kim uchun.', onAir: (n) => `efirda ${n} ta`, newWeek: (n) => `hafta ichida yangi: ${n}`, since: 'dan', openAd: 'Meta kutubxonasida ochish', socialNote: 'Maʼlumotlar — Meta’ning ochiq reklama kutubxonasi. Qamrov va byudjetlarni Meta oshkor qilmaydi.', socialEmpty: 'Maʼlumotlar birinchi yigʻishdan keyin paydo boʻladi.',
     analysisH: 'Tahririyat tahlili', authorsH: 'Mualliflar', authorArts: 'Muallif materiallari',
@@ -128,6 +134,9 @@ export const T = {
       p: ['Gʻoya, preprodakshn, suratga olish, post', 'Qoʻshimcha suratga olish kunlari', 'Kadrdagi odamlar', 'Lokatsiyalar', 'Grafika', 'Shoshilinchlik'] },
   },
   en: {
+    vitrinaCta: 'Need ads people watch to the end? Aura Agency: strategy, idea, production.',
+    vitrina: 'Ad showcase', vitrinaTitle: 'Ad showcase: new Instagram and Facebook campaigns from Central Asian brands', vitrinaDesc: 'Commercials and ads from brands in Uzbekistan, Kazakhstan and Kyrgyzstan on Instagram and Facebook — watch them on Aura Media with copy, launch date and analysis.',
+    days: (n) => `${n} day${n === 1 ? '' : 's'}`, onAirFrom: 'Live since', versions: 'Versions', button: 'Button', platforms: 'Placements', fmtVideo: 'Video', fmtImage: 'Image', fmtCarousel: 'Carousel', sortNew: 'Newest first', sortLong: 'Longest running', allFormats: 'All formats', moreBrand: 'All brand campaigns', ended: 'No longer live', watchMeta: 'Source: Meta Ad Library',
     social: 'Social ads', socialTitle: 'Central Asian brands’ advertising on Instagram and Facebook', socialDesc: 'New ad campaigns from brands in Uzbekistan, Kazakhstan and Kyrgyzstan on Instagram and Facebook: what they launch, how many ads are live, and our take.',
     socialLead: 'New Instagram and Facebook campaigns from the region’s biggest brands — with analysis: what they sell, which device they use and who it is for.', onAir: (n) => `${n} live`, newWeek: (n) => `new this week: ${n}`, since: 'since', openAd: 'Open in Meta Ad Library', socialNote: 'Data: Meta’s public Ad Library. Meta does not disclose reach or spend.', socialEmpty: 'Data will appear after the first collection.',
     analysisH: 'Editor’s take', authorsH: 'Authors', authorArts: 'By this author',

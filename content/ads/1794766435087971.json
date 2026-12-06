@@ -1,0 +1,30 @@
+{
+ "id": "1794766435087971",
+ "brand": "Kaspi.kz",
+ "page_id": "183379858402224",
+ "country": "Казахстан",
+ "instagram": "@kaspi.kz",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1794766435087971"
+ ],
+ "versions": 1,
+ "start": "2026-12-03",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "body": "Время приятных покупок🛍️ \nБольшой выбор товаров со скидками до 30%! Получайте Повышенные Бонусы при оплате с Kaspi Gold или Red+. Покупайте то, что давно хотели, в Kaspi Магазине!",
+ "title": null,
+ "cta": "В магазин",
+ "link_domain": "l.kaspi.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1794766435087971.webp",
+ "catalog": true
+}
