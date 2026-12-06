@@ -1,0 +1,30 @@
+{
+ "id": "2290420295089558",
+ "brand": "Click",
+ "page_id": "108860231971002",
+ "country": "Узбекистан",
+ "instagram": "@clickuz",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1574048357321541"
+ ],
+ "versions": 1,
+ "start": "2026-10-13",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Все коммунальные платежи в телефоне. Скачай Click SuperApp сейчас",
+ "title": "Click SuperApp",
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2290420295089558.webp"
+}

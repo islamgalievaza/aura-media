@@ -1,0 +1,30 @@
+{
+ "id": "1980195642954087",
+ "brand": "Click",
+ "page_id": "108860231971002",
+ "country": "Узбекистан",
+ "instagram": "@clickuz",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "3007465179606351"
+ ],
+ "versions": 1,
+ "start": "2026-10-13",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "",
+ "title": "Click SuperApp",
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1980195642954087.webp"
+}

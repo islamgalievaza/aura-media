@@ -1,0 +1,31 @@
+{
+ "id": "2117326969162310",
+ "brand": "Uzum Market",
+ "page_id": "102276249221552",
+ "country": "Узбекистан",
+ "instagram": "@uzum.market",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1390576979935216"
+ ],
+ "versions": 1,
+ "start": "2026-08-21",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "WHATSAPP"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "",
+ "title": null,
+ "cta": "Подписаться",
+ "link_domain": "t.me",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2117326969162310.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/2117326969162310.mp4",
+ "duration": 12
+}

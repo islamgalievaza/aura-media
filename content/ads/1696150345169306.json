@@ -1,0 +1,32 @@
+{
+ "id": "1696150345169306",
+ "brand": "Click",
+ "page_id": "108860231971002",
+ "country": "Узбекистан",
+ "instagram": "@clickuz",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1311207190983065"
+ ],
+ "versions": 1,
+ "start": "2026-05-08",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Click'dagi monitoringni atigi 4999 so‘mga ulang",
+ "title": "Barcha kartalar bir hisobotda!",
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1696150345169306.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1696150345169306.mp4",
+ "duration": 17
+}

@@ -1,0 +1,32 @@
+{
+ "id": "1406318711573377",
+ "brand": "Uzum Market",
+ "page_id": "102276249221552",
+ "country": "Узбекистан",
+ "instagram": "@uzum.market",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "28079623368400722"
+ ],
+ "versions": 1,
+ "start": "2026-09-24",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "",
+ "title": "Uzum Market: Internet do‘kon",
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1406318711573377.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1406318711573377.mp4",
+ "duration": 15
+}

@@ -1,0 +1,28 @@
+{
+ "id": "1666737424841059",
+ "brand": "Halyk Bank",
+ "page_id": "138841656150203",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1143185344864933"
+ ],
+ "versions": 1,
+ "start": "2026-11-16",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Оформите онлайн-кредит в Halyk SuperApp. До 9,5 млн ₸ на ваши планы",
+ "title": "Ваши планы с Halyk",
+ "cta": "Подробнее",
+ "link_domain": "halyk.page.link",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1666737424841059.webp"
+}

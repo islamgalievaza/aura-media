@@ -1,0 +1,29 @@
+{
+ "id": "1406083760944022",
+ "brand": "Click",
+ "page_id": "108860231971002",
+ "country": "Узбекистан",
+ "instagram": "@clickuz",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1067057405957360"
+ ],
+ "versions": 1,
+ "start": "2026-09-25",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Переводы до 3 миллионов без комиссии для новых пользователей Click",
+ "title": "Первые 30 дней — особые условия",
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1406083760944022.webp"
+}

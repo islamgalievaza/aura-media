@@ -1,0 +1,30 @@
+{
+ "id": "2218938362366423",
+ "brand": "Click",
+ "page_id": "108860231971002",
+ "country": "Узбекистан",
+ "instagram": "@clickuz",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1190771846622061"
+ ],
+ "versions": 1,
+ "start": "2026-12-02",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Быстрые и безопасные переводы c карты на карту в Click SuperApp. \n\nСкачивайте приложение",
+ "title": "Click SuperApp",
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2218938362366423.webp"
+}

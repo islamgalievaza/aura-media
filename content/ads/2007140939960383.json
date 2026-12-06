@@ -1,0 +1,32 @@
+{
+ "id": "2007140939960383",
+ "brand": "Air Astana",
+ "page_id": "191284894244252",
+ "country": "Казахстан",
+ "instagram": "@airastana",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1195202233039472"
+ ],
+ "versions": 1,
+ "start": "2026-11-25",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Шымкент,\n\nМы отправляемся к вам, чтобы рассказать о программах подготовки пилотов Ab-initio и авиаинженеров Apprentice. На Днях открытых дверей вы узнаете, как проходит обучение, кто может принять участие и какие этапы отбора предстоит пройти. \n\n9 декабря - Шымкент, 18:00\nAidana Plaza Hotel, ул. Бейбитшилик, 13\n\nВыбирайте свое направление и приходите знакомиться с Air Astana!\n\n📍Важно: Все детали будут направлены на электронную почту после регистрации по ссылке.",
+ "title": null,
+ "cta": "Регистрация",
+ "link_domain": "docs.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2007140939960383.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/2007140939960383.mp4",
+ "duration": 26
+}

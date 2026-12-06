@@ -1,0 +1,32 @@
+{
+ "id": "789693207559163",
+ "brand": "Click",
+ "page_id": "108860231971002",
+ "country": "Узбекистан",
+ "instagram": "@clickuz",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "963814293210622"
+ ],
+ "versions": 1,
+ "start": "2026-05-22",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Удобные переводы и платежи без очередей. \n\nСкачай Click SuperApp",
+ "title": null,
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/789693207559163.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/789693207559163.mp4",
+ "duration": 60
+}

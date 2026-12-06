@@ -1,0 +1,30 @@
+{
+ "id": "933203976114250",
+ "brand": "Click",
+ "page_id": "108860231971002",
+ "country": "Узбекистан",
+ "instagram": "@clickuz",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "923483293628287"
+ ],
+ "versions": 1,
+ "start": "2026-03-26",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": true,
+ "body": "Скачивайте приложение Click SuperApp — быстрый способ платить за услуги и переводить деньги",
+ "title": null,
+ "cta": "Установить",
+ "link_domain": "itunes.apple.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/933203976114250.webp"
+}

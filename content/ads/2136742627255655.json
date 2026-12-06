@@ -1,0 +1,32 @@
+{
+ "id": "2136742627255655",
+ "brand": "Click",
+ "page_id": "108860231971002",
+ "country": "Узбекистан",
+ "instagram": "@clickuz",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1420185463298977"
+ ],
+ "versions": 1,
+ "start": "2026-08-10",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Оплачивайте коммуналку без очередей и стресса — скачивайте приложение Click SuperApp",
+ "title": null,
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2136742627255655.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/2136742627255655.mp4",
+ "duration": 17
+}

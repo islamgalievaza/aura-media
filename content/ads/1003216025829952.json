@@ -1,0 +1,30 @@
+{
+ "id": "1003216025829952",
+ "brand": "Click",
+ "page_id": "108860231971002",
+ "country": "Узбекистан",
+ "instagram": "@clickuz",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1465934051973875"
+ ],
+ "versions": 1,
+ "start": "2026-07-06",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": true,
+ "body": "Click SuperApp ilovasida kartadan kartaga tez va xavfsiz pul o‘tkazmalari.\n\nIlovani yuklab oling",
+ "title": null,
+ "cta": "Установить",
+ "link_domain": "itunes.apple.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1003216025829952.webp"
+}

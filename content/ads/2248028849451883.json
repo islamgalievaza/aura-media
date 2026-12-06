@@ -1,0 +1,30 @@
+{
+ "id": "2248028849451883",
+ "brand": "Optima Bank",
+ "page_id": "289957791139946",
+ "country": "Кыргызстан",
+ "instagram": "@optimabank.kg",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1689986956241958"
+ ],
+ "versions": 1,
+ "start": "2026-12-01",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Собираетесь на премьеру в кинотеатры Синематики? Купите билет в Optima24!\n\nВыбирайте локацию, сеанс, место в зале и оплачивайте билет за пару мгновений 🪄",
+ "title": "🎟️ Билеты в кино в Optima24",
+ "cta": "Информация о сеансах",
+ "link_domain": "app.optima24.kg",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2248028849451883.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/2248028849451883.mp4",
+ "duration": 50
+}

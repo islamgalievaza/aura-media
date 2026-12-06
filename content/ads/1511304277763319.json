@@ -1,0 +1,29 @@
+{
+ "id": "1511304277763319",
+ "brand": "Halyk Bank",
+ "page_id": "138841656150203",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1157271306850980"
+ ],
+ "versions": 1,
+ "start": "2026-11-27",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Рассрочка 0-0-24 без переплаты. Оформите онлайн в Halyk SuperApp",
+ "title": "Halyk рассрочка на всё",
+ "cta": "Подробнее",
+ "link_domain": "halyk.go.link",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1511304277763319.webp"
+}

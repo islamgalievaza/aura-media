@@ -1,0 +1,30 @@
+{
+ "id": "2149411582487342",
+ "brand": "Click",
+ "page_id": "108860231971002",
+ "country": "Узбекистан",
+ "instagram": "@clickuz",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "2384736105362169"
+ ],
+ "versions": 1,
+ "start": "2026-03-27",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": true,
+ "body": "Удобные переводы и платежи без очередей. \n\nСкачай Click SuperApp",
+ "title": null,
+ "cta": "Установить",
+ "link_domain": "itunes.apple.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2149411582487342.webp"
+}

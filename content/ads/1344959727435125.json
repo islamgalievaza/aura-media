@@ -1,0 +1,27 @@
+{
+ "id": "1344959727435125",
+ "brand": "MBANK",
+ "page_id": "188715951176891",
+ "country": "Кыргызстан",
+ "instagram": "@mbankkgz",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1411850047717709"
+ ],
+ "versions": 1,
+ "start": "2026-09-03",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "18 сентября • Bishkek Arena • Vi Fest",
+ "title": "Билеты на концерт в рассрочку M+",
+ "cta": "Узнать больше",
+ "link_domain": "mbank.go.link",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1344959727435125.webp"
+}

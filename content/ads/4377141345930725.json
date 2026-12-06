@@ -1,0 +1,32 @@
+{
+ "id": "4377141345930725",
+ "brand": "Click",
+ "page_id": "108860231971002",
+ "country": "Узбекистан",
+ "instagram": "@clickuz",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1060545536333615"
+ ],
+ "versions": 1,
+ "start": "2026-08-27",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Barcha provayderlar bitta ilovada. Internetga Click SuperApp'da to'lang",
+ "title": null,
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/4377141345930725.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/4377141345930725.mp4",
+ "duration": 32
+}

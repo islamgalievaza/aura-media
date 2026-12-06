@@ -1,0 +1,29 @@
+{
+ "id": "1375514314522119",
+ "brand": "Halyk Bank",
+ "page_id": "138841656150203",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1147822404360568"
+ ],
+ "versions": 1,
+ "start": "2026-11-25",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Ваш следующий автомобиль уже на Halyk Market. Оформляйте онлайн по специальным ставкам",
+ "title": "Авто онлайн на Halyk Market",
+ "cta": "Подать заявку",
+ "link_domain": "halyk.go.link",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1375514314522119.webp"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "2887087884974080",
+ "brand": "Click",
+ "page_id": "108860231971002",
+ "country": "Узбекистан",
+ "instagram": "@clickuz",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1052085634229942"
+ ],
+ "versions": 1,
+ "start": "2026-08-10",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Barcha kommunal to'lovlar telefonda. Click SuperApp'ni hozir yuklab oling",
+ "title": null,
+ "cta": "Установить",
+ "link_domain": "itunes.apple.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2887087884974080.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/2887087884974080.mp4",
+ "duration": 21
+}

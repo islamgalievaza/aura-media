@@ -1,0 +1,28 @@
+{
+ "id": "923369903469431",
+ "brand": "Tele2 Kazakhstan",
+ "page_id": "188516827854930",
+ "country": "Казахстан",
+ "instagram": "@tele2kazakhstan",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1717462826571507",
+  "2592573347909086"
+ ],
+ "versions": 2,
+ "start": "2026-11-26",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Супержылдамдықты шексіз үйге арналған 5G\nБейнелер қараңыз, ойындар ойнаңыз, үйде жұмыс істеңіз - үйдегі интернет айына небәрі 2 990 ₸",
+ "title": "Бізге жазыңыз",
+ "cta": "Отправить сообщение в WhatsApp",
+ "link_domain": "api.whatsapp.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/923369903469431.webp"
+}

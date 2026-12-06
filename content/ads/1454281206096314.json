@@ -1,0 +1,30 @@
+{
+ "id": "1454281206096314",
+ "brand": "Uzum Market",
+ "page_id": "102276249221552",
+ "country": "Узбекистан",
+ "instagram": "@uzum.market",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1454281206096314"
+ ],
+ "versions": 1,
+ "start": "2026-11-19",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "carousel",
+ "catalog": true,
+ "body": "Tanish brendlar, kerakli mahsulotlar, qulay xarid - Uzum Market’da tanlang.",
+ "title": null,
+ "cta": "В магазин",
+ "link_domain": "uzum.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1454281206096314.webp"
+}

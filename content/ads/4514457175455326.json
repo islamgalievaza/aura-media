@@ -1,0 +1,32 @@
+{
+ "id": "4514457175455326",
+ "brand": "Click",
+ "page_id": "108860231971002",
+ "country": "Узбекистан",
+ "instagram": "@clickuz",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1474047160711712"
+ ],
+ "versions": 1,
+ "start": "2026-06-04",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "",
+ "title": null,
+ "cta": "Установить",
+ "link_domain": "itunes.apple.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/4514457175455326.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/4514457175455326.mp4",
+ "duration": 60
+}

@@ -1,0 +1,30 @@
+{
+ "id": "2349162349158246",
+ "brand": "Click",
+ "page_id": "108860231971002",
+ "country": "Узбекистан",
+ "instagram": "@clickuz",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1043175375028938"
+ ],
+ "versions": 1,
+ "start": "2026-07-06",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": true,
+ "body": "Foydali mobil aloqa to'lovlari\n\nClick SuperApp ilovasini o'rnating - xizmatlarga to'lash va pul o'tkazishning tezkor usuli",
+ "title": null,
+ "cta": "Установить",
+ "link_domain": "itunes.apple.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2349162349158246.webp"
+}

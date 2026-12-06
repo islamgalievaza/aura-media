@@ -1,0 +1,27 @@
+{
+ "id": "2120477745254174",
+ "brand": "Halyk Bank",
+ "page_id": "138841656150203",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1086775167438099"
+ ],
+ "versions": 1,
+ "start": "2026-09-03",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Депозиты в Halyk SuperApp",
+ "title": "Надёжность, проверенная временем",
+ "cta": "Подробнее",
+ "link_domain": "halyk.go.link",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2120477745254174.webp"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "4462276167251733",
+ "brand": "Click",
+ "page_id": "108860231971002",
+ "country": "Узбекистан",
+ "instagram": "@clickuz",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "964380536675486"
+ ],
+ "versions": 1,
+ "start": "2026-08-27",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Internet tugadimi? Mobil aloqa hisobini Click'da oflayn ham toʻldiring 📲",
+ "title": null,
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/4462276167251733.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/4462276167251733.mp4",
+ "duration": 31
+}

@@ -1,0 +1,30 @@
+{
+ "id": "1763979821598522",
+ "brand": "Halyk Bank",
+ "page_id": "138841656150203",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1779605859917913"
+ ],
+ "versions": 1,
+ "start": "2026-10-13",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "📣 Станьте частью Halyk! 💼🌐",
+ "title": "Мы ищем оператора call-центра для нашей команды!",
+ "cta": "Подать заявку",
+ "link_domain": "halykbank.sobes.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1763979821598522.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1763979821598522.mp4",
+ "duration": 10
+}

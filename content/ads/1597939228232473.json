@@ -1,0 +1,34 @@
+{
+ "id": "1597939228232473",
+ "brand": "Click",
+ "page_id": "108860231971002",
+ "country": "Узбекистан",
+ "instagram": "@clickuz",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1243153623909385",
+  "1441173137359681",
+  "931886066459069"
+ ],
+ "versions": 3,
+ "start": "2026-02-16",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Click ilovasida mobil aloqaga toʻlang va har bir toʻlov uchun keshbek oling.",
+ "title": null,
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1597939228232473.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1597939228232473.mp4",
+ "duration": 45
+}

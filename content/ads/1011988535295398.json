@@ -1,0 +1,30 @@
+{
+ "id": "1011988535295398",
+ "brand": "Click",
+ "page_id": "108860231971002",
+ "country": "Узбекистан",
+ "instagram": "@clickuz",
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1864557441663301"
+ ],
+ "versions": 1,
+ "start": "2026-12-02",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Qulay o'tkazmalar va navbatsiz to'lovlar. Click SuperApp'ni bepul yuklab oling",
+ "title": "Click SuperApp",
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1011988535295398.webp"
+}
