@@ -1,12 +1,5 @@
 [
  {
-  "brand": "Uzum",
-  "page_id": "1272620589277790",
-  "page_name": "Uzum market",
-  "country": "Узбекистан",
-  "active_count_estimate": 2
- },
- {
   "brand": "Korzinka",
   "page_id": "132590710119762",
   "page_name": "Korzinka",
@@ -67,7 +60,8 @@
   "page_id": "1493440134234327",
   "page_name": "HamkorBank",
   "country": "Узбекистан",
-  "active_count_estimate": null
+  "active_count_estimate": null,
+  "instagram": "@hamkorbank.uz"
  },
  {
   "brand": "Agrobank",
@@ -236,5 +230,157 @@
   "page_name": "Halyk Bank",
   "country": "Казахстан",
   "active_count_estimate": 57
+ },
+ {
+  "brand": "Kaspi.kz",
+  "page_id": "183379858402224",
+  "page_name": "Kaspi.kz",
+  "country": "Казахстан",
+  "instagram": "@kaspi.kz",
+  "active_count_estimate": 170
+ },
+ {
+  "brand": "Texnomart",
+  "page_id": "271636759656549",
+  "page_name": "Texnomart",
+  "country": "Узбекистан",
+  "instagram": "@texnomart",
+  "active_count_estimate": 48
+ },
+ {
+  "brand": "Click",
+  "page_id": "108860231971002",
+  "page_name": "Click.uz",
+  "country": "Узбекистан",
+  "instagram": "@clickuz",
+  "active_count_estimate": 88
+ },
+ {
+  "brand": "Humans",
+  "page_id": "102549064688142",
+  "page_name": "Humans Uz",
+  "country": "Узбекистан",
+  "instagram": "@humans.uz",
+  "active_count_estimate": 0
+ },
+ {
+  "brand": "Artel",
+  "page_id": "281914255266532",
+  "page_name": "Artel",
+  "country": "Узбекистан",
+  "instagram": "@artel_official",
+  "active_count_estimate": 0
+ },
+ {
+  "brand": "Chevrolet Uzbekistan / UzAuto Motors",
+  "page_id": "100332194675678",
+  "page_name": "Uzautomotors",
+  "country": "Узбекистан",
+  "instagram": "@uzautomotorsofficial",
+  "active_count_estimate": 0
+ },
+ {
+  "brand": "Uzum Market",
+  "page_id": "102276249221552",
+  "page_name": "Uzum Market",
+  "country": "Узбекистан",
+  "instagram": "@uzum.market",
+  "active_count_estimate": 410
+ },
+ {
+  "brand": "Safia",
+  "page_id": "393096854203863",
+  "page_name": "Safia - кондитерский дом",
+  "country": "Узбекистан",
+  "instagram": "@safia_uz",
+  "active_count_estimate": 0
+ },
+ {
+  "brand": "Air Astana",
+  "page_id": "191284894244252",
+  "page_name": "Air Astana",
+  "country": "Казахстан",
+  "instagram": "@airastana",
+  "active_count_estimate": 8
+ },
+ {
+  "brand": "Chocofamily / Chocolife",
+  "page_id": "1328825533882845",
+  "page_name": "Chocolife.me Астана",
+  "country": "Казахстан",
+  "instagram": "@chocolife.me",
+  "active_count_estimate": 15
+ },
+ {
+  "brand": "Magnum",
+  "page_id": "121596544711732",
+  "page_name": "Magnum Cash&Carry",
+  "country": "Казахстан",
+  "instagram": null,
+  "active_count_estimate": 49
+ },
+ {
+  "brand": "Freedom Bank",
+  "page_id": "916438605048707",
+  "page_name": "Freedom Bank",
+  "country": "Казахстан",
+  "instagram": "@bankffin.kz",
+  "active_count_estimate": 6
+ },
+ {
+  "brand": "Freedom Finance (Freedom Broker)",
+  "page_id": "354236111340980",
+  "page_name": "Freedom Broker",
+  "country": "Казахстан",
+  "instagram": "@fbroker.kz",
+  "active_count_estimate": 0
+ },
+ {
+  "brand": "Tele2 Kazakhstan",
+  "page_id": "188516827854930",
+  "page_name": "Tele2 Kazakhstan",
+  "country": "Казахстан",
+  "instagram": "@tele2kazakhstan",
+  "active_count_estimate": 120
+ },
+ {
+  "brand": "Kcell",
+  "page_id": "102659973104852",
+  "page_name": "Kcell",
+  "country": "Казахстан",
+  "instagram": "@kcell.kz",
+  "active_count_estimate": 11
+ },
+ {
+  "brand": "MBANK",
+  "page_id": "188715951176891",
+  "page_name": "MBANK",
+  "country": "Кыргызстан",
+  "instagram": "@mbankkgz",
+  "active_count_estimate": 45
+ },
+ {
+  "brand": "Optima Bank",
+  "page_id": "289957791139946",
+  "page_name": "Оптима Банк",
+  "country": "Кыргызстан",
+  "instagram": "@optimabank.kg",
+  "active_count_estimate": 93
+ },
+ {
+  "brand": "Alif",
+  "page_id": "554977507933032",
+  "page_name": "Алиф",
+  "country": "Таджикистан",
+  "instagram": "@alifbank.tj",
+  "active_count_estimate": 16
+ },
+ {
+  "brand": "MegaFon Tajikistan",
+  "page_id": "187778371243897",
+  "page_name": "МегаФон Таджикистан",
+  "country": "Таджикистан",
+  "instagram": null,
+  "active_count_estimate": 0
  }
 ]
