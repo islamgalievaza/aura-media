@@ -57,6 +57,7 @@ const I18N = { lang, W: Object.fromEntries(countries.map((c) => [c, D.w(c)])), F
     function open(id) { const c = by[id]; if (!c) return;
       vm.classList.toggle('wide', c.src === 'yt');
       $('vmm').innerHTML = c.yt ? `<iframe src="https://www.youtube-nocookie.com/embed/${c.yt}?autoplay=1&rel=0&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${esc(c.b)}"></iframe>`
+        : c.vs && (!c.vx || Date.parse(c.vx + 'Z') > Date.now()) ? `<video src="${esc(c.vs)}" poster="${esc(c.po || '')}" autoplay playsinline controls></video>`
         : c.pr ? `<video src="${esc(c.pr)}" poster="${esc(c.po || '')}" autoplay muted loop playsinline controls></video>` : `<img src="${esc(c.po)}" alt="">`;
       $('vmp').innerHTML = [c.b, W[c.co] || c.co, ...(c.src === 'yt' ? ['YouTube'] : c.p.map((p) => p[0] + p.slice(1).toLowerCase()))].map((x) => `<span class="pill">${esc(x)}</span>`).join('');
       $('vmh').textContent = c.h; $('vmb').textContent = c.body || ''; $('vmb').hidden = !c.body;

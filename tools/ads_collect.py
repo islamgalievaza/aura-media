@@ -103,12 +103,17 @@ async def main():
     from playwright.async_api import async_playwright
     pages = json.loads((ROOT / "content/meta/pages.json").read_text(encoding="utf-8"))
     pages = [p for p in pages if p.get("page_id") and (not x.only or p["brand"] == x.only)][: x.brands]
-    seen_now, new_ids, uploads = set(), [], 0
+    seen_now, new_ids, uploads, fetched = set(), [], 0, set()
     async with async_playwright() as pw:
         for p in pages:
             cc = ISO.get(p["country"], "ALL")
-            try: text = await fetch_page(pw, p["page_id"], cc)
-            except Exception as e: print("не открылось:", p["brand"], e.__class__.__name__); continue
+            try:
+                try: text = await fetch_page(pw, p["page_id"], cc)
+                except Exception: time.sleep(20); text = await fetch_page(pw, p["page_id"], cc)  # один повтор
+            except Exception as e: print("не открылось:", p["brand"], e.__class__.__name__, str(e)[:120]); time.sleep(30); continue
+            if '"collated_results"' not in text:
+                print("пустой ответ (Meta ограничивает?):", p["brand"]); time.sleep(30); continue
+            fetched.add(str(p["page_id"]))
             groups = campaigns_from(text); n = 0
             for arr in groups:
                 ads = [r for r in arr if str(r.get("page_id")) == str(p["page_id"])]
@@ -124,6 +129,10 @@ async def main():
                           "start": min(starts + ([old["start"]] if old and old.get("start") else [])) if starts else (old or {}).get("start", TODAY),
                           "last_seen": TODAY, "active": True, "platforms": plats or (old or {}).get("platforms", []),
                           "format": cr["format"], "catalog": cr["catalog"], "body": cr["body"] or (old or {}).get("body", ""), "title": cr["title"], "cta": cr["cta"],
+                          # полный ролик со звуком — прямая ссылка Meta (живёт ~4 дня, обновляется при каждом сборе)
+                          "video_src": cr["video_hd"] or cr["video"] or (old or {}).get("video_src"),
+                          "video_exp": (datetime.datetime.fromtimestamp(int(re.search(r"oe=([0-9A-Fa-f]+)", cr["video_hd"] or cr["video"]).group(1), 16), datetime.timezone.utc).isoformat()[:16]
+                                        if (cr["video_hd"] or cr["video"]) and re.search(r"oe=([0-9A-Fa-f]+)", cr["video_hd"] or cr["video"]) else (old or {}).get("video_exp")),
                           "link_domain": re.sub(r"^https?://(www\.)?([^/]+).*$", r"\2", cr["link"]) if cr["link"] else None})
                 if not old:
                     try:
@@ -133,9 +142,9 @@ async def main():
                     new_ids.append(cid)
                 f.write_text(json.dumps(c, ensure_ascii=False, indent=1), encoding="utf-8")
             print(f"{p['brand']}: кампаний {n}")
-            time.sleep(random.uniform(4, 9))
+            time.sleep(random.uniform(10, 18))  # вежливо: Meta ограничивает частые запросы
     # снятые с эфира — у наших брендов, которые сегодня проверены
-    checked = {str(p["page_id"]) for p in pages}
+    checked = fetched  # снятыми считаем только кампании брендов, чья страница сегодня реально открылась
     for f in ADS.glob("*.json"):
         c = json.loads(f.read_text(encoding="utf-8"))
         if c["page_id"] in checked and c["id"] not in seen_now and c.get("active"):
