@@ -1,0 +1,32 @@
+{
+ "id": "1033385589298157",
+ "brand": "Paynet",
+ "page_id": "760110867188630",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1091920486829745"
+ ],
+ "versions": 1,
+ "start": "2026-07-24",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "O‘zbekistondagi deyarli har bir geymerda Steam mavjud. Biroq, faqat Paynet orqali birinchi to‘ldirish uchun 12,2% gacha keshbek. Uzcard yoki Humo kartasi bilan to‘lashingiz mumkin va balans to‘g‘ridan-to‘g‘ri hisobingizga tushadi.",
+ "title": null,
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1033385589298157.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1033385589298157.mp4",
+ "duration": 7
+}

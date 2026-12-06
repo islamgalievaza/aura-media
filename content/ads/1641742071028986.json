@@ -1,0 +1,30 @@
+{
+ "id": "1641742071028986",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1491001069617137"
+ ],
+ "versions": 1,
+ "start": "2026-11-11",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "TBC Biznes ilovasida biznes kreditga ariza bering — javobi bir necha daqiqada chiqadi. Batafsil ma’lumot olish uchun knopkani bosing",
+ "title": "Onlayn biznes kredit",
+ "cta": "Подробнее",
+ "link_domain": "app.tbcbusiness.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1641742071028986.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1641742071028986.mp4",
+ "duration": 19
+}

@@ -1,0 +1,31 @@
+{
+ "id": "1467619361467704",
+ "brand": "Kapitalbank",
+ "page_id": "211387742057879",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1500913495512316"
+ ],
+ "versions": 1,
+ "start": "2026-12-03",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "🔊 Tovushni yoqing. Endi xaridlaringiz yangi kuy bilan jaranglaydi.\n\nGoogle Pay orqali bir tegishda to‘lov qiling. Visa Kapitalbank kartangizni Kapitalbank ilovasi orqali Google Wallet’ga ulang.",
+ "title": null,
+ "cta": "Узнать больше",
+ "link_domain": "kapitalbank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1467619361467704.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1467619361467704.mp4",
+ "duration": 30
+}

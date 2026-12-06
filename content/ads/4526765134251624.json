@@ -1,0 +1,30 @@
+{
+ "id": "4526765134251624",
+ "brand": "Yandex Go",
+ "page_id": "1758971190863849",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "4526765134251624"
+ ],
+ "versions": 1,
+ "start": "2026-11-30",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Biznes uchun Yandex Go tavsiya qilib, 3 oy xarajatlardan 10% pul ishlang",
+ "title": "Biznes uchun Yandex Go referal dasturi",
+ "cta": "Подробнее",
+ "link_domain": "business.go.yandex",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/4526765134251624.webp"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "1515552910437475",
+ "brand": "Freedom",
+ "page_id": "245464718844219",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1515552910437475"
+ ],
+ "versions": 1,
+ "start": "2026-11-18",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "",
+ "title": "Бронируйте авиабилеты во Freedom SuperApp",
+ "cta": "В магазин",
+ "link_domain": "fb.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1515552910437475.webp"
+}

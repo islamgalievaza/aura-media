@@ -1,0 +1,30 @@
+{
+ "id": "1654422676469537",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "4700433026768479"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Do‘kon va kafeda payme go orqali to‘lov qiling. Ilova hamma mashhur QR kod tizimlarini taniydi: Tez QR, UZQR va Rahmat. Shunchaki QR kodni skanerlang va ilovaga qo‘shilgan istalgan karta orqali to‘lang",
+ "title": "Xaridlarga onlayn to‘lang",
+ "cta": "Узнать больше",
+ "link_domain": "ads.payme.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1654422676469537.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1654422676469537.mp4",
+ "duration": 10
+}

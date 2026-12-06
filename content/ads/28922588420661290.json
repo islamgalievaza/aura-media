@@ -1,0 +1,29 @@
+{
+ "id": "28922588420661290",
+ "brand": "Freedom",
+ "page_id": "245464718844219",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "28922588420661290"
+ ],
+ "versions": 1,
+ "start": "2026-09-02",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "",
+ "title": "Freedom Travel",
+ "cta": "В магазин",
+ "link_domain": "freedombank.onelink.me",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/28922588420661290.webp"
+}

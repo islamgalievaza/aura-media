@@ -1,0 +1,30 @@
+{
+ "id": "1842086500019223",
+ "brand": "Yandex Go",
+ "page_id": "1758971190863849",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1842086500019223"
+ ],
+ "versions": 1,
+ "start": "2026-12-01",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Зарабатывайте на рекомендациях",
+ "title": "250 000 сум за первого клиента",
+ "cta": "Подробнее",
+ "link_domain": "business.go.yandex",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1842086500019223.webp"
+}

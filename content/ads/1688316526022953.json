@@ -1,0 +1,31 @@
+{
+ "id": "1688316526022953",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1101303986242506"
+ ],
+ "versions": 1,
+ "start": "2026-11-19",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "",
+ "title": "Onlayn biznes kredit",
+ "cta": "Подать заявку",
+ "link_domain": "tbcbank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1688316526022953.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1688316526022953.mp4",
+ "duration": 20
+}

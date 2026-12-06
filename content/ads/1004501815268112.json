@@ -1,0 +1,32 @@
+{
+ "id": "1004501815268112",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1841945800563584"
+ ],
+ "versions": 2,
+ "start": "2026-11-02",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Orzularni keyinga qoldirmang. TBC Bankda onlayn kreditga ariza bering, javobi 1 minutda chiqadi:\n\n✅ 100 mln so‘mgacha\n✅ garov, kafillar va hujjatlarsiz\n✅ 24/7 ishlaymiz\n\nOrzungizga erishish uchun bir marta ariza bersangiz bo'ldi",
+ "title": "Kafillarsiz onlayn kredit",
+ "cta": "Подробнее",
+ "link_domain": "app.tbcbank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1004501815268112.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1004501815268112.mp4",
+ "duration": 16
+}

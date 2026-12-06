@@ -1,0 +1,33 @@
+{
+ "id": "1849611986351460",
+ "brand": "ForteBank",
+ "page_id": "190555857738884",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1115981771311621",
+  "2042763669764978",
+  "2151186635525689"
+ ],
+ "versions": 3,
+ "start": "2026-11-19",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Впечатления без границ с картой Forte Solo. Сертификаты на технику BORK и поездки — 2 000 000 ₸. Открой карту",
+ "title": "Forte Solo: мир без границ",
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1849611986351460.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1849611986351460.mp4",
+ "duration": 10
+}

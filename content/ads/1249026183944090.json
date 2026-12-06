@@ -1,0 +1,31 @@
+{
+ "id": "1249026183944090",
+ "brand": "Uzum",
+ "page_id": "114113428222838",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1255850230040417"
+ ],
+ "versions": 1,
+ "start": "2026-10-05",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Bugun Uzum Tezkor kuryeriga aylaning va oyiga 15 million so‘mgacha daromad topishni boshlang. Barqaror daromad. Erkin grafik.",
+ "title": "Uzum Tezkorda kuryer bo'lish",
+ "cta": "Подать заявку",
+ "link_domain": "tezkorcourier.paperform.co",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1249026183944090.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1249026183944090.mp4",
+ "duration": 18
+}

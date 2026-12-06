@@ -1,0 +1,29 @@
+{
+ "id": "1421422856775389",
+ "brand": "Kapitalbank",
+ "page_id": "211387742057879",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "3094365294243815"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Легкий старт для вашего бизнеса",
+ "title": "Малому и среднему бизнесу",
+ "cta": "Узнать больше",
+ "link_domain": "kapitalbank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1421422856775389.webp"
+}

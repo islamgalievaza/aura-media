@@ -1,0 +1,28 @@
+{
+ "id": "1678326157152704",
+ "brand": "Yandex Go",
+ "page_id": "1758971190863849",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1148941417788544"
+ ],
+ "versions": 1,
+ "start": "2026-11-13",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Jamoa xarajatlari va safar sozlamalarini nazorat qiling. Biznes uchun Yandex Go'ni ulang",
+ "title": "Safarlarni jamoaga moslang",
+ "cta": "Узнать больше",
+ "link_domain": "business.go.yandex",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1678326157152704.webp"
+}

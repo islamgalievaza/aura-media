@@ -1,0 +1,28 @@
+{
+ "id": "1150401990894512",
+ "brand": "Freedom",
+ "page_id": "245464718844219",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1150401990894512"
+ ],
+ "versions": 1,
+ "start": "2026-11-12",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Покупайте авиабилеты во Freedom SuperApp",
+ "title": "Freedom Travel",
+ "cta": "В магазин",
+ "link_domain": "freedombank.onelink.me",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1150401990894512.webp"
+}

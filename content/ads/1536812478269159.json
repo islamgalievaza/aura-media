@@ -1,0 +1,34 @@
+{
+ "id": "1536812478269159",
+ "brand": "Freedom",
+ "page_id": "1045440548655379",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1237233668827936",
+  "1508210141224473",
+  "1626550078738131",
+  "2607443769666888",
+  "2670835473364968",
+  "2691266764723679"
+ ],
+ "versions": 6,
+ "start": "2026-12-03",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "🍗 Скидки до 41% в KFC!\n\nКомбо и новинки KFC со скидкой в разделе «Еда» в Freedom SuperApp — например, комбо за 4 400 ₸ вместо 7 440 ₸ 😋\n\n📲 Открывайте приложение и заказывайте с выгодой!",
+ "title": "Скидки до 41% в KFC",
+ "cta": "Заказать",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1536812478269159.webp"
+}

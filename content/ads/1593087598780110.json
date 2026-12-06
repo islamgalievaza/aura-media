@@ -1,0 +1,30 @@
+{
+ "id": "1593087598780110",
+ "brand": "Agrobank",
+ "page_id": "558633274001501",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1157559743488141",
+  "1942923260452982",
+  "3045331482495113"
+ ],
+ "versions": 3,
+ "start": "2026-12-03",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Рефинансируйте кредит другого банка в Agrobank по ставке от 25% годовых.\nСумма — до 100 млн сумов, срок — до 5 лет.",
+ "title": "Микрозайм “Арзон”: рефинансирование кредитов в Узбекистане",
+ "cta": "Подать заявку",
+ "link_domain": "agrobank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1593087598780110.webp"
+}

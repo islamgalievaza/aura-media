@@ -1,0 +1,30 @@
+{
+ "id": "1757026992002314",
+ "brand": "Paynet",
+ "page_id": "760110867188630",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "2488512581675149"
+ ],
+ "versions": 1,
+ "start": "2026-10-08",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Xolis - это инновационное решение для вашего бизнеса.\nРегистрация, прием платежей , фискализация - все в одном приложении",
+ "title": null,
+ "cta": "Узнать больше",
+ "link_domain": "paynet.go.link",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1757026992002314.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1757026992002314.mp4",
+ "duration": 15
+}

@@ -1,0 +1,30 @@
+{
+ "id": "2257536045179682",
+ "brand": "Arbuz.kz",
+ "page_id": "128097490396994",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1646572766779062",
+  "1765824681177898",
+  "1934181764234090"
+ ],
+ "versions": 3,
+ "start": "2026-11-27",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Ищем сборщиков\n\nСменный график 2/2\nБесплатный обед",
+ "title": "Напишите нам",
+ "cta": "Отправить сообщение в WhatsApp",
+ "link_domain": "api.whatsapp.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2257536045179682.webp"
+}

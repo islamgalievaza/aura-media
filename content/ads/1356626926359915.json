@@ -1,0 +1,33 @@
+{
+ "id": "1356626926359915",
+ "brand": "Alif",
+ "page_id": "113344817203609",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1361352099377184",
+  "1457525678956793"
+ ],
+ "versions": 2,
+ "start": "2026-05-05",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Korzinka’dan mahsulotlarni 30 kunlik 0% muddatli to‘lovga xarid qiling. QR orqali bir necha daqiqada rasmiylashtiring 💚",
+ "title": "🛒 Bugunga mahsulotlar kerakmi?",
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1356626926359915.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1356626926359915.mp4",
+ "duration": 76
+}

@@ -1,0 +1,29 @@
+{
+ "id": "1641359610928871",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1157856900249462"
+ ],
+ "versions": 1,
+ "start": "2026-10-16",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Подключите payme go и принимайте оплату онлайн сканируя QR-код клиента\n💰 Первый месяц обслуживания бесплатно — чтобы попробовать и убедиться, что это действительно выгодно\n\nНажмите на кнопку и подайте заявку на сайте ✅",
+ "title": "Онлайн-касса для бизнеса",
+ "cta": "Регистрация",
+ "link_domain": "b2b-partner.payme.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1641359610928871.webp"
+}

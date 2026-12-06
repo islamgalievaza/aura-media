@@ -1,0 +1,28 @@
+{
+ "id": "1681371840139894",
+ "brand": "Yandex Go",
+ "page_id": "1758971190863849",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1118649507822697"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "INSTAGRAM"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Вкусное предложение в Yandex Go! 1+1 на тандырный лаваш в Oqtepa Lavash — в разделе Еда",
+ "title": null,
+ "cta": "Заказать",
+ "link_domain": "yandex.go.link",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1681371840139894.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1681371840139894.mp4",
+ "duration": 6
+}

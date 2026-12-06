@@ -1,0 +1,30 @@
+{
+ "id": "1787442039130600",
+ "brand": "Agrobank",
+ "page_id": "558633274001501",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1880757486252696",
+  "1995443178089348",
+  "2598552003987234"
+ ],
+ "versions": 3,
+ "start": "2026-12-03",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "O‘z uyingizga ko‘chish vaqti keldimi? Yillik 17% “Xonadon plyus” ipotekasidan foydalaning.\nKredit muddati — 20 yilgacha.\nBoshlang‘ich to‘lov — 15% dan.",
+ "title": "Ipoteka krediti",
+ "cta": "Подать заявку",
+ "link_domain": "agrobank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1787442039130600.webp"
+}

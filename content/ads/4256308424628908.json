@@ -1,0 +1,32 @@
+{
+ "id": "4256308424628908",
+ "brand": "FlyArystan",
+ "page_id": "266153834010246",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "3247341992298578"
+ ],
+ "versions": 1,
+ "start": "2026-11-10",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Покупайте билеты заранее в мобильном приложении FlyArystan ✈️",
+ "title": "Мобильное приложение FlyArystan ✈",
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/4256308424628908.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/4256308424628908.mp4",
+ "duration": 36
+}

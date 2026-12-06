@@ -1,0 +1,29 @@
+{
+ "id": "2192613018019107",
+ "brand": "Agrobank",
+ "page_id": "558633274001501",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1154655177158223",
+  "1462615472066911",
+  "1788545795778633"
+ ],
+ "versions": 3,
+ "start": "2026-12-03",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Yillik 26% dan boshlab mikroqarz. Garovsiz, kafilsiz, sug‘urtasiz.\nBudjet tashkiloti xodimlari uchun.",
+ "title": "O‘zbekistonda Agrobank kreditlari — oddiy, foydali, ishonchli!",
+ "cta": "Подать заявку",
+ "link_domain": "agrobank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2192613018019107.webp"
+}

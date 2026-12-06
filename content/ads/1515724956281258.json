@@ -1,0 +1,27 @@
+{
+ "id": "1515724956281258",
+ "brand": "Yandex Go",
+ "page_id": "1758971190863849",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "4646566408907905"
+ ],
+ "versions": 1,
+ "start": "2026-11-10",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": true,
+ "body": "Станьте курьером в Ташкенте\nБонус для новых курьеров до 1 000 000 млн сум\nДоставляйте заказы на своём мотоцикле или мопеде и выходите на доставки в удобное для вас время.\nКурьерами могут быть только лица старше 18 лет.",
+ "title": null,
+ "cta": "Регистрация",
+ "link_domain": "fb.me",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1515724956281258.webp"
+}

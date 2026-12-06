@@ -1,0 +1,29 @@
+{
+ "id": "977792768104453",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1533761411990936"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Endi qog‘oz cheklarni saqlash va terminal qidirishga hojat yo‘q. Kontraktni payme’da to‘lang, har safar keshbek oling va barcha cheklarni ilovaning o‘zida saqlang\n\npayme'ni o'rnatish uchun knopkani bosing",
+ "title": "Har bir ball muhim bo‘lsa —\nkurslarni to‘lang\nva 1% keshbek oling",
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/977792768104453.webp"
+}

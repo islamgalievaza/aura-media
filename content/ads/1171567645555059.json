@@ -1,0 +1,30 @@
+{
+ "id": "1171567645555059",
+ "brand": "Yandex Go",
+ "page_id": "1758971190863849",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "2641312879635459"
+ ],
+ "versions": 1,
+ "start": "2026-11-13",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Jamoangizga qulay ish safarlarini ta’minlang — Biznes uchun Yandex Go'ni bugunoq ulang",
+ "title": "Jamoaviy safarlarni yoqing",
+ "cta": "Подробнее",
+ "link_domain": "business.go.yandex",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1171567645555059.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1171567645555059.mp4",
+ "duration": 6
+}

@@ -1,0 +1,32 @@
+{
+ "id": "1427699542165722",
+ "brand": "Beeline Kazakhstan",
+ "page_id": "178928252129734",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1645465073983348",
+  "1985653268776451",
+  "2004136766939986"
+ ],
+ "versions": 3,
+ "start": "2026-10-20",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Будьте на связи! Подключайте Starlink от Beeline с семейным тарифом без доплат",
+ "title": "Starlink доступен в Beeline",
+ "cta": "Узнать больше",
+ "link_domain": "beeline.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1427699542165722.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1427699542165722.mp4",
+ "duration": 15
+}

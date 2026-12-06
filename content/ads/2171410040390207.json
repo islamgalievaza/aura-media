@@ -1,0 +1,30 @@
+{
+ "id": "2171410040390207",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1491595949824434"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "",
+ "title": "Payme",
+ "cta": "Узнать больше",
+ "link_domain": "paymeuz.onelink.me",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2171410040390207.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/2171410040390207.mp4",
+ "duration": 15
+}

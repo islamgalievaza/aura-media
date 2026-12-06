@@ -1,0 +1,32 @@
+{
+ "id": "29344474325210445",
+ "brand": "Kcell",
+ "page_id": "352760321565877",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1070591799366442",
+  "1136431659256820",
+  "1856637085518602"
+ ],
+ "versions": 5,
+ "start": "2026-11-25",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Тариф для всей семьи",
+ "title": null,
+ "cta": "Подробнее",
+ "link_domain": "promo.activ.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/29344474325210445.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/29344474325210445.mp4",
+ "duration": 13
+}

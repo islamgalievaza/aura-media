@@ -1,0 +1,31 @@
+{
+ "id": "1182560544248355",
+ "brand": "Kapitalbank",
+ "page_id": "211387742057879",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1179259661728316"
+ ],
+ "versions": 1,
+ "start": "2026-12-03",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "🔊 Включите звук. Теперь у ваших покупок новый бит.\n\nПлатите касанием с Google Pay. Добавьте карту Visa Kapitalbank в Google Wallet через приложение Kapitalbank.",
+ "title": null,
+ "cta": "Узнать больше",
+ "link_domain": "kapitalbank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1182560544248355.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1182560544248355.mp4",
+ "duration": 30
+}

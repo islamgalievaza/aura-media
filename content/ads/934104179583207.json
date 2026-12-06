@@ -1,0 +1,28 @@
+{
+ "id": "934104179583207",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1720382519420139"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Добавьте карту лояльности Korzinka Plus в payme и оплачивайте покупки через payme go.\n\nВы получите +100 000 сумов к лимиту в сервисе Оплатить позже, до 30 дней без комиссии и до 3% кешбэка с покупок",
+ "title": "Payme",
+ "cta": null,
+ "link_domain": "payme.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/934104179583207.webp"
+}

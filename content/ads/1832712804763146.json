@@ -1,0 +1,32 @@
+{
+ "id": "1832712804763146",
+ "brand": "Paynet",
+ "page_id": "760110867188630",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1982497455728613"
+ ],
+ "versions": 1,
+ "start": "2026-07-24",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Steam есть почти у каждого геймера в Узбекистане. Но кешбек до 12.2% на первое пополнение — только через у Paynet. Можно оплатить картой Uzcard или Humo и баланс попадёт прямо на ваш аккаунт.",
+ "title": null,
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1832712804763146.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1832712804763146.mp4",
+ "duration": 7
+}

@@ -1,0 +1,27 @@
+{
+ "id": "1775226720181753",
+ "brand": "Freedom",
+ "page_id": "245464718844219",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1775226720181753"
+ ],
+ "versions": 1,
+ "start": "2026-08-21",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": true,
+ "body": "Покупайте ж/д билеты во Freedom Superapp",
+ "title": null,
+ "cta": "Подробнее",
+ "link_domain": "freedombank.onelink.me",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1775226720181753.webp"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "2111630799488330",
+ "brand": "Freedom",
+ "page_id": "1045440548655379",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1442333394226199"
+ ],
+ "versions": 1,
+ "start": "2026-11-26",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "",
+ "title": "Напишите нам",
+ "cta": "Отправить сообщение в WhatsApp",
+ "link_domain": "api.whatsapp.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2111630799488330.webp"
+}

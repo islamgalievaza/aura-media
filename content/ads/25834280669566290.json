@@ -1,0 +1,31 @@
+{
+ "id": "25834280669566290",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1210275041184623",
+  "2304492716746872"
+ ],
+ "versions": 2,
+ "start": "2026-04-06",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "В TBC Bank для бизнеса платежи работают 24/7 в выходные и даже на праздники. Перейдите по кнопке, откройте счёт и отправляйте деньги тогда, когда это нужно вашему бизнесу",
+ "title": null,
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/25834280669566290.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/25834280669566290.mp4",
+ "duration": 20
+}

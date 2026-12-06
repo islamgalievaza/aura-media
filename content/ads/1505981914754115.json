@@ -1,0 +1,32 @@
+{
+ "id": "1505981914754115",
+ "brand": "Alif",
+ "page_id": "2350115748598969",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1505981914754115"
+ ],
+ "versions": 1,
+ "start": "2026-12-03",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "",
+ "title": null,
+ "cta": "В магазин",
+ "link_domain": "google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1505981914754115.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1505981914754115.mp4",
+ "duration": 45
+}

@@ -1,0 +1,31 @@
+{
+ "id": "2412238382862707",
+ "brand": "Kcell",
+ "page_id": "352760321565877",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1147791034844769",
+  "1619173512859553",
+  "1722289725955308",
+  "2135021743796270"
+ ],
+ "versions": 4,
+ "start": "2026-11-26",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Бүкіл отбасыға арналған тариф",
+ "title": "Отбасылық — activ",
+ "cta": "Подробнее",
+ "link_domain": "promo.activ.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2412238382862707.webp"
+}

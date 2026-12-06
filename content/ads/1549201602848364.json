@@ -1,0 +1,31 @@
+{
+ "id": "1549201602848364",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1267251432060647",
+  "1507749417589562"
+ ],
+ "versions": 2,
+ "start": "2026-04-06",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Biznes uchun TBC Bank'da o‘tkazmalar vaqtni tejaydi va operatsion ishlarni yengillashtiradi. Ish haqi, pudratchilarga to‘lovlar, bir nechta qabul qiluvchiga o‘tkazma lar— birdaniga hammaga bitta harakat bilan pul o'tkazish mumkin. Knopka orqali o'tib, TBC Biznes'da hisob oching",
+ "title": null,
+ "cta": "Подробнее",
+ "link_domain": "app.tbcbusiness.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1549201602848364.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1549201602848364.mp4",
+ "duration": 19
+}

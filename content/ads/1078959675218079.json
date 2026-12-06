@@ -1,0 +1,30 @@
+{
+ "id": "1078959675218079",
+ "brand": "Yandex Go",
+ "page_id": "1758971190863849",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1078959675218079"
+ ],
+ "versions": 1,
+ "start": "2026-11-30",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Biznes uchun Yandex Go safarlarini maslahat berib, har bir kompaniya xarajatidan 10% oling",
+ "title": "Tavsiya qiling — mukofot oling",
+ "cta": "Подробнее",
+ "link_domain": "business.go.yandex",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1078959675218079.webp"
+}

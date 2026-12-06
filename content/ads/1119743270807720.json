@@ -1,0 +1,31 @@
+{
+ "id": "1119743270807720",
+ "brand": "Alif",
+ "page_id": "113344817203609",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1915525593149996",
+  "2614449499028680"
+ ],
+ "versions": 2,
+ "start": "2026-11-10",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "",
+ "title": "📲Alif’ni oching",
+ "cta": "Скачать",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1119743270807720.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1119743270807720.mp4",
+ "duration": 72
+}

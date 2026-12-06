@@ -1,0 +1,31 @@
+{
+ "id": "1232066498547344",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "2048302983233548"
+ ],
+ "versions": 1,
+ "start": "2026-04-06",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Управляйте платежами, получайте нужные выписки без визитов в банк — в TBC Biznes все операции проводятся онлайн. Откройте счёт, перейдя по кнопке",
+ "title": null,
+ "cta": "Подробнее",
+ "link_domain": "app.tbcbusiness.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1232066498547344.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1232066498547344.mp4",
+ "duration": 18
+}

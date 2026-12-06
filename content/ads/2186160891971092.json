@@ -1,0 +1,34 @@
+{
+ "id": "2186160891971092",
+ "brand": "Kcell",
+ "page_id": "352760321565877",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1078565541874455",
+  "1673282530922098",
+  "1731646908530909",
+  "1805269387372678",
+  "4798935447058133"
+ ],
+ "versions": 5,
+ "start": "2026-11-23",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "activ 5G-ге қосыл",
+ "title": null,
+ "cta": "Подробнее",
+ "link_domain": "promo.activ.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2186160891971092.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/2186160891971092.mp4",
+ "duration": 17
+}

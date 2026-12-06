@@ -1,0 +1,30 @@
+{
+ "id": "1817070789487314",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1837380960941050",
+  "2985878745098782"
+ ],
+ "versions": 3,
+ "start": "2026-10-29",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Успейте взять кредит со скидкой до 50% до конца года. Без залога, поручителей и лишних документов. Подайте заявку — ответим за минуту",
+ "title": "Кредит со скидкой до −50%",
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1817070789487314.webp"
+}

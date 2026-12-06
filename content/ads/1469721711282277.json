@@ -1,0 +1,28 @@
+{
+ "id": "1469721711282277",
+ "brand": "Beeline Kazakhstan",
+ "page_id": "178928252129734",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1692434552370325"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Подключите тариф «Мега» или «Мега Премиум» и получите гаджет в подарок. Зафиксируем цену тарифа на 2 года.",
+ "title": "Гаджет в подарок к тарифу",
+ "cta": "В магазин",
+ "link_domain": "shop.beeline.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1469721711282277.webp"
+}

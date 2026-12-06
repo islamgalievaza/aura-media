@@ -1,0 +1,32 @@
+{
+ "id": "1764674481309165",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "2551113172037335"
+ ],
+ "versions": 2,
+ "start": "2026-11-04",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "TBC Bank’da 100 million so‘mgacha kredit oling. Hujjatsiz, garovsiz va kafilliksiz. Shunchaki ariza bering — bir minutda javob chiqadi.",
+ "title": "100 mln so‘mgacha TBC Kredit",
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1764674481309165.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1764674481309165.mp4",
+ "duration": 10
+}

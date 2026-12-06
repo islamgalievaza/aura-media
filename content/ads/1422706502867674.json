@@ -1,0 +1,31 @@
+{
+ "id": "1422706502867674",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "2702314416796192"
+ ],
+ "versions": 1,
+ "start": "2026-04-06",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "В TBC Biznes документы формируются онлайн — без походов в банк или очередей. Скачивайте, отправляйте нужные документы партнёрам и решайте вопросы в моменте",
+ "title": null,
+ "cta": "Подробнее",
+ "link_domain": "app.tbcbusiness.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1422706502867674.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1422706502867674.mp4",
+ "duration": 19
+}

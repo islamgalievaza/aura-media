@@ -1,0 +1,28 @@
+{
+ "id": "2598182657362707",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1199341739115316"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Оплачивайте покупки и услуги в магазинах и заведениях через payme go. Приложение распознаёт все популярные системы QR-кодов: Tez QR, UZQR и Rahmat. Просто отсканируйте код — и оплатите любой привязанной картой",
+ "title": "Удобная QR-оплата с payme go",
+ "cta": "Узнать больше",
+ "link_domain": "ads.payme.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2598182657362707.webp"
+}

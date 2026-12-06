@@ -1,0 +1,32 @@
+{
+ "id": "1067513075815238",
+ "brand": "Paynet",
+ "page_id": "760110867188630",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1592905195798241"
+ ],
+ "versions": 1,
+ "start": "2026-08-13",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Shunchaki elektr, suv va gaz uchun to‘lovni Paynet orqali amalga oshiring. Pul kartangizga qaytariladi. Paynet’da foydani oling.",
+ "title": null,
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1067513075815238.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1067513075815238.mp4",
+ "duration": 26
+}

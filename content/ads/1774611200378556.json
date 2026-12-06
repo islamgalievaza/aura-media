@@ -1,0 +1,32 @@
+{
+ "id": "1774611200378556",
+ "brand": "Paynet",
+ "page_id": "760110867188630",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1788210385692652"
+ ],
+ "versions": 1,
+ "start": "2026-08-13",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Просто оплачивайте свет, воду и газ через Paynet. Деньги вернутся на карту. Забирайте выгоду в Paynet.",
+ "title": null,
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1774611200378556.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1774611200378556.mp4",
+ "duration": 26
+}

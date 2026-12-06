@@ -1,0 +1,30 @@
+{
+ "id": "2310066469845974",
+ "brand": "Yandex Go",
+ "page_id": "1758971190863849",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1532080435620070"
+ ],
+ "versions": 1,
+ "start": "2026-11-13",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Обеспечьте команде удобные поездки по работе — подключите Yandex Go для бизнеса уже сегодня",
+ "title": "Подключите поездки для команды",
+ "cta": "Подробнее",
+ "link_domain": "business.go.yandex",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2310066469845974.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/2310066469845974.mp4",
+ "duration": 6
+}

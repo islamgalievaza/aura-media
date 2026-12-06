@@ -1,0 +1,30 @@
+{
+ "id": "2573161246483366",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1130882916316859"
+ ],
+ "versions": 2,
+ "start": "2026-11-02",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Osmon Card kredit kartasi bilan sizda 55 kungacha foizsiz muddat bo'ladi. Sarflangan pulni vaqtida qaytarsangiz, foiz to‘lamaysiz va limit tiklanadi. Keyin yana kartadan to'layverasiz. TBC UZ ilovasida kredit kartaga ariza qoldiring",
+ "title": "Javob 1 minutda keladi",
+ "cta": "Узнать больше",
+ "link_domain": "app.tbcbank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2573161246483366.webp"
+}

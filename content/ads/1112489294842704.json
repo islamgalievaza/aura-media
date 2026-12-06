@@ -1,0 +1,29 @@
+{
+ "id": "1112489294842704",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "2164049134504783"
+ ],
+ "versions": 2,
+ "start": "2026-11-19",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "WHATSAPP"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Biznesingiz keyingi qadamni tashlashi uchun yordam kerak bo‘lsa, TBC Biznesni tanlang. Saytda ariza qoldiring va istalgan maqsad uchun tez va garovsiz kredit oling",
+ "title": "Biznes uchun garovsiz kredit",
+ "cta": "Подать заявку",
+ "link_domain": "tbcbank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1112489294842704.webp"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "29555386690723346",
+ "brand": "Beeline Kazakhstan",
+ "page_id": "178928252129734",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "2733799733737331"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "WHATSAPP"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "«Starlink Отбасы» тарифіне қосылып, смартфоныңызды жаңартыңыз.",
+ "title": "Отбасыңызға байланыс. Өзіңізге смартфон.",
+ "cta": "В магазин",
+ "link_domain": "shop.beeline.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/29555386690723346.webp"
+}

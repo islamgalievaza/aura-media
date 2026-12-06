@@ -1,0 +1,29 @@
+{
+ "id": "1148592444777869",
+ "brand": "Agrobank",
+ "page_id": "558633274001501",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1143270734959372",
+  "1712124883854323",
+  "1787211285679330"
+ ],
+ "versions": 3,
+ "start": "2026-12-03",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Микрозайм от 26% годовых. Без залога, поручителей и страховки.\nДля сотрудников бюджетных организаций.",
+ "title": "Микрозайм «Ishonchli» для сотрудников бюджетных организаций",
+ "cta": "Подать заявку",
+ "link_domain": "agrobank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1148592444777869.webp"
+}

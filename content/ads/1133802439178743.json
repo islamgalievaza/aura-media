@@ -1,0 +1,29 @@
+{
+ "id": "1133802439178743",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "2165843841477341"
+ ],
+ "versions": 1,
+ "start": "2026-10-16",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "payme go'ni bepul ulang va savdoni oshiring! Qo‘shimcha uskuna va xarajatlarsiz mijozning QR kodini shunchaki skanerlab, to‘lovlarni onlayn qabul qiling\n\nAriza qoldirish uchun knopkani bosing ✅",
+ "title": "Biznes uchun onlayn kassa",
+ "cta": "Регистрация",
+ "link_domain": "b2b-partner.payme.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1133802439178743.webp"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "1772934164841899",
+ "brand": "Arbuz.kz",
+ "page_id": "128097490396994",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1170667622117386",
+  "2152599432017496"
+ ],
+ "versions": 2,
+ "start": "2026-11-13",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Ищем курьеров\nОставляй контакты, мы свяжемся!",
+ "title": "Напишите нам",
+ "cta": "Отправить сообщение в WhatsApp",
+ "link_domain": "api.whatsapp.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1772934164841899.webp"
+}

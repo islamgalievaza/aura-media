@@ -1,0 +1,32 @@
+{
+ "id": "2636774823463702",
+ "brand": "Yandex Go",
+ "page_id": "1758971190863849",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1152833657480056",
+  "2586538551812266"
+ ],
+ "versions": 2,
+ "start": "2026-12-05",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "",
+ "title": null,
+ "cta": "Регистрация",
+ "link_domain": "fb.me",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2636774823463702.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/2636774823463702.mp4",
+ "duration": 42
+}

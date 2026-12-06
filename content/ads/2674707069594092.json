@@ -1,0 +1,29 @@
+{
+ "id": "2674707069594092",
+ "brand": "Kapitalbank",
+ "page_id": "211387742057879",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1488755883111352"
+ ],
+ "versions": 1,
+ "start": "2026-11-17",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Страхование автомобиля можно включить в сумму кредита — не нужно оплачивать его отдельно при оформлении.",
+ "title": "40%: 19 месяцев ➜ 21 месяц",
+ "cta": "Подробнее",
+ "link_domain": "kapitalbank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2674707069594092.webp"
+}

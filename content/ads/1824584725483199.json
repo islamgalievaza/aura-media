@@ -1,0 +1,31 @@
+{
+ "id": "1824584725483199",
+ "brand": "Beeline Kazakhstan",
+ "page_id": "178928252129734",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "2260828011148543"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Обновите смартфон вместе с подключением тарифа «Starlink Семья».",
+ "title": "Связь для семьи. Смартфон для вас.",
+ "cta": "В магазин",
+ "link_domain": "shop.beeline.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1824584725483199.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1824584725483199.mp4",
+ "duration": 13
+}

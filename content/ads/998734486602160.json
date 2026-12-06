@@ -1,0 +1,30 @@
+{
+ "id": "998734486602160",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1821430225790721"
+ ],
+ "versions": 2,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Parvozlarni payme travel’da rejalashtiring: aviachiptalar toping, yoʻnalish tanlang, va toʻlov qiling. Biz esa to'liq summadan 10% qaytaramiz",
+ "title": "Keshbekli aviachiptalar",
+ "cta": "Узнать больше",
+ "link_domain": "payme.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/998734486602160.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/998734486602160.mp4",
+ "duration": 10
+}

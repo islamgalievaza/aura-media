@@ -1,0 +1,29 @@
+{
+ "id": "1792035512071481",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1144362028456883"
+ ],
+ "versions": 2,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Оплачивайте свет, связь, штрафы и любые другие счета через payme — и получайте 1% кешбэка каждый раз\n\nПерейдите по кнопке, чтобы установить приложение",
+ "title": "1% кешбэка в payme",
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1792035512071481.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1792035512071481.mp4",
+ "duration": 25
+}

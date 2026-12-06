@@ -1,0 +1,31 @@
+{
+ "id": "2012608699283758",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1485924356419992"
+ ],
+ "versions": 1,
+ "start": "2026-04-06",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "В TBC Biznes можно открыть счёт для бизнеса онлайн, за несколько минут и сразу начать работать: платежи 24/7, управление финансами и операциями — всё доступно с первого дня и бесплатно первые 3 месяца",
+ "title": null,
+ "cta": "Подробнее",
+ "link_domain": "app.tbcbusiness.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2012608699283758.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/2012608699283758.mp4",
+ "duration": 18
+}

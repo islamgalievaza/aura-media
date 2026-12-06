@@ -1,0 +1,32 @@
+{
+ "id": "1816847276290629",
+ "brand": "Kapitalbank",
+ "page_id": "211387742057879",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1014053097706457",
+  "29046109258342805"
+ ],
+ "versions": 2,
+ "start": "2026-11-20",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "BMW X7 – больше возможностей с Капиталбанк.",
+ "title": "• Первоначальный взнос — от 50%;\n• Срок рассрочки — до 12 месяцев;\n• Переплата — 0%.",
+ "cta": "Узнать больше",
+ "link_domain": "kapitalbank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1816847276290629.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1816847276290629.mp4",
+ "duration": 36
+}

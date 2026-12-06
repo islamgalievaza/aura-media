@@ -1,0 +1,32 @@
+{
+ "id": "1166899259067756",
+ "brand": "Kcell",
+ "page_id": "352760321565877",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1074543665697333",
+  "1177251304630949",
+  "1674497297383706",
+  "2661456607675730",
+  "955075377543569"
+ ],
+ "versions": 5,
+ "start": "2026-12-02",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Переходи в activ 5G со своим номером",
+ "title": "Безлимит 3 990 ₸/мес — переход со своим номером",
+ "cta": "Подробнее",
+ "link_domain": "promo.activ.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1166899259067756.webp"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "1551704513688248",
+ "brand": "Beeline Uzbekistan",
+ "page_id": "124711857573418",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1158557897140268"
+ ],
+ "versions": 1,
+ "start": "2026-11-30",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Переходить на Beeline выгодно: никаких затрат на переход и новый смартфон вместе с тарифом.",
+ "title": "Сохраните свой номер и получите смартфон!",
+ "cta": "Узнать больше",
+ "link_domain": "beeline.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1551704513688248.webp"
+}

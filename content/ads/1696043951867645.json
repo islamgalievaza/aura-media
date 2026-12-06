@@ -1,0 +1,34 @@
+{
+ "id": "1696043951867645",
+ "brand": "Kcell",
+ "page_id": "352760321565877",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1180716358042164",
+  "1456081396502546",
+  "1548701483977739",
+  "2255067398375900",
+  "4539924472987862"
+ ],
+ "versions": 5,
+ "start": "2026-11-24",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Переходи в activ 5G",
+ "title": null,
+ "cta": "Подробнее",
+ "link_domain": "promo.activ.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1696043951867645.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1696043951867645.mp4",
+ "duration": 24
+}

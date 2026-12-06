@@ -1,0 +1,33 @@
+{
+ "id": "28997658159887143",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1474065031269812",
+  "4712725748996443"
+ ],
+ "versions": 2,
+ "start": "2026-11-04",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Oldindan summasi ma’lum kredit — TBC UZ ilovasini yuklab va onlayn pul oling",
+ "title": "Oldindan kredit miqdori ma’lum",
+ "cta": "Узнать больше",
+ "link_domain": "tbcbank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/28997658159887143.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/28997658159887143.mp4",
+ "duration": 20
+}

@@ -1,0 +1,29 @@
+{
+ "id": "2104440970286008",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "3364667287255410"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Mashinangizga yoqilg‘i quying, xaridlar qiling yoki kafelarda to‘lang. \"Keyinroq to‘lash\" xizmati bilan shaxsiy limitingiz bo‘ladi — sarflangan pulni komissiyasiz qaytarish uchun esa 10 kun vaqt bor. Limitingizni bilish uchun payme’ga o‘ting",
+ "title": "Payme limitingizni bilib oling",
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2104440970286008.webp"
+}

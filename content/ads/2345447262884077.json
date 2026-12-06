@@ -1,0 +1,33 @@
+{
+ "id": "2345447262884077",
+ "brand": "Freedom",
+ "page_id": "1045440548655379",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1168264589457045",
+  "1215342498069258",
+  "1396180802409215",
+  "1644476037122918",
+  "1865483124876507"
+ ],
+ "versions": 5,
+ "start": "2026-11-20",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "🍔 Первый заказ — со скидкой 3 000 ₸!\n\nВыбирайте любимые блюда в разделе «Еда» в Freedom SuperApp и вводите промокод **FOR3M** при оформлении заказа 😋\n\n📲 Открывайте приложение и заказывайте с выгодой!\n\nПромокод действует только на первый заказ.",
+ "title": "Freedom SuperApp",
+ "cta": "Заказать",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2345447262884077.webp"
+}

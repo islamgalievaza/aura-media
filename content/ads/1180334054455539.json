@@ -1,0 +1,30 @@
+{
+ "id": "1180334054455539",
+ "brand": "Beeline Kazakhstan",
+ "page_id": "178928252129734",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1180334054455539"
+ ],
+ "versions": 1,
+ "start": "2026-11-27",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "carousel",
+ "catalog": true,
+ "body": "",
+ "title": null,
+ "cta": "В магазин",
+ "link_domain": "shop.beeline.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1180334054455539.webp"
+}

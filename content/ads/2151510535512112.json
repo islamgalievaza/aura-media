@@ -1,0 +1,31 @@
+{
+ "id": "2151510535512112",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1798291021226129"
+ ],
+ "versions": 1,
+ "start": "2026-11-18",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "TBC Osmon — har kuni ishlatish uchun karta\n50 mln so'mgacha limit, chiqarish — bepul. Kredit kartani TBC UZ ilovasida buyurtma qiling. Ariza yuboring — javobi bir minutda chiqadi",
+ "title": "TBC Bank'dan kredit karta",
+ "cta": "Подробнее",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2151510535512112.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/2151510535512112.mp4",
+ "duration": 18
+}

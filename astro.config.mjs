@@ -19,7 +19,12 @@ export default defineConfig({
   site: 'https://auramedia.uz',
   trailingSlash: 'always',
   build: { inlineStylesheets: 'always' },
-  redirects: { '/ceny/': '/stati/skolko-stoit-snyat-reklamnyj-rolik/' },
+  redirects: {
+    '/ceny/': '/stati/skolko-stoit-snyat-reklamnyj-rolik/',
+    // радар и реклама в соцсетях объединены в «Витрину рекламы» (06.12.2026)
+    '/radar/': '/vitrina/', '/uz/radar/': '/uz/vitrina/', '/en/radar/': '/en/vitrina/',
+    '/reklama-v-socsetyah/': '/vitrina/', '/uz/reklama-v-socsetyah/': '/uz/vitrina/', '/en/reklama-v-socsetyah/': '/en/vitrina/',
+  },
   integrations: [
     sitemap({
       // три языка: русская версия без приставки, узбекская /uz/, английская /en/ — в карте сайта связаны через hreflang

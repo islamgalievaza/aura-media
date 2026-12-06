@@ -1,0 +1,30 @@
+{
+ "id": "1659510569009553",
+ "brand": "Agrobank",
+ "page_id": "558633274001501",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1176086311480562",
+  "1702510351606184",
+  "29131308469895015"
+ ],
+ "versions": 3,
+ "start": "2026-12-03",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Микрозайм от 26% годовых. Без залога, поручителей и страховки.\nДля сотрудников бюджетных организаций",
+ "title": " ",
+ "cta": "Подать заявку",
+ "link_domain": "agrobank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1659510569009553.webp"
+}

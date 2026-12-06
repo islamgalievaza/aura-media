@@ -1,0 +1,30 @@
+{
+ "id": "1118112664155349",
+ "brand": "Agrobank",
+ "page_id": "558633274001501",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1163474932707956",
+  "1555824009720774",
+  "1681418216718895"
+ ],
+ "versions": 3,
+ "start": "2026-12-03",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Boshqa bankdagi kreditingizni Agrobankda yillik 25% dan boshlab qayta moliyalashtiring.\n100 mln so‘mgacha, 5 yilgacha.",
+ "title": "Kreditni qayta moliyalashtirish — “Arzon” mikroqarzi",
+ "cta": "Подать заявку",
+ "link_domain": "agrobank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1118112664155349.webp"
+}

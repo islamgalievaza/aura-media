@@ -1,0 +1,32 @@
+{
+ "id": "1407976678170845",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "2341870696655303"
+ ],
+ "versions": 2,
+ "start": "2026-11-04",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "В TBC Bank можно взять кредит до 100 млн сумов — без залога и без поручителей. Просто подайте заявку и получите ответ за минуту",
+ "title": "Хотите много денег и сразу?",
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1407976678170845.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1407976678170845.mp4",
+ "duration": 10
+}

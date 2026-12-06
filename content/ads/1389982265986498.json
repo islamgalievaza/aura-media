@@ -1,0 +1,31 @@
+{
+ "id": "1389982265986498",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1428672279440998"
+ ],
+ "versions": 1,
+ "start": "2026-09-16",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "payme business'ni bepul ulang va sotuvlar hajmini oshiring! Asbob-uskunaga pul sarflamasdan, mijozlardan to'lovlarni  onlayn qabul qiling — QR-kod yoki hisobraqam orqali.\n\nAriza yuborish uchun tugmani bosing ✅",
+ "title": "Biznes uchun payme",
+ "cta": "Регистрация",
+ "link_domain": "b2b-partner.payme.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1389982265986498.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1389982265986498.mp4",
+ "duration": 22
+}

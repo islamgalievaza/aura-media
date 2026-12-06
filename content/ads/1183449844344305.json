@@ -1,0 +1,28 @@
+{
+ "id": "1183449844344305",
+ "brand": "Yandex Go",
+ "page_id": "1758971190863849",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1887425802257020"
+ ],
+ "versions": 1,
+ "start": "2026-11-13",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Команде — удобные поездки, вам — контроль и отчётность. Подключите Yandex Go для бизнеса",
+ "title": "Подключите контроль расходов",
+ "cta": "Узнать больше",
+ "link_domain": "business.go.yandex",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1183449844344305.webp"
+}

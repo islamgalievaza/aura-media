@@ -1,0 +1,28 @@
+{
+ "id": "925607203736894",
+ "brand": "Kapitalbank",
+ "page_id": "211387742057879",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "4098315220299018"
+ ],
+ "versions": 1,
+ "start": "2026-10-16",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Оплачивайте покупки по QR-коду в KAPITALBANK.Online 📲\n\nТеперь для оплаты достаточно открыть приложение, отсканировать QR-код продавца и подтвердить платёж.\n\nКак оплатить:\n• откройте раздел «Платежи» → «Оплата по QR-коду»;\n• наведите камеру на QR-код;\n• выберите счёт списания и укажите сумму;\n• проверьте данные и подтвердите платёж.\n\nОплатить можно картами UZCARD, Humo, VISA, Mastercard или с банковского счёта.\n\nВ KAPITALBANK.Online доступны QR-коды UzQR и Paynet Xolis.",
+ "title": "АКБ \"Капиталбанк\"",
+ "cta": "Узнать больше",
+ "link_domain": "kapitalbank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/925607203736894.webp"
+}

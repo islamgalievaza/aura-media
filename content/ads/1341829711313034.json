@@ -1,0 +1,28 @@
+{
+ "id": "1341829711313034",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1484667426970840"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Korzinka Plus kartasini payme’ga qo‘shing va xaridlarni payme go orqali to‘lang\n\nSiz “Keyinroq to‘lov” xizmatida limitga +100 000 so‘m, 30 kungacha komissiyasiz muddat va xaridlardan 3% gacha keshbek olasiz.",
+ "title": "Payme",
+ "cta": null,
+ "link_domain": "payme.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1341829711313034.webp"
+}

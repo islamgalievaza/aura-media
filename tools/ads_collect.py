@@ -56,7 +56,7 @@ def creative(snap):
     body = (snap.get("body") or {}).get("text") or next((c.get("body") for c in (snap.get("cards") or []) if c.get("body")), "") or ""
     if "{{" in body: body = next((c.get("body") for c in (snap.get("cards") or []) if c.get("body") and "{{" not in c.get("body")), "") or ""
     title = snap.get("title") or next((c.get("title") for c in (snap.get("cards") or []) if c.get("title")), None)
-    if title and "{{" in title: title = None
+    if title and ("{{" in title or re.match(r"(?i)(just a moment|loading|attention required|access denied)", title.strip())): title = None
     catalog = "{{" in json.dumps(snap, ensure_ascii=False)
     link = snap.get("link_url") or next((c.get("link_url") for c in (snap.get("cards") or []) if c.get("link_url")), None)
     v = vids[0] if vids else None
@@ -91,7 +91,7 @@ def yt_upload(path, c):
     head = (c.get('title') or (c.get('body') or 'реклама').split('\n')[0]).strip()
     title = f"{c['brand']}: {head}"[:95]
     desc = (f"Реклама {c['brand']} ({c['country']}) в Instagram и Facebook, в эфире с {c['start']}.\n\n{c.get('body','')[:1500]}\n\n"
-            f"Разбор и все кампании бренда — Aura Media: https://auramedia.uz/reklama-v-socsetyah/\n"
+            f"Разбор и все кампании бренда — Aura Media: https://auramedia.uz/vitrina/\n"
             f"Источник: библиотека рекламы Meta. Ролик принадлежит правообладателю и показан в обзорных целях.")
     r = subprocess.run([sys.executable if "aura-pw" not in sys.executable else "python3", "-I", str(ROOT / "tools/youtube_upload.py"), path, "--title", title, "--description", desc,
                         "--tags", f"реклама,{c['brand']},{c['country']},Aura Media"], capture_output=True, text=True)

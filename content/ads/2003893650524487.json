@@ -1,0 +1,28 @@
+{
+ "id": "2003893650524487",
+ "brand": "Yandex Go",
+ "page_id": "1758971190863849",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1118516694508605"
+ ],
+ "versions": 1,
+ "start": "2026-11-13",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Jamoangizga ish safarlarida koʻproq qulaylik bering — Yandex Go korporativ taksisini ulang",
+ "title": "Jamoa uchun taksi buyurtiring",
+ "cta": "Узнать больше",
+ "link_domain": "business.go.yandex",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2003893650524487.webp"
+}

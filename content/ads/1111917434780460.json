@@ -1,0 +1,32 @@
+{
+ "id": "1111917434780460",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "2270695773501899"
+ ],
+ "versions": 1,
+ "start": "2026-11-04",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Ваши планы могут стать реальностью уже сегодня! Узнайте сумму кредита заранее. Оставьте заявку в приложении TBC UZ и получите ответ за минуту",
+ "title": "Кредит без лишних документов",
+ "cta": "Подробнее",
+ "link_domain": "tbcbank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1111917434780460.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1111917434780460.mp4",
+ "duration": 20
+}

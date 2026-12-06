@@ -1,0 +1,29 @@
+{
+ "id": "1233645158439130",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1003001369554887"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Не ищите кошелёк по карманам и не бойтесь забыть его дома. payme - это всё, что нужно для платежей и переводов. Оплачивайте покупки, услуги и отправляйте деньги всего за несколько секунд в приложении 😊",
+ "title": "Деньги всегда при вас 💰",
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1233645158439130.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1233645158439130.mp4",
+ "duration": 28
+}

@@ -1,0 +1,30 @@
+{
+ "id": "1828686344971151",
+ "brand": "Agrobank",
+ "page_id": "558633274001501",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "2214744955815111",
+  "4623980594482829",
+  "4713327345621807"
+ ],
+ "versions": 3,
+ "start": "2026-12-03",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Пришло время переехать в собственное жильё?\nВоспользуйтесь ипотекой «Xonadon plyus» под 17% годовых. Срок кредита — до 20 лет.\nПервоначальный взнос — от 15%.",
+ "title": "Ипотечный кредит на новостройки",
+ "cta": "Подать заявку",
+ "link_domain": "agrobank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1828686344971151.webp"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "1689192009509873",
+ "brand": "Agrobank",
+ "page_id": "558633274001501",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1175082048554515",
+  "1636309934214152",
+  "2657830218027074"
+ ],
+ "versions": 3,
+ "start": "2026-12-03",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Rejalaringiz uchun 100 mln so‘mgacha mikroqarz. \nYillik 25% dan 30% gacha.",
+ "title": "Mikroqarz Agrobank orqali: har qanday maqsad uchun!",
+ "cta": "Подать заявку",
+ "link_domain": "agrobank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1689192009509873.webp"
+}

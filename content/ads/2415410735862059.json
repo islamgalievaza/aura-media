@@ -1,0 +1,28 @@
+{
+ "id": "2415410735862059",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1133429862924824"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Samarqandda Tez QR orqali payme'dagi har bir to‘lovdan 3% keshbek oling. Shunchaki payme go bo‘limiga kiring, Tez QR’ni skanerlang va to‘lov uchun kartani tanlang — keshbek balansga avtomatik o‘tadi.",
+ "title": "To‘lovlardan 3% keshbek",
+ "cta": "Скачать",
+ "link_domain": "ads.payme.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2415410735862059.webp"
+}

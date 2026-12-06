@@ -1,0 +1,30 @@
+{
+ "id": "1715479809937049",
+ "brand": "ForteBank",
+ "page_id": "190555857738884",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1740353137434070",
+  "4559697497692974"
+ ],
+ "versions": 2,
+ "start": "2026-11-25",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Visa Travel картасымен шекарасыз әсерлер. Саяхатқа — 2 000 000 ₸ және BORK техникасына сертификаттар. Картаны ашыңыз",
+ "title": "Visa Travel: шекарасыз әсер",
+ "cta": "Установить",
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1715479809937049.webp"
+}

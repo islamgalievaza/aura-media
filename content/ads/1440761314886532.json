@@ -1,0 +1,30 @@
+{
+ "id": "1440761314886532",
+ "brand": "Kcell",
+ "page_id": "352760321565877",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1131120349791191",
+  "1174229221953002",
+  "1928109034662467"
+ ],
+ "versions": 3,
+ "start": "2026-11-26",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Тариф для всей семьи",
+ "title": "Семейный — activ",
+ "cta": "Подробнее",
+ "link_domain": "promo.activ.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1440761314886532.webp"
+}

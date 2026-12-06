@@ -1,0 +1,32 @@
+{
+ "id": "1113193541463086",
+ "brand": "Beeline Kazakhstan",
+ "page_id": "178928252129734",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1805272680764356",
+  "2623022878163140",
+  "3323361677874904"
+ ],
+ "versions": 3,
+ "start": "2026-10-20",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "video",
+ "catalog": false,
+ "body": "Starlink қосылуы үшін тек смартфон, Beeline нөмірі және Қазақстанның аспаны қажет",
+ "title": "Beeline + Starlink",
+ "cta": "Узнать больше",
+ "link_domain": "beeline.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1113193541463086.webp",
+ "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1113193541463086.mp4",
+ "duration": 6
+}

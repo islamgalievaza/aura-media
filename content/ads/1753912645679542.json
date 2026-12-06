@@ -1,0 +1,29 @@
+{
+ "id": "1753912645679542",
+ "brand": "Agrobank",
+ "page_id": "558633274001501",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-06",
+ "analysis": null,
+ "ads": [
+  "1156381743769580",
+  "1181503614307423",
+  "1916555006424657"
+ ],
+ "versions": 3,
+ "start": "2026-12-03",
+ "last_seen": "2026-12-06",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Микрозайм до 100 млн сумов для реализации ваших планов. \nПроцентная ставка — от 25% до 30% годовых.",
+ "title": "Микрозайм в Узбекистане — до 100 млн сум без залога | Agrobank",
+ "cta": "Подать заявку",
+ "link_domain": "agrobank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1753912645679542.webp"
+}
