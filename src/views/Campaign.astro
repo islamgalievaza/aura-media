@@ -15,7 +15,7 @@ const ld = { '@context': 'https://schema.org', '@type': c.f === 'video' ? 'Video
 const live = c.vs && (!c.vx || Date.parse(c.vx + 'Z') > Date.now() + 864e5);
 const brandUrl = D.L(`/brendy/${slug(c.b)}/`);
 ---
-<Base title={title} description={desc} image={c.po || undefined} type="video.other" jsonld={ld} crumbs={[[t.home, D.L('/')], [t.vitrina, D.L('/vitrina/')], [c.b, brandUrl], [c.h.slice(0, 50), Astro.url.pathname]]}>
+<Base title={title} description={desc} image={c.po || undefined} type="video.other" noindex={!c.an} jsonld={ld} crumbs={[[t.home, D.L('/')], [t.vitrina, D.L('/vitrina/')], [c.b, brandUrl], [c.h.slice(0, 50), Astro.url.pathname]]}>
   <div class="vp">
     <div class="vp-media">{c.yt ? <button class="player vert" type="button" data-yt={c.yt} aria-label={`${t.watch}: ${c.h}`}>{c.po && <img src={c.po} alt="" width="480" height="600">}<span class="go">{t.watch}</span></button>
       : c.f === 'video' ? <video src={live ? c.vs : c.pr} poster={c.po} controls playsinline preload="none" data-fresh={live ? '1' : '0'} data-id={c.id}></video>
