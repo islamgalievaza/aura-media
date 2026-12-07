@@ -1,0 +1,12 @@
+{
+ "_": "Отрасль бренда для фильтра витрины. Бренды с роликами в базе берут отрасль из своих роликов; здесь — остальные. Агентства и продакшены не указываем.",
+ "GWM (Haval)": "Авто", "Haval Kazakhstan": "Авто", "BYD Uzbekistan": "Авто", "Astana Motors": "Авто", "Samsung Uzbekistan": "Ритейл",
+ "Woodlime": "Недвижимость", "NBU": "Банки", "SQB": "Банки", "Turonbank": "Банки", "Garant Bank": "Банки", "Eskhata Bank": "Банки", "KICB": "Банки",
+ "Ipak Yo'li Bank": "Банки", "Tenge Bank": "Банки", "Optima Bank": "Банки", "Otbasy Bank": "Банки", "Aloqabank": "Банки", "Bakai Bank": "Банки", "Octobank": "Банки",
+ "Freedom": "Финтех", "Freedom Broker": "Финтех", "Xazna": "Финтех", "Элкарт": "Финтех", "Halyk Insurance": "Финтех",
+ "Chocofamily / Chocolife": "E-commerce", "Uzum": "E-commerce", "Uzum Tezkor": "E-commerce", "Asaxiy": "E-commerce", "Kolesa.kz": "E-commerce", "Krisha.kz": "E-commerce",
+ "Technodom": "Ритейл", "Sulpak": "Ритейл", "Mechta": "Ритейл", "Babilon": "Ритейл", "Grand Pharm": "Медицина",
+ "Beeline Kyrgyzstan": "Телеком", "Beeline KG": "Телеком", "Kcell": "Телеком", "Kazakhtelecom": "Телеком", "Tele2 Kazakhstan": "Телеком", "activ": "Телеком",
+ "Chortoq": "Напитки", "Shoro": "Напитки", "KFC": "Фудсервис", "Coffee Boom": "Фудсервис", "Dodo Pizza": "Фудсервис",
+ "Yandex Go": "Такси и сервисы", "inDrive": "Такси и сервисы"
+}

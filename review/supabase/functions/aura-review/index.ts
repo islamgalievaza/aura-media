@@ -259,7 +259,21 @@ Deno.serve(async (req) => {
       const f = (k: string, n = 300) => String(b[k] ?? "").trim().slice(0, n);
       if (f("hp") || !f("contact") || !(f("link") || f("task"))) return json({ ok: true }); // ловушка для ботов / пустая форма
       const text = `🔥 <b>Заявка на разбор рекламы</b>\n\n<b>Имя:</b> ${esc(f("name", 80))}\n<b>Компания:</b> ${esc(f("company", 120))}\n<b>Связь:</b> ${esc(f("contact", 120))}\n<b>Ролик/аккаунт:</b> ${esc(f("link", 300))}\n<b>Задача:</b> ${esc(f("task", 800))}\n\n<i>auramedia.uz${esc(f("page", 120))} · ${esc(f("lang", 4))}</i>`;
-      for (const c of await reviewers()) await tg("sendMessage", { chat_id: c, text, parse_mode: "HTML", link_preview_options: { is_disabled: true } });
+      // готовый ответ клиенту на языке заявки: нажать на текст — скопируется (шаблон: social/Шаблон ответа на заявку разбора v1.0.md)
+      const nm = f("name", 80), lg = f("lang", 4), what = f("link", 300) || f("company", 120);
+      const reply = lg === "uz"
+        ? `Assalomu alaykum${nm ? ", " + nm : ""}! Bu Aura Media. Reklamangizni tahlil qilish uchun arizangizni oldik${what ? " (" + what + ")" : ""}. 2 ish kuni ichida qisqa tahlil yuboramiz: nima ishlayapti, nima xalaqit beryapti va birinchi navbatda nimani oʻzgartirish kerak. Bepul va hech narsaga majbur qilmaydi. Tahlilni Telegram’da yuboraylikmi yoki 15 daqiqalik qoʻngʻiroq qulaymi?`
+        : lg === "en"
+        ? `Hi${nm ? " " + nm : ""}! This is Aura Media. We got your request for an ad review${what ? " (" + what + ")" : ""}. Within 2 working days we'll send a short review: what works, what gets in the way and what to change first. It's free and with no strings attached. Would you like it in Telegram, or is a 15-minute call better?`
+        : `Здравствуйте${nm ? ", " + nm : ""}! Это Aura Media. Получили вашу заявку на разбор рекламы${what ? " (" + what + ")" : ""}. В течение 2 рабочих дней пришлём короткий разбор: что работает, что мешает и что поменять в первую очередь. Это бесплатно и ни к чему не обязывает. Удобнее получить разбор в Telegram или созвониться на 15 минут?`;
+      const ct = f("contact", 120), tgUser = ct.match(/^(?:@|https?:\/\/t\.me\/)([A-Za-z0-9_]{4,})$/)?.[1];
+      const phone = ct.replace(/[^\d+]/g, "");
+      const how = tgUser ? `Написать: <a href="https://t.me/${tgUser}">@${tgUser}</a>` : phone.length >= 9 ? `Написать в Telegram: <a href="https://t.me/${phone.startsWith("+") ? phone : "+" + phone}">${esc(ct)}</a>` : `Связь: ${esc(ct)}`;
+      const r2 = `✍️ <b>Готовый ответ</b> (нажмите на текст — скопируется)\n\n<code>${esc(reply)}</code>\n\n${how}`;
+      for (const c of await reviewers()) {
+        await tg("sendMessage", { chat_id: c, text, parse_mode: "HTML", link_preview_options: { is_disabled: true } });
+        await tg("sendMessage", { chat_id: c, text: r2, parse_mode: "HTML", link_preview_options: { is_disabled: true } });
+      }
       return json({ ok: true });
     }
     // мини-приложение

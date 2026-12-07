@@ -1,17 +1,25 @@
 ---
 import Base from '../layouts/Base.astro'; import Cover from '../components/Cover.astro'; import Mini from '../components/Mini.astro'; import Meta from '../components/Meta.astro'; import Feed from '../components/Feed.astro'; import Aside from '../components/Aside.astro'; import VCard from '../components/VCard.astro'; import { ty } from '../lib/typo.js';
-import { TG, AGENCY } from '../lib/data.js'; import { homeParts } from '../lib/feeds.js'; import { ctx } from '../lib/page.js';
+import { TG, AGENCY } from '../lib/data.js'; import { homeParts } from '../lib/feeds.js'; import { ctx } from '../lib/page.js'; import { VITRINA } from '../lib/vitrina.js';
 const { D, t, lang } = ctx(Astro);
 const list = D.ITEMS;
 const { lead, top, rest, vids } = homeParts(list);
 // на главной — только свежие материалы, вся лента живёт на /lenta/, чтобы главная заканчивалась и вела к воронке
 const FRESH = 6;
+// свежая реклама недели: кампании Meta, запущенные за последние 7 дней от самой новой, по одной на бренд, видео вперёд
+const newest = VITRINA.find((c) => c.src === 'meta')?.d0 || '';
+const wk = new Date(Date.parse(newest) - 7 * 864e5).toISOString().slice(0, 10);
+const seen = new Set();
+const WEEK = VITRINA.filter((c) => c.src === 'meta' && c.po && c.d0 >= wk).sort((a, b) => (b.f === 'video') - (a.f === 'video') || b.v - a.v)
+  .filter((c) => !seen.has(c.b) && seen.add(c.b)).slice(0, 8);
 const site = new URL(D.L('/'), 'https://auramedia.uz').href;
 ---
 <Base title="Aura Media" description={t.homeDesc} jsonld={{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Aura Media', url: site, inLanguage: lang, potentialAction: { '@type': 'SearchAction', target: new URL(D.L('/poisk/'), site).href + '?q={q}', 'query-input': 'required name=q' } }}>
   <h1 style="position:absolute;left:-9999px">Aura Media: {t.tagline}</h1>
   <section class="hero"><a href={D.url(lead)} data-yt={lead.type === "video" ? lead.yt : undefined} data-title={lead.title}><Cover i={lead} eager /></a><div><span class="tagc">{D.tagOf(lead)}</span><a href={D.url(lead)} data-yt={lead.type === "video" ? lead.yt : undefined} data-title={lead.title}><h2 style="font-size:clamp(30px,3.6vw,52px);margin:12px 0" set:html={ty(lead.title)} /></a><p class="dek" set:html={ty(lead.dek)} /><div style="margin-top:12px"><Meta i={lead} /></div></div></section>
   <section class="blk vreg"><div class="blk-h"><h2>{t.videoRegion}</h2><a class="more" href={D.L('/video/')}>{t.allVideos(vids.length)}</a></div><div class="track big">{vids.filter((v) => v !== lead).slice(0, 12).map((v) => <VCard i={v} />)}</div></section>
+  {WEEK.length >= 4 && <section class="blk"><div class="blk-h"><h2>{t.weekAdsH}</h2><a class="more" href={D.L('/vitrina/')}>{t.weekAdsAll}</a></div>
+    <div class="wall wk">{WEEK.map((c) => <a class="wc" href={D.L(`/vitrina/${c.id}/`)}><span class="wt"><img src={c.po} alt={c.b} loading="lazy" width="480" height="600">{c.f === 'video' && <span class="play" aria-hidden="true"></span>}</span><span class="wx"><span class="wb">{c.b} · {D.w(c.co)}</span><span class="wh">{c.h}</span></span></a>)}</div></section>}
   {top.length > 0 && <section class="blk"><div class="blk-h"><h2>{t.main}</h2></div><div class="row4">{top.map((i) => <Mini i={i} />)}</div></section>}
   <div class="split"><div><div class="blk-h"><h2>{t.fresh}</h2><a class="more" href={D.L('/lenta/')}>{t.allFeed} →</a></div>
     <Feed list={rest.slice(0, FRESH)} carousels={false} />

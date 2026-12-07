@@ -22,7 +22,7 @@ export default defineConfig({
   redirects: {
     '/ceny/': '/stati/skolko-stoit-snyat-reklamnyj-rolik/',
     // радар и реклама в соцсетях объединены в «Витрину рекламы» (06.12.2026)
-    '/radar/': '/vitrina/', '/uz/radar/': '/uz/vitrina/', '/en/radar/': '/en/vitrina/',
+    '/radar/': '/socseti/', '/uz/radar/': '/uz/socseti/', '/en/radar/': '/en/socseti/', // радар YouTube = соцсети брендов (с 07.12.2026)
     '/reklama-v-socsetyah/': '/vitrina/', '/uz/reklama-v-socsetyah/': '/uz/vitrina/', '/en/reklama-v-socsetyah/': '/en/vitrina/',
   },
   integrations: [

@@ -1,6 +1,6 @@
 ---
 import View from '../../../views/Campaign.astro';
-import { CAMPAIGNS } from '../../../lib/vitrina.js';
-export function getStaticPaths() { return CAMPAIGNS.map((c) => ({ params: { id: c.id }, props: { c } })); }
+import { CAMPAIGN_PAGES } from '../../../lib/vitrina.js';
+export function getStaticPaths() { return CAMPAIGN_PAGES.map((c) => ({ params: { id: c.id }, props: { c } })); }
 ---
 <View {...Astro.props} />

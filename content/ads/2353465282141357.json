@@ -8,12 +8,13 @@
  "analysis": null,
  "ads": [
   "1106085455389268",
+  "28500369572998874",
   "4073415386295570"
  ],
  "versions": 3,
  "start": "2026-10-31",
- "last_seen": "2026-12-06",
- "active": false,
+ "last_seen": "2026-12-07",
+ "active": true,
  "platforms": [
   "FACEBOOK",
   "INSTAGRAM",
@@ -26,5 +27,7 @@
  "title": "Uzum Tezkor — taom yetkazib berish🍕",
  "cta": "Установить",
  "link_domain": "play.google.com",
- "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2353465282141357.webp"
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2353465282141357.webp",
+ "video_src": null,
+ "video_exp": null
 }

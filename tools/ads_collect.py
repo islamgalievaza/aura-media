@@ -31,7 +31,7 @@ def campaigns_from(text):
         except Exception: pass
     return out
 
-async def fetch_page(pw, page_id, cc):
+async def fetch_page(pw, page_id, cc, est=0):
     b = await pw.chromium.launch(headless=True)
     ctx = await b.new_context(locale="ru-RU", viewport={"width": 1280, "height": 1800})
     pg = await ctx.new_page(); bodies = []
@@ -42,8 +42,15 @@ async def fetch_page(pw, page_id, cc):
     pg.on("response", on_resp)
     await pg.goto(f"https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country={cc}&media_type=all&search_type=page&view_all_page_id={page_id}", wait_until="domcontentloaded", timeout=60000)
     await pg.wait_for_timeout(7000)
-    for _ in range(4):
-        await pg.mouse.wheel(0, 3500); await pg.wait_for_timeout(2500)
+    # листаем, пока Meta догружает новые объявления: у больших брендов (Uzum, Payme, TBC — сотни) глубже,
+    # остановка после 3 пустых прокруток подряд или на потолке (по оценке числа объявлений)
+    cap, idle, last = min(60, 4 + est // 8), 0, len(bodies)
+    for _ in range(cap):
+        await pg.mouse.wheel(0, 5000); await pg.wait_for_timeout(2200)
+        if len(bodies) == last:
+            idle += 1
+            if idle >= 3: break
+        else: idle, last = 0, len(bodies)
     bodies.append(await pg.content()); await b.close()
     return "\n".join(bodies)
 
@@ -108,8 +115,8 @@ async def main():
         for p in pages:
             cc = ISO.get(p["country"], "ALL")
             try:
-                try: text = await fetch_page(pw, p["page_id"], cc)
-                except Exception: time.sleep(20); text = await fetch_page(pw, p["page_id"], cc)  # один повтор
+                try: text = await fetch_page(pw, p["page_id"], cc, int(p.get("active_count_estimate") or 0))
+                except Exception: time.sleep(20); text = await fetch_page(pw, p["page_id"], cc, int(p.get("active_count_estimate") or 0))  # один повтор
             except Exception as e: print("не открылось:", p["brand"], e.__class__.__name__, str(e)[:120]); time.sleep(30); continue
             if '"collated_results"' not in text:
                 print("пустой ответ (Meta ограничивает?):", p["brand"]); time.sleep(30); continue

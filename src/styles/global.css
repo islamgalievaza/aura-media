@@ -382,3 +382,6 @@ p,.dek,.dk{text-wrap:pretty}
 .rz-f .hp{position:absolute;left:-9999px;width:1px;height:1px}
 .rz-f button{margin-top:10px}
 @media (max-width:820px){.rz{grid-template-columns:1fr}}
+#vi+#vs{margin-left:8px}
+.wall.wk{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:560px){.wall.wk{grid-template-columns:repeat(2,minmax(0,1fr))}.wall.wk .wc:nth-child(n+5){display:none}}

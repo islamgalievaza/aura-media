@@ -15,7 +15,7 @@ const ld = { '@context': 'https://schema.org', '@type': c.f === 'video' ? 'Video
 const live = c.vs && (!c.vx || Date.parse(c.vx + 'Z') > Date.now() + 864e5);
 const brandUrl = D.L(`/brendy/${slug(c.b)}/`);
 ---
-<Base noreferrer title={title} description={desc} image={c.po || undefined} type="video.other" noindex={!c.an} jsonld={ld} crumbs={[[t.home, D.L('/')], [t.vitrina, D.L('/vitrina/')], [c.b, brandUrl], [c.h.slice(0, 50), Astro.url.pathname]]}>
+<Base noreferrer title={title} description={desc} image={c.po || undefined} type="video.other" noindex={!c.an || !!c.lead} jsonld={ld} crumbs={[[t.home, D.L('/')], [t.vitrina, D.L('/vitrina/')], [c.b, brandUrl], [c.h.slice(0, 50), Astro.url.pathname]]}>
   <div class="vp">
     <div class="vp-media">{c.yt ? <button class="player vert" type="button" data-yt={c.yt} aria-label={`${t.watch}: ${c.h}`}>{c.po && <img src={c.po} alt="" width="480" height="600">}<span class="go">{t.watch}</span></button>
       : c.f === 'video' ? <video src={live ? c.vs : c.pr} poster={c.po} controls playsinline preload="none" data-fresh={live ? '1' : '0'} data-id={c.id} data-pr={c.pr || undefined}></video>
@@ -24,7 +24,8 @@ const brandUrl = D.L(`/brendy/${slug(c.b)}/`);
       <div class="pillrow"><a class="pill" href={brandUrl}>{c.b}</a><span class="pill">{D.w(c.co)}</span>{c.p.map((p) => <span class="pill">{PL[p.toLowerCase()] || p}</span>)}</div>
       <h1>{c.h}</h1>
       {c.body && <div class="vm-copy">{c.body}</div>}
-      <dl class="kv"><dt>{t.onAirFrom}</dt><dd>{D.fdx(c.d0)}{c.a ? ` · ${t.days(c.d)}` : ` · ${t.ended}`}</dd><dt>{t.versions}</dt><dd>{c.v}</dd>{c.cta && <><dt>{t.button}</dt><dd>«{c.cta}»{c.dom && ` → ${c.dom}`}</dd></>}</dl>
+      <dl class="kv"><dt>{t.onAirFrom}</dt><dd>{D.fdx(c.d0)}{c.a ? ` · ${t.days(c.d)}` : ` · ${t.ended}`}</dd><dt>{t.versions}</dt><dd>{c.v}</dd>{c.n > 1 && <><dt>{t.copies}</dt><dd>{c.n}</dd></>}{c.cta && <><dt>{t.button}</dt><dd>«{c.cta}»{c.dom && ` → ${c.dom}`}</dd></>}</dl>
+      {c.lead && <p class="meta">{t.copyOf} <a href={D.L(`/vitrina/${c.lead}/`)}>{t.copyLead}</a></p>}
       {an && <div class="vm-take"><b>{t.analysisH}.</b> {an}</div>}
       <p class="meta"><a href={c.lib} target="_blank" rel="noopener nofollow">{t.watchMeta} ↗</a></p>
       <div class="box blue"><h3>{t.razborCta}</h3><p>{t.razborCtaP}</p><a class="btn light sm" href={D.L('/razbor/')}>{t.razborBtn}</a></div>
