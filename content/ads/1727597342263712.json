@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Freedom продаёт iPhone 17 Pro, iPhone 18 Pro и iPhone Duo с кешбэком до 20% в разделе «Электроника» Freedom SuperApp; кешбэк приходит сразу после покупки. Приём — игровой язык («Mission passed», эмодзи геймпада) для молодой аудитории. Наблюдение: ссылка ведёт на fmobile.kz, то есть смартфоны продаются вместе с экосистемой Freedom.",
+  "uz": "Freedom iPhone 17 Pro, iPhone 18 Pro va iPhone Duoʼni Freedom SuperAppʼning «Elektronika» boʻlimida 20% gacha keshbek bilan sotadi; keshbek xariddan soʻng darhol tushadi. Usul — yosh auditoriya uchun oʻyin tili («Mission passed», geympad emojisi). Kuzatuv: havola fmobile.kzʼga olib boradi, yaʼni smartfonlar Freedom ekotizimi bilan birga sotiladi.",
+  "en": "Freedom sells the iPhone 17 Pro, iPhone 18 Pro and iPhone Duo with up to 20% cashback in the Electronics section of Freedom SuperApp; the cashback arrives right after purchase. The device is gaming language (“Mission passed”, a gamepad emoji) for a young audience. Observation: the link goes to fmobile.kz, so phones are sold together with the Freedom ecosystem."
+ },
  "ads": [
   "1116384684548893",
   "2007669770147265"

@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@kaspi.kz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Казахская версия объявления о Kaspi Депозите: ГЖСМ 18%, от 100 000 ₸, от 3 месяцев. Приём тот же — «Үлкен жетістіктерге жетіңіз» («Достигайте больших целей») и кнопка. Наблюдение: Kaspi держит параллельные версии на двух языках с одинаковыми условиями.",
+  "uz": "Kaspi Depozit eʼlonining qozoqcha versiyasi: YSSS 18%, 100 000 ₸ dan, 3 oydan. Usul oʻsha — «Үлкен жетістіктерге жетіңіз» («Katta maqsadlarga erishing») va tugma. Kuzatuv: Kaspi bir xil shartlar bilan ikki tilda parallel versiyalarni ushlab turadi.",
+  "en": "The Kazakh-language version of the Kaspi deposit ad: 18% effective annual rate, from 100,000 tenge, from 3 months. Same device — “Үлкен жетістіктерге жетіңіз” (“Reach big goals”) and a button. Observation: Kaspi keeps parallel versions in two languages with identical terms."
+ },
  "ads": [
   "1282474036773788"
  ],

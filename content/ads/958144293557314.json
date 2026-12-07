@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Halyk Bank продвигает онлайн-кредит в Halyk SuperApp — до 9,5 млн ₸ «на ваши планы». Приём — говорить о целях клиента, а не о ставке, и вести в приложение. Наблюдение: формат карусели позволяет показать несколько поводов взять кредит в одном объявлении.",
+  "uz": "Halyk Bank Halyk SuperAppʼdagi onlayn kreditni targʻib qiladi — «rejalaringiz uchun» 9,5 mln ₸ gacha. Usul — stavka haqida emas, mijozning maqsadlari haqida gapirish va ilovaga yoʻnaltirish. Kuzatuv: karusel formati bitta eʼlonda kredit olish uchun bir nechta sababni koʻrsatish imkonini beradi.",
+  "en": "Halyk Bank promotes an online loan in Halyk SuperApp — up to 9.5 million tenge “for your plans”. The device is to talk about the customer's goals rather than the rate and to lead into the app. Observation: the carousel format lets one ad show several reasons to take a loan."
+ },
  "ads": [
   "1477494657555301"
  ],

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@clickuz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Click зовёт скачать Click SuperApp ради одного понятного сценария: «все коммунальные платежи в телефоне». Приём — одна бытовая задача вместо перечня функций, текст на узбекском, кнопка ведёт в App Store. Похоже, рассчитано на широкую аудиторию, которая ещё платит за услуги офлайн.",
+  "uz": "Click bitta tushunarli ssenariy uchun Click SuperAppʼni yuklab olishga chaqiradi: «barcha kommunal toʻlovlar telefonda». Usul — funksiyalar roʻyxati oʻrniga bitta maishiy vazifa, matn oʻzbek tilida, tugma App Storeʼga olib boradi. Koʻrinishidan, xizmatlar uchun hali oflayn toʻlaydigan keng auditoriyaga moʻljallangan.",
+  "en": "Click invites people to download Click SuperApp for one clear scenario: “all utility payments on your phone”. The device is a single everyday task instead of a feature list; the copy is in Uzbek and the button leads to the App Store. It seems aimed at a broad audience still paying bills offline."
+ },
  "ads": [
   "1052085634229942"
  ],

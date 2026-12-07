@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@clickuz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Версия объявления Click о коммунальных платежах в телефоне для Android: тот же текст, кнопка ведёт в Google Play. Приём — одна бытовая задача как причина скачать приложение. Наблюдение: в эфире с февраля 2026 года параллельно с версией для App Store.",
+  "uz": "Clickʼning telefonda kommunal toʻlovlar haqidagi eʼlonining Android versiyasi: oʻsha matn, tugma Google Playʼga olib boradi. Usul — ilovani yuklab olish sababi sifatida bitta maishiy vazifa. Kuzatuv: 2026-yil fevralidan App Store versiyasi bilan parallel efirda.",
+  "en": "The Android version of Click's ad about utility payments on your phone: same copy, with the button leading to Google Play. The device is a single everyday task as the reason to download. Observation: it has run since February 2026 alongside the App Store version."
+ },
  "ads": [
   "1443333714119071",
   "1456488152779644",

@@ -5,7 +5,11 @@
  "country": "Таджикистан",
  "instagram": "@alifbank.tj",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif в Таджикистане предлагает финансирование покупки трёхкомнатной квартиры: первоначальный взнос 30%, срок до 8 лет, 20% годовых в сомони, обязателен техпаспорт. Приём — начать с вопроса-боли «Хотите квартиру просторнее?» и сразу дать условия. Текст на таджикском и русском, похоже, для семей, которым тесно.",
+  "uz": "Alif Tojikistonda uch xonali kvartira xaridini moliyalashtirishni taklif qiladi: boshlangʻich toʻlov 30%, muddat 8 yilgacha, somonida yillik 20%, texnik pasport majburiy. Usul — «Kengroq kvartira xohlaysizmi?» degan ogʻriqli savoldan boshlab, darhol shartlarni berish. Matn tojik va rus tillarida, koʻrinishidan, joyi tor oilalar uchun.",
+  "en": "Alif in Tajikistan offers financing for a three-room flat: 30% down payment, up to 8 years, 20% a year in somoni, with a technical passport required. The device is to open with a pain-point question, “Want a roomier home?”, and give the terms straight away. The copy is in Tajik and Russian, apparently for families short of space."
+ },
  "ads": [
   "4807874076125078"
  ],

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@clickuz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Click предлагает платить за мобильную связь в приложении и получать кешбэк за каждый платёж. Приём — привязать выгоду к самой частой регулярной оплате. Текст на узбекском, кнопка ведёт в Google Play; похоже, цель — установка приложения.",
+  "uz": "Click ilovada mobil aloqa uchun toʻlash va har bir toʻlov uchun keshbek olishni taklif qiladi. Usul — foydani eng koʻp takrorlanadigan muntazam toʻlovga bogʻlash. Matn oʻzbek tilida, tugma Google Playʼga olib boradi; koʻrinishidan, maqsad — ilovani oʻrnatish.",
+  "en": "Click offers paying for mobile service in the app with cashback on every payment. The device ties the benefit to the most frequent recurring payment. The copy is in Uzbek and the button leads to Google Play; the goal appears to be app installs."
+ },
  "ads": [
   "1243153623909385",
   "1441173137359681",

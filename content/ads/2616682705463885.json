@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Arbuz.kz продвигает заказ продуктов через Freedom SuperApp с кешбэком под лозунгом «Цена решает!». Приём — короткий ценовой аргумент и ссылка в App Store. Наблюдение: сервис доставки работает как часть экосистемы Freedom, и объявление ведёт в общее приложение, а не в своё.",
+  "uz": "Arbuz.kz Freedom SuperApp orqali mahsulotlarni keshbek bilan buyurtma qilishni «Narx hal qiladi!» shiori ostida targʻib qiladi. Usul — qisqa narx dalili va App Store havolasi. Kuzatuv: yetkazib berish servisi Freedom ekotizimining bir qismi sifatida ishlaydi va eʼlon oʻz ilovasiga emas, umumiy ilovaga olib boradi.",
+  "en": "Arbuz.kz promotes ordering groceries through Freedom SuperApp with cashback under the line “Price decides!”. The device is a short price argument and an App Store link. Observation: the delivery service works as part of the Freedom ecosystem, and the ad leads to the shared app rather than its own."
+ },
  "ads": [
   "1512177617130296",
   "2239612319950521"

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Paynet продаёт UC для PUBG Mobile прямо в приложении. Приём — говорить на языке игроков на узбекском: «Pochinki», «Royale Pass», «skvad», «lobbi» и обращение на «ты». Наблюдение: платёжный сервис заходит к подросткам и молодым геймерам через их привычный сленг.",
+  "uz": "Paynet PUBG Mobile uchun UCʼni bevosita ilovada sotadi. Usul — oʻyinchilar tilida oʻzbekcha gapirish: «Pochinki», «Royale Pass», «skvad», «lobbi» va «sen» deb murojaat. Kuzatuv: toʻlov servisi oʻsmirlar va yosh geymerlarga ularning odatiy slengi orqali kiradi.",
+  "en": "Paynet sells UC for PUBG Mobile directly in its app. The device is to speak gamers' language in Uzbek: “Pochinki”, “Royale Pass”, “squad”, “lobby” and informal address. Observation: the payment service reaches teenagers and young gamers through their own slang."
+ },
  "ads": [
   "3213404182355347"
  ],

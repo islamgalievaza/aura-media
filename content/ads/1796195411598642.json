@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Paynet предлагает покупать скины для Dota 2, PUBG и CS 2 в Steam «в два клика» с кешбэком до 12,2% на первую покупку. Приём — точная, «неровная» цифра кешбэка и сленговый заголовок «Инфа сотка». Похоже, расчёт на молодых геймеров, которым нужен простой способ пополнить Steam.",
+  "uz": "Paynet Steamʼda Dota 2, PUBG va CS 2 skinlarini «ikki bosishda» birinchi xarid uchun 12,2% gacha keshbek bilan xarid qilishni taklif qiladi. Usul — aniq, «notekis» keshbek raqami va «Инфа сотка» slengli sarlavha. Koʻrinishidan, Steamʼni toʻldirishning oddiy usuli kerak boʻlgan yosh geymerlarga moʻljallangan.",
+  "en": "Paynet offers buying skins for Dota 2, PUBG and CS 2 on Steam “in two clicks” with up to 12.2% cashback on the first purchase. The device is a precise, “uneven” cashback figure and the slangy headline “100% legit info”. It seems aimed at young gamers who need an easy way to top up Steam."
+ },
  "ads": [
   "2187258655541087"
  ],

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Вторая версия TBC Biznes — о переводах: зарплаты, оплата подрядчикам и переводы нескольким получателям одним действием. Приём — показать экономию времени на рутинных операциях. Наблюдение: TBC с апреля 2026 года держит серию объявлений для бизнеса, каждое — про одну функцию.",
+  "uz": "TBC Biznesʼning ikkinchi versiyasi — oʻtkazmalar haqida: ish haqi, pudratchilarga toʻlovlar va bir nechta qabul qiluvchiga oʻtkazmalar bitta harakat bilan. Usul — muntazam operatsiyalarda vaqt tejalishini koʻrsatish. Kuzatuv: TBC 2026-yil aprelidan biznes uchun eʼlonlar seriyasini olib bormoqda, har biri — bitta funksiya haqida.",
+  "en": "The second TBC Biznes version is about transfers: salaries, contractor payments and payouts to several recipients in one action. The device is to show time saved on routine operations. Observation: since April 2026 TBC has run a series of business ads, each about a single feature."
+ },
  "ads": [
   "1267251432060647",
   "1507749417589562"

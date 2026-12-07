@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Ещё одна версия объявления Uzum Tezkor с тем же текстом о быстрой доставке еды из кафе и ресторанов, в эфире с конца января 2026 года. Приём — один текст на разных видео. Наблюдение: похоже, бренд тестирует видеоряд, а не сообщение.",
+  "uz": "Uzum Tezkor eʼlonining kafe va restoranlardan tez taom yetkazib berish haqidagi xuddi shu matnli yana bir versiyasi, 2026-yil yanvari oxiridan efirda. Usul — turli videolarda bitta matn. Kuzatuv: koʻrinishidan, brend xabarni emas, videoqatorni sinab koʻrmoqda.",
+  "en": "Another version of the Uzum Tezkor ad with the same copy about fast food delivery from cafés and restaurants, running since late January 2026. The device is one text across different videos. Observation: the brand seems to be testing the footage rather than the message."
+ },
  "ads": [
   "1720949429279913"
  ],

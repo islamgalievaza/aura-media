@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Kazakhstan зовёт в приложение Janymda за подарками: «открывайте ячейки и получайте сюрпризы». Приём — игровая механика с неизвестным призом, текст на казахском. Наблюдение: рядом идёт сервисное объявление того же приложения, то есть бренд сочетает пользу и игру.",
+  "uz": "Beeline Kazakhstan Janymda ilovasiga sovgʻalar uchun chaqiradi: «katakchalarni oching va syurprizlar oling». Usul — nomaʼlum sovrinli oʻyin mexanikasi, matn qozoq tilida. Kuzatuv: yonida xuddi shu ilovaning servis eʼloni ham bor, yaʼni brend foyda va oʻyinni birlashtiradi.",
+  "en": "Beeline Kazakhstan invites people into the Janymda app for gifts: “open the cells and get surprises”. The device is a game mechanic with an unknown prize; the copy is in Kazakh. Observation: a service ad for the same app runs alongside, so the brand combines usefulness and play."
+ },
  "ads": [
   "1611691284009336"
  ],

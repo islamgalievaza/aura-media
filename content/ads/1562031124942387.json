@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Kazakhstan продвигает приложение Janymda как способ всегда знать остатки и условия тарифа. Приём — сервисная польза вместо скидки: кнопка «Установить» ведёт в Google Play. Похоже, рассчитано на действующих абонентов, которых переводят в приложение.",
+  "uz": "Beeline Kazakhstan Janymda ilovasini tarif qoldiqlari va shartlarini doim bilish usuli sifatida targʻib qiladi. Usul — chegirma oʻrniga servis foydasi: «Oʻrnatish» tugmasi Google Playʼga olib boradi. Koʻrinishidan, ilovaga oʻtkazilayotgan amaldagi abonentlarga moʻljallangan.",
+  "en": "Beeline Kazakhstan promotes the Janymda app as a way to always know your plan balance and terms. The device is service value instead of a discount: the “Install” button leads to Google Play. It seems aimed at existing subscribers being moved into the app."
+ },
  "ads": [
   "4479992868939981"
  ],

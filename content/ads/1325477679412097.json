@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Sulpak показывает карусель товаров с акциями — в заголовке сварочный аппарат Ресанта САИ 220 — и обещает доставку по городу и быструю онлайн-оплату. Приём — товарная карусель с кнопкой «В магазин» на sulpak.kz. Наблюдение: в эфире с марта 2026 года, похоже, это постоянный формат с меняющимися товарами.",
+  "uz": "Sulpak aksiyadagi tovarlar karuselini koʻrsatadi — sarlavhada Resanta SAI 220 payvandlash apparati — va shahar boʻylab yetkazib berish hamda tez onlayn toʻlovni vaʼda qiladi. Usul — sulpak.kzʼga «Doʻkonga» tugmasi bilan tovar karuseli. Kuzatuv: 2026-yil martidan efirda, koʻrinishidan, tovarlari almashib turadigan doimiy format.",
+  "en": "Sulpak runs a carousel of discounted products — the headline features a Resanta SAI 220 welding machine — and promises city delivery and fast online payment. The device is a product carousel with a “Shop now” button to sulpak.kz. Observation: running since March 2026, it looks like a standing format with rotating products."
+ },
  "ads": [
   "1325477679412097"
  ],

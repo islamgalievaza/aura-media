@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Отдельное объявление «Alif Juma» на русском под узкую категорию: автотовары и антирадары в беспроцентную рассрочку на срок до 2 раз дольше, 11–15 декабря. Приём — нарезать общую акцию на товарные сегменты. Похоже, рассчитано на автовладельцев.",
+  "uz": "«Alif Juma»ning rus tilidagi alohida eʼloni tor toifa uchun: avtotovarlar va antiradarlar 2 baravargacha uzoqroq foizsiz nasiyaga, 11–15-dekabr. Usul — umumiy aksiyani tovar segmentlariga boʻlish. Koʻrinishidan, avtomobil egalariga moʻljallangan.",
+  "en": "A separate Russian-language “Alif Juma” ad for a narrow category: car accessories and radar detectors on interest-free instalments up to twice as long, 11–15 December. The device is to slice the general sale into product segments. It seems aimed at car owners."
+ },
  "ads": [
   "984478721410246"
  ],

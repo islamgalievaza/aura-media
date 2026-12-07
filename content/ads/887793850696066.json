@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "TBC Bank продвигает TBC Biznes: документы оформляются онлайн, без похода в банк и очередей, их можно сразу отправить партнёрам. Приём — снять главную боль предпринимателя (время и очереди), текст на узбекском. Рассчитано на малый бизнес, кнопка ведёт на app.tbcbusiness.uz.",
+  "uz": "TBC Bank TBC Biznesʼni targʻib qiladi: hujjatlar onlayn tayyorlanadi, bankka borish va navbat kutish shart emas, ularni darhol hamkorlarga yuborish mumkin. Usul — tadbirkorning asosiy ogʻrigʻini (vaqt va navbat) yoʻqotish, matn oʻzbek tilida. Kichik biznesga moʻljallangan, tugma app.tbcbusiness.uzʼga olib boradi.",
+  "en": "TBC Bank promotes TBC Biznes: documents are prepared online with no branch visit or queue, and can be sent straight to partners. The device addresses the entrepreneur's main pain (time and queues); the copy is in Uzbek. It targets small business, with the button leading to app.tbcbusiness.uz."
+ },
  "ads": [
   "1246056751022608"
  ],
