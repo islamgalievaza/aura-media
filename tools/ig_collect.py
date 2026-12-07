@@ -1,7 +1,8 @@
 """Соцсети брендов: свежие посты Instagram брендов из content/meta/pages.json (поле instagram).
 
-Официальный Instagram Graph API — Business Discovery (приложение Meta «Aura Radar», только чтение).
-Токен: переменная META_TOKEN (секрет GitHub) или ~/.meta_key. Токен никуда не выводится.
+Официальный Instagram Graph API — Business Discovery (только чтение).
+Токен: переменная META_TOKEN (секрет GitHub) или ~/.meta_formada_key / ~/.meta_key.
+Сейчас это вечный токен системного пользователя (срок «никогда»). Токен никуда не выводится.
 Результат: content/social/instagram.json и обложки public/ig/<id>.jpg (ширина 480, ffmpeg).
 Оба не хранятся в git: их делает автовыкладка на GitHub при каждой сборке (секрет META_TOKEN).
 Если API недоступен — файл не трогаем, сайт собирается с прошлыми данными.
@@ -15,7 +16,7 @@ PAGES = ROOT / "content/meta/pages.json"
 OUT = ROOT / "content/social/instagram.json"
 IMG = ROOT / "public/ig"
 API = "https://graph.facebook.com/v24.0"
-IG_USER = "17841400919497992"          # бизнес-аккаунт, от имени которого идут запросы
+IG_USER = "17841400919497992"          # запасной; обычно берётся из токена — ig_user()
 KEEP_DAYS = 120                         # старше — не показываем
 FIELDS = ("username,name,followers_count,media_count,"
           "media.limit({n}){{id,caption,media_type,timestamp,permalink,like_count,comments_count,media_url,thumbnail_url}}")
@@ -25,14 +26,39 @@ def token():
     t = os.environ.get("META_TOKEN", "").strip()
     if t:
         return t
-    p = pathlib.Path.home() / ".meta_key"
-    return p.read_text().strip() if p.exists() else ""
+    for name in (".meta_formada_key", ".meta_key"):
+        p = pathlib.Path.home() / name
+        if p.exists() and p.read_text().strip():
+            return p.read_text().strip()
+    return ""
+
+
+_IG = {}
+
+
+def ig_user(tok):
+    """Instagram-аккаунт, от имени которого идут запросы: тот, что привязан к странице токена.
+    Вечный токен системного пользователя Formada → @formada.uz; старый личный токен → @az_islamgaliev."""
+    if tok in _IG:
+        return _IG[tok]
+    q = urllib.parse.urlencode({"fields": "instagram_business_account", "access_token": tok})
+    uid = IG_USER
+    try:
+        with urllib.request.urlopen(f"{API}/me/accounts?{q}", timeout=20) as r:
+            for p in json.load(r).get("data", []):
+                if (p.get("instagram_business_account") or {}).get("id"):
+                    uid = p["instagram_business_account"]["id"]
+                    break
+    except Exception:
+        pass
+    _IG[tok] = uid
+    return uid
 
 
 def discover(tok, user, n):
     q = urllib.parse.urlencode({"fields": f"business_discovery.username({user}){{{FIELDS.format(n=n)}}}", "access_token": tok})
     try:
-        with urllib.request.urlopen(f"{API}/{IG_USER}?{q}", timeout=30) as r:
+        with urllib.request.urlopen(f"{API}/{ig_user(tok)}?{q}", timeout=30) as r:
             return json.load(r)["business_discovery"], None
     except urllib.error.HTTPError as e:
         try:
