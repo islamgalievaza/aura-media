@@ -11,7 +11,7 @@ const badge = (c) => c.src === 'yt' ? `${num(c.views)} ${t.viewsShort}` : c.a ? 
 const I18N = { lang, W: Object.fromEntries(countries.map((c) => [c, D.w(c)])), F: fmtName, T: { onAir: t.onAirFrom, versions: t.versions, button: t.button, ended: t.ended, views: t.viewsShort, published: lang === 'en' ? 'Published' : lang === 'uz' ? 'Chiqqan sana' : 'Опубликован', channel: t.channel, more: t.more, watchMeta: t.watchMeta, watchYt: lang === 'en' ? 'On YouTube' : lang === 'uz' ? 'YouTube’da' : 'На YouTube', whoMade: t.whoMade },
   campBase: D.L('/vitrina/'), openCampaign: t.openCampaign, daysForms: lang === 'ru' ? ['день', 'дня', 'дней'] : lang === 'uz' ? ['kun', 'kun', 'kun'] : ['day', 'days', 'days'], videoBase: D.L('/video/') };
 ---
-<Base title={t.vitrina} description={t.vitrinaDesc} crumbs={[[t.home, D.L('/')], [t.vitrina, D.L('/vitrina/')]]}>
+<Base noreferrer title={t.vitrina} description={t.vitrinaDesc} crumbs={[[t.home, D.L('/')], [t.vitrina, D.L('/vitrina/')]]}>
   <div class="ph"><h1>{t.vitrinaTitle}</h1><p>{t.vitrinaLead}</p>
     <div class="tabs vtabs" role="tablist" id="vsrc"><button role="tab" type="button" aria-selected="true" data-s="">{t.srcAll} <small>{COUNTS.all}</small></button><button role="tab" type="button" aria-selected="false" data-s="meta">{t.srcMeta} <small>{COUNTS.meta}</small></button><button role="tab" type="button" aria-selected="false" data-s="yt">{t.srcYt} <small>{COUNTS.yt}</small></button></div>
     <div class="vbar" id="vf">
@@ -58,7 +58,7 @@ const I18N = { lang, W: Object.fromEntries(countries.map((c) => [c, D.w(c)])), F
       if (c.src === 'meta' && !c.full) { try { c = by[id] = Object.assign({}, c, await (await fetch(`/vitrina/c/${id}.json`)).json(), { src: 'meta', full: 1 }); } catch { location.href = I.campBase + id + '/'; return; } }
       vm.classList.toggle('wide', c.src === 'yt');
       $('vmm').innerHTML = c.yt ? `<iframe src="https://www.youtube-nocookie.com/embed/${c.yt}?autoplay=1&rel=0&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${esc(c.b)}"></iframe>`
-        : c.vs && (!c.vx || Date.parse(c.vx + 'Z') > Date.now()) ? `<video src="${esc(c.vs)}" poster="${esc(c.po || '')}" autoplay playsinline controls></video>`
+        : c.vs && (!c.vx || Date.parse(c.vx + 'Z') > Date.now()) ? `<video src="${esc(c.vs)}" poster="${esc(c.po || '')}" autoplay playsinline controls${c.pr ? ` onerror="this.onerror=null;this.muted=true;this.loop=true;this.src='${esc(c.pr)}'"` : ''}></video>`
         : c.pr ? `<video src="${esc(c.pr)}" poster="${esc(c.po || '')}" autoplay muted loop playsinline controls></video>` : `<img src="${esc(c.po)}" alt="">`;
       $('vmp').innerHTML = [c.b, W[c.co] || c.co, ...(c.src === 'yt' ? ['YouTube'] : c.p.map((p) => p[0] + p.slice(1).toLowerCase()))].map((x) => `<span class="pill">${esc(x)}</span>`).join('');
       $('vmh').textContent = c.h; $('vmb').textContent = c.body || ''; $('vmb').hidden = !c.body;

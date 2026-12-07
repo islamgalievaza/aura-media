@@ -15,10 +15,10 @@ const ld = { '@context': 'https://schema.org', '@type': c.f === 'video' ? 'Video
 const live = c.vs && (!c.vx || Date.parse(c.vx + 'Z') > Date.now() + 864e5);
 const brandUrl = D.L(`/brendy/${slug(c.b)}/`);
 ---
-<Base title={title} description={desc} image={c.po || undefined} type="video.other" noindex={!c.an} jsonld={ld} crumbs={[[t.home, D.L('/')], [t.vitrina, D.L('/vitrina/')], [c.b, brandUrl], [c.h.slice(0, 50), Astro.url.pathname]]}>
+<Base noreferrer title={title} description={desc} image={c.po || undefined} type="video.other" noindex={!c.an} jsonld={ld} crumbs={[[t.home, D.L('/')], [t.vitrina, D.L('/vitrina/')], [c.b, brandUrl], [c.h.slice(0, 50), Astro.url.pathname]]}>
   <div class="vp">
     <div class="vp-media">{c.yt ? <button class="player vert" type="button" data-yt={c.yt} aria-label={`${t.watch}: ${c.h}`}>{c.po && <img src={c.po} alt="" width="480" height="600">}<span class="go">{t.watch}</span></button>
-      : c.f === 'video' ? <video src={live ? c.vs : c.pr} poster={c.po} controls playsinline preload="none" data-fresh={live ? '1' : '0'} data-id={c.id}></video>
+      : c.f === 'video' ? <video src={live ? c.vs : c.pr} poster={c.po} controls playsinline preload="none" data-fresh={live ? '1' : '0'} data-id={c.id} data-pr={c.pr || undefined}></video>
       : c.po && <img src={c.po} alt={c.h} width="480" height="600">}</div>
     <div class="vp-tx">
       <div class="pillrow"><a class="pill" href={brandUrl}>{c.b}</a><span class="pill">{D.w(c.co)}</span>{c.p.map((p) => <span class="pill">{PL[p.toLowerCase()] || p}</span>)}</div>
@@ -33,9 +33,11 @@ const brandUrl = D.L(`/brendy/${slug(c.b)}/`);
   {more.length > 0 && <section class="blk"><div class="blk-h"><h2>{t.moreBrand}: {c.b}</h2><a class="more" href={brandUrl}>{t.brand} →</a></div>
     <div class="wall">{more.map((x) => <a class="wc" href={D.L(`/vitrina/${x.id}/`)}><span class="wt">{x.poster && <img src={x.poster} alt="" loading="lazy" width="480" height="600">}{x.format === 'video' && <span class="play" aria-hidden="true"></span>}</span><span class="wx"><span class="wh">{headline(x)}</span><span class="wm">{D.fdx(x.start)}</span></span></a>)}</div></section>}
   <script>
+    // полный ролик Meta не загрузился — показываем превью
+    document.querySelectorAll('.vp-media video[data-pr]').forEach((m) => m.addEventListener('error', () => { if (m.dataset.pr && m.src !== m.dataset.pr) m.src = m.dataset.pr; }, { once: true }));
     // если прямая ссылка на ролик устарела — берём свежую из данных витрины
     const v = document.querySelector('.vp-media video[data-fresh="0"]');
-    if (v) fetch(`/vitrina/c/${v.dataset.id}.json`).then((r) => r.json()).then((c) => { if (c.vs && (!c.vx || Date.parse(c.vx + 'Z') > Date.now())) { v.src = c.vs; } }).catch(() => {});
+    if (v) fetch(`/vitrina/c/${v.dataset.id}.json`).then((r) => r.json()).then((c) => { if (c.vs && (!c.vx || Date.parse(c.vx + 'Z') > Date.now())) { v.src = c.vs; v.onerror = () => { v.onerror = null; if (c.pr) v.src = c.pr; }; } }).catch(() => {});
     document.querySelectorAll('.player').forEach((b) => b.addEventListener('click', () => { const f = document.createElement('iframe'); f.src = `https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0&playsinline=1`; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; b.replaceChildren(f); }, { once: true }));
   </script>
 </Base>

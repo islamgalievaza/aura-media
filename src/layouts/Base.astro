@@ -9,9 +9,9 @@ import { TG, TG_INBOX } from '../lib/data.js';
 import { LANGS, LANG_NAMES, L, bare } from '../lib/i18n.js'; import { ctx } from '../lib/page.js';
 import Analytics from '../components/Analytics.astro';
 
-interface Props { title: string; description: string; image?: string; type?: string; jsonld?: object; lang?: string; noindex?: boolean; current?: string; crumbs?: [string, string][]; langs?: string[]; }
+interface Props { title: string; description: string; image?: string; type?: string; jsonld?: object; lang?: string; noindex?: boolean; noreferrer?: boolean; current?: string; crumbs?: [string, string][]; langs?: string[]; }
 const { lang, D, t } = ctx(Astro);
-const { title, description, image = '/img/og-aura-media.jpg', type = 'website', jsonld, noindex = false, current = '', crumbs, langs = LANGS } = Astro.props;
+const { title, description, image = '/img/og-aura-media.jpg', type = 'website', jsonld, noindex = false, noreferrer = false, current = '', crumbs, langs = LANGS } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const fullTitle = title === 'Aura Media' ? `Aura Media — ${t.tagline}` : `${title} — Aura Media`;
 const R = D.RUBRICS;
@@ -28,6 +28,7 @@ const ld = crumbs ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList
 <html lang={lang}>
 <head>
   <meta charset="utf-8">
+  {noreferrer && <meta name="referrer" content="no-referrer">}
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{fullTitle}</title>
   <meta name="description" content={description}>
