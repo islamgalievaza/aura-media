@@ -1,8 +1,9 @@
 """Соцсети брендов: свежие посты Instagram брендов из content/meta/pages.json (поле instagram).
 
 Официальный Instagram Graph API — Business Discovery (только чтение).
-Токен: переменная META_TOKEN (секрет GitHub) или ~/.meta_formada_key / ~/.meta_key.
-Сейчас это вечный токен системного пользователя (срок «никогда»). Токен никуда не выводится.
+Токен: переменная META_TOKEN (секрет GitHub) или ~/.meta_aura_key (запасные ~/.meta_formada_key, ~/.meta_key).
+Это вечный токен системного пользователя aura-radar (портфолио auramedia.asia, приложение «Aura Media Radar»),
+срок «никогда»; запросы идут от @auramedia.asia. Токен никуда не выводится.
 Результат: content/social/instagram.json и обложки public/ig/<id>.jpg (ширина 480, ffmpeg).
 Оба не хранятся в git: их делает автовыкладка на GitHub при каждой сборке (секрет META_TOKEN).
 Если API недоступен — файл не трогаем, сайт собирается с прошлыми данными.
@@ -26,7 +27,7 @@ def token():
     t = os.environ.get("META_TOKEN", "").strip()
     if t:
         return t
-    for name in (".meta_formada_key", ".meta_key"):
+    for name in (".meta_aura_key", ".meta_formada_key", ".meta_key"):
         p = pathlib.Path.home() / name
         if p.exists() and p.read_text().strip():
             return p.read_text().strip()
@@ -38,7 +39,7 @@ _IG = {}
 
 def ig_user(tok):
     """Instagram-аккаунт, от имени которого идут запросы: тот, что привязан к странице токена.
-    Вечный токен системного пользователя Formada → @formada.uz; старый личный токен → @az_islamgaliev."""
+    Токен aura-radar → @auramedia.asia; токен Formada → @formada.uz; старый личный → @az_islamgaliev."""
     if tok in _IG:
         return _IG[tok]
     q = urllib.parse.urlencode({"fields": "instagram_business_account", "access_token": tok})
