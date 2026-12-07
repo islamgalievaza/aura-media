@@ -4,8 +4,8 @@
 import Base from '../layouts/Base.astro'; import { AGENCY } from '../lib/data.js'; import { VITRINA, COUNTS, INDUSTRIES } from '../lib/vitrina.js'; import { ctx } from '../lib/page.js';
 const { D, t, lang } = ctx(Astro);
 // mode: ads — платная реклама (библиотека Meta, /vitrina/); social — что бренды публикуют сами (YouTube-каналы, /socseti/)
-const { mode = 'ads' } = Astro.props; const SOC = mode === 'social'; const SRC = SOC ? 'yt' : 'meta';
-const LIST = VITRINA.filter((c) => c.src === SRC);
+const { mode = 'ads' } = Astro.props; const SOC = mode === 'social'; const SRC = SOC ? ['yt', 'ig'] : ['meta'];
+const LIST = VITRINA.filter((c) => SRC.includes(c.src));
 const FIRST = LIST.slice(0, 48);
 const countries = [...new Set(LIST.map((c) => c.co))];
 const PATH = SOC ? '/socseti/' : '/vitrina/';
@@ -13,8 +13,10 @@ const NAME = SOC ? t.socseti : t.vitrina;
 const cp = (c) => (c.n > 1 ? ` · ×${c.n}` : '');
 const fmtName = { video: t.fmtVideo, image: t.fmtImage, carousel: t.fmtCarousel };
 const num = (n) => n >= 1e6 ? (n / 1e6).toFixed(1).replace('.0', '') + (lang === 'en' ? 'M' : lang === 'uz' ? ' mln' : ' млн') : n >= 1e3 ? Math.round(n / 1e3) + (lang === 'en' ? 'K' : lang === 'uz' ? ' ming' : ' тыс') : String(n);
-const badge = (c) => c.src === 'yt' ? `${num(c.views)} ${t.viewsShort}` : c.a ? t.days(c.d) : t.ended;
-const I18N = { lang, src: SRC, W: Object.fromEntries(countries.map((c) => [c, D.w(c)])), F: fmtName, T: { onAir: t.onAirFrom, versions: t.versions, button: t.button, ended: t.ended, views: t.viewsShort, published: lang === 'en' ? 'Published' : lang === 'uz' ? 'Chiqqan sana' : 'Опубликован', channel: t.channel, more: t.more, watchMeta: t.watchMeta, watchYt: lang === 'en' ? 'On YouTube' : lang === 'uz' ? 'YouTube’da' : 'На YouTube', whoMade: t.whoMade, copies: t.copies },
+const badge = (c) => c.src === 'yt' ? `${num(c.views)} ${t.viewsShort}` : c.src === 'ig' ? (c.likes != null ? `♥ ${num(c.likes)}` : '') : c.a ? t.days(c.d) : t.ended;
+const href = (c) => c.src === 'yt' ? `https://www.youtube.com/watch?v=${c.yt}` : c.src === 'ig' ? c.url : D.L(`/vitrina/${c.id}/`);
+const label = (c) => c.src === 'yt' ? 'YouTube' : c.src === 'ig' ? 'Instagram' : (fmtName[c.f] || c.f);
+const I18N = { lang, src: SRC, W: Object.fromEntries(countries.map((c) => [c, D.w(c)])), F: fmtName, T: { onAir: t.onAirFrom, versions: t.versions, button: t.button, ended: t.ended, views: t.viewsShort, published: lang === 'en' ? 'Published' : lang === 'uz' ? 'Chiqqan sana' : 'Опубликован', channel: t.channel, more: t.more, watchMeta: t.watchMeta, watchYt: lang === 'en' ? 'On YouTube' : lang === 'uz' ? 'YouTube’da' : 'На YouTube', watchIg: lang === 'en' ? 'On Instagram' : lang === 'uz' ? 'Instagram’da' : 'В Instagram', likes: lang === 'en' ? 'Likes' : lang === 'uz' ? 'Layklar' : 'Лайки', comments: lang === 'en' ? 'Comments' : lang === 'uz' ? 'Izohlar' : 'Комментарии', account: lang === 'en' ? 'Account' : lang === 'uz' ? 'Akkaunt' : 'Аккаунт', whoMade: t.whoMade, copies: t.copies },
   campBase: D.L('/vitrina/'), openCampaign: t.openCampaign, daysForms: lang === 'ru' ? ['день', 'дня', 'дней'] : lang === 'uz' ? ['kun', 'kun', 'kun'] : ['day', 'days', 'days'], videoBase: D.L('/video/') };
 ---
 <Base noreferrer title={NAME} description={SOC ? t.socsetiDesc : t.vitrinaDesc} crumbs={[[t.home, D.L('/')], [NAME, D.L(PATH)]]}>
@@ -26,9 +28,9 @@ const I18N = { lang, src: SRC, W: Object.fromEntries(countries.map((c) => [c, D.
       <select id="vs" class="vsort" aria-label="Sort"><option value="new">{t.sortNew}</option><option value="pop">{t.sortPop}</option></select>
     </div></div>
   <div class="wall" id="wall">{FIRST.map((c) =>
-    <a class="wc" href={c.src === 'yt' ? `https://www.youtube.com/watch?v=${c.yt}` : D.L(`/vitrina/${c.id}/`)} data-id={c.id}>
+    <a class="wc" href={href(c)} data-id={c.id}>
       <span class={c.src === 'yt' ? 'wt h' : 'wt'}>{c.po && <img src={c.po} alt="" loading="lazy" width="480" height="600">}
-        <span class={c.src === 'yt' ? 'wf yt' : 'wf'}>{c.src === 'yt' ? 'YouTube' : (fmtName[c.f] || c.f)}</span><span class={c.src === 'meta' && c.d >= 30 ? 'wd long' : 'wd'}>{badge(c)}</span>{c.f === 'video' && <span class="play" aria-hidden="true"></span>}</span>
+        <span class={c.src === 'yt' ? 'wf yt' : c.src === 'ig' ? 'wf ig' : 'wf'}>{label(c)}</span><span class={c.src === 'meta' && c.d >= 30 ? 'wd long' : 'wd'}>{badge(c)}</span>{c.f === 'video' && <span class="play" aria-hidden="true"></span>}</span>
       <span class="wx"><span class="wb">{c.b} · {D.w(c.co)}{cp(c)}</span><span class="wh">{c.h}</span></span>
     </a>)}</div>
   <button class="btn sm morebtn" type="button" id="vmore" hidden>{t.more}</button>
@@ -44,17 +46,20 @@ const I18N = { lang, src: SRC, W: Object.fromEntries(countries.map((c) => [c, D.
     const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
     const num = (n) => n >= 1e6 ? (n / 1e6).toFixed(1).replace('.0', '') + (lang === 'en' ? 'M' : lang === 'uz' ? ' mln' : ' млн') : n >= 1e3 ? Math.round(n / 1e3) + (lang === 'en' ? 'K' : lang === 'uz' ? ' ming' : ' тыс') : String(n);
     const dw = (n) => { const f = I.daysForms; const k = lang !== 'ru' ? (n === 1 ? 0 : 1) : n % 10 === 1 && n % 100 !== 11 ? 0 : [2, 3, 4].includes(n % 10) && ![12, 13, 14].includes(n % 100) ? 1 : 2; return `${n} ${f[k]}`; };
-    const badge = (c) => c.src === 'yt' ? `${num(c.views)} ${T.views}` : c.a ? dw(c.d) : T.ended;
+    const badge = (c) => c.src === 'yt' ? `${num(c.views)} ${T.views}` : c.src === 'ig' ? (c.likes != null ? '♥ ' + num(c.likes) : '') : c.a ? dw(c.d) : T.ended;
+    const href = (c) => c.src === 'yt' ? 'https://www.youtube.com/watch?v=' + c.yt : c.src === 'ig' ? c.url : I.campBase + c.id + '/';
+    const label = (c) => c.src === 'yt' ? 'YouTube' : c.src === 'ig' ? 'Instagram' : esc(F[c.f] || c.f);
     // узбекскую дату браузеры пишут как «2026 M12 2» — собираем сами, как на страницах сайта
     const UZM = ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avgust', 'sentyabr', 'oktyabr', 'noyabr', 'dekabr'];
     const fd = (s) => { if (lang === 'uz') { const [y, m, d] = s.slice(0, 10).split('-').map(Number); return `${y}-yil ${d}-${UZM[m - 1]}`; } return new Date(s).toLocaleDateString(lang === 'en' ? 'en-GB' : 'ru-RU', { day: 'numeric', month: 'long', year: 'numeric' }); };
-    const card = (c) => `<a class="wc" href="${c.src === 'yt' ? 'https://www.youtube.com/watch?v=' + c.yt : I.campBase + c.id + '/'}" data-id="${c.id}"><span class="wt${c.src === 'yt' ? ' h' : ''}">${c.po ? `<img src="${esc(c.po)}" alt="" loading="lazy">` : ''}${c.pr ? `<video data-src="${esc(c.pr)}" muted loop playsinline preload="none"></video>` : ''}<span class="wf${c.src === 'yt' ? ' yt' : ''}">${c.src === 'yt' ? 'YouTube' : esc(F[c.f] || c.f)}</span><span class="wd${c.src === 'meta' && c.d >= 30 ? ' long' : ''}">${esc(badge(c))}</span>${c.f === 'video' ? '<span class="play" aria-hidden="true"></span>' : ''}</span><span class="wx"><span class="wb">${esc(c.b)} · ${esc(W[c.co] || c.co)}${c.n > 1 ? ' · ×' + c.n : ''}</span><span class="wh">${esc(c.h)}</span></span></a>`;
+    const card = (c) => `<a class="wc" href="${esc(href(c))}" data-id="${c.id}"><span class="wt${c.src === 'yt' ? ' h' : ''}">${c.po ? `<img src="${esc(c.po)}" alt="" loading="lazy">` : ''}${c.pr ? `<video data-src="${esc(c.pr)}" muted loop playsinline preload="none"></video>` : ''}<span class="wf${c.src === 'yt' ? ' yt' : c.src === 'ig' ? ' ig' : ''}">${label(c)}</span><span class="wd${c.src === 'meta' && c.d >= 30 ? ' long' : ''}">${esc(badge(c))}</span>${c.f === 'video' ? '<span class="play" aria-hidden="true"></span>' : ''}</span><span class="wx"><span class="wb">${esc(c.b)} · ${esc(W[c.co] || c.co)}${c.n > 1 ? ' · ×' + c.n : ''}</span><span class="wh">${esc(c.h)}</span></span></a>`;
     const wall = document.getElementById('wall'), more = document.getElementById('vmore');
     let ALL = null, src = I.src, co = '', ind = '', sort = 'new', shown = 48, by = {};
-    const list = () => { let L = ALL.filter((c) => (!src || c.src === src) && (!co || c.co === co) && (!ind || c.i === ind));
-      if (sort === 'pop') L = [...L].sort((a, b) => (b.src === 'yt' ? b.views / 1e4 : b.d * 10 + b.v) - (a.src === 'yt' ? a.views / 1e4 : a.d * 10 + a.v)); return L; };
+    const list = () => { let L = ALL.filter((c) => (!src || src.includes(c.src)) && (!co || c.co === co) && (!ind || c.i === ind));
+      if (sort === 'pop') L = [...L].sort((a, b) => pop(b) - pop(a)); return L; };
+    const pop = (c) => c.src === 'yt' ? c.views / 1e4 : c.src === 'ig' ? (c.likes || 0) / 100 : c.d * 10 + c.v;
     const render = () => { const L = list(); wall.innerHTML = L.slice(0, shown).map(card).join(''); more.hidden = L.length <= shown; bindPreview(); };
-    fetch('/vitrina.json').then((r) => r.json()).then((d) => { ALL = d.filter((c) => c.src === src); by = Object.fromEntries(d.map((c) => [c.id, c])); more.hidden = ALL.length <= shown; if (location.hash.length > 1) open(location.hash.slice(1)); });
+    fetch('/vitrina.json').then((r) => r.json()).then((d) => { ALL = d.filter((c) => src.includes(c.src)); by = Object.fromEntries(d.map((c) => [c.id, c])); more.hidden = ALL.length <= shown; if (location.hash.length > 1) open(location.hash.slice(1)); });
     document.getElementById('vf').addEventListener('click', (e) => { const b = e.target.closest('[data-c]'); if (!b || !ALL) return; co = b.dataset.c; document.querySelectorAll('#vf [data-c]').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); shown = 48; render(); });
     document.getElementById('vi').addEventListener('change', (e) => { if (!ALL) return; ind = e.target.value; shown = 48; render(); });
     document.getElementById('vs').addEventListener('change', (e) => { if (!ALL) return; sort = e.target.value; shown = 48; render(); });
@@ -65,15 +70,16 @@ const I18N = { lang, src: SRC, W: Object.fromEntries(countries.map((c) => [c, D.
     async function open(id) { let c = by[id]; if (!c) return;
       if (c.src === 'meta' && !c.full) { try { c = by[id] = Object.assign({}, c, await (await fetch(`/vitrina/c/${id}.json`)).json(), { src: 'meta', full: 1 }); } catch { location.href = I.campBase + id + '/'; return; } }
       vm.classList.toggle('wide', c.src === 'yt');
+      if (c.src === 'ig') { $('vmm').innerHTML = `<img src="${esc(c.po)}" alt="">`; } else
       $('vmm').innerHTML = c.yt ? `<iframe src="https://www.youtube-nocookie.com/embed/${c.yt}?autoplay=1&rel=0&playsinline=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${esc(c.b)}"></iframe>`
         : c.vs && (!c.vx || Date.parse(c.vx + 'Z') > Date.now()) ? `<video src="${esc(c.vs)}" poster="${esc(c.po || '')}" autoplay playsinline controls${c.pr ? ` onerror="this.onerror=null;this.muted=true;this.loop=true;this.src='${esc(c.pr)}'"` : ''}></video>`
         : c.pr ? `<video src="${esc(c.pr)}" poster="${esc(c.po || '')}" autoplay muted loop playsinline controls></video>` : `<img src="${esc(c.po)}" alt="">`;
-      $('vmp').innerHTML = [c.b, W[c.co] || c.co, ...(c.src === 'yt' ? ['YouTube'] : c.p.map((p) => p[0] + p.slice(1).toLowerCase()))].map((x) => `<span class="pill">${esc(x)}</span>`).join('');
+      $('vmp').innerHTML = [c.b, W[c.co] || c.co, ...(c.src === 'yt' ? ['YouTube'] : c.src === 'ig' ? ['Instagram'] : c.p.map((p) => p[0] + p.slice(1).toLowerCase()))].map((x) => `<span class="pill">${esc(x)}</span>`).join('');
       $('vmh').textContent = c.h; $('vmb').textContent = c.body || ''; $('vmb').hidden = !c.body;
-      $('vmk').innerHTML = c.src === 'yt' ? `<dt>${T.published}</dt><dd>${fd(c.d0)}</dd><dt>${T.views}</dt><dd>${num(c.views)}${c.delta ? ' (+' + num(c.delta) + ')' : ''}</dd><dt>${T.channel}</dt><dd>${esc(c.ch)}</dd>`
+      $('vmk').innerHTML = c.src === 'ig' ? `<dt>${T.published}</dt><dd>${fd(c.d0)}</dd>` + (c.likes != null ? `<dt>${T.likes}</dt><dd>${num(c.likes)}</dd>` : '') + `<dt>${T.comments}</dt><dd>${num(c.cm)}</dd><dt>${T.account}</dt><dd>@${esc(c.u)}</dd>` : c.src === 'yt' ? `<dt>${T.published}</dt><dd>${fd(c.d0)}</dd><dt>${T.views}</dt><dd>${num(c.views)}${c.delta ? ' (+' + num(c.delta) + ')' : ''}</dd><dt>${T.channel}</dt><dd>${esc(c.ch)}</dd>`
         : `<dt>${T.onAir}</dt><dd>${fd(c.d0)}${c.a ? ' · ' + dw(c.d) : ' · ' + T.ended}</dd><dt>${T.versions}</dt><dd>${c.v}</dd>` + (c.n > 1 ? `<dt>${T.copies}</dt><dd>${c.n}</dd>` : '') + (c.cta ? `<dt>${T.button}</dt><dd>«${esc(c.cta)}»${c.dom ? ' → ' + esc(c.dom) : ''}</dd>` : '');
       const an = c.an && (c.an[lang] || c.an.ru); $('vma').hidden = !an; if (an) $('vma').querySelector('span').textContent = an;
-      $('vml').innerHTML = c.src === 'yt' ? (c.slug ? `<a href="${I.videoBase}${c.slug}/">${T.whoMade} →</a> · ` : '') + `<a href="https://www.youtube.com/watch?v=${c.yt}" target="_blank" rel="noopener">${T.watchYt} ↗</a>` : `<a href="${I.campBase}${c.id}/">${I.openCampaign} →</a> · <a href="${esc(c.lib)}" target="_blank" rel="noopener nofollow">${T.watchMeta} ↗</a>`;
+      $('vml').innerHTML = c.src === 'ig' ? `<a href="${esc(c.url)}" target="_blank" rel="noopener nofollow">${T.watchIg} ↗</a>` : c.src === 'yt' ? (c.slug ? `<a href="${I.videoBase}${c.slug}/">${T.whoMade} →</a> · ` : '') + `<a href="https://www.youtube.com/watch?v=${c.yt}" target="_blank" rel="noopener">${T.watchYt} ↗</a>` : `<a href="${I.campBase}${c.id}/">${I.openCampaign} →</a> · <a href="${esc(c.lib)}" target="_blank" rel="noopener nofollow">${T.watchMeta} ↗</a>`;
       vm.hidden = false; document.body.style.overflow = 'hidden'; history.replaceState(null, '', '#' + id); try { window.amGoal && amGoal('video_play', { src: c.src }); } catch {} }
     const close = () => { vm.hidden = true; $('vmm').innerHTML = ''; document.body.style.overflow = ''; history.replaceState(null, '', location.pathname); };
     wall.addEventListener('click', (e) => { const a = e.target.closest('.wc'); if (!a || !ALL || e.metaKey || e.ctrlKey) return; e.preventDefault(); open(a.dataset.id); });

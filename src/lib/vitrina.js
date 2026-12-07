@@ -22,10 +22,16 @@ const meta = WALL.map((c) => ({ src: 'meta', id: c.id, b: c.brand, co: c.country
 const RADAR = radar.videos.filter((v) => (v.kind === 'brand' || v.kind === 'maker') && (v.views >= 1000 || v.slug));
 const yt = RADAR.map((v) => ({ src: 'yt', id: 'y' + v.yt, b: v.brand || v.channel, ch: v.channel, co: v.country, f: 'video', i: industryOf(v.brand),
   po: `https://i.ytimg.com/vi/${v.yt}/hqdefault.jpg`, yt: v.yt, h: v.title, d0: v.published.slice(0, 10), views: v.views, delta: v.delta, slug: v.slug }));
-// новые сверху; у Meta дата — запуск кампании, у YouTube — публикация
-export const VITRINA = [...meta, ...yt].sort((a, b) => (a.d0 < b.d0 ? 1 : a.d0 > b.d0 ? -1 : 0));
+// Instagram брендов (tools/ig_collect.py, официальный API Meta; файла может не быть — тогда раздела нет)
+const IGF = Object.values(import.meta.glob('../../content/social/instagram.json', { eager: true, import: 'default' }))[0] || { posts: [] };
+export const IG_UPDATED = IGF.updated || null;
+const firstLine = (s) => (s || '').split('\n').map((x) => x.trim()).find(Boolean) || '';
+const ig = IGF.posts.filter((p) => p.poster).map((p) => ({ src: 'ig', id: 'i' + p.id, b: p.brand, co: p.country, f: p.format, i: industryOf(p.brand),
+  po: p.poster, h: firstLine(p.caption).slice(0, 110) || p.brand, body: (p.caption || "").slice(0, 600), d0: p.date.slice(0, 10), likes: p.likes ?? null, cm: p.comments || 0, url: p.url, u: p.username }));
+// новые сверху; у Meta дата — запуск кампании, у YouTube и Instagram — публикация
+export const VITRINA = [...meta, ...yt, ...ig].sort((a, b) => (a.d0 < b.d0 ? 1 : a.d0 > b.d0 ? -1 : 0));
 export const INDUSTRIES = [...new Set(VITRINA.map((c) => c.i).filter(Boolean))].sort((a, b) => VITRINA.filter((c) => c.i === b).length - VITRINA.filter((c) => c.i === a).length);
-export const COUNTS = { all: VITRINA.length, meta: meta.length, yt: yt.length };
+export const COUNTS = { all: VITRINA.length, meta: meta.length, yt: yt.length, ig: ig.length };
 // подробности одной кампании Meta (окно и страница)
 export const full = (c) => ({ id: c.id, b: c.brand, co: c.country, f: c.format, po: c.poster, pr: c.preview, yt: c.yt || null, h: headline(c), body: c.body || '',
   d0: c.start, d: daysOn(c), a: c.active, v: c.versions, p: c.platforms || [], cta: c.cta, dom: c.link_domain, lib: libUrl(c), an: c.analysis || null,

@@ -28,6 +28,10 @@ jobs:
         run: |
           command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
           python3 tools/images.py
+      - name: Instagram брендов — свежие посты (официальный API Meta, токен в секрете META_TOKEN)
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+        run: python3 tools/ig_collect.py || echo "Instagram не обновился, собираю без него"
       - run: npx astro build
       - name: Карта сайта без закрытых от индекса страниц
         run: python3 -I tools/sitemap_noindex.py

@@ -4,3 +4,7 @@ dist/
 .DS_Store
 *_key
 .env*
+
+# Instagram брендов — собирается при каждой сборке (tools/ig_collect.py)
+public/ig/
+content/social/instagram.json

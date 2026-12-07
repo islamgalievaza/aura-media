@@ -344,6 +344,7 @@ p,.dek,.dk{text-wrap:pretty}
 .vtabs{margin-top:16px}.vtabs small{color:var(--muted);font-weight:500;margin-left:4px}
 .wall .wt{aspect-ratio:4/5}
 .wf.yt{background:#e00}
+.wf.ig{background:#c13584}
 .wc{text-decoration:none;color:inherit}
 .vm.wide .vm-in{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);max-width:1180px}
 .vm.wide .vm-media{aspect-ratio:16/9;align-self:start}
