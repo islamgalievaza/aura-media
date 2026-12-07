@@ -1,0 +1,32 @@
+{
+ "id": "3284507135078136",
+ "brand": "Kaspi.kz",
+ "page_id": "183379858402224",
+ "country": "Казахстан",
+ "instagram": "@kaspi.kz",
+ "first_seen": "2026-12-07",
+ "analysis": null,
+ "ads": [
+  "3284507135078136"
+ ],
+ "versions": 1,
+ "start": "2026-12-03",
+ "last_seen": "2026-12-07",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": true,
+ "body": "Повышенные Бонусы и рассрочка 0-0-12 – всё это в Kaspi Магазине. Присмотрели товар? Переходите по кнопке ниже и заказывайте!",
+ "title": null,
+ "cta": "В магазин",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "l.kaspi.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/3284507135078136.webp"
+}

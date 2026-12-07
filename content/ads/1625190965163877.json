@@ -1,0 +1,29 @@
+{
+ "id": "1625190965163877",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-07",
+ "analysis": null,
+ "ads": [
+  "1828990571641555"
+ ],
+ "versions": 2,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-07",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "С подпиской payme plus можно переводить без комиссии до 5 000 000 сумов. Переходите по кнопке и установите payme.",
+ "title": "переводите деньги без комиссии с подпиской payme plus",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1625190965163877.webp"
+}

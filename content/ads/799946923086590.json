@@ -1,0 +1,29 @@
+{
+ "id": "799946923086590",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-07",
+ "analysis": null,
+ "ads": [
+  "2262150108516459"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-07",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Добавление карты займёт пару секунд, а возможностей станет больше. Платите через payme go в любимых магазинах и увеличьте свой лимит в сервисе «Оплатить позже»",
+ "title": "Переходите по кнопке чтобы установить payme",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/799946923086590.webp"
+}

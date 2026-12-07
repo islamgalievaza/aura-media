@@ -12,7 +12,7 @@
  ],
  "versions": 3,
  "start": "2026-10-29",
- "last_seen": "2026-12-06",
+ "last_seen": "2026-12-07",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
@@ -24,8 +24,8 @@
  "catalog": false,
  "body": "Успейте взять кредит со скидкой до 50% до конца года. Без залога, поручителей и лишних документов. Подайте заявку — ответим за минуту",
  "title": "Кредит со скидкой до −50%",
- "cta": "Установить",
- "link_domain": "play.google.com",
+ "cta": "Подробнее",
+ "link_domain": "app.tbcbank.uz",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1817070789487314.webp",
  "video_src": null,
  "video_exp": null

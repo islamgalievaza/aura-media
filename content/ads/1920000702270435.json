@@ -1,0 +1,29 @@
+{
+ "id": "1920000702270435",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-07",
+ "analysis": null,
+ "ads": [
+  "1634617658708617"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-07",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "payme'dagi pul o'tkazmalar 24/7, hamma uxlayotganda ham ishlaydi.\nKnopka bosib, ilovani o'rnatib oling",
+ "title": "Tunda pul o’tkazish kerak bo’lib qoldimi?",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1920000702270435.webp"
+}
