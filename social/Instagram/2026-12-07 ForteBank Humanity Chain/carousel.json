@@ -1,0 +1,6 @@
+{ "out": "slides", "slides": [
+  {"type":"wcover","image":"cover.jpg","pos":"60% center","title":"ForteBank: памятник живой цепи, спасшей собаку","sub":"Агентство Progression CA · Гран-при MAD STARS 2026"},
+  {"type":"photo","image":"maxres2.jpg","pos":"5% center"},
+  {"type":"photo","image":"maxres3.jpg","pos":"72% center"},
+  {"type":"photo","image":"maxres2.jpg","pos":"100% center"}
+]}
