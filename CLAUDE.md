@@ -20,6 +20,7 @@ Aura Media (https://auramedia.uz) — медиа о рекламе, бренда
 | Гид для иностранцев | `content/production.json` | английский |
 | Превью роликов | `public/thumbs/<youtube-id>.jpg` + лёгкие `-640.webp`, `-1280.webp` | качает `add_video.py`; WebP делает `tools/images.py` (и автовыкладка сама) |
 | Обложки статей и новостей | `public/covers/<id>.jpg` | `tools/make_covers.py`: статья — поле `cover_video: "<youtube id>"`, новость — кадр рекламы бренда или коллаж кадров страны. Текстовые плашки не используем |
+| Посты брендов в Instagram | `content/social/instagram.json`, картинки `public/ig/` (в git нет) | собирает `tools/ig_collect.py` при каждой выкладке; бренды — поле `instagram` в `content/meta/pages.json`; токен — секрет GitHub `META_TOKEN` (истекает 05.02.2027) |
 | Посты соцсетей | `social/` | см. `social/Стиль постов v1.0.md` |
 | Черновики для соцсетей | `social/queue/<дата-тема>.json`, картинки — `social/queue/img/<тема>/` | после «Опубликуй» сами уходят в бот согласования |
 | Код бота согласования | `review/` | выкладывает только Азамат |
