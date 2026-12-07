@@ -1,0 +1,34 @@
+---
+// «Бесплатный разбор вашей рекламы» — заявка уходит в бот редакторам (функция aura-review, api=lead). Ничего не хранится на сайте.
+import Base from '../layouts/Base.astro'; import { TG_INBOX } from '../lib/data.js'; import { ctx } from '../lib/page.js';
+const { D, t, lang } = ctx(Astro);
+---
+<Base title={t.razborTitle} description={t.razborDesc} crumbs={[[t.home, D.L('/')], [t.razborTitle, D.L('/razbor/')]]}>
+  <div class="rz">
+    <div class="rz-tx"><h1>{t.razborTitle}</h1><p class="dek">{t.razborLead}</p>
+      <div class="rz-what">{t.razborWhat.map(([h, p]) => <div><b>{h}</b><span>{p}</span></div>)}</div>
+      <p class="meta"><a href={D.L('/vitrina/')}>{t.vitrina} →</a></p></div>
+    <form class="rz-f" id="rz" novalidate data-lang={lang}>
+      <label for="rz-name">{t.fName}</label><input id="rz-name" name="name" autocomplete="name" maxlength="80">
+      <label for="rz-company">{t.fCompany}</label><input id="rz-company" name="company" autocomplete="organization" maxlength="120">
+      <label for="rz-contact">{t.fContact} *</label><input id="rz-contact" name="contact" autocomplete="tel" maxlength="120" required>
+      <label for="rz-link">{t.fLink}</label><input id="rz-link" name="link" inputmode="url" maxlength="300">
+      <label for="rz-task">{t.fTask}</label><textarea id="rz-task" name="task" rows="4" maxlength="800"></textarea>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn blue" type="submit">{t.fSend}</button>
+      <p class="meta" id="rz-msg" aria-live="polite"></p>
+      <p class="meta">{t.fPrivacy} <a href="/privacy/">Privacy</a> · <a href={TG_INBOX} target="_blank" rel="noopener">Telegram</a></p>
+    </form>
+  </div>
+  <script type="application/json" id="rz-t" set:html={JSON.stringify({ sent: t.fSent, err: t.fErr, need: t.fNeed })} />
+  <script>
+    const f = document.getElementById('rz'), m = document.getElementById('rz-msg'), T = JSON.parse(document.getElementById('rz-t').textContent);
+    f.addEventListener('submit', async (e) => { e.preventDefault();
+      const d = Object.fromEntries(new FormData(f)); d.page = location.pathname; d.lang = f.dataset.lang;
+      if (!d.contact.trim() || !(d.link.trim() || d.task.trim())) { m.textContent = T.need; return; }
+      const b = f.querySelector('button'); b.disabled = true;
+      try { const r = await fetch('https://pfdiblftrpeqjabuppcw.supabase.co/functions/v1/aura-review?api=lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) });
+        if (!r.ok) throw 0; f.reset(); m.textContent = T.sent; try { window.amGoal && amGoal('lead_razbor'); } catch {} }
+      catch { m.textContent = T.err; } finally { b.disabled = false; } });
+  </script>
+</Base>

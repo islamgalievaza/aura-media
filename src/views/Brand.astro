@@ -1,10 +1,26 @@
 ---
+// Страница бренда — всё о бренде в одном месте: реклама в Instagram и Facebook (витрина), ролики YouTube,
+// материалы Aura Media, люди, кто снимал (по титрам).
 import Base from '../layouts/Base.astro'; import Feed from '../components/Feed.astro'; import { ctx } from '../lib/page.js'; import { langsBrand } from '../lib/routes.js';
-const { D, t } = ctx(Astro);
+import { adsOfBrand, ytOfBrand } from '../lib/vitrina.js'; import { headline, daysOn } from '../lib/ads.js'; import { splitNames, slug } from '../lib/data.js';
+const { D, t, lang } = ctx(Astro);
 const { b } = Astro.props; const L = D.brandItems(b.name); const v = L.filter((i) => i.type === 'video').length;
 const ppl = D.PEOPLE.filter((p) => p.brand_ru.includes(b.name) || b.name.includes(p.brand_ru));
+const ads = adsOfBrand(b.name); const live = ads.filter((c) => c.active);
+const yt = ytOfBrand(b.name).filter((x) => !x.slug).slice(0, 8);
+const makers = [...new Set(L.filter((i) => i.type === 'video').flatMap((i) => [i.agency, i.production].filter(Boolean).flatMap(splitNames)))].filter((n) => D.makers[n]).slice(0, 12);
+const num = (n) => n >= 1e6 ? (n / 1e6).toFixed(1).replace('.0', '') + (lang === 'en' ? 'M' : lang === 'uz' ? ' mln' : ' млн') : n >= 1e3 ? Math.round(n / 1e3) + (lang === 'en' ? 'K' : lang === 'uz' ? ' ming' : ' тыс') : String(n);
+const desc = `${t.brandPage(b.name)}: ${ads.length ? `${ads.length} ${lang === 'en' ? 'Instagram/Facebook campaigns' : lang === 'uz' ? 'Instagram/Facebook kampaniyalari' : 'кампаний в Instagram и Facebook'}, ` : ''}${v} ${lang === 'en' ? 'commercials with credits' : lang === 'uz' ? 'rolik' : 'роликов с создателями'}.`;
 ---
-<Base title={t.brandPage(b.name)} description={t.brandPageDesc(b.name, v)} langs={langsBrand(b.slug)} crumbs={[[t.home, D.L('/')], [t.brands, D.L('/brendy/')], [b.name, Astro.url.pathname]]}>
-  <div class="ph"><span class="tagc">{t.brand}</span><h1>{b.name}</h1><p>{t.brandPageLead(v, L.length - v)}</p>{ppl.length > 0 && <div class="chips">{ppl.map((p) => <a class="pill" href={D.L(`/lyudi/${p.slug}/`)}>{p.name} · {p.role}</a>)}</div>}</div>
-  <Feed list={L} carousels={false} />
+<Base title={t.brandPage(b.name)} description={desc} langs={langsBrand(b.slug)} crumbs={[[t.home, D.L('/')], [t.brands, D.L('/brendy/')], [b.name, Astro.url.pathname]]}>
+  <div class="ph"><span class="tagc">{t.brand}</span><h1>{t.brandPage(b.name)}</h1>
+    <p>{[ads.length && `${live.length} ${lang === 'en' ? 'live in Instagram & Facebook' : lang === 'uz' ? 'ta Instagram va Facebook’da efirda' : 'в эфире в Instagram и Facebook'}`, v && `${v} ${lang === 'en' ? 'commercials' : lang === 'uz' ? 'ta rolik' : 'роликов'}`, (L.length - v) && `${L.length - v} ${lang === 'en' ? 'stories' : lang === 'uz' ? 'ta material' : 'материалов'}`].filter(Boolean).join(' · ')}</p>
+    {ppl.length > 0 && <div class="chips">{ppl.map((p) => <a class="pill" href={D.L(`/lyudi/${p.slug}/`)}>{p.name} · {p.role}</a>)}</div>}
+    {makers.length > 0 && <p class="meta">{t.whoMade}: {makers.map((n, k) => <>{k > 0 && ', '}<a href={D.L(`/kto-snimaet/${slug(n)}/`)}>{n}</a></>)}</p>}</div>
+  {ads.length > 0 && <section class="blk"><div class="blk-h"><h2>{t.srcMeta}</h2><a class="more" href={D.L('/vitrina/')}>{t.vitrina} →</a></div>
+    <div class="wall">{ads.slice(0, 15).map((c) => <a class="wc" href={D.L(`/vitrina/${c.id}/`)}><span class="wt">{c.poster && <img src={c.poster} alt="" loading="lazy" width="480" height="600">}<span class={daysOn(c) >= 30 ? 'wd long' : 'wd'}>{c.active ? t.days(daysOn(c)) : t.ended}</span>{c.format === 'video' && <span class="play" aria-hidden="true"></span>}</span><span class="wx"><span class="wh">{headline(c)}</span><span class="wm">{D.fdx(c.start)}</span></span></a>)}</div></section>}
+  {yt.length > 0 && <section class="blk"><div class="blk-h"><h2>YouTube</h2></div>
+    <div class="wall">{yt.map((x) => <a class="wc" href={`https://www.youtube.com/watch?v=${x.yt}`} data-yt={x.yt} data-title={x.title}><span class="wt"><img src={`https://i.ytimg.com/vi/${x.yt}/hqdefault.jpg`} alt="" loading="lazy" width="480" height="360"><span class="wf yt">YouTube</span><span class="wd">{num(x.views)} {t.viewsShort}</span><span class="play" aria-hidden="true"></span></span><span class="wx"><span class="wh">{x.title}</span><span class="wm">{D.fdx(x.published.slice(0, 10))}</span></span></a>)}</div></section>}
+  {L.length > 0 && <section class="blk"><div class="blk-h"><h2>{lang === 'en' ? 'On Aura Media' : lang === 'uz' ? 'Aura Media’da' : 'На Aura Media'}</h2></div><Feed list={L} carousels={false} /></section>}
+  <div class="box blue" style="margin-top:28px"><h3>{t.razborCta}</h3><p>{t.razborCtaP}</p><a class="btn light sm" href={D.L('/razbor/')}>{t.razborBtn}</a></div>
 </Base>

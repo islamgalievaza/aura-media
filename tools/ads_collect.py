@@ -158,6 +158,14 @@ async def main():
         if vid:
             c["yt"] = vid; pathlib.Path(pending.pop(c["id"])).unlink(missing_ok=True); uploads += 1
             (ADS / f"{c['id']}.json").write_text(json.dumps(c, ensure_ascii=False, indent=1), encoding="utf-8")
+    # чистка: превью старше 90 дней удаляем (обложки оставляем навсегда) — хранилище aura-ads-media не растёт бесконечно
+    old = (datetime.date.today() - datetime.timedelta(days=90)).isoformat(); pruned = 0
+    for f in ADS.glob("*.json"):
+        c = json.loads(f.read_text(encoding="utf-8"))
+        if c.get("preview") and c.get("first_seen", TODAY) < old:
+            (MEDIA / "v" / f"{c['id']}.mp4").unlink(missing_ok=True); c["preview"] = None; pruned += 1
+            f.write_text(json.dumps(c, ensure_ascii=False, indent=1), encoding="utf-8")
+    if pruned: print("удалено старых превью:", pruned)
     PENDING.write_text(json.dumps(pending))
     print(f"итог: брендов {len(pages)}, новых кампаний {len(new_ids)}, загружено на YouTube {uploads}, ждут загрузки {max(0, len(queue) - uploads)}")
 

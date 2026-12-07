@@ -63,6 +63,7 @@ function build(lang) {
   const HASH = { kalkulyator: '/kalkulyator/', video: '/video/', lenta: '/', gidy: '/gidy/', brendy: '/brendy/' };
   const fixLinks = (html) => html.replace(/href="#([a-z0-9-]+)"/g, (m, h) => `href="${HASH[h] ? L(lang, HASH[h]) : BY[h] ? url(BY[h]) : L(lang, '/')}"`);
   const fdate = (d) => fdateL(lang, d);
+  const fdx = (d) => fdateL(lang, d, true); // точная дата (для кампаний витрины: 1-е число тоже с днём)
   const tagOf = (i) => (i.type === 'video' ? t.video + ' · ' + w(lang, i.industry || '') : w(lang, rubOf(i)));
 
   const canon = {};
@@ -94,7 +95,7 @@ function build(lang) {
     return [...same, ...more].slice(0, n);
   };
   const byAuthor = (ru) => ITEMS.filter((i) => i.author_ru === ru);
-  return { lang, t, byAuthor, L: (p) => L(lang, p), w: (s) => w(lang, s), ITEMS, PEOPLE, AGENCIES, PRODUCTION: PRODUCTION_RAW, RUBRICS, liveCountries, url, BY, fixLinks, fdate, tagOf, BRANDS, brandItems, topBrands, brandCount, makers, MAKERS, agencyInfo, roles, related };
+  return { lang, t, byAuthor, fdx, L: (p) => L(lang, p), w: (s) => w(lang, s), ITEMS, PEOPLE, AGENCIES, PRODUCTION: PRODUCTION_RAW, RUBRICS, liveCountries, url, BY, fixLinks, fdate, tagOf, BRANDS, brandItems, topBrands, brandCount, makers, MAKERS, agencyInfo, roles, related };
 }
 
 export const DB = { ru: build('ru'), uz: build('uz'), en: build('en') };

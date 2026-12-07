@@ -1,0 +1,41 @@
+---
+// Страница одной кампании витрины: ролик со звуком или картинка, текст объявления, даты, разбор, другие кампании бренда.
+import Base from '../layouts/Base.astro'; import { AGENCY, slug } from '../lib/data.js'; import { full, adsOfBrand } from '../lib/vitrina.js'; import { headline } from '../lib/ads.js'; import { ctx } from '../lib/page.js';
+const { D, t, lang } = ctx(Astro);
+const { c: raw } = Astro.props; const c = full(raw);
+const more = adsOfBrand(raw.brand).filter((x) => x.id !== raw.id).slice(0, 8);
+const an = c.an && (c.an[lang] || c.an.ru);
+const month = D.fdate(c.d0.slice(0, 7) + '-01');
+const PL = { facebook: 'Facebook', instagram: 'Instagram', messenger: 'Messenger', audience_network: 'Audience Network', threads: 'Threads' };
+const title = `${c.b}: ${c.h.slice(0, 70)}`;
+const desc = `${lang === 'en' ? 'Ad' : lang === 'uz' ? 'Reklama' : 'Реклама'} ${c.b} — Instagram / Facebook, ${month}. ${(c.body || '').replace(/\s+/g, ' ').slice(0, 120)}`;
+const ld = { '@context': 'https://schema.org', '@type': c.f === 'video' ? 'VideoObject' : 'CreativeWork', name: title, description: desc, thumbnailUrl: c.po ? [c.po] : undefined,
+  uploadDate: c.d0, datePublished: c.d0, inLanguage: lang, ...(c.yt ? { embedUrl: `https://www.youtube.com/embed/${c.yt}`, contentUrl: `https://www.youtube.com/watch?v=${c.yt}` } : {}),
+  ...(c.dur ? { duration: `PT${c.dur}S` } : {}), publisher: { '@type': 'Organization', name: 'Aura Media' }, about: { '@type': 'Brand', name: c.b } };
+const live = c.vs && (!c.vx || Date.parse(c.vx + 'Z') > Date.now() + 864e5);
+const brandUrl = D.L(`/brendy/${slug(c.b)}/`);
+---
+<Base title={title} description={desc} image={c.po || undefined} type="video.other" jsonld={ld} crumbs={[[t.home, D.L('/')], [t.vitrina, D.L('/vitrina/')], [c.b, brandUrl], [c.h.slice(0, 50), Astro.url.pathname]]}>
+  <div class="vp">
+    <div class="vp-media">{c.yt ? <button class="player vert" type="button" data-yt={c.yt} aria-label={`${t.watch}: ${c.h}`}>{c.po && <img src={c.po} alt="" width="480" height="600">}<span class="go">{t.watch}</span></button>
+      : c.f === 'video' ? <video src={live ? c.vs : c.pr} poster={c.po} controls playsinline preload="none" data-fresh={live ? '1' : '0'} data-id={c.id}></video>
+      : c.po && <img src={c.po} alt={c.h} width="480" height="600">}</div>
+    <div class="vp-tx">
+      <div class="pillrow"><a class="pill" href={brandUrl}>{c.b}</a><span class="pill">{D.w(c.co)}</span>{c.p.map((p) => <span class="pill">{PL[p.toLowerCase()] || p}</span>)}</div>
+      <h1>{c.h}</h1>
+      {c.body && <div class="vm-copy">{c.body}</div>}
+      <dl class="kv"><dt>{t.onAirFrom}</dt><dd>{D.fdx(c.d0)}{c.a ? ` · ${t.days(c.d)}` : ` · ${t.ended}`}</dd><dt>{t.versions}</dt><dd>{c.v}</dd>{c.cta && <><dt>{t.button}</dt><dd>«{c.cta}»{c.dom && ` → ${c.dom}`}</dd></>}</dl>
+      {an && <div class="vm-take"><b>{t.analysisH}.</b> {an}</div>}
+      <p class="meta"><a href={c.lib} target="_blank" rel="noopener nofollow">{t.watchMeta} ↗</a></p>
+      <div class="box blue"><h3>{t.razborCta}</h3><p>{t.razborCtaP}</p><a class="btn light sm" href={D.L('/razbor/')}>{t.razborBtn}</a></div>
+    </div>
+  </div>
+  {more.length > 0 && <section class="blk"><div class="blk-h"><h2>{t.moreBrand}: {c.b}</h2><a class="more" href={brandUrl}>{t.brand} →</a></div>
+    <div class="wall">{more.map((x) => <a class="wc" href={D.L(`/vitrina/${x.id}/`)}><span class="wt">{x.poster && <img src={x.poster} alt="" loading="lazy" width="480" height="600">}{x.format === 'video' && <span class="play" aria-hidden="true"></span>}</span><span class="wx"><span class="wh">{headline(x)}</span><span class="wm">{D.fdx(x.start)}</span></span></a>)}</div></section>}
+  <script>
+    // если прямая ссылка на ролик устарела — берём свежую из данных витрины
+    const v = document.querySelector('.vp-media video[data-fresh="0"]');
+    if (v) fetch(`/vitrina/c/${v.dataset.id}.json`).then((r) => r.json()).then((c) => { if (c.vs && (!c.vx || Date.parse(c.vx + 'Z') > Date.now())) { v.src = c.vs; } }).catch(() => {});
+    document.querySelectorAll('.player').forEach((b) => b.addEventListener('click', () => { const f = document.createElement('iframe'); f.src = `https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0&playsinline=1`; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; b.replaceChildren(f); }, { once: true }));
+  </script>
+</Base>

@@ -253,6 +253,15 @@ Deno.serve(async (req) => {
     // очередь из репозитория: редакторы кладут черновики в social/queue/*.json и публикуют (push),
     // GitHub дёргает api=sync, функция сама читает публичный репозиторий. Ключей у редакторов не нужно.
     if (api === "sync") return json(await syncQueue());
+    // заявка с сайта «Разберём вашу рекламу бесплатно» → сообщение обоим редакторам (ничего не хранится)
+    if (api === "lead" && req.method === "POST") {
+      const b = await req.json().catch(() => ({}));
+      const f = (k: string, n = 300) => String(b[k] ?? "").trim().slice(0, n);
+      if (f("hp") || !f("contact") || !(f("link") || f("task"))) return json({ ok: true }); // ловушка для ботов / пустая форма
+      const text = `🔥 <b>Заявка на разбор рекламы</b>\n\n<b>Имя:</b> ${esc(f("name", 80))}\n<b>Компания:</b> ${esc(f("company", 120))}\n<b>Связь:</b> ${esc(f("contact", 120))}\n<b>Ролик/аккаунт:</b> ${esc(f("link", 300))}\n<b>Задача:</b> ${esc(f("task", 800))}\n\n<i>auramedia.uz${esc(f("page", 120))} · ${esc(f("lang", 4))}</i>`;
+      for (const c of await reviewers()) await tg("sendMessage", { chat_id: c, text, parse_mode: "HTML", link_preview_options: { is_disabled: true } });
+      return json({ ok: true });
+    }
     // мини-приложение
     const user = await miniUser(req.headers.get("x-init-data"));
     if (!user) return json({ error: "Откройте из Telegram-бота" }, 401);

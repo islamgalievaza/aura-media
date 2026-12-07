@@ -33,8 +33,9 @@ const MONTHS = {
   uz: ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avgust', 'sentyabr', 'oktyabr', 'noyabr', 'dekabr'],
   en: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
 };
-export function fdateL(lang, d) {
+export function fdateL(lang, d, exact = false) {
   const [y, m, dd] = d.split('-').map(Number); const M = m ? MONTHS[lang][m - 1] : '';
+  if (exact && dd) return lang === 'uz' ? `${y}-yil ${dd}-${M}` : `${dd} ${M} ${y}`;
   if (lang === 'uz') return `${y}-yil` + (M ? ` ${dd > 1 ? dd + '-' : ''}${M}` : '');
   return (dd > 1 ? dd + ' ' : '') + (M ? M + ' ' : '') + y;
 }
@@ -54,6 +55,11 @@ export const RUB_TEXT = {
 // надписи интерфейса
 export const T = {
   ru: {
+    razborTitle: 'Бесплатный разбор вашей рекламы', razborDesc: 'Пришлите рекламный ролик, баннер или ссылку на аккаунт — стратеги Aura Agency бесплатно разберут, что работает, а что нет, и что поправить.',
+    razborLead: 'Пришлите ролик, баннер или ссылку на Instagram бренда. Стратеги Aura Agency посмотрят его так же, как мы разбираем рекламу в витрине, и напишут вам в течение двух рабочих дней: что работает, что мешает и что поправить в первую очередь.',
+    razborWhat: [['Идея и хук', 'Цепляет ли первые 3 секунды, понятно ли без звука.'], ['Сообщение', 'Что человек должен запомнить и сделать.'], ['Сравнение', 'Как это выглядит рядом с рекламой конкурентов из витрины.']],
+    fName: 'Ваше имя', fCompany: 'Компания или бренд', fContact: 'Telegram или телефон', fLink: 'Ссылка на ролик, баннер или аккаунт', fTask: 'Что хотите улучшить? (необязательно)', fSend: 'Отправить на разбор', fSent: 'Заявка отправлена. Напишем вам в течение двух рабочих дней.', fErr: 'Не получилось отправить. Напишите нам в Telegram @auramedia_asia.', fNeed: 'Укажите, как с вами связаться, и ссылку или задачу.', fPrivacy: 'Отправляя форму, вы соглашаетесь, что мы свяжемся с вами по указанным контактам. Данные никуда не передаются.',
+    razborCta: 'Разберём вашу рекламу бесплатно', razborCtaP: 'Пришлите ролик или ссылку на аккаунт — редакция и стратеги Aura Agency скажут, что работает, а что нет.', razborBtn: 'Получить разбор', openCampaign: 'Страница кампании',
     srcAll: 'Всё', srcMeta: 'Instagram и Facebook', srcYt: 'YouTube', sortPop: 'Самое заметное', viewsShort: 'просмотров', vitrinaLead: 'Новые рекламные кампании брендов Центральной Азии: Instagram и Facebook из библиотеки рекламы Meta, ролики с YouTube-каналов брендов. Обновляется каждый день.',
     vitrinaCta: 'Нужна реклама, которую досматривают до конца? Aura Agency: стратегия, идея, продакшен.',
     vitrina: 'Витрина рекламы', vitrinaTitle: 'Витрина рекламы брендов Центральной Азии', vitrinaDesc: 'Новая реклама брендов Узбекистана, Казахстана и Кыргызстана в Instagram, Facebook и на YouTube: смотрите прямо на Aura Media, с текстом, датой запуска и разбором.',
@@ -100,6 +106,11 @@ export const T = {
       p: ['Идея, препродакшен, съёмка, пост', 'Доп. съёмочные дни', 'Люди в кадре', 'Локации', 'Графика', 'Срочность'] },
   },
   uz: {
+    razborTitle: 'Reklamangizni bepul tahlil qilish', razborDesc: 'Reklama roligi, banner yoki akkaunt havolasini yuboring — Aura Agency strateglari nima ishlayotganini, nima xalaqit berayotganini va nimani tuzatish kerakligini bepul aytib beradi.',
+    razborLead: 'Rolik, banner yoki brendning Instagram havolasini yuboring. Aura Agency strateglari uni vitrinadagi reklamalar kabi koʻrib chiqadi va ikki ish kuni ichida yozadi: nima ishlayapti, nima xalaqit beryapti va birinchi navbatda nimani tuzatish kerak.',
+    razborWhat: [['Gʻoya va hook', 'Birinchi 3 soniya ushlab qoladimi, ovozsiz tushunarlimi.'], ['Xabar', 'Odam nimani eslab qolishi va nima qilishi kerak.'], ['Taqqoslash', 'Vitrinadagi raqobatchilar reklamasi yonida qanday koʻrinadi.']],
+    fName: 'Ismingiz', fCompany: 'Kompaniya yoki brend', fContact: 'Telegram yoki telefon', fLink: 'Rolik, banner yoki akkaunt havolasi', fTask: 'Nimani yaxshilamoqchisiz? (ixtiyoriy)', fSend: 'Tahlilga yuborish', fSent: 'Ariza yuborildi. Ikki ish kuni ichida yozamiz.', fErr: 'Yuborib boʻlmadi. Telegramda @auramedia_asia ga yozing.', fNeed: 'Aloqa usulini va havola yoki vazifani koʻrsating.', fPrivacy: 'Formani yuborib, koʻrsatilgan kontaktlar orqali siz bilan bogʻlanishimizga rozilik bildirasiz. Maʼlumotlar hech kimga berilmaydi.',
+    razborCta: 'Reklamangizni bepul tahlil qilamiz', razborCtaP: 'Rolik yoki akkaunt havolasini yuboring — tahririyat va Aura Agency strateglari nima ishlayotganini va nima ishlamayotganini aytadi.', razborBtn: 'Tahlil olish', openCampaign: 'Kampaniya sahifasi',
     srcAll: 'Hammasi', srcMeta: 'Instagram va Facebook', srcYt: 'YouTube', sortPop: 'Eng koʻzga koʻringan', viewsShort: 'koʻrish', vitrinaLead: 'Markaziy Osiyo brendlarining yangi reklama kampaniyalari: Meta reklama kutubxonasidan Instagram va Facebook, brendlarning YouTube kanallaridan roliklar. Har kuni yangilanadi.',
     vitrinaCta: 'Oxirigacha koʻriladigan reklama kerakmi? Aura Agency: strategiya, gʻoya, prodakshn.',
     vitrina: 'Reklama vitrinasi', vitrinaTitle: 'Markaziy Osiyo brendlari reklama vitrinasi', vitrinaDesc: 'Oʻzbekiston, Qozogʻiston va Qirgʻiziston brendlarining Instagram va Facebook’dagi roliklari va eʼlonlari: matn, ishga tushgan sana va tahlil bilan — toʻgʻridan-toʻgʻri Aura Media’da.',
@@ -146,6 +157,11 @@ export const T = {
       p: ['Gʻoya, preprodakshn, suratga olish, post', 'Qoʻshimcha suratga olish kunlari', 'Kadrdagi odamlar', 'Lokatsiyalar', 'Grafika', 'Shoshilinchlik'] },
   },
   en: {
+    razborTitle: 'Free review of your advertising', razborDesc: 'Send a commercial, banner or account link — Aura Agency strategists will review for free what works, what gets in the way and what to fix.',
+    razborLead: 'Send a commercial, a banner or a link to the brand’s Instagram. Aura Agency strategists will look at it the way we analyse ads in the showcase and reply within two working days: what works, what gets in the way, what to fix first.',
+    razborWhat: [['Idea and hook', 'Do the first 3 seconds grab attention, does it work without sound.'], ['Message', 'What people should remember and do.'], ['Benchmark', 'How it looks next to competitors’ ads in the showcase.']],
+    fName: 'Your name', fCompany: 'Company or brand', fContact: 'Telegram or phone', fLink: 'Link to the commercial, banner or account', fTask: 'What do you want to improve? (optional)', fSend: 'Send for review', fSent: 'Sent. We will get back to you within two working days.', fErr: 'Could not send. Message us on Telegram @auramedia_asia.', fNeed: 'Add how to reach you and a link or a task.', fPrivacy: 'By sending the form you agree that we will contact you using these details. We do not share them.',
+    razborCta: 'Free review of your ads', razborCtaP: 'Send us a commercial or an account link — our editors and Aura Agency strategists will tell you what works and what does not.', razborBtn: 'Get a review', openCampaign: 'Campaign page',
     srcAll: 'All', srcMeta: 'Instagram & Facebook', srcYt: 'YouTube', sortPop: 'Most notable', viewsShort: 'views', vitrinaLead: 'New ad campaigns from Central Asian brands: Instagram and Facebook from the Meta Ad Library, commercials from brands’ YouTube channels. Updated daily.',
     vitrinaCta: 'Need ads people watch to the end? Aura Agency: strategy, idea, production.',
     vitrina: 'Ad showcase', vitrinaTitle: 'Central Asian brands ad showcase', vitrinaDesc: 'Commercials and ads from brands in Uzbekistan, Kazakhstan and Kyrgyzstan on Instagram and Facebook — watch them on Aura Media with copy, launch date and analysis.',
