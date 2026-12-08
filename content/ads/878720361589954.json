@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "TBC Bank Uzbekistan продвигает бизнес-счёт, который открывается онлайн за несколько минут, и приложение TBC Biznes для платежей и выписок без визитов в банк. Приём — экономия времени предпринимателя как главный аргумент. Аудитория — малый бизнес; объявление работает с апреля, что говорит о постоянной, а не сезонной кампании.",
+  "uz": "TBC Bank Uzbekistan bir necha daqiqada onlayn ochiladigan biznes-hisobni va bankka bormasdan toʻlovlar hamda koʻchirmalar uchun TBC Biznes ilovasini targʻib qiladi. Usul — tadbirkor vaqtini tejash asosiy dalil sifatida. Auditoriya — kichik biznes; eʼlon apreldan beri ishlamoqda, bu mavsumiy emas, doimiy kampaniya ekanini koʻrsatadi.",
+  "en": "TBC Bank Uzbekistan promotes a business account opened online in minutes and the TBC Biznes app for payments and statements without visiting a branch. The device is saving the entrepreneur's time as the main argument. The audience is small business; the ad has been running since April, which points to an always-on rather than seasonal campaign."
+ },
  "ads": [
   "26597145983250439"
  ],

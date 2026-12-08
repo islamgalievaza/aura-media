@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "FlyArystan зовёт пройти опрос о восприятии бренда — всего 7 вопросов, ссылка ведёт на форму youform. Это не продажа, а исследование: реклама используется как канал сбора мнений. Наблюдение: короткое обещание «всего 7 вопросов» снижает барьер для участия.",
+  "uz": "FlyArystan brend haqidagi tasavvur boʻyicha soʻrovnomadan oʻtishga chaqiradi — atigi 7 ta savol, havola youform shakliga olib boradi. Bu sotuv emas, tadqiqot: reklama fikr yigʻish kanali sifatida ishlatiladi. Kuzatuv: «atigi 7 ta savol» degan qisqa vaʼda ishtirok etish toʻsigʻini pasaytiradi.",
+  "en": "FlyArystan invites people to take a brand perception survey — just 7 questions, with the link leading to a youform form. This is research, not selling: advertising is used as a channel for collecting opinions. Observation: the short promise of \"just 7 questions\" lowers the barrier to taking part."
+ },
  "ads": [
   "4678262292444046"
  ],

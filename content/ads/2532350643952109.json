@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Korzinka запускает новогодний розыгрыш семи автомобилей Chevrolet от UzAvto — шести Tracker и одного Equinox PHEV; участие подтверждается в приложении и по карте Korzinka Plus, а покупка продукции Colgate даёт дополнительные шансы. Приём — крупный приз и партнёрство сразу с двумя брендами. Наблюдение: механика переводит покупателей в приложение и программу лояльности.",
+  "uz": "Korzinka UzAvtodan yettita Chevrolet avtomobili — oltita Tracker va bitta Equinox PHEV — boʻyicha yangi yil oʻyinini boshlaydi; ishtirok ilovada va Korzinka Plus kartasi orqali tasdiqlanadi, Colgate mahsulotlarini xarid qilish esa qoʻshimcha imkoniyat beradi. Usul — katta sovrin va bir vaqtning oʻzida ikki brend bilan hamkorlik. Kuzatuv: mexanika xaridorlarni ilovaga va sodiqlik dasturiga olib oʻtadi.",
+  "en": "Korzinka launches a New Year prize draw for seven Chevrolet cars from UzAvto — six Trackers and one Equinox PHEV; entry is confirmed in the app and via the Korzinka Plus card, and buying Colgate products gives extra chances. The device is a big prize plus partnerships with two brands at once. Observation: the mechanic moves shoppers into the app and the loyalty programme."
+ },
  "ads": [
   "2601229547047902"
  ],

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Yandex Go даёт минимум текста — «Идеальный мэтч» на узбекском и русском — и переносит смысл в видео, ссылка ведёт в приложение. Приём — эмоциональная подпись вместо условий акции. Наблюдение: такой формат рассчитан на то, что зритель досмотрит ролик, а не прочитает текст.",
+  "uz": "Yandex Go minimal matn beradi — oʻzbek va rus tillarida «Mukammal uygʻunlik» — va mazmunni videoga koʻchiradi, havola ilovaga olib boradi. Usul — aksiya shartlari oʻrniga emotsional imzo. Kuzatuv: bunday format tomoshabin matnni oʻqishiga emas, rolikni oxirigacha koʻrishiga moʻljallangan.",
+  "en": "Yandex Go keeps the copy minimal — \"The perfect match\" in Uzbek and Russian — and moves the meaning into the video, with the link leading to the app. The device is an emotional caption instead of promo terms. Observation: this format counts on the viewer watching the clip rather than reading the text."
+ },
  "ads": [
   "1183249481316606"
  ],

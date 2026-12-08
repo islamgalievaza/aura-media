@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Mediapark продлевает акцию «Barakali tun» со скидками до 70% на 5–6 декабря и объясняет это просьбами покупателей и холодной погодой, из-за которой не все успели прийти. Приём — продление как новость и повод «не упустить второй шанс», плюс оплата наличными или рассрочкой без первоначального взноса. Похоже, рассчитано на покупателей техники перед Новым годом.",
+  "uz": "Mediapark 70% gacha chegirmali «Barakali tun» aksiyasini 5–6-dekabrga uzaytiradi va buni xaridorlar talabi hamda hamma ulgurmagan sovuq havo bilan izohlaydi. Usul — uzaytirishni yangilik va «ikkinchi imkoniyatni qoʻldan boy bermaslik» bahonasiga aylantirish, qoʻshimcha ravishda naqd yoki boshlangʻich toʻlovsiz muddatli toʻlov. Koʻrinishidan, Yangi yil oldidan texnika xaridorlariga moʻljallangan.",
+  "en": "Mediapark extends its \"Barakali tun\" promo with up to 70% off to 5–6 December, citing customer requests and the cold weather that kept some shoppers away. The device is to frame the extension as news and a \"don't miss your second chance\" moment, plus payment in cash or instalments with no down payment. It seems aimed at electronics shoppers ahead of New Year."
+ },
  "ads": [
   "2896508970728629"
  ],

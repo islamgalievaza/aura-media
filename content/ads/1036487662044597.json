@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Yandex Go продвигает акцию 1+1 в разделе «Еда»: тандырный лаваш и напиток от Oqtepa Lavash, второй — бесплатно. Приём — коллаборация с популярной сетью и простой оффер, текст дублируется на узбекском и русском. Наблюдение: сервис использует узнаваемый бренд партнёра, чтобы привести людей в доставку еды внутри приложения.",
+  "uz": "Yandex Go «Taomlar» boʻlimida 1+1 aksiyasini targʻib qiladi: Oqtepa Lavashʼdan tandir lavash va ichimlik, ikkinchisi — bepul. Usul — mashhur tarmoq bilan hamkorlik va oddiy taklif, matn oʻzbek va rus tillarida takrorlanadi. Kuzatuv: servis ilova ichidagi taom yetkazib berishga odamlarni olib kelish uchun hamkorning taniqli brendidan foydalanadi.",
+  "en": "Yandex Go promotes a 1+1 deal in its Food section: tandoor lavash and a drink from Oqtepa Lavash, the second one free. The device is a collaboration with a popular chain and a simple offer, with the copy in both Uzbek and Russian. Observation: the service uses a partner's well-known brand to bring people into in-app food delivery."
+ },
  "ads": [
   "1201272915565515"
  ],

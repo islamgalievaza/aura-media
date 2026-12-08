@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Авиата (страница Freedom Travel) на казахском и русском зовёт подписаться на рассылку: скидки и акции, новости путешествий, подборки выгодных билетов и статьи блога. Приём — честно перечислить, что будет в письмах. Наблюдение: реклама работает на собственный канал связи с аудиторией, а не на разовую продажу.",
+  "uz": "Aviata (Freedom Travel sahifasi) qozoq va rus tillarida xabarnomaga obuna boʻlishga chaqiradi: chegirmalar va aksiyalar, sayohat yangiliklari, arzon chiptalar saylanmasi va blog maqolalari. Usul — xatlarda nima boʻlishini ochiq sanab oʻtish. Kuzatuv: reklama bir martalik sotuvga emas, auditoriya bilan oʻz aloqa kanalini qurishga ishlaydi.",
+  "en": "Aviata (the Freedom Travel page), in Kazakh and Russian, invites people to subscribe to its newsletter: discounts and promos, travel news, curated cheap fares and blog articles. The device is to list plainly what the emails will contain. Observation: the ad builds the brand's own channel to its audience rather than chasing a one-off sale."
+ },
  "ads": [
   "1137639971918513"
  ],

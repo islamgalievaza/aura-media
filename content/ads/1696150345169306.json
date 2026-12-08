@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@clickuz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Click продвигает платную функцию мониторинга: все карты в одном отчёте за 4 999 сумов. Приём — понятная польза и конкретная цена прямо в тексте, кнопка — установить приложение. Аудитория — пользователи с несколькими банковскими картами; объявление работает с мая.",
+  "uz": "Click pullik monitoring funksiyasini targʻib qiladi: barcha kartalar bitta hisobotda, 4 999 soʻmga. Usul — tushunarli foyda va matnning oʻzida aniq narx, tugma — ilovani oʻrnatish. Auditoriya — bir nechta bank kartasi bor foydalanuvchilar; eʼlon maydan beri ishlamoqda.",
+  "en": "Click promotes a paid monitoring feature: all your cards in one report for 4,999 sum. The device is a clear benefit with the exact price right in the copy, and the button installs the app. The audience is users with several bank cards; the ad has been running since May."
+ },
  "ads": [
   "1311207190983065"
  ],

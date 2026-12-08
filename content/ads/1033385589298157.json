@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Paynet обращается к геймерам: пополнение Steam картой Uzcard или Humo с кешбэком до 12,2% на первое пополнение, баланс сразу попадает на аккаунт. Приём — начать с узнаваемого факта («Steam есть почти у каждого геймера») и сразу дать эксклюзивный оффер. Объявление идёт в двух версиях — на русском и узбекском, кнопка ведёт на установку приложения.",
+  "uz": "Paynet geymerlarga murojaat qiladi: Uzcard yoki Humo kartasi bilan Steamʼni toʻldirish, birinchi toʻldirishga 12,2% gacha keshbek, balans darhol hisobga tushadi. Usul — tanish faktdan («deyarli har bir geymerda Steam bor») boshlab, darhol eksklyuziv taklif berish. Eʼlon ikki variantda — rus va oʻzbek tillarida, tugma ilovani oʻrnatishga olib boradi.",
+  "en": "Paynet targets gamers: top up Steam with an Uzcard or Humo card and get up to 12.2% cashback on the first top-up, with the balance going straight to the account. The device is to open with a familiar fact (\"almost every gamer has Steam\") and follow with an exclusive offer. The ad runs in two versions — Russian and Uzbek — and the button leads to the app install."
+ },
  "ads": [
   "1091920486829745"
  ],

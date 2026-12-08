@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-07",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif анонсирует возвращение акции «Alif Juma»: наценка на рассрочку для техники и электроники станет до 50% ниже. Приём — тизер «скоро начнётся» с узнаваемым названием акции, кнопка ведёт в Google Play. Похоже, рассчитано на тех, кто откладывает покупку техники и ждёт выгодной рассрочки.",
+  "uz": "Alif «Alif Juma» aksiyasi qaytishini eʼlon qiladi: texnika va elektronika uchun nasiya ustamasi 50% gacha arzonlashadi. Usul — taniqli aksiya nomi bilan «tez kunda boshlanadi» tizeri, tugma Google Playʼga olib boradi. Koʻrinishidan, texnika xaridini kechiktirib, foydali nasiyani kutayotganlarga moʻljallangan.",
+  "en": "Alif announces the return of its \"Alif Juma\" promo: the instalment mark-up on appliances and electronics will be up to 50% lower. The device is a \"starting soon\" teaser built on a familiar promo name, with the button leading to Google Play. It seems aimed at people putting off an electronics purchase while waiting for a better instalment deal."
+ },
  "ads": [
   "2208330339788195"
  ],

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Payme предлагает купить авиабилеты в payme travel в рассрочку на 3 месяца без первоначального взноса, первый платёж — через месяц. Приём — снять последний барьер: «билеты уже нашли — осталось купить». Наблюдение: в отличие от кешбэк-объявлений, здесь ставка на тех, кого останавливает разовая сумма.",
+  "uz": "Payme payme travel orqali aviachiptalarni boshlangʻich toʻlovsiz 3 oyga muddatli toʻlovga sotib olishni taklif qiladi, birinchi toʻlov — bir oydan keyin. Usul — soʻnggi toʻsiqni olib tashlash: «chiptalar topildi — faqat sotib olish qoldi». Kuzatuv: keshbekli eʼlonlardan farqli oʻlaroq, bu yerda urgʻu bir martalik summa toʻxtatib qoʻyadiganlarga qaratilgan.",
+  "en": "Payme offers flights in payme travel on a 3-month instalment plan with no down payment, the first payment due in a month. The device is removing the last barrier: \"you've found the tickets — now just buy them\". Observation: unlike the cashback ads, this one targets people put off by the one-off cost."
+ },
  "ads": [
   "1901753090995792"
  ],

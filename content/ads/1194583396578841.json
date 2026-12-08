@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Korzinka публикует еженедельную подборку «супер цен» в новогоднем оформлении и предлагает два пути: прийти в магазин или заказать доставку через Korzinka Go за 59 минут. Приём — регулярная рубрика скидок, к которой покупатель привыкает. Аудитория — семьи, которые закупаются продуктами каждую неделю.",
+  "uz": "Korzinka yangi yil bezagida haftalik «super narxlar» saylanmasini eʼlon qiladi va ikki yoʻl taklif etadi: doʻkonga kelish yoki Korzinka Go orqali 59 daqiqada yetkazib berishga buyurtma berish. Usul — xaridor odatlanadigan muntazam chegirmalar rubrikasi. Auditoriya — har hafta oziq-ovqat xarid qiladigan oilalar.",
+  "en": "Korzinka posts its weekly \"super prices\" selection in New Year styling and offers two routes: visit a store or order delivery via Korzinka Go in 59 minutes. The device is a regular discount feature that shoppers get used to. The audience is families doing a weekly grocery shop."
+ },
  "ads": [
   "2406817046722945",
   "2665337893879255"

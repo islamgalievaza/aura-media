@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Freedom (страница Freedom Travel) запускает карусель с одной фразой на казахском — «Напишите нам» — и кнопкой WhatsApp. Приём — сразу перевести человека в переписку, где консультант подберёт предложение. Наблюдение: текста почти нет, вся продажа вынесена в мессенджер.",
+  "uz": "Freedom (Freedom Travel sahifasi) qozoq tilida bitta ibora — «Bizga yozing» — va WhatsApp tugmasi bilan karusel ishga tushiradi. Usul — odamni darhol yozishmaga oʻtkazish, u yerda maslahatchi taklif tanlab beradi. Kuzatuv: matn deyarli yoʻq, butun sotuv messenjerga chiqarilgan.",
+  "en": "Freedom (the Freedom Travel page) runs a carousel with a single Kazakh line — \"Write to us\" — and a WhatsApp button. The device is to move people straight into a chat where a consultant picks an offer. Observation: there is almost no copy; the whole sale happens in the messenger."
+ },
  "ads": [
   "1922353838431051"
  ],

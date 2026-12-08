@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Kazakhstan зовёт скачать приложение Janymda, играть и получать награды. Приём — геймификация как причина установить сервисное приложение оператора. Похоже, рассчитано на действующих абонентов; объявление работает с конца августа.",
+  "uz": "Beeline Kazakhstan Janymda ilovasini yuklab olib, oʻynash va mukofotlar olishga chaqiradi. Usul — operatorning servis ilovasini oʻrnatish sababi sifatida geymifikatsiya. Koʻrinishidan, amaldagi abonentlarga moʻljallangan; eʼlon avgust oxiridan beri ishlamoqda.",
+  "en": "Beeline Kazakhstan invites people to download the Janymda app, play and earn rewards. The device is gamification as a reason to install the operator's service app. It seems aimed at existing subscribers; the ad has been running since late August."
+ },
  "ads": [
   "1035119235813416"
  ],
