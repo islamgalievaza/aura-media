@@ -23,7 +23,7 @@ Aura Media (https://auramedia.uz) — медиа о рекламе, бренда
 | Посты брендов в Instagram | `content/social/instagram.json`, картинки `public/ig/` (в git нет) | собирает `tools/ig_collect.py` при каждой выкладке; бренды — поле `instagram` в `content/meta/pages.json`; токен — секрет GitHub `META_TOKEN` = вечный токен системного пользователя aura-radar (Instagram @auramedia.asia, портфолио auramedia.asia; на Mac `~/.meta_aura_key`) |
 | Посты соцсетей | `social/` | см. `social/Стиль постов v1.0.md` |
 | Черновики для соцсетей | `social/queue/<дата-тема>.json`, картинки — `social/queue/img/<тема>/` | после «Опубликуй» сами уходят в бот согласования |
-| Код бота согласования | `review/` | выкладывает только Азамат |
+| Код бота согласования | `review/` | проект Supabase `aura-media` (`zsdtutbqiyrzwrzhqlql`, организация Aura Media); push правки в `review/supabase/functions/` — GitHub выложит сам, вручную `zsh review/tools/deploy.sh` (ключ `~/.supabase_aura_key`) |
 
 Рубрики новостей: Кампании, Брендинг, Digital, Рынок, Фестивали, Индустрия, Мнение. Страны: Узбекистан, Казахстан, Кыргызстан, Таджикистан, Туркменистан, Центральная Азия.
 
@@ -80,7 +80,7 @@ Aura Media (https://auramedia.uz) — медиа о рекламе, бренда
 5. Опубликуй. GitHub сам ещё раз проверит сайт: если проверка не прошла, сайт НЕ выложится, а в github.com/islamgalievaza/aura-media/actions будет красная ошибка — исправь и опубликуй снова.
 6. Большие переделки (новый дизайн главной, новая структура меню) — сначала в отдельной ветке: `git checkout -b redesign-<что>`, публикуй её (`git push -u origin redesign-<что>`) и покажи второму редактору; в main — после «ок».
 
-Нельзя из этого репозитория (только у Азамата): настройки GitHub, домен и DNS (Billur), бот согласования на Supabase, Яндекс Метрика и Search Console.
+Нельзя из этого репозитория (только у Азамата): настройки GitHub, домен и DNS (Billur), Search Console. Бот согласования (Supabase, организация Aura Media) и Яндекс Метрика доступны обоим.
 
 ## Первый запуск на новом Mac
 `zsh tools/setup-mac.sh` — ставит node в `~/.local`, зависимости сайта и проверяет доступ к GitHub.
