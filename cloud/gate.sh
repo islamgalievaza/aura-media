@@ -10,7 +10,7 @@ case "$1" in
   reklama-nedeli) ls content/stati/reklama-nedeli-*.md >/dev/null 2>&1 && \
                   [ -n "$(find content/stati -name 'reklama-nedeli-*.md' -newermt "$(TZ=Asia/Tashkent date -d '-5 days' +%F 2>/dev/null || date -v-5d +%F)")" ] && \
                   { echo "Реклама недели уже вышла на этой неделе"; exit 3; } ;;
-  seo)          git log --since='5 days ago' -p -- social/auto/seo-topics.md | grep -q '^+.*~~' && { echo "Статья под поиск на этой неделе уже была"; exit 3; } ;;
+  seo)          git log --since='5 days ago' -p -- social/auto/seo-topics.md | grep -q '^+- ~~' && { echo "Статья под поиск на этой неделе уже была"; exit 3; } ;;
   radar-desk)   python3 -I - <<'PY' || exit 3
 import json, sys, urllib.request
 seen = set(json.load(open("social/auto/radar-seen.json"))["yt"])
