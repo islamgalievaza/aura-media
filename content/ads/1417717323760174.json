@@ -1,0 +1,31 @@
+{
+ "id": "1417717323760174",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1680410980547254"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Покупки по всему Узбекистану — с приятным бонусом! \nЗакажите карту прямо в приложении, а мы бесплатно выпустим и привезём. Оплачивайте ею все покупки и получайте 5% кешбэка весь первый месяц",
+ "title": "Закажите карту",
+ "cta": "Заказать",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1417717323760174.webp"
+}

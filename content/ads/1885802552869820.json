@@ -1,0 +1,29 @@
+{
+ "id": "1885802552869820",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "2592675117886548"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Получите скидку 5% на любые покупки в магазинах idea при оплате картой TBC Osmon. Выпуск и доставка карты — бесплатно",
+ "title": "Скидка 5% в Idea с TBC Osmon",
+ "cta": "Подробнее",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "app.tbcbank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1885802552869820.webp"
+}

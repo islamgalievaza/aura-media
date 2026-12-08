@@ -11,13 +11,15 @@
   "en": "Payme sells flights in payme travel with cashback: 10% in the headline, up to 15% in the copy. The device is an emotional hook (\"time to give yourself a break\") plus money back. It seems aimed at payment app users being moved into the new booking service."
  },
  "ads": [
-  "1134012176092063"
+  "1134012176092063",
+  "1378135857608330"
  ],
  "versions": 2,
- "start": "2026-12-05",
- "last_seen": "2026-12-07",
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
  "active": true,
  "platforms": [
+  "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
   "THREADS"
@@ -26,8 +28,8 @@
  "catalog": false,
  "body": "O‘zingizga biroz dam berib, sayohatga chiqishning ayni vaqti! payme travel’da hamyonbop aviabiletlarni xarid qiling — 15% gacha keshbek qaytaramiz",
  "title": "10% keshbekli aviachiptalar",
- "cta": "Узнать больше",
- "link_domain": "payme.uz",
+ "cta": "Установить",
+ "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1813267429952446.webp",
  "video_src": null,
  "video_exp": null

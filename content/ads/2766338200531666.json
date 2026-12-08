@@ -1,0 +1,31 @@
+{
+ "id": "2766338200531666",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1381467680601746"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Больше не нужно хранить бумажные чеки и искать терминалы. Оплачивайте контракт в payme, получайте кешбэк каждый раз и храните все чеки в приложении\n\nУстановите payme перейдя по кнопке",
+ "title": "Оплачиваете контракт частями или сразу —\nкаждый раз будем возвращать 1% кешбэком",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2766338200531666.webp"
+}

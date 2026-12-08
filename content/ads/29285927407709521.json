@@ -1,0 +1,33 @@
+{
+ "id": "29285927407709521",
+ "brand": "Kcell",
+ "page_id": "352760321565877",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1135182232632206",
+  "1637160267883036",
+  "1985601276181599",
+  "890421497463631"
+ ],
+ "versions": 4,
+ "start": "2026-11-23",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Сымсыз үй интернеті",
+ "title": "promo.activ.kz",
+ "cta": "Подробнее",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "promo.activ.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/29285927407709521.webp"
+}

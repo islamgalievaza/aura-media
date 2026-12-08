@@ -7,21 +7,24 @@
  "first_seen": "2026-12-07",
  "analysis": null,
  "ads": [
+  "3107576596258542",
   "3326720047520459"
  ],
  "versions": 2,
  "start": "2026-12-04",
- "last_seen": "2026-12-07",
+ "last_seen": "2026-12-08",
  "active": true,
  "platforms": [
+  "AUDIENCE_NETWORK",
   "FACEBOOK",
-  "INSTAGRAM"
+  "INSTAGRAM",
+  "THREADS"
  ],
  "format": "carousel",
  "catalog": false,
  "body": "Только в ноябре и декабре — первая рассрочка в payme через сервис „Оплатить позже“ без переплаты. Успейте оформить рассрочку до конца декабря",
  "title": "Рассрочка без переплаты",
- "cta": "Установить",
+ "cta": "Показать больше",
  "video_src": null,
  "video_exp": null,
  "link_domain": "play.google.com",

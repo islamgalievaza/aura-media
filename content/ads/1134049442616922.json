@@ -1,0 +1,31 @@
+{
+ "id": "1134049442616922",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1161537073509699",
+  "1550137560257255"
+ ],
+ "versions": 2,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Билеты уже нашли — осталось купить! Оформляйте их в рассрочку в payme на 3 месяца без первоначального взноса. Забирайте билеты сейчас, а первый платёж — через месяц",
+ "title": "Авиабилеты в payme travel",
+ "cta": "Узнать больше",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "payme.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1134049442616922.webp"
+}

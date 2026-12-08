@@ -1,0 +1,30 @@
+{
+ "id": "4237801713019012",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "2144422499774574"
+ ],
+ "versions": 1,
+ "start": "2026-12-07",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "TBC Salom Visa kartasini buyurtma qiling va xaridlaringizdan foyda oling. Google Pay orqali karta bilan qilingan ilk xaridingiz uchun 100% keshbek beramiz. 50 000 so‘mgacha keshbek beriladi",
+ "title": "Salom! Sizga keshbek bor",
+ "cta": "Заказать",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "app.tbcbank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/4237801713019012.webp"
+}

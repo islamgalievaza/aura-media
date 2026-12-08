@@ -1,0 +1,31 @@
+{
+ "id": "1645400573563039",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1639047164088668"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Beezone, MVP, Neon hamda Cyberium kompyuter klublarida to‘lov qilib, 10%  oshirilgan keshbek oling. O‘yin seanslari uchun payme'da to‘lang va pulingizning bir qismini qaytarib oling",
+ "title": "payme plus bilan kompyuter klublaridan foyda olasiz",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1645400573563039.webp"
+}

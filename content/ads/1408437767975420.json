@@ -1,0 +1,29 @@
+{
+ "id": "1408437767975420",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1139834782245178"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "С payme можно оплачивать покупки и каждый раз получать до 3% кешбэком. Установите приложение по кнопке и пользуйтесь удобным приложением для всех оплат",
+ "title": "Установите приложение перейдя по кнопке",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1408437767975420.webp"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "1079354124622309",
+ "brand": "Freedom",
+ "page_id": "245464718844219",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1079354124622309"
+ ],
+ "versions": 1,
+ "start": "2026-08-28",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "",
+ "title": "Отели во Freedom SuperApp",
+ "cta": "Узнать больше",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "fb.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1079354124622309.webp"
+}

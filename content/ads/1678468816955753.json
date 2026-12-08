@@ -1,0 +1,31 @@
+{
+ "id": "1678468816955753",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1004206938947795"
+ ],
+ "versions": 1,
+ "start": "2026-12-06",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Получайте 1% кэшбэка с каждой покупки по карте TBC Salom. Оплачивайте привычные покупки картой и возвращайте часть потраченных денег",
+ "title": "1% кешбэка со всех покупок",
+ "cta": "Заказать",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1678468816955753.webp"
+}

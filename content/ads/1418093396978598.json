@@ -1,0 +1,31 @@
+{
+ "id": "1418093396978598",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1838808853814535"
+ ],
+ "versions": 1,
+ "start": "2026-11-26",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Откройте TBC Osmon и получите бонус 100 000 наватов на счёт Novvot. Выпуск карты бесплатный и мгновенный",
+ "title": "Получите 100 000 за TBC Osmon",
+ "cta": "Узнать больше",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1418093396978598.webp"
+}

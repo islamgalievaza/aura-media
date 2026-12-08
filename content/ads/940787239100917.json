@@ -1,0 +1,31 @@
+{
+ "id": "940787239100917",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1694561542249087"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "payme’dagi nasiya limitingizni hoziroq bilib oling — atigi 30 soniya yetadi. Kerakli narsalarni bugunoq oling, toʻlovni esa 3 oyga boʻlib toʻlang.\n\nKnopkani bosib, sizga qancha summa ajratilganini tekshiring",
+ "title": "payme'da nasiya",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/940787239100917.webp"
+}

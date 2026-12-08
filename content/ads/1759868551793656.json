@@ -1,0 +1,32 @@
+{
+ "id": "1759868551793656",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1206868231996559",
+  "1952034295785124"
+ ],
+ "versions": 2,
+ "start": "2026-12-07",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Когда бизнесу нужна поддержка для следующего шага, выбирайте TBC Biznes. Оставьте заявку на сайте и получите деньги на любые цели — быстро и без залога",
+ "title": "Бизнес-кредит до 600 млн сумов",
+ "cta": "Подать заявку",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "tbcbank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1759868551793656.webp"
+}

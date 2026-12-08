@@ -1,0 +1,29 @@
+{
+ "id": "1671499168320210",
+ "brand": "Freedom",
+ "page_id": "245464718844219",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "2235543724510027",
+  "2347655552646418"
+ ],
+ "versions": 2,
+ "start": "2026-10-31",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Выгодные авиабилеты\nВо Freedom SuperApp",
+ "title": null,
+ "cta": "Узнать больше",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "freedom-travel.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1671499168320210.webp"
+}

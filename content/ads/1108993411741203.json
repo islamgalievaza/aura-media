@@ -1,0 +1,31 @@
+{
+ "id": "1108993411741203",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1160630743231483"
+ ],
+ "versions": 1,
+ "start": "2026-11-18",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "С кредитной картой Osmon Card у вас будет до 55 дней беспроцентного периода. Потратили деньги, вернули в срок и лимит восстановится — можно снова тратить. Подайте заявку на кредитную карту в приложении TBC UZ",
+ "title": "Кредитная карта от TBC Bank",
+ "cta": "Использовать приложение",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1108993411741203.webp"
+}

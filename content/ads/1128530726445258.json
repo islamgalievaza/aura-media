@@ -1,0 +1,32 @@
+{
+ "id": "1128530726445258",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1535066475348454",
+  "1683279190101427"
+ ],
+ "versions": 2,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Оформите первую рассрочку в payme через сервис «Оплатить позже» и не переплачивайте ни сума. Акция действует только в ноябре и декабре — успейте воспользоваться предложением",
+ "title": "0% переплаты на рассрочку",
+ "cta": "Показать больше",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1128530726445258.webp"
+}

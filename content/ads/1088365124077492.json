@@ -1,0 +1,32 @@
+{
+ "id": "1088365124077492",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1878440646516295",
+  "1962111688299840"
+ ],
+ "versions": 2,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "payme travel’da istalgan reyslarga avia chiptalarni qidiring va band qiling, toʻlovni esa 3 oyga boʻling. Batafsil maʼlumot olish uchun knopka orqali o'ting",
+ "title": "payme travel'da aviachiptalar",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1088365124077492.webp"
+}

@@ -1,0 +1,32 @@
+{
+ "id": "1668421421442832",
+ "brand": "Kaspi.kz",
+ "page_id": "183379858402224",
+ "country": "Казахстан",
+ "instagram": "@kaspi.kz",
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1854106399139334"
+ ],
+ "versions": 1,
+ "start": "2026-12-03",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Пусть маленьким непоседы гуляют в тепле🧸 \nПодберите комфортные куртки и пуховики в Kaspi Магазине. Есть крутые скидки до 40% и рассрочка 0-0-12!",
+ "title": "Поиск | Kaspi Магазин",
+ "cta": "В магазин",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "l.kaspi.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1668421421442832.webp"
+}

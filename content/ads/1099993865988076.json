@@ -1,0 +1,32 @@
+{
+ "id": "1099993865988076",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "2230494614197142"
+ ],
+ "versions": 1,
+ "start": "2026-11-02",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "До 100 миллионов сумов на любые цели. Без залога, поручителей и лишних документов. Оставьте заявку в приложении TBC UZ, ответим за минуту\n\nСкачать приложение можно по кнопке",
+ "title": "Онлайн-кредит без залога",
+ "cta": "Подробнее",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "app.tbcbank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1099993865988076.webp"
+}

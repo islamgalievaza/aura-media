@@ -1,0 +1,32 @@
+{
+ "id": "1273418230963856",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "4233163680147116"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Зарабатывайте на рекомендациях с TBC Salom 💸\nОтправьте другу ссылку на заказ карты в приложении TBC UZ. Как только он получит карту и выполнит условия — вам обоим прилетит по 50 000 сумов на счет",
+ "title": "Заказать TBC Salom",
+ "cta": "Заказать",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1273418230963856.webp"
+}

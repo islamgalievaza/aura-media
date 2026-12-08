@@ -1,0 +1,32 @@
+{
+ "id": "1692524512495613",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1448219927466306"
+ ],
+ "versions": 1,
+ "start": "2026-12-07",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Yangi yil yaqinlashyapti, xaridorlar ham bayramlarga tayyorlanishmoqda — kerakli mahsulotlarni oldindan xarid qilish va bayram mavsumida sotuvni oshirish uchun TBC Biznesdan kredit oling",
+ "title": "Biznesingizni rivojlantiring",
+ "cta": "Подать заявку",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "tbcbank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1692524512495613.webp"
+}

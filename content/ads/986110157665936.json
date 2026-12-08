@@ -1,0 +1,32 @@
+{
+ "id": "986110157665936",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1789923619802932",
+  "3657618764389217"
+ ],
+ "versions": 2,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Kartani qo‘shish atigi bir necha soniya oladi, lekin imkoniyatlar ancha kengayadi. Sevimli do‘konlaringizda payme go orqali to‘lang va \"Keyinroq to‘lash\" limitini oshiring",
+ "title": "payme'ni o'rnatish uchun knopka orqali o'ting",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "itunes.apple.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/986110157665936.webp"
+}

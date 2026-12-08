@@ -1,0 +1,29 @@
+{
+ "id": "1138792644832239",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1170349338877477"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Отопление теперь греет дважды: ваш дом и ваш кошелёк. Потому что в payme мы возвращаем 1% кешбэка\nПереходите по кнопке и установите приложение",
+ "title": "Для тёплого дома и кешбэка\n\nоплачивайте отопление в payme",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1138792644832239.webp"
+}

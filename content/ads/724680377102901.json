@@ -7,22 +7,26 @@
  "first_seen": "2026-12-06",
  "analysis": null,
  "ads": [
-  "1324624316372217"
+  "1324624316372217",
+  "1538563354532174"
  ],
  "versions": 2,
  "start": "2026-02-02",
- "last_seen": "2026-12-07",
+ "last_seen": "2026-12-08",
  "active": true,
  "platforms": [
+  "AUDIENCE_NETWORK",
   "FACEBOOK",
-  "INSTAGRAM"
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
  ],
  "format": "carousel",
  "catalog": true,
  "body": "Uzum Market ilovasida foydali narxlarda tovarlarga yetkazib berish bilan buyurtma bering.",
  "title": null,
  "cta": "Установить",
- "link_domain": "play.google.com",
+ "link_domain": "itunes.apple.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/724680377102901.webp",
  "video_src": null,
  "video_exp": null

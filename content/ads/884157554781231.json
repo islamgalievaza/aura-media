@@ -1,0 +1,31 @@
+{
+ "id": "884157554781231",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "28966545839708651"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Ваш лимит рассрочки уже одобрен и ждет в приложении. Покупайте сейчас, а платите частями. Просто выберите «Оплатить позже» при покупке и делите чек на 3 месяца\n\nИспользуйте свой лимит при следующей покупке",
+ "title": "Рассрочка в payme",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/884157554781231.webp"
+}

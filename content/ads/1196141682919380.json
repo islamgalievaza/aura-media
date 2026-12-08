@@ -1,0 +1,30 @@
+{
+ "id": "1196141682919380",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1609952501167112"
+ ],
+ "versions": 1,
+ "start": "2026-12-07",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Получите кешбэк 100% за первую покупку с TBC Salom Visa через Apple Pay. Просто добавьте карту в Apple Pay — максимум кешбэка 50 000 сумов",
+ "title": "Кешбэк 100% с Apple Pay",
+ "cta": "Заказать",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "app.tbcbank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1196141682919380.webp"
+}

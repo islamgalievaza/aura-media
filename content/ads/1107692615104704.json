@@ -1,0 +1,31 @@
+{
+ "id": "1107692615104704",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "3085083315216965"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Nasiya uchun limitingiz ilovada sizni kutyapti. Buning uchun toʻlov paytida shunchaki “Keyinroq toʻlash” xizmatini yoqing va pulni 3 oyga boʻlib qaytaring.\n\nKeyingi xaridingizda limitdan foydalanib koʻring",
+ "title": "payme'da nasiya",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1107692615104704.webp"
+}

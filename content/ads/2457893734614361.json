@@ -1,0 +1,31 @@
+{
+ "id": "2457893734614361",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1183335904145267"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "TBC Salom Visa kartangizni Apple Pay’ga qo‘shing va birinchi to‘lovingiz uchun 100% keshbek oling. Maksimal keshbek summasi — 50 000 so‘m",
+ "title": "To‘lovdan 100% keshbek oling",
+ "cta": "Заказать",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "itunes.apple.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2457893734614361.webp"
+}

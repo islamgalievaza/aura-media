@@ -1,0 +1,30 @@
+{
+ "id": "2018598792129058",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1148251587997067"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Получайте кешбэк 3% с каждой оплаты в payme через Tez QR в Самарканде. Просто зайдите в сервис payme go, отсканируйте Tez QR и выберие карту для оплаты — кешбэк зачислим автоматически",
+ "title": "Кешбэк 3% на оплаты с payme go",
+ "cta": "Скачать",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "ads.payme.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2018598792129058.webp"
+}

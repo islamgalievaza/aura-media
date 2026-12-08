@@ -1,0 +1,32 @@
+{
+ "id": "1447268824022134",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1147654577852150",
+  "1695664158967432"
+ ],
+ "versions": 2,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Chiptalarni topdingiz — endi xarid qilish qoldi! payme’da ularni boshlangʻich toʻlovsiz 3 oylik nasiyaga oling. Birinchi toʻlovni bir oydan keyin to'laysiz",
+ "title": "payme travel'da aviachiptalar",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1447268824022134.webp"
+}

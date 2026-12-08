@@ -1,0 +1,31 @@
+{
+ "id": "1682803680125404",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "2382812652476475"
+ ],
+ "versions": 1,
+ "start": "2026-10-29",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Большая семья, поездки с друзьями, дорога навстречу новым планам — для всего этого нужна машина. А мы поможем купить её быстрее\n\nПереходите по кнопке, чтобы узнать больше",
+ "title": "TBC Avto — покупайте авто тут",
+ "cta": "Подробнее",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1682803680125404.webp"
+}

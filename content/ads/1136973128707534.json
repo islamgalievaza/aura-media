@@ -1,0 +1,30 @@
+{
+ "id": "1136973128707534",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1001754872554653"
+ ],
+ "versions": 1,
+ "start": "2026-12-07",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "С бизнес-картой не придётся идти в кассу банка — снять деньги можно в банкоматах города. Закажите бизнес-карту для ИП за пару минут в приложении TBC Biznes. Бесплатный выпуск и обслуживание",
+ "title": "Снимайте деньги с бизнес-карты",
+ "cta": "Узнать больше",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "tbcbank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1136973128707534.webp"
+}

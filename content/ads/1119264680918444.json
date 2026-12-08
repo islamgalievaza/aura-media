@@ -1,0 +1,32 @@
+{
+ "id": "1119264680918444",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1170674585468502",
+  "2040322146663347"
+ ],
+ "versions": 2,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Sovg‘a xarid qilishni keyinga qoldirmang! payme'da \"Keyinroq to‘lash\" xizmati orqali birinchi marta nasiya orqali xarid qiling — bir so‘m ham ortiqcha to‘lamaysiz. Aksiya faqat noyabr va dekabrda amal qiladi. Undan foydalanishga ulgurib qoling",
+ "title": "Ortiqcha to‘lovsiz quvonch",
+ "cta": "Показать больше",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1119264680918444.webp"
+}

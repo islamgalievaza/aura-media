@@ -7,13 +7,15 @@
  "first_seen": "2026-12-06",
  "analysis": null,
  "ads": [
+  "1578392667648630",
   "1793544461709529"
  ],
  "versions": 2,
  "start": "2026-12-04",
- "last_seen": "2026-12-06",
- "active": false,
+ "last_seen": "2026-12-08",
+ "active": true,
  "platforms": [
+  "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
   "THREADS"
@@ -22,8 +24,8 @@
  "catalog": false,
  "body": "Планируйте перелёты в payme travel — ищите авиабилеты, выбирайте направление, оплачивайте — а мы вернём 10% от суммы",
  "title": "Авиабилета с кешбэком до 10%",
- "cta": "Узнать больше",
- "link_domain": "payme.uz",
+ "cta": "Установить",
+ "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1429604259132287.webp",
  "video_src": null,
  "video_exp": null

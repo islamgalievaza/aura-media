@@ -1,0 +1,32 @@
+{
+ "id": "1461055208896550",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1129097806423941",
+  "1480768394205603"
+ ],
+ "versions": 2,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "O‘zingizga biroz dam berib, sayohatga chiqishning ayni vaqti! payme travel’da hamyonbop aviabiletlarni xarid qiling — 15% gacha keshbek qaytaramiz",
+ "title": "10% keshbekli aviachiptalar",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1461055208896550.webp"
+}

@@ -7,17 +7,18 @@
  "first_seen": "2026-12-06",
  "analysis": null,
  "ads": [
+  "1468794962105275",
+  "1992203318418516",
   "2257101695023025"
  ],
  "versions": 2,
  "start": "2026-11-02",
- "last_seen": "2026-12-07",
+ "last_seen": "2026-12-08",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
-  "MESSENGER",
   "THREADS"
  ],
  "format": "carousel",
@@ -25,7 +26,7 @@
  "body": "Oldindan summasi ma’lum kredit — TBC UZ ilovasini yuklab va onlayn pul oling",
  "title": "Oldindan kredit miqdori ma’lum",
  "cta": "Установить",
- "link_domain": "play.google.com",
+ "link_domain": "itunes.apple.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/30448205518102724.webp",
  "video_src": null,
  "video_exp": null

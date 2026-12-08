@@ -1,0 +1,31 @@
+{
+ "id": "1447701580641931",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1540476424810325"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Узнайте свой лимит рассрочки в payme прямо сейчас — это займёт всего 30 секунд. Покупайте всё необходимое сегодня, а чек делите на 3 месяца.\n\nЖмите на кнопку и проверьте сколько вам доступно в приложении",
+ "title": "Узнайте свой лимит рассрочки в payme",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1447701580641931.webp"
+}

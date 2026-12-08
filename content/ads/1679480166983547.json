@@ -9,16 +9,17 @@
  "ads": [
   "1273741615313763",
   "1471395221179368",
+  "1705243804338757",
+  "1806088307172068",
   "2565490120594779"
  ],
- "versions": 3,
+ "versions": 5,
  "start": "2026-12-04",
- "last_seen": "2026-12-07",
+ "last_seen": "2026-12-08",
  "active": true,
  "platforms": [
   "FACEBOOK",
   "INSTAGRAM",
-  "MESSENGER",
   "THREADS"
  ],
  "format": "carousel",

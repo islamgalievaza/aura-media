@@ -7,17 +7,18 @@
  "first_seen": "2026-12-06",
  "analysis": null,
  "ads": [
-  "1141435531696577"
+  "1141435531696577",
+  "3672529226240674",
+  "4245639645572317"
  ],
  "versions": 2,
  "start": "2026-11-02",
- "last_seen": "2026-12-07",
+ "last_seen": "2026-12-08",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
-  "MESSENGER",
   "THREADS"
  ],
  "format": "carousel",
@@ -25,7 +26,7 @@
  "body": "Kredit miqdori allaqachon ma’lum! TBC UZ ilovasini yuklab oling va onlayn pul oling",
  "title": "Maksimal kredit summasi",
  "cta": "Установить",
- "link_domain": "play.google.com",
+ "link_domain": "itunes.apple.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1644441093788127.webp",
  "video_src": null,
  "video_exp": null

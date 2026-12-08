@@ -1,0 +1,30 @@
+{
+ "id": "1355299754343176",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1710444477452081",
+  "1877158723631801"
+ ],
+ "versions": 2,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Faqat noyabr va dekabrda payme'dagi “Keyinroq to‘lash” xizmati orqali birinchi nasiya uchun ortiqcha to‘lov bo‘lmaydi. Dekabr oxirigacha nasiyadan foydalanishga ulgurib qoling",
+ "title": "Ortiqcha to‘lovsiz nasiya",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1355299754343176.webp"
+}

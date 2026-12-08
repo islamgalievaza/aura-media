@@ -1,0 +1,32 @@
+{
+ "id": "2395985857809016",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1461603555901941"
+ ],
+ "versions": 1,
+ "start": "2026-11-02",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Istalgan maqsadlar uchun 100 million so'mgacha. Garov, kafillar va ortiqcha hujjatlarsiz. TBC UZ ilovasida ariza qoldiring, 1 minutda javob beramiz\n\nIlovani knopka orqali yuklab olish mumkin",
+ "title": "Orzu bo‘lsa — pul topiladi TBC Bankdan kredit. Javobi 1 minutda",
+ "cta": "Подробнее",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "app.tbcbank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2395985857809016.webp"
+}

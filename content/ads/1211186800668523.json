@@ -12,12 +12,13 @@
  },
  "ads": [
   "1692148098833054",
+  "3847409612233624",
   "894440956916076"
  ],
  "versions": 3,
  "start": "2026-02-18",
- "last_seen": "2026-12-06",
- "active": false,
+ "last_seen": "2026-12-08",
+ "active": true,
  "platforms": [
   "FACEBOOK",
   "INSTAGRAM",
@@ -31,5 +32,7 @@
  "link_domain": "promo.uzum.uz",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1211186800668523.webp",
  "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1211186800668523.mp4",
- "duration": 14
+ "duration": 14,
+ "video_src": "https://video.ftas11-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQOGM_IehOGlKuSaA8RpE1y1Edpl5AhAMb5Qeit3xqlzJZdkgyDAIY_vsCgjJDCbgAb1Eca7NxhxKkgdjEgFvGGWvP5ijY6hHJOf4kZcb0___A.mp4?_nc_cat=105&_nc_oc=AdodvZjItlvW6Aodlyd7H12xAK075F4PawKtMK2fm1NTFkjcoWrScc6FOglnf6IJlvA&_nc_sid=b66105&_nc_ht=video.ftas11-1.fna.fbcdn.net&_nc_ohc=Ynrpjog2s10Q7kNvwE0BRoS&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjg5OTM4MDMyNjE4MDc5MywiYXNzZXRfYWdlX2RheXMiOjMwNSwidmlfdXNlY2FzZV9pZCI6MTA3OTksImR1cmF0aW9uX3MiOjEzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f2b875cdbf53c69a&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9BMDQ1ODZFOTJFNkVGOUQ4MURDNUFFODVFQjcyN0E4NV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzdDNDkxMUM1RjUzOURBMjJFNTNERDQ4MDk4QkRDMUFCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbynuHN6f6YAxUCKAJDMywXQCsQ5WBBiTcYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=1aUxDxAliF4w5la28bENug&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-zU9xY95TpNZeDslSwSd-z5FhIfotXrYXtVbs_hEleQINbfXMSHM1s9C0vTwXmKc3ov0d03Cs28q4yFuOf179Q0XQy2rU1EoC9gyacc3Y7ZnbSE12OdiEbQanU&oh=00_AQXANxgkFBMgXLdfKkJlZ-6kD4dynZxkzyC21-oPo9Hhkw&oe=6B1D638F",
+ "video_exp": "2026-12-12T15:09"
 }

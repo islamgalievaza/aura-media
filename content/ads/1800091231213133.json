@@ -1,0 +1,30 @@
+{
+ "id": "1800091231213133",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1699779388405451"
+ ],
+ "versions": 1,
+ "start": "2026-12-07",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Biznes karta bilan kassaga borishga hojat yo‘q — shahardagi bankomatlardan naqd pul yeching. TBC Biznes ilovasida bir necha daqiqada YTT uchun biznes kartaga buyurtma bering. Bepul chiqaramiz va xizmat ko‘rsatamiz",
+ "title": "Biznes kartadan pul yeching",
+ "cta": "Узнать больше",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "tbcbank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1800091231213133.webp"
+}

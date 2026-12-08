@@ -1,0 +1,31 @@
+{
+ "id": "4662086714011969",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1914476019912382"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "payme bilan yangi kinolar yanada foydaliroq! Filmni tanlang, do‘stlaringizni yig‘ing va har bir kinoga sarflangan pulingizning 20% qismini qaytarib oling",
+ "title": "Kino chiptalari uchun keshbek",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/4662086714011969.webp"
+}

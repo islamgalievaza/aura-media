@@ -1,0 +1,31 @@
+{
+ "id": "1165828409373179",
+ "brand": "Freedom",
+ "page_id": "106683881476671",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1798387507912422"
+ ],
+ "versions": 1,
+ "start": "2026-12-07",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Подарки для себя и любимых: Samsung Galaxy A07s, A57 и S26 с кешбэком до 25% в разделе «Электроника» Freedom SuperApp. Рассрочка до 24 месяцев.",
+ "title": "Samsung Galaxy с кешбэком до 25%",
+ "cta": "В магазин",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "freedombank.onelink.me",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1165828409373179.webp"
+}

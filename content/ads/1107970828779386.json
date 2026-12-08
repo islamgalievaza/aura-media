@@ -7,12 +7,14 @@
  "first_seen": "2026-12-06",
  "analysis": null,
  "ads": [
-  "1144268035248398"
+  "1005203095384259",
+  "1144268035248398",
+  "1449499716841499"
  ],
- "versions": 4,
+ "versions": 2,
  "start": "2026-11-23",
- "last_seen": "2026-12-06",
- "active": false,
+ "last_seen": "2026-12-08",
+ "active": true,
  "platforms": [
   "FACEBOOK",
   "INSTAGRAM",
@@ -27,6 +29,6 @@
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1107970828779386.webp",
  "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1107970828779386.mp4",
  "duration": 11,
- "video_src": "https://video.ftas11-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQOdZUzCfBxVyiW78uLxv_EXoSN7gBqFcCNjZ7AYn10SIYJi9k2NuvlOIBROSi9rwQ4sXsaDQek2Z01ToFWaa7rVjAPwirDC9iq8gWfO3Q.mp4?_nc_cat=111&_nc_oc=AdppXAuaSxAFd7GqLHE6SHFsGpcwaj-F6udF_qjnAYmw1hTHw4YZbKkB2XVX5waxJk8&_nc_sid=ef5aa3&_nc_ht=video.ftas11-1.fna.fbcdn.net&_nc_ohc=APoyhoeRFfUQ7kNvwGOqgA-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjo0NTcwMjU5ODQ2NjM1NjE0LCJhc3NldF9hZ2VfZGF5cyI6MTgsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=LjJmnAoYvjr2HSTv4pKdTA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6aBkO4AJ4FutHrMGDCabrgfWgi7Aaq_XR6nqN8iElj9JKc1XN36zQpoueAnxrmaTyY2Ov3S0NA80DrXckaXB5ws1_msre3VfyUHDih0RkYbbftUVxCm3pg9BKo&oh=00_AQWqrkLoSFj8EwjsHBYHl--PYduFfGMaZyYkAUfJ-N12ww&oe=6B1B5E6B",
- "video_exp": "2026-12-11T02:22"
+ "video_src": "https://video.ftas11-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQOdZUzCfBxVyiW78uLxv_EXoSN7gBqFcCNjZ7AYn10SIYJi9k2NuvlOIBROSi9rwQ4sXsaDQek2Z01ToFWaa7rVjAPwirDC9iq8gWfO3Q.mp4?_nc_cat=111&_nc_oc=AdrzmbfAd1r1bBcAk75ODEMyjD87QbKqI5bXcvr04TxhycA53t6BG6r2M02GKXC_m_I&_nc_sid=ef5aa3&_nc_ht=video.ftas11-1.fna.fbcdn.net&_nc_ohc=4CsIsKKckhkQ7kNvwEIWK7Z&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjo0NTcwMjU5ODQ2NjM1NjE0LCJhc3NldF9hZ2VfZGF5cyI6MTksInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=JXV8Nwmh7KM2t4yrpKVHlA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4UiPNjh4gLsilGGpAp2qoQn12MqLl3HRVGyRlFjr4cImocMiC7OaS2Dpe-sa_IXQIEy3ZFbHRJTE1_j89eYUD7xWJ6N0NEFiaRHBQsLQS47wdVchkpaI6dcin0&oh=00_AQXOtN88UFQKoq3rn22-mrdEi4tB-yCaZCwfSRtItxnXcQ&oe=6B1D58AB",
+ "video_exp": "2026-12-12T14:22"
 }

@@ -7,27 +7,30 @@
  "first_seen": "2026-12-06",
  "analysis": null,
  "ads": [
+  "1135517465986831",
   "1210275041184623",
+  "1658633362609186",
   "2304492716746872"
  ],
  "versions": 2,
  "start": "2026-04-06",
- "last_seen": "2026-12-07",
+ "last_seen": "2026-12-08",
  "active": true,
  "platforms": [
   "FACEBOOK",
   "INSTAGRAM",
-  "MESSENGER"
+  "MESSENGER",
+  "THREADS"
  ],
  "format": "video",
  "catalog": false,
  "body": "В TBC Bank для бизнеса платежи работают 24/7 в выходные и даже на праздники. Перейдите по кнопке, откройте счёт и отправляйте деньги тогда, когда это нужно вашему бизнесу",
- "title": null,
- "cta": "Установить",
- "link_domain": "play.google.com",
+ "title": "Скачайте приложение TBC Biznes",
+ "cta": "Подробнее",
+ "link_domain": "app.tbcbusiness.uz",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/25834280669566290.webp",
  "preview": "https://islamgalievaza.github.io/aura-ads-media/v/25834280669566290.mp4",
  "duration": 20,
- "video_src": "https://video.ftas1-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQNBc0iC0y5pG5nOGBQYA5KNDhntrA5rdCYjGbyGnmnvXPe4LePgdIe8sawvjykSRJvlLJGoZWvZG-7V6_Zs7k62aPWr9vvxWoZQGVz9HnhK8g.mp4?_nc_cat=108&_nc_oc=AdqKoPoByTh-XQWuu8H0LNXDFnK0EtDz5ynhsZ2ohq6XGHlyZZcmEOZfPcZNVTNQH-k&_nc_sid=b66105&_nc_ht=video.ftas1-1.fna.fbcdn.net&_nc_ohc=NWXgWQmNMKQQ7kNvwEEI2ql&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE5NzUxMjExOTMzODQ4OTYsImFzc2V0X2FnZV9kYXlzIjoyODUsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxOSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=caabb44087fe747a&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8yODQ3QkEwQ0JDNkM2OTVCMEMwNkY5Q0U4Qjg0QTU5Rl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzg4NDk2NTY4RTBDNUU0MTMyQjY5N0M5RTYxMDY0RUFFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaA7_XRl5eCBxUCKAJDMywXQDOj1wo9cKQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=D12im_ZQe6LpLt3M8p4dtA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8UDYYI-Wyoro91KD_GDmrv2sajPYRhTMF-UVShRsqw5xj1jn-197LxRBLLla3J4xGyzzZywCkqtct2yUO7gGEmi7uKrRf9DyQCOIdITHxoeN2qGwyd8pMQSaG4&oh=00_AQUgAJF2-nUiUSkUBnDRgXxRPSxCGJd18cjy7y9mel5awA&oe=6B1C187C",
- "video_exp": "2026-12-11T15:36"
+ "video_src": "https://video.ftas11-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQNBc0iC0y5pG5nOGBQYA5KNDhntrA5rdCYjGbyGnmnvXPe4LePgdIe8sawvjykSRJvlLJGoZWvZG-7V6_Zs7k62aPWr9vvxWoZQGVz9HnhK8g.mp4?_nc_cat=108&_nc_oc=Adp02Q9uoCDQkDKavVHZ0kXfZ-H0e6lQs6-6DWWWpmlD_3ZFxI7o4LV_FTuGMAfqx64&_nc_sid=b66105&_nc_ht=video.ftas11-1.fna.fbcdn.net&_nc_ohc=4EkR8j6cM4AQ7kNvwFlWAT_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE5NzUxMjExOTMzODQ4OTYsImFzc2V0X2FnZV9kYXlzIjoyODYsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxOSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=caabb44087fe747a&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8yODQ3QkEwQ0JDNkM2OTVCMEMwNkY5Q0U4Qjg0QTU5Rl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzg4NDk2NTY4RTBDNUU0MTMyQjY5N0M5RTYxMDY0RUFFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaA7_XRl5eCBxUCKAJDMywXQDOj1wo9cKQYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=jeE6PqsNv8QhIlxDdoxpMQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U86mb3JQr2JSnW3yxAPBiadedo6AZwSD0vi3rZ63TDm-22SR1LIunJHBM5bZuqmAe8G-jFN8A7VdnlelXzX_KJdvt6-QxsexG00Nwa4f5sL_bZN-XHWcVrirJ40&oh=00_AQWV-6g0acGvEXdTievuVpxzBTpXkDrRPj_bWHEMNOjwXw&oe=6B1D69FC",
+ "video_exp": "2026-12-12T15:36"
 }

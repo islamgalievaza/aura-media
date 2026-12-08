@@ -1,0 +1,30 @@
+{
+ "id": "1138843232113456",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "2886963101719527"
+ ],
+ "versions": 1,
+ "start": "2026-12-07",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Киноновинки с выгодой от payme! Выбирайте фильм, собирайте друзей и возвращайте 20% стоимости каждого билета",
+ "title": "Кешбэк на билеты в кино",
+ "cta": "Подписаться",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "paymeuz.onelink.me",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1138843232113456.webp"
+}

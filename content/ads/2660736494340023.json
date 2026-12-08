@@ -1,0 +1,31 @@
+{
+ "id": "2660736494340023",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1159810300305758"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "TBC UZ ilovasida hammasi: kommunal xizmatlar, internet, mobil aloqa va boshqa servislar uchun to‘lov qiling. TBC Salom Visa kartasi bilan to‘lov summasidan 1% keshbek oling",
+ "title": "1% keshbekli to‘lovlar",
+ "cta": "Использовать приложение",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2660736494340023.webp"
+}

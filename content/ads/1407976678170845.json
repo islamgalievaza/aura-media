@@ -7,17 +7,18 @@
  "first_seen": "2026-12-06",
  "analysis": null,
  "ads": [
-  "2341870696655303"
+  "1172262722338257",
+  "2341870696655303",
+  "29117416947929275"
  ],
  "versions": 2,
  "start": "2026-11-04",
- "last_seen": "2026-12-07",
+ "last_seen": "2026-12-08",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
-  "MESSENGER",
   "THREADS"
  ],
  "format": "video",
@@ -25,10 +26,10 @@
  "body": "В TBC Bank можно взять кредит до 100 млн сумов — без залога и без поручителей. Просто подайте заявку и получите ответ за минуту",
  "title": "Хотите много денег и сразу?",
  "cta": "Установить",
- "link_domain": "play.google.com",
+ "link_domain": "itunes.apple.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1407976678170845.webp",
  "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1407976678170845.mp4",
  "duration": 10,
- "video_src": "https://video.ftas2-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQP_J2seJWAt3aS7O4xiUTSVQjWZWw4Cg4pPJ4txrHzTuF6lx0pD6eQWaC8msf5zwHBii3M0mDl_DKyfqHbSznf-ckPN0kAOjR37_b9BsdwmAg.mp4?_nc_cat=111&_nc_oc=AdpExKqWpUokrw8ZKbs97KxiJheJGoxwlNV-dv0C6UiIBdB5eWZxqr4VbF5DM2UkrKQ&_nc_sid=b66105&_nc_ht=video.ftas2-1.fna.fbcdn.net&_nc_ohc=tMBrbzQ0_OoQ7kNvwGNzu5-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2MTk2ODQ0Njg5OTEwOTIsImFzc2V0X2FnZV9kYXlzIjozMiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjEwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=77f4b67471ba93d7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80RjFGNEQyMTY2NTA0RDFCQTA0NUE4RkM4NjVBNDk0Q19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQ4MUNFRkEyRThBNTQzNkY4MkYzOURFOUU2ODE0QUVEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbokeHWhcbgBRUCKAJDMywXQCQQ5WBBiTcYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=B-sqUm-X-PFfeYsFuRBqIw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2RAtwyZl5_FuowQqUVPnOGpDQja0cLadKjkf9D1CtRZ8rVm8C42-0Q0y1lyh-O_dFYEzu8d8RBlhyXRcCzhxmGLlvkNqxt4jqRZJf8D1O3pT6NVHoQMPUqxMrs&oh=00_AQX92_l0Sx3zmDRD6q-DVqNn4P3OdtQbW243fwFaGEmvZA&oe=6B1C2B61",
- "video_exp": "2026-12-11T16:57"
+ "video_src": "https://video.ftas11-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQP_J2seJWAt3aS7O4xiUTSVQjWZWw4Cg4pPJ4txrHzTuF6lx0pD6eQWaC8msf5zwHBii3M0mDl_DKyfqHbSznf-ckPN0kAOjR37_b9BsdwmAg.mp4?_nc_cat=111&_nc_oc=AdqsUOa_nvp6Irp0pNRhmZ3xdhc0L-V2zyhRgCZHj2MI-l_nY0kSxk-WRTGwqpnLyqc&_nc_sid=b66105&_nc_ht=video.ftas11-1.fna.fbcdn.net&_nc_ohc=tMBrbzQ0_OoQ7kNvwEaZ2cz&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE2MTk2ODQ0Njg5OTEwOTIsImFzc2V0X2FnZV9kYXlzIjozMywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjEwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=77f4b67471ba93d7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80RjFGNEQyMTY2NTA0RDFCQTA0NUE4RkM4NjVBNDk0Q19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQ4MUNFRkEyRThBNTQzNkY4MkYzOURFOUU2ODE0QUVEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbokeHWhcbgBRUCKAJDMywXQCQQ5WBBiTcYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=v5zjRXaxNHLiBTcnB5leew&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2lzPIeefOQadrdg1xDmkACRiYtM_ocEVEPnL5hJ0i_JEWgl2idPv4tRACU1KkQAfKboDfANlRl_y4sHfuV2RQzP6SHEWper60oO_Ps0XvVCbF05rH-59R3wDLo&oh=00_AQXBOOlQINKUcmSbt-2YD2LzbsHq8C2CPjN4W0ckaaEGQg&oe=6B1D44A1",
+ "video_exp": "2026-12-12T12:57"
 }

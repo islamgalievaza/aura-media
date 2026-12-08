@@ -7,13 +7,15 @@
  "first_seen": "2026-12-07",
  "analysis": null,
  "ads": [
+  "1094915360259250",
   "1432101592027935"
  ],
  "versions": 2,
  "start": "2026-12-04",
- "last_seen": "2026-12-07",
+ "last_seen": "2026-12-08",
  "active": true,
  "platforms": [
+  "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
   "THREADS"
@@ -22,9 +24,9 @@
  "catalog": false,
  "body": "Нашли выгодные билеты, а денег на карте нет? Покупайте их с «Отсрочкой платежа» в payme travel — покупаете билет сегодня, а оплатить без комиссии можно в течение 10 дней",
  "title": "Авиабилеты в payme travel",
- "cta": "Узнать больше",
+ "cta": "Установить",
  "video_src": null,
  "video_exp": null,
- "link_domain": "payme.uz",
+ "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/3343984299118796.webp"
 }

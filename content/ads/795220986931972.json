@@ -1,0 +1,29 @@
+{
+ "id": "795220986931972",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1288902170125224"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Issiqlik uchun to'lang: uyingiz ham, hamyoningiz ham foyda ko'radi. Chunki payme'da 1% keshbek qaytaramiz.\nIlovani o'rnatish uchun knopka orqali o'ting",
+ "title": "Issiqlik uchun payme’da to‘lang\n\nHar safar 1% keshbek olasiz",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/795220986931972.webp"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "2603249923437153",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1137456705834618",
+  "3080681268937810"
+ ],
+ "versions": 2,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Elektr energiyasi, mobil aloqa va boshqa hamma toʻlovlarni payme'da to'lang — har safar 1% keshbek qaytaramiz.\n\nIlovani yuklab olish uchun knopkani bosing",
+ "title": "payme'da 1% keshbek",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2603249923437153.webp"
+}

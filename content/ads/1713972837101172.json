@@ -1,0 +1,30 @@
+{
+ "id": "1713972837101172",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1869357364080223"
+ ],
+ "versions": 1,
+ "start": "2026-12-07",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Получайте повышенный кешбэк 10% с каждой поездки на самокатах JET и YOTO. Катайтесь по городу больше, а платите меньше — с кешбэком в payme",
+ "title": "Поездки на самокате с кешбэком",
+ "cta": "Подписаться",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "paymeuz.onelink.me",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1713972837101172.webp"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "1006260915214886",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1537195711565150",
+  "2402242553858982"
+ ],
+ "versions": 2,
+ "start": "2026-11-26",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "TBC Osmon kartasini oching va Novvot hisobingizga 100 000 bonus oling. Kartani chiqarish bepul va birdan ochiladi",
+ "title": "TBC Osmon uchun 100 000 novvot",
+ "cta": "Подробнее",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "app.tbcbank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1006260915214886.webp"
+}

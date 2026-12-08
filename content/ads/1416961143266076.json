@@ -1,0 +1,29 @@
+{
+ "id": "1416961143266076",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1171039479227237"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "payme go orqali xaridlar uchun to‘lov qiling va har bir to‘lovdan 1% keshbek oling. Istalgan joyda to‘lash mumkin: kafelar, do‘konlar, dorixonalar, zapravkalar va boshqa joylarda",
+ "title": "payme go bilan 1% keshbek",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1416961143266076.webp"
+}

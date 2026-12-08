@@ -1,0 +1,31 @@
+{
+ "id": "1111494648543738",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "3681715775314931"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Получайте повышенный кешбэк 10% в компьютерных клубах Beezone, MVP, Neon и Cyberium. Оплачивайте игровые сессии через payme и возвращайте часть денег",
+ "title": "Компьютерные клубы с кешбэком",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1111494648543738.webp"
+}

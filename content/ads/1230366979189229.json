@@ -1,0 +1,34 @@
+{
+ "id": "1230366979189229",
+ "brand": "Uzum Market",
+ "page_id": "102276249221552",
+ "country": "Узбекистан",
+ "instagram": "@uzum.market",
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1234341978191713",
+  "1753572352495874",
+  "802834898856617"
+ ],
+ "versions": 3,
+ "start": "2026-02-18",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": true,
+ "body": "Bugunoq Uzum Market’ga qo‘shiling. BTP oching va birinchi oyning o‘zida daromad oling😎",
+ "title": null,
+ "cta": "Подробнее",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "promo.uzum.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1230366979189229.webp"
+}

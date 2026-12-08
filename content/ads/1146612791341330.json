@@ -1,0 +1,31 @@
+{
+ "id": "1146612791341330",
+ "brand": "Freedom",
+ "page_id": "106683881476671",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "2259294395000078"
+ ],
+ "versions": 1,
+ "start": "2026-12-07",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Включи максимум к Новому году: смартфоны с кешбэком до 25% в разделе «Электроника» Freedom SuperApp. Рассрочка до 24 месяцев и доставка по Казахстану.",
+ "title": "Смартфоны с кешбэком до 25%",
+ "cta": "В магазин",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "freedombank.onelink.me",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1146612791341330.webp"
+}

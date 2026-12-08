@@ -1,0 +1,32 @@
+{
+ "id": "1211863141512075",
+ "brand": "Uzum Market",
+ "page_id": "102276249221552",
+ "country": "Узбекистан",
+ "instagram": "@uzum.market",
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1813268499980890"
+ ],
+ "versions": 1,
+ "start": "2026-11-21",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Xarid uchun uzoqqa borish shart emas! Uzum Market’da buyurtma bering va uyingiz yaqinidagi qulay topshirish punktini tanlang.",
+ "title": "PVZingiz juda yaqin bo‘lishi mumkin",
+ "cta": "Заказать",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "uzum.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1211863141512075.webp"
+}

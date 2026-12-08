@@ -7,12 +7,15 @@
  "first_seen": "2026-12-06",
  "analysis": null,
  "ads": [
-  "1703108064781988"
+  "1684439273337009",
+  "1703108064781988",
+  "1881263063049481",
+  "29297510946618223"
  ],
  "versions": 4,
- "start": "2026-12-03",
- "last_seen": "2026-12-06",
- "active": false,
+ "start": "2026-12-02",
+ "last_seen": "2026-12-08",
+ "active": true,
  "platforms": [
   "INSTAGRAM",
   "THREADS"
@@ -21,11 +24,11 @@
  "catalog": false,
  "body": "Нашли ту самую вещь не у партнёра банка? С Forte One рассрочка 0-0-6 действует и там. Свободный шоппинг везде!",
  "title": "0-0-6 даже вне партнёрских сетей",
- "cta": "Регистрация",
- "link_domain": "itunes.apple.com",
+ "cta": "Установить",
+ "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1063342986779649.webp",
  "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1063342986779649.mp4",
  "duration": 15,
- "video_src": "https://video.ftas11-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQMRfhxJR7gZ9S3wkvp9vE-Cy_YkOA6m5aBGESC8LCdhyjI_uOX46OzvjxI8H5um2bJBOts-wEghpkhpKfBVibuYHryyElJMm9WuzV59-y0gew.mp4?_nc_cat=101&_nc_oc=Adp6liA_mfCivuE68iGUYvldCGSHRkaQ-FRgLKb3AHnVFlMgD5W40uLXAuTN50B4rR4&_nc_sid=b66105&_nc_ht=video.ftas11-1.fna.fbcdn.net&_nc_ohc=KEYWX_FDOFUQ7kNvwEnHLeH&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4NDYxNzk2ODMxNzI3NjUsImFzc2V0X2FnZV9kYXlzIjo0LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=c12b3af1d892bdd0&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9ENUNFODlFODIxQUU0OUQ1OUQ3ODg2NTYyREUxN0FEQV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzJBODUxMTEyQ0JBMTQ2RDRCQzBCOTFGNjNDMjlERTk3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa6hqjD5sXHBhUCKAJDMywXQC4AAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=UMnU5mqgBep5pPPdmYe7_Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0Cb0pHYyZEITMaQjFliTqPk709ALKf6W1i389aFzp7PDPq2F3uNdd65mQp4Rltf2aN9_nezdnoFWijNxs4bsnvtuLxNbkf6VyJXPhNLRctwyIy1aGp_wJX0SoE&oh=00_AQXohRTxHad6UwgZxDJsOJldOekiUWjV0Lsu9zM2HU35Aw&oe=6B1B6C47",
- "video_exp": "2026-12-11T03:21"
+ "video_src": "https://video.ftas11-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQMRfhxJR7gZ9S3wkvp9vE-Cy_YkOA6m5aBGESC8LCdhyjI_uOX46OzvjxI8H5um2bJBOts-wEghpkhpKfBVibuYHryyElJMm9WuzV59-y0gew.mp4?_nc_cat=101&_nc_oc=AdpY4gObmWg7OiwGGUiOWt3Rq8yCW-G6c5HKXKmvQ7Q3JcxP3RbphM0xScoYZQTUMM4&_nc_sid=b66105&_nc_ht=video.ftas11-1.fna.fbcdn.net&_nc_ohc=TqeqnKnN5tQQ7kNvwEorUnK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4NDYxNzk2ODMxNzI3NjUsImFzc2V0X2FnZV9kYXlzIjo2LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=c12b3af1d892bdd0&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9ENUNFODlFODIxQUU0OUQ1OUQ3ODg2NTYyREUxN0FEQV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzJBODUxMTEyQ0JBMTQ2RDRCQzBCOTFGNjNDMjlERTk3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa6hqjD5sXHBhUCKAJDMywXQC4AAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=-IEjBS9TZVp4x3iofbFYBA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxW1zpdRP2POL0z-2HTjyqBzB2_h_kypAA-hKRUpegsTrK7Dk3Q_XWbU0ptQbJAH8kTC-V0gCVnwyuac9YqXJ8OQu4bXijw5L0Twfsda-8u3RPYORhR-dGfOpuo&oh=00_AQVhMVVu6STR4EzoK3KRi7dK8fCOuSKGu-tBQ6p3pIhc9g&oe=6B1D6687",
+ "video_exp": "2026-12-12T15:21"
 }

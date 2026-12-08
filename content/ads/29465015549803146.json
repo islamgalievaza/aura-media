@@ -1,0 +1,30 @@
+{
+ "id": "29465015549803146",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1775758380192698"
+ ],
+ "versions": 1,
+ "start": "2026-12-07",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Biznes kartangizdan shahar bankomatlarida naqd pul yeching. TBC Biznes ilovasida kartaga bir necha daqiqada buyurtma bering. Chiqarish va xizmat ko‘rsatish bepul",
+ "title": "TBC Biznesdan biznes karta",
+ "cta": "Узнать больше",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "tbcbank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/29465015549803146.webp"
+}

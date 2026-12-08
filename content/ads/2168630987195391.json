@@ -1,0 +1,31 @@
+{
+ "id": "2168630987195391",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1678236277131433"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "JET va YOTO samokatlaridagi har bir safardan 10% oshirilgan keshbek oling. payme’dagi keshbek bilan shahar bo‘ylab ko‘proq sayr qiling va kamroq to‘lang",
+ "title": "Keshbek bilan samokatda sayohat",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2168630987195391.webp"
+}

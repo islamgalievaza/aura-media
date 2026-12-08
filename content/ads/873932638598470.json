@@ -1,0 +1,29 @@
+{
+ "id": "873932638598470",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1871982800920837"
+ ],
+ "versions": 1,
+ "start": "2026-12-04",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Платите за газ в payme. Помимо квитанции, каждый раз будете получать ещё и кешбэк 1%\nПереходите по кнопке и установите приложение",
+ "title": "Газ оплатили, плюс в запас\n1% кешбэка каждый раз",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/873932638598470.webp"
+}

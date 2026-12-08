@@ -1,0 +1,30 @@
+{
+ "id": "1489250823352225",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1130952309745662",
+  "1189205267314324"
+ ],
+ "versions": 2,
+ "start": "2026-12-03",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Воспользуйтесь скидкой до 50% на кредит от TBC Bank. Подайте заявку онлайн и ответим за минуту",
+ "title": "Узнайте свой лимит",
+ "cta": "Узнать больше",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1489250823352225.webp"
+}

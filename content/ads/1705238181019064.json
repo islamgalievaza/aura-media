@@ -1,0 +1,32 @@
+{
+ "id": "1705238181019064",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1638987957666461"
+ ],
+ "versions": 1,
+ "start": "2026-11-02",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Shunchaki TBC Bank’dan kafillarsiz kredit rasmiylashtiring va javobini bir minutda oling. Ilovani hoziroq yuklab oling va ariza to'ldiring. \nKredit shartlari: go.tbcbank.uz/uzkreditinfo",
+ "title": "Remontni boshlash— bir minut",
+ "cta": "Подробнее",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "app.tbcbank.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1705238181019064.webp"
+}

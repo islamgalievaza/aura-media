@@ -1,0 +1,32 @@
+{
+ "id": "4596583903890004",
+ "brand": "Uzum Market",
+ "page_id": "102276249221552",
+ "country": "Узбекистан",
+ "instagram": "@uzum.market",
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1435906688641052"
+ ],
+ "versions": 1,
+ "start": "2026-10-05",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Есть помещение для аренды?\n\nПредложите его под пункт выдачи заказов Uzum Market. Оставьте заявку — мы рассмотрим помещение и свяжемся с вами.",
+ "title": "Сдайте помещение Uzum Market",
+ "cta": "Подробнее",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "rental.uzum.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/4596583903890004.webp"
+}

@@ -11,8 +11,8 @@
  ],
  "versions": 1,
  "start": "2026-02-02",
- "last_seen": "2026-12-06",
- "active": false,
+ "last_seen": "2026-12-08",
+ "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",
@@ -26,5 +26,7 @@
  "title": null,
  "cta": "Установить",
  "link_domain": "play.google.com",
- "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1036384848602377.webp"
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1036384848602377.webp",
+ "video_src": null,
+ "video_exp": null
 }

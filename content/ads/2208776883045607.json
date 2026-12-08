@@ -1,0 +1,33 @@
+{
+ "id": "2208776883045607",
+ "brand": "Uzum Market",
+ "page_id": "102276249221552",
+ "country": "Узбекистан",
+ "instagram": "@uzum.market",
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1001310679691303",
+  "1656324519449831"
+ ],
+ "versions": 2,
+ "start": "2026-11-15",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "За покупками не нужно далеко ходить! Закажите на Uzum Market и выберите удобный пункт выдачи рядом с домом.",
+ "title": "Ваш ПВЗ может быть совсем рядом",
+ "cta": "Узнать больше",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "uzum.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2208776883045607.webp"
+}

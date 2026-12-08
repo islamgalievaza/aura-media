@@ -1,0 +1,33 @@
+{
+ "id": "1714567682977544",
+ "brand": "Kcell",
+ "page_id": "352760321565877",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-08",
+ "analysis": null,
+ "ads": [
+  "1697484568753070",
+  "1821255485848528",
+  "2548724442278510",
+  "973361518867083"
+ ],
+ "versions": 4,
+ "start": "2026-11-23",
+ "last_seen": "2026-12-08",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Домашний интернет без проводов",
+ "title": "promo.activ.kz",
+ "cta": "Подробнее",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "promo.activ.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1714567682977544.webp"
+}
