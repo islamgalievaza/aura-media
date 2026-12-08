@@ -1,0 +1,58 @@
+[
+  {
+    "taskId": "aura-vitrina",
+    "title": "Aura Media — Витрина рекламы (сбор и YouTube)",
+    "description": "Каждый день 09:00: новые кампании брендов из библиотеки Meta → витрина на сайте, до 6 роликов на YouTube @auramedia_asia (разрешено Азаматом 06.12)",
+    "cronExpression": "0 9 * * *",
+    "prompt_file": "mac-tasks/aura-vitrina.md"
+  },
+  {
+    "taskId": "aura-news",
+    "title": "Aura Media — Новости рынка (через бот)",
+    "description": "09:30 и 16:30: выложить согласованное на сайт; найти свежие новости рекламы ЦА → черновики в бот",
+    "cronExpression": "30 9,16 * * *",
+    "prompt_file": "mac-tasks/aura-news.md"
+  },
+  {
+    "taskId": "aura-radar-desk",
+    "title": "Aura Media — Радар-деск (сам)",
+    "description": "10:00 и 18:00: новые ролики брендов ЦА из радара → в базу сайта на 3 языках; большие запуски — пост в бот",
+    "cronExpression": "0 10,18 * * *",
+    "prompt_file": "mac-tasks/aura-radar-desk.md"
+  },
+  {
+    "taskId": "aura-video-of-day",
+    "title": "Aura Media — Ролик дня (сам)",
+    "description": "Каждый день 12:00: ролик из базы → пост с обложкой прямо в канал @auramedia_asia (автовыкладка разрешена 06.12)",
+    "cronExpression": "0 12 * * *",
+    "prompt_file": "mac-tasks/aura-video-of-day.md"
+  },
+  {
+    "taskId": "aura-ig",
+    "title": "Aura Media — Карусель Instagram (через бот)",
+    "description": "Пн, ср, пт 13:00: карусель о лучшем ролике недели → пакет в бот для ручной выкладки",
+    "cronExpression": "0 13 * * 1,3,5",
+    "prompt_file": "mac-tasks/aura-ig.md"
+  },
+  {
+    "taskId": "aura-seo",
+    "title": "Aura Media — Статья под поиск (через бот)",
+    "description": "Среда 11:00: статья под поисковый запрос из списка тем → на согласование в бот",
+    "cronExpression": "0 11 * * 3",
+    "prompt_file": "mac-tasks/aura-seo.md"
+  },
+  {
+    "taskId": "aura-weekly",
+    "title": "Aura Media — Реклама недели",
+    "description": "Пятница 15:00: статья «Реклама недели» по данным радара на сайт (3 языка) + пост в бот",
+    "cronExpression": "0 15 * * 5",
+    "prompt_file": "mac-tasks/aura-weekly.md"
+  },
+  {
+    "taskId": "aura-report",
+    "title": "Aura Media — Отчёт редакторам (понедельник)",
+    "description": "Понедельник 10:00: посетители из Метрики, радар, канал → короткий отчёт Азамату и Диёре в бот",
+    "cronExpression": "0 10 * * 1",
+    "prompt_file": "mac-tasks/aura-report.md"
+  }
+]
