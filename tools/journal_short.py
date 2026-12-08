@@ -4,7 +4,7 @@
   python3 -I tools/journal_short.py <ролик.json> [--music трек.mp3]   → <папка>/journal.mp4
 
 Каждый кадр медленно приближается (наезд камеры, непрерывно в пределах одного плана), склейки — жёсткие,
-поверх — плёночное зерно и лёгкая виньетка. Без --music звук тихий (музыку выбирает Диера)."""
+поверх — плёночное зерно и лёгкая виньетка. Без --music — трек по умолчанию из social/music (автор указывается в описании, см. social/music/README.md)."""
 import json, pathlib, shutil, subprocess, sys
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 FF = shutil.which("ffmpeg") or str(pathlib.Path.home() / ".local/bin/ffmpeg")
@@ -12,6 +12,9 @@ FPS = 30
 
 spec = pathlib.Path(sys.argv[1]).resolve()
 music = sys.argv[sys.argv.index("--music") + 1] if "--music" in sys.argv else None
+# без --music — фирменный трек по умолчанию (немых роликов не делаем; Диера, 08.12.2026)
+DEFAULT_MUSIC = ROOT / "social/music/Voxel Revolution.mp3"
+if not music and DEFAULT_MUSIC.exists(): music = str(DEFAULT_MUSIC)
 subprocess.run(["node", str(ROOT / "tools/journal_short.mjs"), str(spec)], check=True, cwd=ROOT)
 outdir = spec.parent / (json.loads(spec.read_text(encoding="utf-8")).get("out") or "journal")
 plan = json.loads((outdir / "journal.json").read_text())

@@ -80,7 +80,7 @@ def upload(folder, title, desc):
     folder = pathlib.Path(folder).resolve()
     if "#shorts" not in title.lower(): title = (title[:90] + " #Shorts")
     vid = subprocess.run([sys.executable, "-I", str(ROOT / "tools/youtube_upload.py"), str(folder / "short.mp4"),
-        "--title", title, "--description", desc + "\n\nAura Media — независимое медиа о брендах Центральной Азии. auramedia.uz",
+        "--title", title, "--description", (desc if "Kevin MacLeod" in desc else desc + "\n\nМузыка: «Voxel Revolution», Kevin MacLeod (incompetech.com), лицензия CC BY 4.0") + "\n\nAura Media — независимое медиа о брендах Центральной Азии. auramedia.uz",
         "--privacy", "unlisted"], check=True, capture_output=True, text=True).stdout.strip().splitlines()[-1]
     (folder / "short.json").write_text(json.dumps({"video": vid, "title": title}, ensure_ascii=False))
     d = log(); base = "short-" + folder.name[-40:].lower().replace(" ", "-"); same = [x for x in d["shorts"] if x["id"].startswith(base)]
