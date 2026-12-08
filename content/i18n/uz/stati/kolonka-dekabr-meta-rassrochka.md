@@ -1,0 +1,21 @@
+---
+title: "Dekabr Instagramʼda: Markaziy Osiyo brendlari chegirmani emas, toʻlash usulini sotmoqda"
+dek: "Meta reklama kutubxonasini kuzatishning birinchi haftasida nimani koʻrdik va Yangi yilgacha nimani kutish kerak."
+word: "Chegirma emas,<br><i>toʻlash usuli</i>"
+query: "instagram reklama markaziy osiyo dekabr"
+---
+<p>6-dekabrdan beri Aura Media har kuni Oʻzbekiston, Qozogʻiston, Qirgʻiziston va Tojikiston brendlari Instagram va Facebookʼda nimani reklama qilayotganini kuzatib boradi. Maʼlumotlar ochiq — bu Meta reklama kutubxonasi, barcha eʼlonlarni bizning <a href="/vitrina/">Reklama vitrinasi</a>da topish mumkin. Bir hafta xulosa uchun qisqa muddat, shuning uchun quyida tadqiqot emas, mening fikrim. Lekin bir narsa hozirdanoq koʻrinib turibdi.</p>
+<h2>Dekabrning asosiy taklifi — muddatli toʻlov</h2>
+<p>Yangi yil oldidan brendlar deyarli «arzonroq sotib oling» demayapti. Ular «keyin toʻlang» demoqda. ForteBank «0-0-12 muddatli toʻlovga shopping» va hamkor tarmoqlardan tashqarida hamda chet elda 0-0-6 muddatli toʻlovni ishga tushirdi. Bereke Bank Alğa kartasini taklif qiladi: 1 000 ₸ dan xaridlar — 6 oyga muddatli toʻlovga. Payme aviachiptalarni boshlangʻich toʻlovsiz 3 oyga muddatli toʻlovga sotmoqda. Alif «Alif Juma»ni eʼlon qilmoqda, unda texnika uchun nasiya ustamasi 50% gacha arzonlashadi. Mediapark 70% gacha chegirmalarga boshlangʻich toʻlovsiz muddatli toʻlovni qoʻshadi.</p>
+<p>Menimcha, bu bozorga halol javob: dekabrda odamlarda pul sarflash uchun bahona koʻp, hammasini birdaniga toʻlash istagi esa kam. Chegirma «qancha» degan savolga, muddatli toʻlov esa «qachon» degan savolga javob beradi. Hozir ikkinchisi muhimroq.</p>
+<h2>Keshbek fintexning tiliga aylandi</h2>
+<p>Ikkinchi kuchli signal — pulni qaytarish. Payme bir-ikki kun ichida butun bir qatorni ishga tushirdi: aviachiptalarga 15% gacha, toʻlovlar uchun 1%, payme go bilan 3%, kino, kompyuter klublari va samokatlar uchun keshbek. TBC Bank Uzbekistan «birinchi toʻlov uchun 100% keshbek» vaʼda qiladi. Paynet Steamʼni birinchi toʻldirishga 12,2% gacha beradi. Beeline Uzbekistan 65 000 soʻmdan toʻldirishda 10% ni ballar bilan qaytaradi.</p>
+<p>Mening xulosam: keshbek «aksiya» boʻlishdan toʻxtadi va nima uchun ilovani har kuni ochish kerakligini tushuntirish usuliga aylandi. Har bir yangi bahona — kino, samokat, oʻyin — brend mustahkamlashga urinayotgan yana bir odat.</p>
+<h2>Superilovalar bir-birini reklama qilmoqda</h2>
+<p>Koʻzga tashlanadigan uchinchi narsa — eʼlonlar tobora koʻproq mahsulotga emas, ekotizimga olib bormoqda. Arbuz.kz ning deyarli barcha yangi reklamasi Freedom SuperAppʼda buyurtma berishga chaqiradi. Freedom food oʻsha ilova orqali KFC va Burger Kingʼdagi chegirmalarni targʻib qiladi. Yandex Go Oqtepa Lavash bilan birga 1+1 aksiyasini oʻtkazmoqda. Uzum Uzum Tezkor taom yetkazib berishni, Click esa SuperAppʼda kommunal toʻlovlarni targʻib qilmoqda.</p>
+<p>Marketolog uchun bu oddiy narsani anglatadi: raqobat xarid uchun emas, odam kechqurunni qaysi ilovada oʻtkazishi uchun ketmoqda. Taniqli brend bilan hamkorlik bu yerda ichkariga taklif vazifasini bajaradi.</p>
+<h2>Ikki til — endi meʼyor</h2>
+<p>Bazamizdagi deyarli har bir taklif ikki variantda chiqadi: Oʻzbekistonda rus va oʻzbek tillarida, Qozogʻistonda rus va qozoq tillarida. Beeline Kazakhstan, ForteBank, Kcell, Payme, TBC — hammasi ikkala tilni bir vaqtda sinab koʻrmoqda. Menimcha, bir yildan keyin mintaqada bitta tildagi reklama chala ish sifatida qabul qilinadi.</p>
+<h2>31-dekabrgacha nimani kutish kerak</h2>
+<p>Mening prognozim: bayramga yaqinlashgan sari muddatli toʻlov va tarifga sovgʻa haqidagi eʼlonlar ulushi oshadi — Oʻzbekiston va Qozogʻistondagi Beelineʼning «tarif + smartfon» taklifida bu allaqachon koʻrinmoqda. Banklar va fintex keshbek poygasini davom ettiradi, chakana savdo esa Mediapark «Barakali tun»ni uzaytirgani kabi chegirmalarni uzaytiradi. Bayramlardan keyin, menimcha, ohang oʻzgaradi: oldingi oʻringa servis va «foydali» xabarlar — ilovalar, obunalar, biznes-hisoblar chiqadi.</p>
+<p>Bir necha haftadan keyin bizda bir oylik maʼlumot boʻladi va bu prognozni raqamlar bilan tekshiramiz. Vitrinani kuzatib boring: men yozgan har bir eʼlonni ochib, oʻzingiz koʻrishingiz mumkin.</p>
