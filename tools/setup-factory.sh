@@ -30,11 +30,12 @@ if [[ ! -x "$VENV/bin/python" ]]; then
   mkdir -p "$HOME/.local/aura-pw"
   python3 -m venv "$VENV" && "$VENV/bin/pip" -q install playwright && "$VENV/bin/python" -m playwright install chromium >/dev/null && ok "поставлен" || bad "не поставился"
 else ok "уже есть"; fi
-"$VENV/bin/pip" -q install google-api-python-client google-auth-oauthlib >/dev/null 2>&1 && ok "библиотеки YouTube"
 
 echo "→ 4. Проверка доступа"
-code=$(curl -s -o /dev/null -w "%{http_code}" -H "Authorization: Bearer $(cat ~/.github_key 2>/dev/null)" https://api.github.com/repos/islamgalievaza/aura-ads-media)
-[[ $code == 200 ]] && ok "GitHub: aura-ads-media доступен" || bad "GitHub: aura-ads-media ответил $code"
+for r in aura-media aura-ads-media; do
+  push=$(curl -s -H "Authorization: Bearer $(cat ~/.github_key 2>/dev/null)" https://api.github.com/repos/islamgalievaza/$r | python3 -c 'import json,sys; print(json.load(sys.stdin).get("permissions",{}).get("push",False))' 2>/dev/null)
+  [[ $push == True ]] && ok "GitHub: можно публиковать в $r" || bad "GitHub: нет права публиковать в $r (Азамат должен добавить Diora19 в Collaborators)"
+done
 python3 -I review/tools/review.py status >/dev/null 2>&1 && ok "бот согласования отвечает" || bad "бот согласования не отвечает"
 npx astro build >/dev/null 2>&1 && ok "сайт собирается" || bad "сайт не собирается"
 
