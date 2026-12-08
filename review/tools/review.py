@@ -17,7 +17,8 @@ FUNC = "https://pfdiblftrpeqjabuppcw.supabase.co/functions/v1/aura-review"
 REPO = "islamgalievaza/aura-review"
 PAGES = "https://islamgalievaza.github.io/aura-review/"
 SECRET = (pathlib.Path.home() / ".auramedia_review_key").read_text().strip()
-GH = (pathlib.Path.home() / ".github_key").read_text().strip()
+_ghk = pathlib.Path.home() / ".github_key"
+GH = _ghk.read_text().strip() if _ghk.exists() else ""  # в облаке ключа GitHub нет — status/notify работают и без него
 HERE = pathlib.Path(__file__).resolve().parents[1]
 
 def gh(path, method="GET", body=None):
