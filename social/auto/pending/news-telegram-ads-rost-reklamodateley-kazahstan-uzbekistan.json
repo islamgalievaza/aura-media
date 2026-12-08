@@ -1,0 +1,41 @@
+{
+ "path": "content/novosti/telegram-ads-rost-reklamodateley-kazahstan-uzbekistan.json",
+ "content": {
+  "title": "Telegram Ads в Казахстане и Узбекистане: рекламодателей и кабинетов стало в разы больше",
+  "dek": "По данным селлера Magnetto.pro, в Казахстане число клиентов с открутом выросло примерно в 4 раза за год, а в Узбекистане кабинетов стало в 50 раз больше, чем при запуске в январе 2025 года.",
+  "rubric": "Digital",
+  "tags": [
+   "Telegram Ads",
+   "digital",
+   "рынок рекламы",
+   "Telegram"
+  ],
+  "brands": [
+   "Telegram"
+  ],
+  "country": "Центральная Азия",
+  "date": "2026-12-08",
+  "sources": [
+   "https://www.sostav.ru/publication/chislo-aktivnykh-reklamodatelej-telegram-ads-vyroslo-v-kazakhstane-belarusi-i-uzbekistane-89238.html"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "telegram-ads-rost-reklamodateley-kazahstan-uzbekistan",
+   "content": {
+    "title": "Qozog‘iston va O‘zbekistonda Telegram Ads: reklama beruvchilar va kabinetlar bir necha barobar ko‘paydi",
+    "dek": "Magnetto.pro sotuvchisi ma'lumotiga ko‘ra, Qozog‘istonda reklamasi aylanayotgan mijozlar bir yilda taxminan 4 barobar ko‘paygan, O‘zbekistonda esa kabinetlar soni 2025-yil yanvaridagi ishga tushirilishga nisbatan 50 barobar oshgan."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "telegram-ads-rost-reklamodateley-kazahstan-uzbekistan",
+   "content": {
+    "title": "Telegram Ads in Kazakhstan and Uzbekistan: advertisers and ad accounts multiply",
+    "dek": "According to reseller Magnetto.pro, active advertisers in Kazakhstan grew about 4x in a year, while ad accounts in Uzbekistan are up 50x since the January 2025 launch."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу в i18n/*/novosti.json, обложку сделать tools/make_covers.py, затем tools/images.py."
+}

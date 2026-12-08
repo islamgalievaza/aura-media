@@ -1,0 +1,38 @@
+{
+ "path": "content/novosti/kazahstan-i-uzbekistan-predlozhili-brend-sdelano-v-centralnoy-azii.json",
+ "content": {
+  "title": "Казахстан и Узбекистан предложили общий экспортный бренд «Сделано в Центральной Азии»",
+  "dek": "Идею единого бренда Made in Central Asia озвучили на казахстанско-узбекском бизнес-форуме в Алматы. Цель — продавать за рубежом не сырьё, а совместную продукцию с узнаваемым знаком качества.",
+  "rubric": "Брендинг",
+  "tags": [
+   "брендинг страны",
+   "экспорт",
+   "Made in Central Asia"
+  ],
+  "brands": [],
+  "country": "Центральная Азия",
+  "date": "2026-12-08",
+  "sources": [
+   "https://www.newscentralasia.net/2026/12/08/kazakhstan-i-uzbekistan-vydvinuli-initsiativu-sozdaniya-sovmestnogo-brenda-sdelano-v-tsentralnoy-azii/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "kazahstan-i-uzbekistan-predlozhili-brend-sdelano-v-centralnoy-azii",
+   "content": {
+    "title": "Qozog‘iston va O‘zbekiston «Markaziy Osiyoda ishlab chiqarilgan» umumiy eksport brendini taklif qildi",
+    "dek": "Made in Central Asia yagona brendi g‘oyasi Olmaotadagi Qozog‘iston–O‘zbekiston biznes-forumida ilgari surildi. Maqsad — xorijga xomashyo emas, taniqli sifat belgisi bilan qo‘shma mahsulot sotish."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "kazahstan-i-uzbekistan-predlozhili-brend-sdelano-v-centralnoy-azii",
+   "content": {
+    "title": "Kazakhstan and Uzbekistan propose a joint export brand, Made in Central Asia",
+    "dek": "The idea of a single Made in Central Asia brand was presented at a Kazakh-Uzbek business forum in Almaty. The goal is to sell jointly made products with a recognisable quality mark abroad, not raw materials."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу в i18n/*/novosti.json, обложку сделать tools/make_covers.py, затем tools/images.py."
+}
