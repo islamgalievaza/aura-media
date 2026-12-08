@@ -27,7 +27,7 @@ const { D, t, lang } = ctx(Astro);
       const d = Object.fromEntries(new FormData(f)); d.page = location.pathname; d.lang = f.dataset.lang;
       if (!d.contact.trim() || !(d.link.trim() || d.task.trim())) { m.textContent = T.need; return; }
       const b = f.querySelector('button'); b.disabled = true;
-      try { const r = await fetch('https://pfdiblftrpeqjabuppcw.supabase.co/functions/v1/aura-review?api=lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) });
+      try { const r = await fetch('https://zsdtutbqiyrzwrzhqlql.supabase.co/functions/v1/aura-review?api=lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) });
         if (!r.ok) throw 0; f.reset(); m.textContent = T.sent; try { window.amGoal && amGoal('lead_razbor'); } catch {} }
       catch { m.textContent = T.err; } finally { b.disabled = false; } });
   </script>

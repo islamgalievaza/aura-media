@@ -1,11 +1,11 @@
 #!/bin/zsh
-# Выкладка бота согласования Aura Media (функция aura-review в проекте Supabase Ugly Duck, схема aura).
-# Ключи: ~/.supabase_key (PAT), ~/.auramedia_tg_key (бот @auramedia_press_bot). Не печатаются.
+# Выкладка бота согласования Aura Media (функция aura-review в отдельном проекте Supabase aura-media (организация Aura Media), схема aura).
+# Ключи: ~/.supabase_aura_key (PAT, только организация Aura Media), ~/.auramedia_tg_key (бот @auramedia_press_bot). Не печатаются.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 export PATH="$HOME/.local/bin:$PATH"
-REF=pfdiblftrpeqjabuppcw
-export SUPABASE_ACCESS_TOKEN=$(cat ~/.supabase_key)
+REF=zsdtutbqiyrzwrzhqlql
+export SUPABASE_ACCESS_TOKEN=$(cat ~/.supabase_aura_key)
 SB="npx -y supabase@2"
 umask 077; ENVF=$(mktemp); trap 'rm -f "$ENVF"' EXIT
 echo "AURA_TG_TOKEN=$(cat ~/.auramedia_tg_key)" > "$ENVF"

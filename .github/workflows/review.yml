@@ -13,4 +13,4 @@ jobs:
       - name: Отправить новые черновики в бот
         run: |
           sleep 20
-          curl -sf -X POST "https://pfdiblftrpeqjabuppcw.supabase.co/functions/v1/aura-review?api=sync"
+          curl -sf -X POST "https://zsdtutbqiyrzwrzhqlql.supabase.co/functions/v1/aura-review?api=sync"
