@@ -32,6 +32,10 @@ if [[ ! -x "$VENV/bin/python" ]]; then
 else ok "уже есть"; fi
 
 echo "→ 4. Проверка доступа"
+# принять приглашения в репозитории islamgalievaza (например aura-ads-media), если есть
+for id in $(curl -s -H "Authorization: Bearer $(cat ~/.github_key 2>/dev/null)" https://api.github.com/user/repository_invitations | python3 -c 'import json,sys; [print(i["id"]) for i in json.load(sys.stdin) if i.get("repository",{}).get("owner",{}).get("login")=="islamgalievaza"]' 2>/dev/null); do
+  curl -s -o /dev/null -X PATCH -H "Authorization: Bearer $(cat ~/.github_key)" https://api.github.com/user/repository_invitations/$id && ok "принято приглашение в репозиторий"
+done
 for r in aura-media aura-ads-media; do
   push=$(curl -s -H "Authorization: Bearer $(cat ~/.github_key 2>/dev/null)" https://api.github.com/repos/islamgalievaza/$r | python3 -c 'import json,sys; print(json.load(sys.stdin).get("permissions",{}).get("push",False))' 2>/dev/null)
   [[ $push == True ]] && ok "GitHub: можно публиковать в $r" || bad "GitHub: нет права публиковать в $r (Азамат должен добавить Diora19 в Collaborators)"
