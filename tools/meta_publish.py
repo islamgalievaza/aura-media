@@ -110,6 +110,7 @@ def ig_carousel(d, tok, uid):
 def ig_reel(d, tok, uid):
     rec = next((x for x in json.loads((ROOT / "social/auto/shorts.json").read_text())["shorts"] if x["id"][:55] == d["id"]), None)
     if not rec: raise RuntimeError("нет записи в shorts.json")
+    if rec.get("status") == "replaced": raise RuntimeError("заменён новой версией — не выкладываем")
     sj = next((f for f in glob.glob(str(ROOT / "social/**/short.json"), recursive=True)
                if json.loads(pathlib.Path(f).read_text()).get("video") == rec["video"]), None)
     mp4 = pathlib.Path(sj).with_name("short.mp4") if sj else None

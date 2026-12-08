@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """YouTube Shorts Aura Media из карусели (те же кадры, формат 9:16).
 
-  python3 -I tools/shorts.py make <карусель.json>      — кадры 1080×1920 в <папка>/short/ и ролик <папка>/short.mp4
+  python3 -I tools/shorts.py journal <journal-spec.json> — ОСНОВНОЙ формат «Журнал Aura» (живое видео + текст, см. АВТОЗАДАЧИ §11):
+                                                       ролик <папка>/short.mp4 и кадры для бота в <папка>/short/; номер рубрики ставится сам
+  python3 -I tools/shorts.py make <карусель.json>      — запасной простой формат: кадры карусели 9:16 → <папка>/short.mp4
   python3 -I tools/shorts.py upload <папка> "<название>" "<описание>"
                                                        — загрузить СКРЫТЫМ (unlisted), id в <папка>/short.json
   python3 -I tools/shorts.py draft <папка>             — черновик в бот (kind instagram, id short-…): кадры + ссылка на скрытый ролик
@@ -58,6 +60,22 @@ def make(spec_path):
     subprocess.run(args, check=True)
     print(out, f"{t:.1f} с")
 
+def journal(spec_path):
+    spec_path = pathlib.Path(spec_path).resolve(); folder = spec_path.parent
+    spec = json.loads(spec_path.read_text(encoding="utf-8"))
+    L = log(); num = spec.get("no") or L.get("next_no", 1)   # номер выпуска закрепляется за роликом, пересборка его не меняет
+    if not spec.get("no"): spec["no"] = num; L["next_no"] = num + 1; save(L)
+    spec["rubric"] = spec.get("rubric_name", "Ролик дня") + f" · №{num:03d}"
+    spec_path.write_text(json.dumps(spec, ensure_ascii=False, indent=1), encoding="utf-8")
+    subprocess.run([sys.executable, "-I", str(ROOT / "tools/journal_short.py"), str(spec_path)], check=True, cwd=ROOT)
+    shutil.copyfile(folder / "journal.mp4", folder / "short.mp4")
+    sh = folder / "short"; sh.mkdir(exist_ok=True)
+    for f in sh.glob("*.png"): f.unlink()   # старые кадры простого формата — заменяем кадрами из ролика
+    dur = float(subprocess.run([FF, "-i", str(folder / "short.mp4")], capture_output=True, text=True).stderr.split("Duration: ")[1].split(",")[0].split(":")[-1])
+    for k in range(6):
+        subprocess.run([FF, "-v", "error", "-y", "-ss", f"{dur * (k + 0.5) / 6:.2f}", "-i", str(folder / "short.mp4"), "-frames:v", "1", str(sh / f"{k + 1:02d}.png")], check=True)
+    print(folder / "short.mp4", f"{dur:.1f} с,", spec["rubric"])
+
 def upload(folder, title, desc):
     folder = pathlib.Path(folder).resolve()
     if "#shorts" not in title.lower(): title = (title[:90] + " #Shorts")
@@ -65,13 +83,18 @@ def upload(folder, title, desc):
         "--title", title, "--description", desc + "\n\nAura Media — независимое медиа о брендах Центральной Азии. auramedia.uz",
         "--privacy", "unlisted"], check=True, capture_output=True, text=True).stdout.strip().splitlines()[-1]
     (folder / "short.json").write_text(json.dumps({"video": vid, "title": title}, ensure_ascii=False))
-    d = log(); d["shorts"].append({"id": "short-" + folder.name[-40:].lower().replace(" ", "-"), "video": vid, "title": title, "status": "unlisted"}); save(d)
+    d = log(); base = "short-" + folder.name[-40:].lower().replace(" ", "-"); same = [x for x in d["shorts"] if x["id"].startswith(base)]
+    for x in same:
+        if x["status"] == "unlisted": x["status"] = "replaced"   # новая версия того же ролика — старая остаётся скрытой и не выходит
+    nid = base if not same else f"{base[:50]}-v{len(same) + 1}"
+    d["shorts"].append({"id": nid, "video": vid, "title": title, "status": "unlisted"}); save(d)
     print(vid)
 
 def draft(folder):
     folder = pathlib.Path(folder).resolve()
     s = json.loads((folder / "short.json").read_text())
     rec = next(x for x in log()["shorts"] if x["video"] == s["video"])
+    if rec["status"] == "replaced": sys.exit("этот ролик заменён новой версией")
     # Черновик кладём в social/queue/ — после push GitHub Action сам отдаёт его боту (картинки берутся из публичного репозитория)
     did = rec["id"][:55]; q = ROOT / "social/queue"; img = q / "img" / did; img.mkdir(parents=True, exist_ok=True)
     frames = []
@@ -102,6 +125,7 @@ def sync():
 if __name__ == "__main__":
     c = sys.argv[1] if len(sys.argv) > 1 else ""
     if c == "make": make(sys.argv[2])
+    elif c == "journal": journal(sys.argv[2])
     elif c == "upload": upload(sys.argv[2], sys.argv[3], sys.argv[4] if len(sys.argv) > 4 else "")
     elif c == "draft": draft(sys.argv[2])
     elif c == "sync": sync()
