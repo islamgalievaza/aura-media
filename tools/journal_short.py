@@ -1,0 +1,39 @@
+#!/usr/bin/env python3
+"""Собирает ролик «Журнал Aura» (9:16) из кадров journal_short.mjs.
+
+  python3 -I tools/journal_short.py <ролик.json> [--music трек.mp3]   → <папка>/journal.mp4
+
+Каждый кадр медленно приближается (наезд камеры, непрерывно в пределах одного плана), склейки — жёсткие,
+поверх — плёночное зерно и лёгкая виньетка. Без --music звук тихий (музыку выбирает Диера)."""
+import json, pathlib, shutil, subprocess, sys
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+FF = shutil.which("ffmpeg") or str(pathlib.Path.home() / ".local/bin/ffmpeg")
+FPS = 30
+
+spec = pathlib.Path(sys.argv[1]).resolve()
+music = sys.argv[sys.argv.index("--music") + 1] if "--music" in sys.argv else None
+subprocess.run(["node", str(ROOT / "tools/journal_short.mjs"), str(spec)], check=True, cwd=ROOT)
+outdir = spec.parent / (json.loads(spec.read_text(encoding="utf-8")).get("out") or "journal")
+plan = json.loads((outdir / "journal.json").read_text())
+
+tot = {}
+for p in plan: tot[p["shot"]] = tot.get(p["shot"], 0) + round(p["t"] * FPS)
+args, flt, off = [FF, "-y", "-v", "error"], [], {}
+for i, p in enumerate(plan):
+    n = round(p["t"] * FPS); o = off.get(p["shot"], 0); T = tot[p["shot"]]; z = p["zoom"]
+    args += ["-i", str(outdir / p["file"])]
+    flt.append(f"[{i}:v]scale=2160:3840,zoompan=z='1+{z - 1:.3f}*(on+{o})/{T}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+               f":d={n}:s=1080x1920:fps={FPS},setsar=1[c{i}]")
+    off[p["shot"]] = o + n
+total = sum(tot.values()) / FPS
+flt.append("".join(f"[c{i}]" for i in range(len(plan))) + f"concat=n={len(plan)}:v=1:a=0,noise=alls=9:allf=t,vignette=PI/6,format=yuv420p[v]")
+if music:
+    args += ["-i", music]; amap = f"{len(plan)}:a"
+    flt.append(f"[{amap}]atrim=0:{total:.2f},afade=t=out:st={max(total - 1.2, 0):.2f}:d=1.2[a]"); amap = "[a]"
+else:
+    args += ["-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=r=44100:cl=stereo"]; amap = f"{len(plan)}:a"
+out = spec.parent / "journal.mp4"
+args += ["-filter_complex", ";".join(flt), "-map", "[v]", "-map", amap, "-t", f"{total:.2f}",
+         "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(out)]
+subprocess.run(args, check=True)
+print(out, f"{total:.1f} с, {len(plan)} кадров")
