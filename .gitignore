@@ -8,3 +8,8 @@ dist/
 # Instagram брендов — собирается при каждой сборке (tools/ig_collect.py)
 public/ig/
 content/social/instagram.json
+
+# Журнал Aura: тяжёлые рабочие файлы роликов остаются только на Маке
+social/Instagram/*/journal.mp4
+social/Instagram/*/short.mp4
+social/Instagram/*/journal/

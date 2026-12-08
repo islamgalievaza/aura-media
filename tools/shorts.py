@@ -97,14 +97,13 @@ def draft(folder):
     if rec["status"] == "replaced": sys.exit("этот ролик заменён новой версией")
     # Черновик кладём в social/queue/ — после push GitHub Action сам отдаёт его боту (картинки берутся из публичного репозитория)
     did = rec["id"][:55]; q = ROOT / "social/queue"; img = q / "img" / did; img.mkdir(parents=True, exist_ok=True)
-    frames = []
-    for f in sorted((folder / "short").glob("*.png"))[:10]:
-        j = img / (f.stem + ".jpg")
-        subprocess.run([FF, "-y", "-v", "error", "-i", str(f), "-q:v", "3", str(j)], check=True)
-        frames.append(os.path.relpath(j, q))
+    # В бот — само видео (Reels присылаем видео, не картинки). Кадры остаются в <папка>/short/ только для проверки.
+    shutil.copyfile(folder / "short.mp4", img / "reels.mp4")
+    for old in img.glob("*.jpg"): old.unlink()
+    frames = [os.path.relpath(img / "reels.mp4", q)]
     d = [{"id": did, "kind": "instagram", "title": "Shorts: " + s["title"].replace(" #Shorts", ""),
           "images": frames,
-          "text_html": f"🎬 YouTube Shorts (пока скрыт): https://youtube.com/shorts/{s['video']}\n\nОК — ролик станет публичным на YouTube и выйдет в Instagram Reels.\n\n{s['title']}"}]
+          "text_html": f"{s['title'].replace(' #Shorts', '')}\n\nОК — выйдет на YouTube Shorts и в Instagram Reels.\nСмотреть на YouTube (пока скрыт): https://youtube.com/shorts/{s['video']}"}]
     p = q / f"{did}.json"; p.write_text(json.dumps(d, ensure_ascii=False, indent=1))
     print("черновик:", p.relative_to(ROOT), "— сделай commit и push, бот получит его через минуту")
 
