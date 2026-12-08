@@ -81,7 +81,7 @@ def draft(folder):
         frames.append(os.path.relpath(j, q))
     d = [{"id": did, "kind": "instagram", "title": "Shorts: " + s["title"].replace(" #Shorts", ""),
           "images": frames,
-          "text_html": f"🎬 YouTube Shorts (пока скрыт): https://youtube.com/shorts/{s['video']}\n\nОК — ролик станет публичным на YouTube.\n\n{s['title']}"}]
+          "text_html": f"🎬 YouTube Shorts (пока скрыт): https://youtube.com/shorts/{s['video']}\n\nОК — ролик станет публичным на YouTube и выйдет в Instagram Reels.\n\n{s['title']}"}]
     p = q / f"{did}.json"; p.write_text(json.dumps(d, ensure_ascii=False, indent=1))
     print("черновик:", p.relative_to(ROOT), "— сделай commit и push, бот получит его через минуту")
 
