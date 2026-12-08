@@ -1,6 +1,6 @@
 // Aura Media — согласование материалов в боте @auramedia_press_bot.
 // Claude присылает черновик (api=submit) → бот шлёт его Азамату с кнопками ОК / На правку / Комментарий / Открыть полностью.
-// ОК по посту для Telegram → публикация в @auramedia_asia. ОК по Instagram → готовый пакет (картинки + подпись) для ручной выкладки.
+// ОК по посту для Telegram → публикация в @auramedia_asia. ОК по Instagram / Reels → статус approved, выкладывает Claude (Instagram, YouTube, Threads).
 // ОК по статье → статус approved, на сайт выкладывает Claude. Все решения и комментарии лежат в aura.drafts.
 import postgres from "npm:postgres@3.4.4";
 
@@ -36,18 +36,40 @@ function keyboard(d: any) {
   ] };
 }
 
+// Видео бот скачивает сам и отправляет файлом: по ссылке Telegram не всегда принимает mp4 с GitHub.
+async function tgVideo(chat: string, url: string, caption: string, kb?: unknown) {
+  const f = new FormData();
+  f.append("chat_id", chat); f.append("caption", caption); f.append("parse_mode", "HTML"); f.append("supports_streaming", "true");
+  if (kb) f.append("reply_markup", JSON.stringify(kb));
+  f.append("video", await (await fetch(url)).blob(), "reels.mp4");
+  const j = await (await fetch(`https://api.telegram.org/bot${TOKEN}/sendVideo`, { method: "POST", body: f })).json();
+  if (!j.ok) console.error("sendVideo", j.description);
+  return j;
+}
+const isVideo = (u: string) => /\.(mp4|mov)(\?|$)/i.test(u);
+
+// Материал приходит редактору так, как его увидят читатели: Reels — видео, пост — картинка с подписью, карусель — альбом.
 async function sendReview(d: any, only?: string[]) {
   const head = `📝 <b>На согласование</b> · ${KIND[d.kind]}\n\n<b>${esc(d.title)}</b>\n\n`;
   let preview = d.kind === "article" ? (d.text_html || "") + "\n\nПолный текст — кнопка «Открыть полностью»." : d.text_html || "";
   if ((head + preview).length > 3800) preview = preview.slice(0, 3500) + "…\n\nДальше — «Открыть полностью».";
   if (!only) await sql`update aura.drafts set review_msgs = '[]' where id = ${d.id}`;
+  const imgs: string[] = d.images || []; const video = imgs.find(isVideo); const photos = imgs.filter((u) => !isVideo(u));
   for (const chat of only ?? await reviewers()) {
-    if (d.kind === "instagram" && d.images?.length) {
-      await tg("sendMediaGroup", { chat_id: chat, media: d.images.slice(0, 10).map((u: string) => ({ type: "photo", media: u })) });
+    let m: any = null;
+    if (d.kind === "instagram" && video) {
+      const cap = `🎬 <b>На согласование</b> · Reels / Shorts\n\n<b>${esc(d.title)}</b>\n\n${preview}`;
+      m = await tgVideo(chat, video, cap.length <= 1024 ? cap : cap.slice(0, 1000) + "…", keyboard(d));
+    } else if (d.kind === "instagram" && photos.length) {
+      const cap = (d.text_html || "").replace(/<[^>]+>/g, "");
+      await tg("sendMediaGroup", { chat_id: chat, media: photos.slice(0, 10).map((u, i) => ({ type: "photo", media: u, ...(i === 0 && cap.length <= 1024 ? { caption: cap } : {}) })) });
+    } else if (d.kind === "telegram" && d.photo_url && preview.length <= 1024) {
+      await tg("sendMessage", { chat_id: chat, text: `📝 <b>На согласование</b> · ${KIND[d.kind]} — так он выйдет в канале:`, parse_mode: "HTML" });
+      m = await tg("sendPhoto", { chat_id: chat, photo: d.photo_url, caption: preview, parse_mode: "HTML", reply_markup: keyboard(d) });
     } else if (d.photo_url) {
       await tg("sendPhoto", { chat_id: chat, photo: d.photo_url });
     }
-    const m = await tg("sendMessage", { chat_id: chat, text: head + preview, parse_mode: "HTML", link_preview_options: { is_disabled: true }, reply_markup: keyboard(d) });
+    if (!m?.ok) m = await tg("sendMessage", { chat_id: chat, text: head + preview, parse_mode: "HTML", link_preview_options: { is_disabled: true }, reply_markup: keyboard(d) });
     if (m.ok) await sql`update aura.drafts set review_chat_id = ${chat}, review_message_id = ${m.result.message_id},
       review_msgs = review_msgs || ${sql.json([{ chat: Number(chat), mid: m.result.message_id }])} where id = ${d.id}`;
   }
@@ -81,9 +103,8 @@ async function approve(d: any, chat: string | number): Promise<string> {
   await sql`update aura.drafts set status = 'approved', updated_at = now() where id = ${d.id}`;
   if (d.kind === "instagram") {
     await finishButtons(d, "✅ Согласовано");
-    await tg("sendMessage", { chat_id: chat, text: `📲 <b>Готово для Instagram</b>\nКартинки — выше, сохраните их в галерею. Подпись — следующим сообщением, нажмите на неё, чтобы скопировать.`, parse_mode: "HTML" });
-    await tg("sendMessage", { chat_id: chat, text: `<code>${esc((d.text_html || "").replace(/<[^>]+>/g, ""))}</code>`, parse_mode: "HTML" });
-    return "Согласовано, пакет для Instagram в чате";
+    // с 08.12.2026 выкладывает Claude сам (tools/meta_publish.py, shorts.py) в ближайшие 09:30 / 16:30
+    return (d.images || []).some(isVideo) ? "Согласовано: выйдет на YouTube и в Reels в ближайшие 09:30 или 16:30" : "Согласовано: выйдет в Instagram в ближайшие 09:30 или 16:30";
   }
   await finishButtons(d, "✅ Согласовано, выложу на сайт");
   return "Статья согласована";
