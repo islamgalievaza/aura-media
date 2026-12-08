@@ -1,0 +1,22 @@
+# Выкладка бота согласования @auramedia_press_bot: после push в main с правкой кода бота
+# функция aura-review сама выкладывается в проект Supabase aura-media (организация Aura Media).
+# Секрет SUPABASE_ACCESS_TOKEN — ключ только для организации Aura Media.
+name: Выкладка бота
+on:
+  push:
+    branches: [main]
+    paths: ['review/supabase/functions/**']
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: review
+    steps:
+      - uses: actions/checkout@v4
+      - uses: supabase/setup-cli@v1
+        with: { version: latest }
+      - run: supabase functions deploy aura-review --project-ref zsdtutbqiyrzwrzhqlql --no-verify-jwt --use-api
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
