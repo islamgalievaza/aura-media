@@ -18,20 +18,30 @@ plan = json.loads((outdir / "journal.json").read_text())
 
 tot = {}
 for p in plan: tot[p["shot"]] = tot.get(p["shot"], 0) + round(p["t"] * FPS)
-args, flt, off = [FF, "-y", "-v", "error"], [], {}
+args, flt, off, args_inputs = [FF, "-y", "-v", "error"], [], {}, []
 for i, p in enumerate(plan):
     n = round(p["t"] * FPS); o = off.get(p["shot"], 0); T = tot[p["shot"]]; z = p["zoom"]
-    args += ["-i", str(outdir / p["file"])]
-    flt.append(f"[{i}:v]scale=2160:3840,zoompan=z='1+{z - 1:.3f}*(on+{o})/{T}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
-               f":d={n}:s=1080x1920:fps={FPS},setsar=1[c{i}]")
+    if p.get("video"):
+        # живое видео: вырезаем вертикальный кусок без нижней полосы с субтитрами, сверху — слой с текстом
+        # по умолчанию: верхние 86% кадра 16:9 (без субтитров), по центру, пропорция 9:16 → ширина 0.86·(9/16)·(9/16)
+        hh = 0.86; w = hh * (9 / 16) * (9 / 16); x, y = (1 - w) / 2, 0.0
+        if p.get("crop"): x, y, w, hh = p["crop"]
+        args += ["-ss", f"{p['start']:.2f}", "-t", f"{p['t']:.2f}", "-i", p["video"], "-i", str(outdir / p["file"])]
+        vi, oi = len(args_inputs), len(args_inputs) + 1; args_inputs.extend([p["video"], p["file"]])
+        flt.append(f"[{vi}:v]crop=iw*{w}:ih*{hh}:iw*{x}:ih*{y},scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,"
+                   f"fps={FPS},trim=duration={p['t']:.2f},setpts=PTS-STARTPTS,setsar=1[b{i}];[b{i}][{oi}:v]overlay=0:0,format=yuv420p[c{i}]")
+    else:
+        args += ["-i", str(outdir / p["file"])]; ii = len(args_inputs); args_inputs.append(p["file"])
+        flt.append(f"[{ii}:v]scale=2160:3840,zoompan=z='1+{z - 1:.3f}*(on+{o})/{T}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+                   f":d={n}:s=1080x1920:fps={FPS},setsar=1,format=yuv420p[c{i}]")
     off[p["shot"]] = o + n
 total = sum(tot.values()) / FPS
 flt.append("".join(f"[c{i}]" for i in range(len(plan))) + f"concat=n={len(plan)}:v=1:a=0,noise=alls=9:allf=t,vignette=PI/6,format=yuv420p[v]")
 if music:
-    args += ["-i", music]; amap = f"{len(plan)}:a"
+    args += ["-i", music]; amap = f"{len(args_inputs)}:a"
     flt.append(f"[{amap}]atrim=0:{total:.2f},afade=t=out:st={max(total - 1.2, 0):.2f}:d=1.2[a]"); amap = "[a]"
 else:
-    args += ["-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=r=44100:cl=stereo"]; amap = f"{len(plan)}:a"
+    args += ["-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=r=44100:cl=stereo"]; amap = f"{len(args_inputs)}:a"
 out = spec.parent / "journal.mp4"
 args += ["-filter_complex", ";".join(flt), "-map", "[v]", "-map", amap, "-t", f"{total:.2f}",
          "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(out)]

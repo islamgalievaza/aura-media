@@ -1,12 +1,14 @@
 { "out": "journal", "rubric": "Ролик дня · №001", "accent": "#f2d93b", "shots": [
   {"type": "page", "lines": ["Что", "Что ставят", "Что ставят на месте", "Что ставят на месте подвига?"], "t": 0.45},
-  {"type": "photo", "image": "cover.jpg", "pos": "58% center", "big": "FORTE\nBANK", "t": 1.3},
-  {"type": "photo", "image": "maxres2.jpg", "pos": "62% center", "subs": ["алматинцы", "алматинцы живой цепью", "спасли собаку из канала"], "t": 0.6},
-  {"type": "card", "image": "maxres3.jpg", "lines": ["Теперь там стоит", "Теперь там стоит бронзовая цепь"], "t": 0.8},
-  {"type": "photo", "image": "cover.jpg", "pos": "35% center", "big": "ЖИВАЯ\nЦЕПЬ", "t": 1.3},
-  {"type": "photo", "image": "maxres3.jpg", "pos": "22% center", "subs": ["верхняя фигура", "верхняя фигура протягивает руку прохожим"], "t": 0.9},
+  {"type": "photo", "video": "~/Documents/aura-media-video-cache/mkIrr-kAdNU.mp4", "start": 7.0, "crop": [0.386, 0.150, 0.228, 0.725], "big": "FORTE\nBANK", "t": 1.4},
+  {"type": "photo", "video": "~/Documents/aura-media-video-cache/mkIrr-kAdNU.mp4", "start": 12.5, "crop": [0.386, 0.150, 0.228, 0.725], "subs": ["алматинцы", "алматинцы живой цепью", "спасли собаку из канала"], "t": 0.65},
+  {"type": "card", "image": "still-sculpture.jpg", "lines": ["Теперь там стоит", "Теперь там стоит бронзовая цепь"], "t": 0.8},
+  {"type": "photo", "video": "~/Documents/aura-media-video-cache/mkIrr-kAdNU.mp4", "start": 46.2, "big": "ЖИВАЯ\nЦЕПЬ", "t": 1.4},
+  {"type": "photo", "video": "~/Documents/aura-media-video-cache/mkIrr-kAdNU.mp4", "start": 52.0, "subs": ["верхняя фигура", "верхняя фигура протягивает руку прохожим"], "t": 0.85},
+  {"type": "photo", "video": "~/Documents/aura-media-video-cache/mkIrr-kAdNU.mp4", "start": 63.0, "subs": ["на открытии", "на открытии тысячи людей взялись за руки"], "t": 0.85},
   {"type": "color", "big": "ГРАН-ПРИ", "sub": "MAD STARS 2026", "t": 1.4},
   {"type": "facts", "rows": [["Jolbors 2026", "золото и серебро"], ["Ad Black Sea 2026", "2 золота"]], "t": 0.8},
-  {"type": "credits", "rows": [["бренд", "ForteBank"], ["агентство", "Progression CA"], ["страна", "Казахстан"]], "t": 1.6},
+  {"type": "photo", "video": "~/Documents/aura-media-video-cache/mkIrr-kAdNU.mp4", "start": 114.5, "t": 1.2},
+  {"type": "credits", "rows": [["бренд", "ForteBank"], ["агентство", "Progression CA"], ["страна", "Казахстан"]], "t": 1.5},
   {"type": "end", "lines": ["полный разбор —", "auramedia.uz"], "t": 0.9}
 ]}

@@ -5,6 +5,7 @@
 // JSON: { "out":"journal", "rubric":"Ролик дня · №001", "shots":[
 //   {"type":"page","lines":["Как","Как спасти","…"],"t":0.45}                 — журнальная страница, фраза антиквой растёт по словам
 //   {"type":"photo","image":"a.jpg","pos":"50% center","big":"FORTEBANK","sub":"…","t":1.3}
+//   {"type":"photo","video":"~/…/id.mp4","start":46.0,"crop":[x,y,w,h] (доли кадра, по умолчанию центр без низа с субтитрами),"big":"…","subs":[…],"t":0.8}
 //   {"type":"card","image":"a.jpg","lines":["…"],"t":1.2}                     — кадр карточкой на странице
 //   {"type":"color","big":"ГРАН-ПРИ","sub":"MAD STARS 2026","t":1.4}
 //   {"type":"facts","rows":[["Jolbors 2026","золото и серебро"],…],"t":0.6}    — строки появляются по одной
@@ -55,8 +56,9 @@ const paper = (...kids) => h('div', { width: W, height: H, position: 'relative',
 const center = (style, ...kids) => h('div', { position: 'absolute', left: PAD, right: PAD, top: 0, bottom: 0, alignItems: 'center', justifyContent: 'center', flexDirection: 'column', textAlign: 'center', ...style }, ...kids);
 
 function photo(s, frame = {}) {
-  const full = { type: 'img', props: { src: img64(path.join(base, s.image)), width: W, height: H, style: { position: 'absolute', left: 0, top: 0, width: W, height: H, objectFit: 'cover', objectPosition: s.pos || 'center' } } };
-  return h('div', { width: W, height: H, position: 'relative', background: C.black, fontFamily: FONT }, full,
+  // s.video — под кадр подставится живое видео (сборщик), здесь рисуем только прозрачный слой с текстом
+  const full = s.video ? h('div', {}) : { type: 'img', props: { src: img64(path.join(base, s.image)), width: W, height: H, style: { position: 'absolute', left: 0, top: 0, width: W, height: H, objectFit: 'cover', objectPosition: s.pos || 'center' } } };
+  return h('div', { width: W, height: H, position: 'relative', background: s.video ? 'transparent' : C.black, fontFamily: FONT }, full,
     h('div', { position: 'absolute', left: 0, right: 0, top: 0, height: 360, backgroundImage: 'linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0))' }),
     h('div', { position: 'absolute', left: 0, right: 0, bottom: 0, height: 700, backgroundImage: 'linear-gradient(rgba(0,0,0,0), rgba(0,0,0,0.6))' }),
     head(true),
@@ -91,13 +93,15 @@ function frames(s) {
   throw new Error('неизвестный тип ' + s.type);
 }
 
-const plan = []; let n = 0;
+const plan = []; let n = 0; const vpos = {};
 for (const [i, s] of spec.shots.entries()) {
   for (const node of frames(s)) {
     n += 1; const file = `${String(n).padStart(2, '0')}.png`;
     const svg = await satori(node, { width: W, height: H, fonts });
     fs.writeFileSync(path.join(out, file), new Resvg(svg, { fitTo: { mode: 'width', value: W } }).render().asPng());
-    plan.push({ file, t: s.t || 1, shot: i, zoom: s.zoom ?? (s.type === 'photo' ? 1.08 : 1.03) });
+    const item = { file, t: s.t || 1, shot: i, zoom: s.zoom ?? (s.type === 'photo' ? 1.08 : 1.03) };
+    if (s.video) { vpos[i] = vpos[i] ?? s.start; item.video = path.resolve(base, s.video.replace(/^~/, process.env.HOME)); item.start = vpos[i]; item.crop = s.crop || null; vpos[i] += item.t; }
+    plan.push(item);
   }
 }
 fs.writeFileSync(path.join(out, 'journal.json'), JSON.stringify(plan, null, 1));
