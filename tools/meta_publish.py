@@ -10,7 +10,8 @@
 
 Черновики берутся из social/queue/*.json, учёт — social/auto/meta-posted.json.
 При первом запуске всё, что уже было согласовано раньше, помечается как сделанное (старое не выкладываем).
-Ключи: ~/.meta_aura_key (Instagram, нужен instagram_content_publish), ~/.threads_aura_key (threads_content_publish). Не печатать."""
+Ключи: ~/.meta_aura_publish_key (Instagram, публикация), ~/.threads_aura_key (Threads, 60 дней — продлевается сам раз в неделю). Не печатать.
+~/.meta_aura_key не трогать — им только читает радар."""
 import glob, html, json, pathlib, re, subprocess, sys, time, urllib.parse, urllib.request, urllib.error
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 H = pathlib.Path.home()
@@ -35,7 +36,10 @@ def scopes(tok):
     try: return req(f"{FB}/debug_token?" + urllib.parse.urlencode({"input_token": tok, "access_token": tok}))["data"].get("scopes", [])
     except Exception: return []
 
+IG_ID = "17841458884184588"  # @auramedia.asia
+
 def ig_user(tok):
+    return IG_ID
     for p in req(f"{FB}/me/accounts?" + urllib.parse.urlencode({"fields": "instagram_business_account{username}", "access_token": tok}))["data"]:
         a = p.get("instagram_business_account") or {}
         if a.get("username") == "auramedia.asia": return a["id"]
@@ -129,7 +133,7 @@ def threads(d, tok):
     return req(f"{TH}/me/threads_publish", {"creation_id": c, "access_token": tok})["id"]
 
 def check():
-    ig, th = key(".meta_aura_key"), key(".threads_aura_key")
+    ig, th = key(".meta_aura_publish_key"), key(".threads_aura_key")
     s = scopes(ig) if ig else []
     print("Instagram:", "можно публиковать" if "instagram_content_publish" in s else "ключ только читает" if ig else "ключа нет")
     if th:
@@ -137,8 +141,19 @@ def check():
         except Exception as e: print("Threads: ключ не работает —", str(e)[:120])
     else: print("Threads: ключа нет")
 
+def th_refresh():
+    """Ключ Threads живёт 60 дней: раз в неделю продлеваем (ключ должен быть старше суток)."""
+    p = H / ".threads_aura_key"
+    if not p.exists() or time.time() - p.stat().st_mtime < 7 * 86400 or DRY: return
+    try:
+        new = req("https://graph.threads.net/refresh_access_token?" + urllib.parse.urlencode({"grant_type": "th_refresh_token", "access_token": p.read_text().strip()}))["access_token"]
+        p.write_text(new); p.chmod(0o600); print("ключ Threads продлён")
+    except Exception as e:
+        print("⚠️ ключ Threads не продлился:", str(e)[:150])
+
 def sync():
-    ig, th = key(".meta_aura_key"), key(".threads_aura_key")
+    th_refresh()
+    ig, th = key(".meta_aura_publish_key"), key(".threads_aura_key")
     can_ig = bool(ig) and "instagram_content_publish" in scopes(ig)
     can_th = bool(th)
     ok = approved(); L = log()
