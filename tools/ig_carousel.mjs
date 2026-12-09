@@ -27,7 +27,8 @@ const fonts = [400, 500, 600, 700].flatMap((w) => [
   { name: 'ITC', weight: w, data: F(`inter-tight-cyrillic-${w}-normal.woff`) },
 ]);
 const PF = (f) => fs.readFileSync(path.join(root, 'node_modules/@fontsource/playfair-display/files', f));
-fonts.push({ name: 'PFL', weight: 400, style: 'italic', data: PF('playfair-display-latin-400-italic.woff') }, { name: 'PFC', weight: 400, style: 'italic', data: PF('playfair-display-cyrillic-400-italic.woff') });
+try { fonts.push({ name: 'PFL', weight: 400, style: 'italic', data: PF('playfair-display-latin-400-italic.woff') }, { name: 'PFC', weight: 400, style: 'italic', data: PF('playfair-display-cyrillic-400-italic.woff') }); }
+catch { console.warn('⚠️ нет шрифта Playfair Display — выполни `npm ci` в папке проекта; курсив временно Inter Tight'); fonts.push({ name: 'PFL', weight: 400, style: 'italic', data: F('inter-tight-latin-400-normal.woff') }, { name: 'PFC', weight: 400, style: 'italic', data: F('inter-tight-cyrillic-400-normal.woff') }); }
 for (const w of [800]) fonts.push({ name: 'ITL', weight: w, data: F(`inter-tight-latin-${w}-normal.woff`) }, { name: 'ITC', weight: w, data: F(`inter-tight-cyrillic-${w}-normal.woff`) });
 const spec = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
 const base = path.dirname(path.resolve(process.argv[2]));
