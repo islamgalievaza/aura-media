@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@uzum.market",
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "В этой версии Uzum Market добавляет статус и цифру: «Работайте с лидером рынка» и «зарабатывайте от 17 млн» — открыв пункт выдачи заказов в своём городе. Текст на узбекском и русском, переход на promo.uzum.uz. Приём — конкретная сумма дохода и адресация к регионам («в своём городе»); цифра взята из текста объявления, условия её получения не раскрыты.",
+  "uz": "Bu versiyada Uzum Market maqom va raqam qoʻshadi: «Bozordagi lider bilan ishlang» va oʻz shahringizda buyurtmalarni topshirish punktini ochib, «17 mln dan daromad oling». Matn oʻzbek va rus tillarida, promo.uzum.uz ga oʻtish. Usul — aniq daromad summasi va hududlarga murojaat («oʻz shahringizda»); raqam eʼlon matnidan olingan, uni olish shartlari ochilmagan.",
+  "en": "In this version Uzum Market adds status and a number: “Work with the market leader” and “earn from 17 million” by opening a pick-up point in your city. The copy is in Uzbek and Russian, linking to promo.uzum.uz. The device is a concrete income figure and an appeal to the regions (“in your city”); the figure comes from the ad copy, and the conditions for reaching it are not disclosed."
+ },
  "ads": [
   "915956168020088"
  ],

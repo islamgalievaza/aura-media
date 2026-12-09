@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Kcell (страница activ) продвигает семейный тариф одной строкой на казахском: «Бүкіл отбасыға арналған тариф» — «тариф для всей семьи». Деталей в тексте нет, кнопка «Подробнее» ведёт на promo.activ.kz, всё остальное, судя по формату, рассказывает видео. Рассчитано на тех, кто платит за связь всей семьи.",
+  "uz": "Kcell (activ sahifasi) oilaviy tarifni qozoq tilida bitta satr bilan targʻib qiladi: «Butun oila uchun tarif». Matnda tafsilotlar yoʻq, «Batafsil» tugmasi promo.activ.kz ga olib boradi, qolganini, formatga qaraganda, video aytib beradi. Butun oila aloqasi uchun toʻlaydiganlarga moʻljallangan.",
+  "en": "Kcell (the activ page) promotes a family tariff in a single Kazakh line: “A tariff for the whole family”. There are no details in the copy; the “Learn more” button leads to promo.activ.kz, and judging by the format the video carries the rest. It is aimed at whoever pays for the whole family’s mobile service."
+ },
  "ads": [
   "1162513113005393",
   "1799794617943533",

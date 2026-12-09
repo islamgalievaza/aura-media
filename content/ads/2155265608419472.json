@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@uzum.market",
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Uzum Market зовёт установить приложение и заказывать товары «по выгодным ценам» с доставкой — короткий текст на узбекском, кнопка «Установить» ведёт в App Store. Конкретных цен и товаров в тексте нет. Наблюдение: это базовая кампания на установку приложения, рассчитанная на широкую аудиторию пользователей iPhone.",
+  "uz": "Uzum Market ilovani oʻrnatib, tovarlarni «foydali narxlarda» yetkazib berish bilan buyurtma qilishga chaqiradi — oʻzbek tilidagi qisqa matn, «Oʻrnatish» tugmasi App Storeʼga olib boradi. Matnda aniq narx va tovarlar yoʻq. Kuzatuv: bu iPhone foydalanuvchilarining keng auditoriyasiga moʻljallangan ilovani oʻrnatish boʻyicha asosiy kampaniya.",
+  "en": "Uzum Market invites people to install the app and order goods “at great prices” with delivery — a short Uzbek text, with an “Install” button leading to the App Store. There are no specific prices or products in the copy. Observation: this is a basic app-install campaign aimed at a broad audience of iPhone users."
+ },
  "ads": [
   "1489364156504891",
   "1665818495014430",

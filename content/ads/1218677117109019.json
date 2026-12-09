@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Эта версия TBC Biznes добавляет к скорости открытия счёта конкретный оффер: первые 3 месяца обслуживания бесплатно, платежи 24/7 и управление операциями с первого дня. Текст на узбекском, переход на app.tbcbusiness.uz. Приём — снять риск пробы бесплатным периодом; рассчитано на новых клиентов-предпринимателей.",
+  "uz": "TBC Biznesʼning bu versiyasi hisob ochish tezligiga aniq taklif qoʻshadi: dastlabki 3 oy xizmat bepul, 24/7 toʻlovlar va birinchi kundanoq operatsiyalarni boshqarish. Matn oʻzbek tilida, app.tbcbusiness.uz ga oʻtish. Usul — sinab koʻrish xavfini bepul davr bilan olib tashlash; yangi tadbirkor mijozlarga moʻljallangan.",
+  "en": "This TBC Biznes version adds a concrete offer to the speed of opening an account: the first 3 months free, 24/7 payments and control of operations from day one. The copy is in Uzbek, linking to app.tbcbusiness.uz. The device removes the risk of trying with a free period; it targets new entrepreneur customers."
+ },
  "ads": [
   "1843141510178819",
   "2185287828887758"

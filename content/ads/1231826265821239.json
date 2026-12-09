@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Узбекоязычная версия TBC Biznes делает упор на скорость старта: онлайн-счёт для бизнеса открывается за несколько минут, «всё, что нужно бизнесу, — в одном приложении». Переход на app.tbcbusiness.uz, кампания с 6 апреля. Рассчитано на тех, кто только регистрирует бизнес и не хочет идти в отделение.",
+  "uz": "TBC Biznesʼning oʻzbek tilidagi versiyasi ishni boshlash tezligiga urgʻu beradi: biznes uchun onlayn hisob bir necha daqiqada ochiladi, «biznes uchun kerak boʻlgan hammasi — bitta ilovada». app.tbcbusiness.uz ga oʻtish, kampaniya 6-apreldan. Biznesni endigina roʻyxatdan oʻtkazayotgan va filialga borishni istamaydiganlarga moʻljallangan.",
+  "en": "The Uzbek-language version of TBC Biznes focuses on speed of start: an online business account opens in a few minutes, and “everything a business needs is in one app”. It links to app.tbcbusiness.uz; the campaign has run since 6 April. It targets people just registering a business who don’t want to visit a branch."
+ },
  "ads": [
   "1428874281749315",
   "3454965548024255"

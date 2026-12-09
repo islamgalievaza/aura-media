@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Ещё одна версия кампании TBC Biznes — про массовые переводы: зарплаты, выплаты подрядчикам и переводы нескольким получателям одним действием. Приём — показать, как сервис экономит время на рутине. Наблюдение: банк разбивает одно приложение на серию объявлений, каждое из которых продаёт одну функцию.",
+  "uz": "TBC Biznes kampaniyasining yana bir versiyasi — ommaviy oʻtkazmalar haqida: ish haqi, pudratchilarga toʻlovlar va bir nechta oluvchiga oʻtkazmalar bitta amal bilan. Usul — xizmat muntazam ishlarda vaqtni qanday tejashini koʻrsatish. Kuzatuv: bank bitta ilovani har biri bitta funksiyani sotadigan eʼlonlar seriyasiga boʻladi.",
+  "en": "Another version of the TBC Biznes campaign — about bulk transfers: salaries, contractor payouts and transfers to several recipients in one action. The device is to show how the service saves time on routine work. Observation: the bank splits one app into a series of ads, each selling a single feature."
+ },
  "ads": [
   "1022925774198693",
   "959151273276686"

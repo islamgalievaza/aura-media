@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Вторая версия той же карусели Freedom Travel: «Выгодные авиабилеты во Freedom SuperApp», с 29 октября, переход на freedom-travel.kz. Наблюдение: долгий срок показа одного и того же сообщения говорит о постоянной кампании на установку и использование приложения, а не о разовой распродаже.",
+  "uz": "Xuddi shu Freedom Travel karuselining ikkinchi versiyasi: «Freedom SuperAppʼda foydali aviachiptalar», 29-oktabrdan, freedom-travel.kz ga oʻtish. Kuzatuv: bir xil xabarning uzoq koʻrsatilishi bir martalik savdo emas, ilovani oʻrnatish va ishlatish boʻyicha doimiy kampaniyadan dalolat beradi.",
+  "en": "A second version of the same Freedom Travel carousel: “Great-value air tickets in Freedom SuperApp”, since 29 October, linking to freedom-travel.kz. Observation: running the same message for so long points to an ongoing campaign for app installs and usage rather than a one-off sale."
+ },
  "ads": [
   "1409456114735047",
   "1831436914722310"

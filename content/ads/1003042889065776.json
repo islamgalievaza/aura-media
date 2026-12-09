@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Казахоязычная версия того же предложения ForteBank: наличные с Forte One в рассрочку на 3 месяца, комиссия 7% один раз. Текст повторяет русскую версию почти дословно, ссылка ведёт на join.forte.kz. Наблюдение: банк держит параллельные версии на двух языках с одинаковым оффером — так проще сравнивать отклик аудиторий.",
+  "uz": "ForteBankʼning xuddi shu taklifining qozoq tilidagi versiyasi: Forte Oneʼdan naqd pulni 3 oyga boʻlib toʻlash, komissiya bir marta 7%. Matn rus versiyasini deyarli soʻzma-soʻz takrorlaydi, havola join.forte.kz ga olib boradi. Kuzatuv: bank bir xil taklif bilan ikki tilda parallel versiyalarni yuritadi — shunday qilib auditoriyalar munosabatini solishtirish osonroq.",
+  "en": "The Kazakh-language version of the same ForteBank offer: cash from Forte One in 3-month instalments with a one-off 7% fee. The copy repeats the Russian version almost word for word, and the link leads to join.forte.kz. Observation: the bank runs parallel versions in two languages with an identical offer — which makes it easier to compare how audiences respond."
+ },
  "ads": [
   "1018820680649507",
   "1176065298137995",

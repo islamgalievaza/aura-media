@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "TBC Bank продвигает приложение TBC Biznes через одну конкретную пользу: платежи для бизнеса работают 24/7, в выходные и праздники. Кнопка ведёт на app.tbcbusiness.uz, кампания идёт с 6 апреля. Рассчитано на предпринимателей, которым важно отправлять деньги вне банковских часов.",
+  "uz": "TBC Bank TBC Biznes ilovasini bitta aniq foyda orqali targʻib qiladi: biznes uchun toʻlovlar 24/7, dam olish va bayram kunlarida ham ishlaydi. Tugma app.tbcbusiness.uz ga olib boradi, kampaniya 6-apreldan beri davom etmoqda. Pulni bank ish vaqtidan tashqari yuborish muhim boʻlgan tadbirkorlarga moʻljallangan.",
+  "en": "TBC Bank promotes the TBC Biznes app through one specific benefit: business payments work 24/7, at weekends and on holidays. The button leads to app.tbcbusiness.uz; the campaign has run since 6 April. It targets entrepreneurs who need to send money outside banking hours."
+ },
  "ads": [
   "1135517465986831",
   "1210275041184623",

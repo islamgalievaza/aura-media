@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@uzum.market",
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Ещё одна версия той же кампании Uzum Market на установку приложения, запущенная раньше — 10 ноября: тот же текст «Uzum Marketda foydali narxlar» и переход в App Store. Наблюдение: маркетплейс держит одно и то же сообщение в эфире неделями и добавляет новые версии креатива — ставка на постоянный охват, а не на акцию.",
+  "uz": "Uzum Marketʼning ilovani oʻrnatish boʻyicha xuddi shu kampaniyasining yana bir, avvalroq — 10-noyabrda ishga tushirilgan versiyasi: oʻsha «Uzum Marketda foydali narxlar» matni va App Storeʼga oʻtish. Kuzatuv: marketpleys bir xil xabarni haftalab efirda ushlab, kreativning yangi versiyalarini qoʻshib boradi — aksiyaga emas, doimiy qamrovga tikilgan.",
+  "en": "Another version of the same Uzum Market app-install campaign, launched earlier — on 10 November: the same text “Great prices on Uzum Market” and a link to the App Store. Observation: the marketplace keeps one message on air for weeks and adds new creative versions — a bet on constant reach rather than on a promotion."
+ },
  "ads": [
   "1108774855108469",
   "1429738925992807",

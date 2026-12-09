@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "TBC Bank говорит с предпринимателем через его боль: «Заказы есть, а денег на материалы и зарплаты не хватает?» — и предлагает до 600 млн сумов TBC Biznes, чтобы закрыть кассовый разрыв. Кнопка «Подать заявку» ведёт на tbcbank.uz. Рассчитано на малый и средний бизнес с растущими заказами; приём — назвать проблему точнее, чем это сделал бы сам клиент.",
+  "uz": "TBC Bank tadbirkor bilan uning ogʻrigʻi orqali gaplashadi: «Buyurtmalar bor, lekin xomashyo va oylikka pul yetmayaptimi?» — va kassa uzilishini yopish uchun TBC Biznesʼdan 600 mln soʻmgacha kredit taklif qiladi. «Ariza berish» tugmasi tbcbank.uz ga olib boradi. Buyurtmalari oʻsib borayotgan kichik va oʻrta biznesga moʻljallangan; usul — muammoni mijozning oʻzidan ham aniqroq nomlash.",
+  "en": "TBC Bank speaks to entrepreneurs through their pain point: “You have orders, but not enough money for materials and salaries?” — and offers up to 600 million soum from TBC Biznes to close the cash gap. The “Apply” button leads to tbcbank.uz. It is aimed at small and medium businesses with growing orders; the device is to name the problem more precisely than the client would."
+ },
  "ads": [
   "1645298833282297",
   "2251772892068950",

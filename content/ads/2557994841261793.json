@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Payme продаёт подписку payme plus через перечень выгод: до 1% кешбэка с платежей, переводы без комиссии, подписки Yandex Plus и Setanta Sports, контроль расходов. Заголовок «Maksimal foyda minimal narxda» — максимум выгоды за минимальную цену; кнопка ведёт в Google Play. Похоже, рассчитано на активных пользователей, которых переводят на платную подписку; текст на узбекском.",
+  "uz": "Payme payme plus obunasini foydalar roʻyxati orqali sotadi: toʻlovlardan 1% gacha keshbek, komissiyasiz oʻtkazmalar, Yandex Plus va Setanta Sports obunalari, kirim-chiqim nazorati. Sarlavha — «Maksimal foyda minimal narxda»; tugma Google Playʼga olib boradi. Koʻrinishidan, pullik obunaga oʻtkazilayotgan faol foydalanuvchilarga moʻljallangan; matn oʻzbek tilida.",
+  "en": "Payme sells its payme plus subscription through a list of benefits: up to 1% cashback on payments, commission-free transfers, Yandex Plus and Setanta Sports subscriptions, and spending tracking. The headline “Maximum benefit at a minimal price”; the button leads to Google Play. It seems aimed at active users being moved onto a paid subscription; the copy is in Uzbek."
+ },
  "ads": [
   "1128822623451644",
   "3657887267723341",

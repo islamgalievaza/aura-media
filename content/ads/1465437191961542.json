@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@uzum.market",
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Русская версия партнёрской кампании Uzum Market: «Зарабатывайте вместе с Uzum Market» — откройте ПВЗ и получите доход в первый месяц. В эфире с 12 марта, переход на promo.uzum.uz. Наблюдение: маркетплейс почти год держит рекламу набора партнёров — сеть пунктов выдачи для него такой же продукт, как и сам магазин.",
+  "uz": "Uzum Market hamkorlik kampaniyasining rus versiyasi: «Uzum Market bilan birga pul ishlang» — topshirish punktini oching va birinchi oyda daromad oling. 12-martdan beri efirda, promo.uzum.uz ga oʻtish. Kuzatuv: marketpleys qariyb bir yildan beri hamkorlarni yollash reklamasini ushlab turibdi — topshirish punktlari tarmogʻi u uchun doʻkonning oʻzi kabi mahsulot.",
+  "en": "The Russian version of Uzum Market’s partner campaign: “Earn with Uzum Market” — open a pick-up point and earn income in the first month. Running since 12 March, linking to promo.uzum.uz. Observation: the marketplace has kept partner-recruitment ads on air for almost a year — for it, the pick-up network is as much a product as the store itself."
+ },
  "ads": [
   "1453848256251709",
   "1567044147740754",

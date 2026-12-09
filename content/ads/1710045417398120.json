@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Узбекоязычная версия того же бизнес-кредита TBC: «Buyurtmalar bor, lekin xomashyo va oylikka pul yetmayaptimi?» и до 600 млн сумов на кассовый разрыв. Текст совпадает с русской версией по смыслу, переход — на tbcbank.uz. Наблюдение: банк параллельно с потребительскими кредитами и кешбэком ведёт отдельную линию для бизнеса на двух языках.",
+  "uz": "Xuddi shu TBC biznes kreditining oʻzbek tilidagi versiyasi: «Buyurtmalar bor, lekin xomashyo va oylikka pul yetmayaptimi?» va kassa uzilishi uchun 600 mln soʻmgacha. Matn mazmunan rus versiyasiga mos, oʻtish — tbcbank.uz ga. Kuzatuv: bank isteʼmol kreditlari va keshbek bilan parallel ravishda biznes uchun alohida yoʻnalishni ikki tilda yuritadi.",
+  "en": "The Uzbek-language version of the same TBC business loan: “You have orders, but not enough money for raw materials and salaries?” and up to 600 million soum for the cash gap. The copy matches the Russian version in meaning, with a link to tbcbank.uz. Observation: alongside consumer loans and cashback, the bank runs a separate business line in two languages."
+ },
  "ads": [
   "1104921662577533",
   "1461195139462708",

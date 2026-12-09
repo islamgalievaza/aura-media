@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Русская версия той же кампании activ: «Тариф для всей семьи» без цифр в тексте, переход на promo.activ.kz. Наблюдение: короткий текст и видео-формат говорят о том, что упор сделан на образ семьи, а условия тарифа вынесены на посадочную страницу.",
+  "uz": "Xuddi shu activ kampaniyasining rus versiyasi: matnda raqamlarsiz «Butun oila uchun tarif», promo.activ.kz ga oʻtish. Kuzatuv: qisqa matn va video format urgʻu oila obraziga berilganini, tarif shartlari esa qoʻnish sahifasiga chiqarilganini koʻrsatadi.",
+  "en": "The Russian version of the same activ campaign: “A tariff for the whole family” with no figures in the copy and a link to promo.activ.kz. Observation: the short copy and video format suggest the emphasis is on the image of family, with the tariff terms moved to the landing page."
+ },
  "ads": [
   "1172265881991432",
   "1205365178500753",

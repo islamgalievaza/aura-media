@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@uzum.market",
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Двуязычная версия той же кампании Uzum Market — текст на узбекском и русском в одном объявлении: «откройте ПВЗ и получите доход уже в первый месяц». Кнопка «Подробнее» ведёт на uzum.uz, кампания с 12 марта. Наблюдение: два языка в одном тексте позволяют охватить всех потенциальных партнёров одним объявлением.",
+  "uz": "Uzum Marketʼning xuddi shu kampaniyasining ikki tilli versiyasi — bitta eʼlonda oʻzbek va rus tillaridagi matn: «topshirish punktini oching va birinchi oydayoq daromad oling». «Batafsil» tugmasi uzum.uz ga olib boradi, kampaniya 12-martdan. Kuzatuv: bitta matndagi ikki til barcha potentsial hamkorlarni bitta eʼlon bilan qamrab olish imkonini beradi.",
+  "en": "A bilingual version of the same Uzum Market campaign — Uzbek and Russian text in one ad: “open a pick-up point and earn income from the first month”. The “Learn more” button leads to uzum.uz; the campaign has run since 12 March. Observation: two languages in one text let a single ad reach every potential partner."
+ },
  "ads": [
   "2157741568324416",
   "4359916400913557"

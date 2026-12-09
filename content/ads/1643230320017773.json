@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Узбекоязычный вариант того же сообщения TBC Biznes: управляйте платежами и получайте выписки, не приходя в банк, — все операции онлайн. Переход на app.tbcbusiness.uz. Наблюдение: русская и узбекская версии идут парами с одинаковым смыслом — банк одинаково говорит с обеими языковыми аудиториями предпринимателей.",
+  "uz": "Xuddi shu TBC Biznes xabarining oʻzbek tilidagi varianti: toʻlovlarni boshqaring va koʻchirmalarni bankka bormasdan oling — barcha operatsiyalar onlayn. app.tbcbusiness.uz ga oʻtish. Kuzatuv: rus va oʻzbek versiyalari bir xil mazmunda juft boʻlib boradi — bank tadbirkorlarning ikkala til auditoriyasi bilan bir xil gaplashadi.",
+  "en": "The Uzbek variant of the same TBC Biznes message: manage payments and get statements without going to the bank — every operation is online. It links to app.tbcbusiness.uz. Observation: the Russian and Uzbek versions run in pairs with the same meaning — the bank speaks the same way to entrepreneurs in both languages."
+ },
  "ads": [
   "1335837228377725",
   "2981283065584871"

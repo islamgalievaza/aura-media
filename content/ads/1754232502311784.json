@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Freedom Travel ведёт в Freedom SuperApp с коротким обещанием «Выгодные авиабилеты» — карусель без подробностей, переход на freedom-travel.kz. Кампания в эфире с 29 октября. Наблюдение: тревел-направление группы, как и еда и связь, работает на одну точку входа — суперприложение.",
+  "uz": "Freedom Travel «Foydali aviachiptalar» degan qisqa vaʼda bilan Freedom SuperAppʼga olib boradi — tafsilotlarsiz karusel, freedom-travel.kz ga oʻtish. Kampaniya 29-oktabrdan beri efirda. Kuzatuv: guruhning sayohat yoʻnalishi, ovqat va aloqa kabi, bitta kirish nuqtasi — superilova uchun ishlaydi.",
+  "en": "Freedom Travel points to Freedom SuperApp with a short promise, “Great-value air tickets” — a carousel without details, linking to freedom-travel.kz. The campaign has been running since 29 October. Observation: the group’s travel line, like food and mobile, works toward one entry point — the super app."
+ },
  "ads": [
   "1661620785344053",
   "1872513593907969"

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Версия TBC Biznes о том, что выписки и платежи доступны без визитов в банк — все операции онлайн. Текст на русском, кнопка «Подробнее», кампания в эфире с 6 апреля. Наблюдение: банк последовательно продаёт бизнесу не кредит, а экономию времени — каждый текст снимает одну причину идти в отделение.",
+  "uz": "TBC Biznesʼning koʻchirmalar va toʻlovlar bankka bormasdan mavjudligi haqidagi versiyasi — barcha operatsiyalar onlayn. Matn rus tilida, «Batafsil» tugmasi, kampaniya 6-apreldan beri efirda. Kuzatuv: bank biznesga kreditni emas, vaqt tejashni izchil sotadi — har bir matn filialga borish uchun bitta sababni olib tashlaydi.",
+  "en": "A TBC Biznes version about statements and payments being available without visiting the bank — every operation is online. The copy is in Russian with a “Learn more” button; the campaign has run since 6 April. Observation: the bank consistently sells business customers not a loan but time saved — each text removes one reason to go to a branch."
+ },
  "ads": [
   "2048302983233548",
   "2267779834172633"
