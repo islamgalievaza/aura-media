@@ -1,0 +1,624 @@
+[
+ {
+  "file": "01.png",
+  "t": 5.76,
+  "shot": 0,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 42.5,
+  "crop": [
+   0.34,
+   0,
+   0.32,
+   0.85
+  ]
+ },
+ {
+  "file": "02.png",
+  "t": 0.24,
+  "shot": 1,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 12,
+  "crop": [
+   0.3,
+   0.15,
+   0.32,
+   0.7
+  ]
+ },
+ {
+  "file": "03.png",
+  "t": 0.24,
+  "shot": 1,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 12.24,
+  "crop": [
+   0.3,
+   0.15,
+   0.32,
+   0.7
+  ]
+ },
+ {
+  "file": "04.png",
+  "t": 0.24,
+  "shot": 1,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 12.48,
+  "crop": [
+   0.3,
+   0.15,
+   0.32,
+   0.7
+  ]
+ },
+ {
+  "file": "05.png",
+  "t": 2.26,
+  "shot": 1,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 12.72,
+  "crop": [
+   0.3,
+   0.15,
+   0.32,
+   0.7
+  ]
+ },
+ {
+  "file": "06.png",
+  "t": 0.24,
+  "shot": 2,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 16,
+  "crop": [
+   0.3,
+   0,
+   0.34,
+   0.85
+  ]
+ },
+ {
+  "file": "07.png",
+  "t": 0.24,
+  "shot": 2,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 16.24,
+  "crop": [
+   0.3,
+   0,
+   0.34,
+   0.85
+  ]
+ },
+ {
+  "file": "08.png",
+  "t": 0.24,
+  "shot": 2,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 16.479999999999997,
+  "crop": [
+   0.3,
+   0,
+   0.34,
+   0.85
+  ]
+ },
+ {
+  "file": "09.png",
+  "t": 2.52,
+  "shot": 2,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 16.719999999999995,
+  "crop": [
+   0.3,
+   0,
+   0.34,
+   0.85
+  ]
+ },
+ {
+  "file": "10.png",
+  "t": 0.24,
+  "shot": 3,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 39.6,
+  "crop": [
+   0.42,
+   0,
+   0.32,
+   0.85
+  ]
+ },
+ {
+  "file": "11.png",
+  "t": 0.24,
+  "shot": 3,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 39.84,
+  "crop": [
+   0.42,
+   0,
+   0.32,
+   0.85
+  ]
+ },
+ {
+  "file": "12.png",
+  "t": 2.92,
+  "shot": 3,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 40.080000000000005,
+  "crop": [
+   0.42,
+   0,
+   0.32,
+   0.85
+  ]
+ },
+ {
+  "file": "13.png",
+  "t": 0.24,
+  "shot": 4,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 30,
+  "crop": [
+   0.34,
+   0,
+   0.32,
+   0.85
+  ]
+ },
+ {
+  "file": "14.png",
+  "t": 0.24,
+  "shot": 4,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 30.24,
+  "crop": [
+   0.34,
+   0,
+   0.32,
+   0.85
+  ]
+ },
+ {
+  "file": "15.png",
+  "t": 0.24,
+  "shot": 4,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 30.479999999999997,
+  "crop": [
+   0.34,
+   0,
+   0.32,
+   0.85
+  ]
+ },
+ {
+  "file": "16.png",
+  "t": 1.56,
+  "shot": 4,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 30.719999999999995,
+  "crop": [
+   0.34,
+   0,
+   0.32,
+   0.85
+  ]
+ },
+ {
+  "file": "17.png",
+  "t": 0.24,
+  "shot": 5,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 52.6,
+  "crop": [
+   0.15,
+   0,
+   0.32,
+   0.85
+  ]
+ },
+ {
+  "file": "18.png",
+  "t": 1.82,
+  "shot": 5,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 52.84,
+  "crop": [
+   0.15,
+   0,
+   0.32,
+   0.85
+  ]
+ },
+ {
+  "file": "19.png",
+  "t": 0.24,
+  "shot": 6,
+  "zoom": 1.12
+ },
+ {
+  "file": "20.png",
+  "t": 0.24,
+  "shot": 6,
+  "zoom": 1.12
+ },
+ {
+  "file": "21.png",
+  "t": 2.14,
+  "shot": 6,
+  "zoom": 1.12
+ },
+ {
+  "file": "22.png",
+  "t": 0.24,
+  "shot": 7,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 56.2,
+  "crop": [
+   0.4,
+   0,
+   0.32,
+   0.85
+  ]
+ },
+ {
+  "file": "23.png",
+  "t": 0.24,
+  "shot": 7,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 56.440000000000005,
+  "crop": [
+   0.4,
+   0,
+   0.32,
+   0.85
+  ]
+ },
+ {
+  "file": "24.png",
+  "t": 0.24,
+  "shot": 7,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 56.68000000000001,
+  "crop": [
+   0.4,
+   0,
+   0.32,
+   0.85
+  ]
+ },
+ {
+  "file": "25.png",
+  "t": 2.06,
+  "shot": 7,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 56.92000000000001,
+  "crop": [
+   0.4,
+   0,
+   0.32,
+   0.85
+  ]
+ },
+ {
+  "file": "26.png",
+  "t": 0.24,
+  "shot": 8,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 60,
+  "crop": [
+   0.62,
+   0,
+   0.32,
+   0.85
+  ]
+ },
+ {
+  "file": "27.png",
+  "t": 0.24,
+  "shot": 8,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 60.24,
+  "crop": [
+   0.62,
+   0,
+   0.32,
+   0.85
+  ]
+ },
+ {
+  "file": "28.png",
+  "t": 0.24,
+  "shot": 8,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 60.480000000000004,
+  "crop": [
+   0.62,
+   0,
+   0.32,
+   0.85
+  ]
+ },
+ {
+  "file": "29.png",
+  "t": 0.24,
+  "shot": 8,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 60.720000000000006,
+  "crop": [
+   0.62,
+   0,
+   0.32,
+   0.85
+  ]
+ },
+ {
+  "file": "30.png",
+  "t": 1.42,
+  "shot": 8,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 60.96000000000001,
+  "crop": [
+   0.62,
+   0,
+   0.32,
+   0.85
+  ]
+ },
+ {
+  "file": "31.png",
+  "t": 0.23399999999999999,
+  "shot": 9,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 78.3,
+  "crop": [
+   0.12,
+   0,
+   0.4,
+   0.85
+  ]
+ },
+ {
+  "file": "32.png",
+  "t": 0.23399999999999999,
+  "shot": 9,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 78.53399999999999,
+  "crop": [
+   0.12,
+   0,
+   0.4,
+   0.85
+  ]
+ },
+ {
+  "file": "33.png",
+  "t": 0.23399999999999999,
+  "shot": 9,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 78.76799999999999,
+  "crop": [
+   0.12,
+   0,
+   0.4,
+   0.85
+  ]
+ },
+ {
+  "file": "34.png",
+  "t": 0.858,
+  "shot": 9,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 79.00199999999998,
+  "crop": [
+   0.12,
+   0,
+   0.4,
+   0.85
+  ]
+ },
+ {
+  "file": "35.png",
+  "t": 0.24,
+  "shot": 10,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 80.2,
+  "crop": [
+   0.3,
+   0,
+   0.32,
+   0.85
+  ]
+ },
+ {
+  "file": "36.png",
+  "t": 0.24,
+  "shot": 10,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 80.44,
+  "crop": [
+   0.3,
+   0,
+   0.32,
+   0.85
+  ]
+ },
+ {
+  "file": "37.png",
+  "t": 0.24,
+  "shot": 10,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 80.67999999999999,
+  "crop": [
+   0.3,
+   0,
+   0.32,
+   0.85
+  ]
+ },
+ {
+  "file": "38.png",
+  "t": 1.24,
+  "shot": 10,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+  "start": 80.91999999999999,
+  "crop": [
+   0.3,
+   0,
+   0.32,
+   0.85
+  ]
+ },
+ {
+  "file": "39.png",
+  "t": 0.24,
+  "shot": 11,
+  "zoom": 1.06
+ },
+ {
+  "file": "40.png",
+  "t": 0.24,
+  "shot": 11,
+  "zoom": 1.06
+ },
+ {
+  "file": "41.png",
+  "t": 0.24,
+  "shot": 11,
+  "zoom": 1.06
+ },
+ {
+  "file": "42.png",
+  "t": 0.24,
+  "shot": 11,
+  "zoom": 1.06
+ },
+ {
+  "file": "43.png",
+  "t": 2.96,
+  "shot": 11,
+  "zoom": 1.06
+ },
+ {
+  "file": "44.png",
+  "t": 0.24,
+  "shot": 12,
+  "zoom": 1.06
+ },
+ {
+  "file": "45.png",
+  "t": 0.24,
+  "shot": 12,
+  "zoom": 1.06
+ },
+ {
+  "file": "46.png",
+  "t": 1.98,
+  "shot": 12,
+  "zoom": 1.06
+ },
+ {
+  "file": "47.png",
+  "t": 0.24,
+  "shot": 13,
+  "zoom": 1.06
+ },
+ {
+  "file": "48.png",
+  "t": 0.24,
+  "shot": 13,
+  "zoom": 1.06
+ },
+ {
+  "file": "49.png",
+  "t": 0.24,
+  "shot": 13,
+  "zoom": 1.06
+ },
+ {
+  "file": "50.png",
+  "t": 0.24,
+  "shot": 13,
+  "zoom": 1.06
+ },
+ {
+  "file": "51.png",
+  "t": 0.24,
+  "shot": 13,
+  "zoom": 1.06
+ },
+ {
+  "file": "52.png",
+  "t": 0.24,
+  "shot": 13,
+  "zoom": 1.06
+ },
+ {
+  "file": "53.png",
+  "t": 0.24,
+  "shot": 13,
+  "zoom": 1.06
+ },
+ {
+  "file": "54.png",
+  "t": 0.24,
+  "shot": 13,
+  "zoom": 1.06
+ },
+ {
+  "file": "55.png",
+  "t": 0.24,
+  "shot": 13,
+  "zoom": 1.06
+ },
+ {
+  "file": "56.png",
+  "t": 0.24,
+  "shot": 13,
+  "zoom": 1.06
+ },
+ {
+  "file": "57.png",
+  "t": 3.52,
+  "shot": 13,
+  "zoom": 1.06
+ }
+]
