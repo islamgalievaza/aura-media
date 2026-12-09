@@ -11,6 +11,12 @@
 //   {"type":"facts","rows":[["Jolbors 2026","золото и серебро"],…],"t":0.6}    — строки появляются по одной
 //   {"type":"credits","rows":[["бренд","ForteBank"],…],"t":1.6}
 //   {"type":"end","lines":["полный разбор —","auramedia.uz"],"t":0.8} ] }
+// Монтажная система v1 (Диера, 09.12.2026; Домик Клода/Бизнес/Aura Media/Монтажная система_v1):
+//   subs — подпись нарастает ПО СЛОВАМ (время подписи делится между словами); "words": false — целой строкой
+//   "echo": 3 — у photo с big: слово повторяется 2–3 раза стопкой (эхо), 1 раз за ролик
+//   "stamp": "ТЕКСТ" — у photo/color/page: красный штамп-коллаж в конце кадра, 1 раз за ролик, в кульминации
+//   "glitch": true — короткий сбой картинки (0,3 с) в начале кадра, 1 раз за ролик, на ключевом слове
+//   color — кадр-пауза 1–2 с, не дольше: сборщик предупредит
 import satori from 'satori';
 import { Resvg } from '@resvg/resvg-js';
 import fs from 'node:fs';
@@ -37,6 +43,20 @@ const img64 = (p) => `data:image/${p.endsWith('.png') ? 'png' : 'jpeg'};base64,$
 const LOGO_D = img64(path.join(root, 'public/img/aura-word-dark.png'));
 const LOGO_L = img64(path.join(root, 'public/img/aura-word-light.png'));
 const FONT = 'ITL, ITC';
+const RED = '#e0301e';
+// штамп-коллаж: добавляется поверх готового кадра
+const withStamp = (node, text) => {
+  const kids = [].concat(node.props.children);
+  kids.push(h('div', { position: 'absolute', left: 0, right: 0, top: 1080, justifyContent: 'center' },
+    h('div', { border: `12px solid ${RED}`, borderRadius: 18, padding: '14px 40px', color: RED, fontSize: 96, fontWeight: 900,
+      letterSpacing: -2, textTransform: 'uppercase', transform: 'rotate(-9deg)', backgroundColor: C.paper, whiteSpace: 'pre-wrap', textAlign: 'center' }, text)));
+  return { ...node, props: { ...node.props, children: kids } };
+};
+// подпись по словам: ["а б в"] → ["а", "а б", "а б в"] c долями времени
+const byWords = (subs, on) => subs.flatMap((x) => {
+  if (!x || on === false) return [[x, 1]];
+  const w = x.split(' '); return w.map((_, k) => [w.slice(0, k + 1).join(' '), 1 / w.length]);
+});
 
 const head = (dark) => h('div', { position: 'absolute', left: PAD, right: PAD, top: 90, justifyContent: 'space-between', alignItems: 'center' },
   h('div', { alignItems: 'flex-end', gap: 10 },
@@ -62,15 +82,17 @@ function photo(s, frame = {}) {
     h('div', { position: 'absolute', left: 0, right: 0, top: 0, height: 360, backgroundImage: 'linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0))' }),
     h('div', { position: 'absolute', left: 0, right: 0, bottom: 0, height: 700, backgroundImage: 'linear-gradient(rgba(0,0,0,0), rgba(0,0,0,0.6))' }),
     head(true),
-    frame.big ? h('div', { position: 'absolute', left: PAD, right: PAD, bottom: frame.sub ? 430 : 300, justifyContent: 'center' }, h('div', { fontSize: s.size || 168, fontWeight: 900, color: C.accent, letterSpacing: -6, lineHeight: 0.92, textTransform: 'uppercase', whiteSpace: 'pre-wrap', textAlign: 'center' }, frame.big)) : h('div', {}),
+    frame.big ? h('div', { position: 'absolute', left: PAD, right: PAD, bottom: frame.sub ? 430 : 300, justifyContent: 'center', flexDirection: 'column', alignItems: 'center' },
+      ...Array.from({ length: frame.echo || 1 }, (_, k) => h('div', { fontSize: s.size || 168, fontWeight: 900, color: C.accent, letterSpacing: -6, lineHeight: 0.92, textTransform: 'uppercase', whiteSpace: 'pre-wrap', textAlign: 'center', opacity: [0.3, 0.6, 1][3 - (frame.echo || 1) + k] }, frame.big))) : h('div', {}),
     frame.sub ? h('div', { position: 'absolute', left: PAD, right: PAD, bottom: 330, justifyContent: 'center', textAlign: 'center', fontSize: 40, fontWeight: 500, color: '#fff' }, frame.sub) : h('div', {}));
 }
 
-function frames(s) {
+function frames0(s) {
   if (s.type === 'page') return s.lines.map((l) => paper(center({}, h('div', { fontFamily: 'SER', fontSize: 84, lineHeight: 1.1, color: C.ink, textAlign: 'center' }, l))));
   if (s.type === 'photo') {
     const subs = s.subs || (s.sub ? [s.sub] : [null]);
-    return subs.map((sub) => photo(s, { big: s.big, sub }));
+    if (s.echo && s.big) { const e = Math.min(3, s.echo); return Array.from({ length: e }, (_, k) => [photo(s, { big: s.big, sub: subs[0], echo: k + 1 }), 1 / e]); }
+    return byWords(subs, s.words).map(([sub, w]) => [photo(s, { big: s.big, sub }), w]);
   }
   if (s.type === 'card') {
     const pic = { type: 'img', props: { src: img64(path.join(base, s.image)), width: 860, height: 484, style: { objectFit: 'cover', objectPosition: s.pos || 'center' } } };
@@ -92,14 +114,23 @@ function frames(s) {
     h('div', { position: 'absolute', left: 0, right: 0, bottom: 140, justifyContent: 'center', fontSize: 26, color: 'rgba(255,255,255,0.5)' }, spec.rubric || '')));
   throw new Error('неизвестный тип ' + s.type);
 }
+function frames(s) {
+  let fr = frames0(s).map((x) => (Array.isArray(x) ? x : [x, 1]));
+  if (s.stamp) { // штамп «прилетает» на последней части последнего кадра
+    const [node, w] = fr[fr.length - 1];
+    fr = [...fr.slice(0, -1), [node, w * 0.45], [withStamp(node, s.stamp), w * 0.55]];
+  }
+  if (s.type === 'color' && (s.t || 1) > 2) console.warn(`⚠️ кадр-пауза «${s.big}» ${s.t} с: по системе монтажа не дольше 2 с`);
+  return fr;
+}
 
 const plan = []; let n = 0; const vpos = {};
 for (const [i, s] of spec.shots.entries()) {
-  for (const node of frames(s)) {
+  for (const [k, [node, wt]] of frames(s).entries()) {
     n += 1; const file = `${String(n).padStart(2, '0')}.png`;
     const svg = await satori(node, { width: W, height: H, fonts });
     fs.writeFileSync(path.join(out, file), new Resvg(svg, { fitTo: { mode: 'width', value: W } }).render().asPng());
-    const item = { file, t: s.t || 1, shot: i, zoom: s.zoom ?? (s.type === 'photo' ? 1.08 : 1.03) };
+    const item = { file, t: +((s.t || 1) * wt).toFixed(3), shot: i, glitch: !!(s.glitch && k === 0), zoom: s.zoom ?? (s.type === 'photo' ? 1.08 : 1.03) };
     if (s.video) { vpos[i] = vpos[i] ?? s.start; item.video = path.resolve(base, s.video.replace(/^~/, process.env.HOME)); item.start = vpos[i]; item.crop = s.crop || null; vpos[i] += item.t; }
     plan.push(item);
   }
