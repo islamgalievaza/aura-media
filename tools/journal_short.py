@@ -40,7 +40,15 @@ for i, p in enumerate(plan):
     off[p["shot"]] = o + n
 total = sum(tot.values()) / FPS
 flt.append("".join(f"[c{i}]" for i in range(len(plan))) + f"concat=n={len(plan)}:v=1:a=0,noise=alls=9:allf=t,vignette=PI/6,format=yuv420p[v]")
-if music:
+# голос Диеры (tools/voice.py say): поле "voice" в спеке или --voice; музыка под голосом тихо
+sp = json.loads(spec.read_text(encoding="utf-8"))
+voice = sys.argv[sys.argv.index("--voice") + 1] if "--voice" in sys.argv else (str(spec.parent / sp["voice"]) if sp.get("voice") else None)
+if music and voice:
+    mi = len(args_inputs); args += ["-i", music, "-i", voice]
+    flt.append(f"[{mi}:a]atrim=0:{total:.2f},volume=0.16,afade=t=out:st={max(total - 1.2, 0):.2f}:d=1.2[m];"
+               f"[{mi + 1}:a]adelay={int(sp.get('voice_delay', 0.3) * 1000)}|{int(sp.get('voice_delay', 0.3) * 1000)},aresample=44100,volume=1.0[vo];"
+               f"[m][vo]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]"); amap = "[a]"
+elif music:
     args += ["-i", music]; amap = f"{len(args_inputs)}:a"
     flt.append(f"[{amap}]atrim=0:{total:.2f},afade=t=out:st={max(total - 1.2, 0):.2f}:d=1.2[a]"); amap = "[a]"
 else:
