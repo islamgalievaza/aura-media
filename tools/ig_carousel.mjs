@@ -1,11 +1,17 @@
-// Карусель для Instagram Aura Media: 1080×1350, стиль сайта Aura Agency.
-// Запуск: node tools/ig_carousel.mjs <карусель.json>
-// JSON: { "out": "папка", "slides": [
-//   {"type":"cover","image":"кадр.jpg","kicker":"Ролик дня","title":"…","sub":"…"},
-//   {"type":"text","kicker":"Идея","title":"…","text":"…"},
-//   {"type":"facts","kicker":"Результат","items":[["Гран-при","TAF!26"],…]},
-//   {"type":"credits","kicker":"Кто сделал","rows":[["Бренд","Texnomart"],…]},
-//   {"type":"cta","title":"…","text":"…"} ] }
+// Картинки для соцсетей Aura Media. Дизайн-система «Экран» v1 (выбор Диеры 09.12.2026) — см. social/Стиль постов v2.0.md.
+// Запуск: node tools/ig_carousel.mjs <описание.json>.  Размер: "size": [W, H] (по умолчанию 1080×1350).
+// Шаблоны «Экран» (кадр на весь пост, белый текст, паспорт кампании):
+//   {"type":"wcover","image":"кадр.jpg","title":"Агентство сделало X для бренда Y","pass":[["Бренд","…"],["Агентство","…"],["Страна","…"]],"label":"","pill":""}
+//   {"type":"photo","image":"…"}  чистый кадр       {"type":"frame","image":"…"}  кадр + номер слайда
+//   {"type":"sfacts","image":"…","label":"Бренд · итоги","items":[["1 млрд+","просмотров"],…],"source":"по данным агентства"}
+//   {"type":"quote","image":"…","text":"цитата без кавычек","pass":[["Источник","…"],["Агентство","…"]]}
+//   {"type":"news","image":"…","pill":"Отрасль · Страна","title":"…","pass":[…]}
+//   {"type":"number","value":"+7,41%","text":"что это значит","source":"…","pass":[…]}
+//   {"type":"list","title":"Кампании недели","items":[{"image":"…","title":"Бренд · Кампания","sub":"Агентство · Страна"},…]}
+//   {"type":"thumb","image":"…","title":"Гран-\nпри","pill":"Разбор · Бренд"}   превью YouTube 1280×720
+//   {"type":"story","image":"…","title":"…","pill":"Новый разбор"}   Stories 1080×1920 (место под стикер-ссылку)
+//   {"type":"end","image":"…","title":"Полный разбор кампании — на auramedia.uz","button":"Ссылка в профиле"}
+// Без "pass" у wcover работает старая строка "sub". Старые шаблоны (cover, text, facts, credits, cta) оставлены для совместимости.
 // Пути к картинкам — относительно JSON.
 import satori from 'satori';
 import { Resvg } from '@resvg/resvg-js';
@@ -41,23 +47,85 @@ const foot = (dark) => h('div', { position: 'absolute', left: PAD, right: PAD, b
   h('div', {}, 'auramedia.uz'), h('div', {}, spec.handle || '@auramedia.asia'));
 const kick = (t, dark) => h('div', { fontSize: 26, fontWeight: 600, letterSpacing: 3, textTransform: 'uppercase', color: dark ? '#8fb4ff' : C.brand }, t);
 
-function slide(s, k) {
-  // как у welovedaily: кадр на весь экран, маленький белый логотип, заголовок снизу, подпись «Агентство: …»
-  if (s.type === 'wcover' || s.type === 'photo') {
-    const full = { type: 'img', props: { src: img64(path.resolve(base, s.image)), width: W, height: H, style: { position: 'absolute', left: 0, top: 0, width: W, height: H, objectFit: 'cover', objectPosition: s.pos || 'center' } } };
-    if (s.type === 'photo') return h('div', { width: W, height: H, position: 'relative', background: C.panel }, full);
-    const T = Math.round(W * (H > W ? 0.067 : 0.05));
-    return h('div', { width: W, height: H, position: 'relative', background: C.panel, color: '#fff', fontFamily: 'ITL, ITC' },
-      full,
-      h('div', { position: 'absolute', left: 0, top: Math.round(H * 0.42), width: W, height: Math.round(H * 0.58), backgroundImage: 'linear-gradient(180deg, rgba(10,12,16,0) 0%, rgba(10,12,16,0.78) 100%)' }),
-      h('div', { position: 'absolute', left: 0, top: 0, width: W, height: Math.round(H * 0.16), backgroundImage: 'linear-gradient(180deg, rgba(10,12,16,0.35) 0%, rgba(10,12,16,0) 100%)' }),
-      h('div', { position: 'absolute', left: PAD, top: Math.round(PAD * 0.75), alignItems: 'flex-end', gap: 8 },
-        { type: 'img', props: { src: LOGO_L, width: Math.round(W * 0.11), height: Math.round(W * 0.0275) } },
-        h('div', { fontSize: Math.round(W * 0.022), fontWeight: 500, lineHeight: 1 }, 'media')),
-      h('div', { position: 'absolute', left: PAD, right: PAD, bottom: Math.round(PAD * 0.9), flexDirection: 'column', gap: Math.round(T * 0.3) },
-        h('div', { fontSize: T, fontWeight: 600, lineHeight: 1.06, letterSpacing: -1 }, s.title),
-        ...(s.sub ? [h('div', { fontSize: Math.round(T * 0.36), fontWeight: 500, color: 'rgba(255,255,255,0.82)' }, s.sub)] : [])));
+// ---------- «Экран» ----------
+const SCREEN = new Set(['wcover', 'photo', 'frame', 'sfacts', 'quote', 'end', 'news', 'number', 'list', 'thumb', 'story']);
+const LAND = W > H, TALL = H / W > 1.5;
+const S = LAND ? 0.8 * (W / 1280) : TALL ? 1.2 * (W / 1080) : W / 1080;   // масштаб шрифтов
+const P = Math.round((LAND ? 56 : TALL ? 64 : 56) * W / (LAND ? 1280 : 1080));       // поля
+const z = (v) => Math.round(v * S);
+const SAFE_TOP = TALL ? Math.round(H * 0.07) : P, SAFE_BOT = TALL ? Math.round(H * 0.14) : P;
+const fullImg = (src, pos, dim = 0) => [
+  { type: 'img', props: { src: img64(path.resolve(base, src)), width: W, height: H, style: { position: 'absolute', left: 0, top: 0, width: W, height: H, objectFit: 'cover', objectPosition: pos || 'center' } } },
+  ...(dim ? [h('div', { position: 'absolute', left: 0, top: 0, width: W, height: H, background: `rgba(10,12,16,${dim})` })] : [])];
+const shade = () => LAND
+  ? h('div', { position: 'absolute', left: 0, top: 0, width: W, height: H, backgroundImage: 'linear-gradient(90deg, rgba(0,0,0,0.78) 0%, rgba(0,0,0,0.35) 55%, rgba(0,0,0,0) 100%)' })
+  : h('div', { position: 'absolute', left: 0, top: 0, width: W, height: H, backgroundImage: 'linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 42%, rgba(0,0,0,0.8) 100%)' });
+const logoW = (px) => h('div', { alignItems: 'flex-end', gap: Math.round(px * 0.32) },
+  { type: 'img', props: { src: LOGO_L, width: Math.round(px * 4.9), height: Math.round(px * 1.25) } },
+  h('div', { fontSize: Math.round(px * 0.92), fontWeight: 500, lineHeight: 1, color: '#fff' }, 'media'));
+const topBar = (label) => h('div', { position: 'absolute', left: P, right: P, top: SAFE_TOP, justifyContent: 'space-between', alignItems: 'center' },
+  logoW(z(26)), label ? h('div', { fontSize: z(17), fontWeight: 600, letterSpacing: 2, textTransform: 'uppercase', color: 'rgba(255,255,255,0.8)' }, label) : h('div', {}, ''));
+const pill = (t, px = 18) => h('div', { alignSelf: 'flex-start', background: C.brand, color: '#fff', fontSize: z(px), fontWeight: 600, letterSpacing: 2, textTransform: 'uppercase', padding: `${z(10)}px ${z(18)}px`, borderRadius: 40 }, t);
+const passport = (rows) => h('div', { width: '100%', borderTop: '2px solid rgba(255,255,255,0.9)', paddingTop: z(18) },
+  ...rows.slice(0, 3).map(([a, b]) => h('div', { flexDirection: 'column', flex: 1, paddingRight: z(16) },
+    h('div', { fontSize: z(16), fontWeight: 600, letterSpacing: 2, textTransform: 'uppercase', marginBottom: z(6) }, a),
+    h('div', { fontSize: z(28), fontWeight: 500, lineHeight: 1.2 }, b))));
+const frameBox = (kids) => h('div', { width: W, height: H, position: 'relative', background: C.panel, color: '#fff', fontFamily: 'ITL, ITC' }, ...kids);
+const bottom = (kids, w) => h('div', { position: 'absolute', left: P, ...(w ? { width: w } : { right: P }), bottom: SAFE_BOT, flexDirection: 'column', gap: z(28) }, ...kids);
+
+function screen(s, k) {
+  const pass = s.pass && s.pass.length ? [passport(s.pass)] : [];
+  const sub = !s.pass && s.sub ? [h('div', { fontSize: z(26), fontWeight: 500, color: 'rgba(255,255,255,0.82)' }, s.sub)] : [];
+  const textW = LAND ? Math.round(W * 0.52) : null;
+  if (s.type === 'photo') return frameBox(fullImg(s.image, s.pos));
+  if (s.type === 'frame') return frameBox([...fullImg(s.image, s.pos),
+    h('div', { position: 'absolute', right: z(44), bottom: z(40), fontSize: z(20), fontWeight: 500, color: 'rgba(255,255,255,0.85)' }, `${k + 1} / ${n}`)]);
+  if (s.type === 'wcover' || s.type === 'news' || s.type === 'story') {
+    const label = s.type === 'news' ? (s.label || 'Новость') : s.label;
+    const pl = s.pill || (s.type === 'story' ? 'Новый разбор' : null);
+    const title = h('div', { fontSize: z(LAND ? 50 : s.type === 'story' ? 55 : 52), fontWeight: 500, lineHeight: 1.08, letterSpacing: -0.5 }, s.title);
+    const extra = s.type === 'story' ? [h('div', { height: z(130), border: '2px dashed rgba(255,255,255,0.45)', borderRadius: 20, alignItems: 'center', justifyContent: 'center', fontSize: z(22), color: 'rgba(255,255,255,0.75)' }, 'место для стикера-ссылки')] : [];
+    return frameBox([...fullImg(s.image, s.pos), shade(), topBar(label),
+      bottom([...(pl ? [pill(pl)] : []), title, ...sub, ...pass, ...extra], textW)]);
   }
+  if (s.type === 'quote') return frameBox([...fullImg(s.image, s.pos, 0.45), shade(), topBar(s.label),
+    bottom([h('div', { fontSize: z(LAND ? 52 : 60), fontWeight: 500, lineHeight: 1.08, letterSpacing: -1 }, `«${s.text}»`), ...pass], textW)]);
+  if (s.type === 'sfacts') return frameBox([...fullImg(s.image, s.pos, 0.62), topBar(s.label),
+    h('div', { position: 'absolute', left: P, right: P, top: Math.round(H * 0.17), flexDirection: 'column', gap: z(LAND ? 24 : 48) },
+      ...s.items.map(([v, t]) => h('div', { flexDirection: 'column', borderTop: '2px solid rgba(255,255,255,0.9)', paddingTop: z(18) },
+        h('div', { fontSize: z(LAND ? 100 : 140), fontWeight: 600, lineHeight: 0.92, letterSpacing: -4 }, v),
+        h('div', { fontSize: z(34), fontWeight: 500, marginTop: z(8) }, t)))),
+    h('div', { position: 'absolute', left: P, bottom: SAFE_BOT, fontSize: z(22), color: 'rgba(255,255,255,0.65)' }, s.source || '')]);
+  if (s.type === 'number') return frameBox([h('div', { position: 'absolute', left: 0, top: 0, width: W, height: H, background: C.ink }), topBar(s.label || 'Цифра дня'),
+    h('div', { position: 'absolute', left: P, right: P, top: Math.round(H * (LAND ? 0.2 : 0.21)), flexDirection: 'column', gap: z(20) },
+      h('div', { fontSize: z(LAND ? 190 : 240), fontWeight: 600, lineHeight: 0.9, letterSpacing: -10 }, s.value),
+      h('div', { fontSize: z(44), fontWeight: 500, lineHeight: 1.15 }, s.text),
+      h('div', { fontSize: z(22), color: 'rgba(255,255,255,0.55)', marginTop: z(20) }, s.source || '')),
+    bottom(pass)]);
+  if (s.type === 'list') return frameBox([h('div', { position: 'absolute', left: 0, top: 0, width: W, height: H, background: C.ink }), topBar(s.label || 'Подборка недели'),
+    h('div', { position: 'absolute', left: P, right: P, top: Math.round(H * 0.125), flexDirection: 'column' },
+      h('div', { fontSize: z(76), fontWeight: 600, letterSpacing: -2, lineHeight: 1, marginBottom: z(40) }, s.title),
+      ...s.items.map((it, i) => h('div', { alignItems: 'center', gap: z(28), borderTop: '2px solid rgba(255,255,255,0.85)', padding: `${z(28)}px 0` },
+        h('div', { fontSize: z(40), fontWeight: 600, width: z(64), color: 'rgba(255,255,255,0.6)' }, String(i + 1).padStart(2, '0')),
+        { type: 'img', props: { src: img64(path.resolve(base, it.image)), width: z(240), height: z(160), style: { width: z(240), height: z(160), objectFit: 'cover', borderRadius: 4 } } },
+        h('div', { flexDirection: 'column', flex: 1 }, h('div', { fontSize: z(40), fontWeight: 600, letterSpacing: -0.5, lineHeight: 1.1 }, it.title),
+          h('div', { fontSize: z(25), color: 'rgba(255,255,255,0.7)', marginTop: z(6) }, it.sub || ''))))),
+    h('div', { position: 'absolute', left: P, bottom: SAFE_BOT, fontSize: z(22), color: 'rgba(255,255,255,0.6)' }, s.note || 'порядок — по дате публикации, не оценка')]);
+  if (s.type === 'thumb') return frameBox([...fullImg(s.image, s.pos),
+    h('div', { position: 'absolute', left: 0, top: 0, width: W, height: H, backgroundImage: 'linear-gradient(90deg, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0) 62%)' }), topBar(),
+    h('div', { position: 'absolute', left: P, bottom: Math.round(H * 0.085), flexDirection: 'column', gap: z(30) },
+      h('div', { fontSize: Math.round(H * 0.21), fontWeight: 700, lineHeight: 0.86, letterSpacing: -6, whiteSpace: 'pre-wrap' }, s.title),
+      ...(s.pill ? [pill(s.pill)] : []))]);
+  if (s.type === 'end') return frameBox([...fullImg(s.image, s.pos, 0.6),
+    h('div', { position: 'absolute', left: P, right: P, top: 0, height: H, flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: z(40) },
+      logoW(z(80)), h('div', { fontSize: z(46), fontWeight: 500, lineHeight: 1.15, textAlign: 'center' }, s.title || 'Полный разбор кампании — на auramedia.uz'),
+      h('div', { background: C.brand, color: '#fff', fontSize: z(20), fontWeight: 600, letterSpacing: 2, textTransform: 'uppercase', padding: `${z(10)}px ${z(18)}px`, borderRadius: 40 }, s.button || 'Ссылка в профиле'))]);
+}
+
+function slide(s, k) {
+  // Дизайн-система «Экран» v1 (выбор Диеры 09.12.2026): кадр — главный герой, спокойный белый заголовок,
+  // внизу «паспорт кампании» (pass: [["Бренд","…"],["Агентство","…"],["Страна","…"]]), синий #004aad только в плашках.
+  if (SCREEN.has(s.type)) return screen(s, k);
   if (s.type === 'cover') {
     return h('div', { width: W, height: H, position: 'relative', background: C.panel, color: '#fff', fontFamily: 'ITL, ITC' },
       { type: 'img', props: { src: img64(path.resolve(base, s.image)), width: W, height: 860, style: { position: 'absolute', left: 0, top: 0, width: W, height: 860, objectFit: 'cover' } } },

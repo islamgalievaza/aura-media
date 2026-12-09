@@ -33,7 +33,9 @@ for q in ("maxresdefault", "maxres2", "sddefault", "hqdefault"):
     except Exception: pass
 by = [x for x in (v.get("agency"), v.get("production")) if x]
 sub = (("Агентство " + by[0].split("(")[0].strip()) if by else v["brand"]) + (f" · {v['awards'].split(';')[0].strip()}" if v.get("awards") else "")
-spec = {"out": "tg", "size": [1280, 720], "slides": [{"type": "wcover", "image": "cover.jpg", "title": f"{v['brand']}: {v['title']}"[:90], "sub": sub[:70]}]}
+pas = [["Бренд", v["brand"]]] + ([["Агентство", by[0].split("(")[0].strip()[:28]]] if by else []) + (lambda a: [["Награда" if any(w in a.lower() for w in ("золот", "серебр", "бронз", "гран-при")) else "Фестиваль", a[:30]]] if a and "заявк" not in a.lower() else ([["Страна", v["country"]]] if v.get("country") else []))((v.get("awards") or "").split(";")[0].strip())
+# стиль «Экран»: заголовок + паспорт кампании (Бренд · Агентство · Награда/Страна)
+spec = {"out": "tg", "size": [1280, 720], "slides": [{"type": "wcover", "image": "cover.jpg", "title": f"{v['brand']}: {v['title']}"[:90], "pass": pas}]}
 (day / "cover-spec.json").write_text(json.dumps(spec, ensure_ascii=False))
 subprocess.run(["node", str(ROOT / "tools/ig_carousel.mjs"), str(day / "cover-spec.json")], check=True, cwd=ROOT, capture_output=True)
 png = sorted((day / "tg").glob("*.png"))[0]

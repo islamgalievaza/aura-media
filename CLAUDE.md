@@ -21,7 +21,7 @@ Aura Media (https://auramedia.uz) — медиа о рекламе, бренда
 | Превью роликов | `public/thumbs/<youtube-id>.jpg` + лёгкие `-640.webp`, `-1280.webp` | качает `add_video.py`; WebP делает `tools/images.py` (и автовыкладка сама) |
 | Обложки статей и новостей | `public/covers/<id>.jpg` | `tools/make_covers.py`: статья — поле `cover_video: "<youtube id>"`, новость — кадр рекламы бренда или коллаж кадров страны. Текстовые плашки не используем |
 | Посты брендов в Instagram | `content/social/instagram.json`, картинки `public/ig/` (в git нет) | собирает `tools/ig_collect.py` при каждой выкладке; бренды — поле `instagram` в `content/meta/pages.json`; токен — секрет GitHub `META_TOKEN` = вечный токен системного пользователя aura-radar (Instagram @auramedia.asia, портфолио auramedia.asia; на Mac `~/.meta_aura_key`) |
-| Посты соцсетей | `social/` | см. `social/Стиль постов v1.0.md` |
+| Посты соцсетей | `social/` | см. `social/Стиль постов v2.0.md` |
 | Черновики для соцсетей | `social/queue/<дата-тема>.json`, картинки — `social/queue/img/<тема>/` | после «Опубликуй» сами уходят в бот согласования |
 | Код бота согласования | `review/` | проект Supabase `aura-media` (`zsdtutbqiyrzwrzhqlql`, организация Aura Media); push правки в `review/supabase/functions/` — GitHub выложит сам, вручную `zsh review/tools/deploy.sh` (ключ `~/.supabase_aura_key`) |
 
@@ -54,7 +54,7 @@ Aura Media (https://auramedia.uz) — медиа о рекламе, бренда
 5. **Колонки (рубрика «Мнение»)** подписаны: `author: "Диёра Камилова"`, `author_role: "CEO/CMO Aura Agency"`. Биографию не выдумывать, текст согласовать с Диёрой.
 6. **Без блогеров** как героев материалов.
 7. **Ключи и пароли** никогда не класть в репозиторий. Они лежат у каждого на своём Mac в `~/.<сервис>_key`.
-8. **Соцсети**: всё в Telegram и Instagram — только через бот согласования @auramedia_press_bot (кнопка ОК публикует Telegram-пост в канал @auramedia_asia; для Instagram бот присылает пакет для ручной выкладки). В Telegram каждый пост с картинкой. Instagram — в стиле @welovedaily_ (см. `social/Стиль постов v1.0.md`).
+8. **Соцсети**: всё в Telegram и Instagram — только через бот согласования @auramedia_press_bot (кнопка ОК публикует Telegram-пост в канал @auramedia_asia; для Instagram бот присылает пакет для ручной выкладки). В Telegram каждый пост с картинкой. Instagram — в стиле @welovedaily_ (см. `social/Стиль постов v2.0.md`).
 
 ## Как отправить пост на согласование
 1. Картинки: обложка Telegram 1280×720 и карусель Instagram 1080×1350 — `node tools/ig_carousel.mjs <описание.json>` (шаблоны `wcover` и `photo`, кадры ролика: i.ytimg.com/vi/ID/maxresdefault.jpg и maxres1–3.jpg). Готовые PNG положи в `social/queue/img/<тема>/`.
