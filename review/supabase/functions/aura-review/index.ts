@@ -40,6 +40,8 @@ function keyboard(d: any) {
 async function tgVideo(chat: string, url: string, caption: string, kb?: unknown) {
   const f = new FormData();
   f.append("chat_id", chat); f.append("caption", caption); f.append("parse_mode", "HTML"); f.append("supports_streaming", "true");
+  // Без размеров Telegram показывает вертикальный ролик сплющенным (правка Диёры 09.12.2026)
+  f.append("width", "1080"); f.append("height", "1920");
   if (kb) f.append("reply_markup", JSON.stringify(kb));
   f.append("video", await (await fetch(url)).blob(), "reels.mp4");
   const j = await (await fetch(`https://api.telegram.org/bot${TOKEN}/sendVideo`, { method: "POST", body: f })).json();
