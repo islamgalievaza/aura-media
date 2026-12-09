@@ -1,0 +1,189 @@
+{
+ "out": "press",
+ "kicker": "БОЛЬШАЯ ТЕМА · УЗБЕКИСТАН",
+ "rubric_name": "Большая тема",
+ "mood": "news",
+ "shots": [
+  {
+   "type": "news",
+   "video": "~/Documents/aura-media-video-cache/VnSWs17nheM.mp4",
+   "start": 1866,
+   "crop": [
+    0.64,
+    0,
+    0.316,
+    1
+   ],
+   "lines": [
+    "Синдаров уже выиграл",
+    "*$600 000*"
+   ],
+   "t": [
+    4.12
+   ],
+   "whole": true
+  },
+  {
+   "type": "news",
+   "video": "~/Documents/aura-media-video-cache/VnSWs17nheM.mp4",
+   "start": 1880,
+   "crop": [
+    0.64,
+    0,
+    0.316,
+    1
+   ],
+   "lines": [
+    "Жавохир Синдаров —",
+    "матч за *корону мира*"
+   ],
+   "whole": true,
+   "t": [
+    5.62
+   ]
+  },
+  {
+   "type": "news",
+   "video": "~/Documents/aura-media-video-cache/VnSWs17nheM.mp4",
+   "start": 1840,
+   "crop": [
+    0.34,
+    0,
+    0.316,
+    1
+   ],
+   "lines": [
+    "*$200 000*",
+    "за каждую победу"
+   ],
+   "t": [
+    3.82
+   ],
+   "whole": true
+  },
+  {
+   "type": "num",
+   "video": "~/Documents/aura-media-video-cache/VnSWs17nheM.mp4",
+   "start": 1900,
+   "crop": [
+    0.64,
+    0,
+    0.316,
+    1
+   ],
+   "big": "3 ПОБЕДЫ",
+   "sub": "Синдаров ведёт 7:5 после 12 партий",
+   "note": "FIDE, Женева, 8 декабря",
+   "t": 3.26,
+   "size": 190,
+   "whole": true
+  },
+  {
+   "type": "news",
+   "video": "~/Documents/aura-media-video-cache/VnSWs17nheM.mp4",
+   "start": 1802,
+   "crop": [
+    0.08,
+    0,
+    0.316,
+    1
+   ],
+   "lines": [
+    "А кто платит?",
+    "*Salesforce*"
+   ],
+   "t": [
+    4.28
+   ],
+   "whole": true
+  },
+  {
+   "type": "news",
+   "video": "~/Documents/aura-media-video-cache/VnSWs17nheM.mp4",
+   "start": 1747.6,
+   "crop": [
+    0.342,
+    0,
+    0.316,
+    1
+   ],
+   "lines": [
+    "Бренд — прямо",
+    "*в названии матча*"
+   ],
+   "t": [
+    2.9
+   ],
+   "whole": true,
+   "bottom": 230
+  },
+  {
+   "type": "news",
+   "video": "~/Documents/aura-media-video-cache/VnSWs17nheM.mp4",
+   "start": 1964,
+   "crop": [
+    0.42,
+    0,
+    0.316,
+    1
+   ],
+   "lines": [
+    "Генпартнёр — *Freedom,*",
+    "компания президента FIDE"
+   ],
+   "t": [
+    3.28
+   ],
+   "whole": true
+  },
+  {
+   "type": "news",
+   "video": "~/Documents/aura-media-video-cache/VnSWs17nheM.mp4",
+   "start": 1830,
+   "crop": [
+    0.34,
+    0,
+    0.316,
+    1
+   ],
+   "lines": [
+    "Имя спонсора —",
+    "*в каждой новости*"
+   ],
+   "whole": true,
+   "t": [
+    5.0
+   ]
+  },
+  {
+   "type": "news",
+   "video": "~/Documents/aura-media-video-cache/VnSWs17nheM.mp4",
+   "start": 1786,
+   "crop": [
+    0.4,
+    0,
+    0.316,
+    1
+   ],
+   "lines": [
+    "10 декабря — 13-я партия.",
+    "*Ничья* — и он чемпион мира"
+   ],
+   "t": [
+    6.1
+   ],
+   "whole": true
+  },
+  {
+   "type": "end",
+   "lines": [
+    "подписывайтесь",
+    "Aura Media"
+   ],
+   "t": 5.66
+  }
+ ],
+ "rubric": "Большая тема · №000",
+ "voice": "voice/dayana-1.mp3",
+ "voice_delay": 0.2
+}
