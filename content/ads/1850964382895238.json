@@ -1,0 +1,31 @@
+{
+ "id": "1850964382895238",
+ "brand": "Freedom",
+ "page_id": "1045440548655379",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-09",
+ "analysis": null,
+ "ads": [
+  "1335331248709212"
+ ],
+ "versions": 1,
+ "start": "2026-12-08",
+ "last_seen": "2026-12-09",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "🍽 Две порции по цене одной — каждый день в Qasyq!\n\nДелись любимой едой с близкими: по акции 1+1 каждый день недели тебя ждёт новое блюдо 😋\n\nПн — плов с курицей\nВт — спагетти\nСр — курица карри\nЧт — жареный рис с курицей\nПт — курица по-тайски\nСб — тефтели с гарниром\nВс — курица в соусе «Динамит»\n\n📲 Открывай раздел «Еда» в Freedom SuperApp, выбирай Qasyq и заказывай блюдо дня — две порции по цене одной!\n\nАкция действует только на первый заказ",
+ "title": "Freedom SuperApp",
+ "cta": "Использовать приложение",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "itunes.apple.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1850964382895238.webp"
+}

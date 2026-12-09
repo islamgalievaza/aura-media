@@ -10,9 +10,9 @@
   "1125670720165603",
   "2088179695230431"
  ],
- "versions": 2,
+ "versions": 1,
  "start": "2026-11-19",
- "last_seen": "2026-12-08",
+ "last_seen": "2026-12-09",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
@@ -24,8 +24,8 @@
  "catalog": false,
  "body": "🍽 Две порции по цене одной — на первый заказ в Qasyq!\n\nДелись любимой едой с близкими: каждый день недели по акции 1+1 тебя ждёт новое блюдо 😋\n\nПн — плов с курицей\nВт — спагетти\nСр — курица карри\nЧт — жареный рис с курицей\nПт — курица по-тайски\nСб — тефтели с гарниром\nВс — курица в соусе «Динамит»\n\n📲 Открывай раздел «Еда» в Freedom SuperApp, выбирай Qasyq и заказывай блюдо дня — две порции по цене одной!\n\nАкция действует только на первый заказ в Qasyq.",
  "title": "Freedom SuperApp",
- "cta": "Использовать приложение",
- "link_domain": "itunes.apple.com",
+ "cta": "Заказать",
+ "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2313964422791122.webp",
  "video_src": null,
  "video_exp": null

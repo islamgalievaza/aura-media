@@ -1,0 +1,30 @@
+{
+ "id": "2237893380403352",
+ "brand": "ForteBank",
+ "page_id": "190555857738884",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-09",
+ "analysis": null,
+ "ads": [
+  "3016393182049323"
+ ],
+ "versions": 1,
+ "start": "2026-12-08",
+ "last_seen": "2026-12-09",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Впечатления без границ с картой Visa Travel. Сертификаты на технику BORK и поездки — 2 000 000 ₸. Открой карту",
+ "title": "Visa Travel: мир без границ",
+ "cta": "Заказать",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com"
+}

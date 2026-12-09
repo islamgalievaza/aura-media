@@ -7,11 +7,12 @@
  "first_seen": "2026-12-08",
  "analysis": null,
  "ads": [
-  "1061433916983875"
+  "1061433916983875",
+  "1749036496892300"
  ],
  "versions": 1,
  "start": "2026-12-07",
- "last_seen": "2026-12-08",
+ "last_seen": "2026-12-09",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
@@ -26,6 +27,6 @@
  "cta": "В магазин",
  "video_src": null,
  "video_exp": null,
- "link_domain": "freedombank.onelink.me",
+ "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2095008217862039.webp"
 }

@@ -1,0 +1,28 @@
+{
+ "id": "1427694382496854",
+ "brand": "ForteBank",
+ "page_id": "190555857738884",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-09",
+ "analysis": null,
+ "ads": [
+  "1901877051940719"
+ ],
+ "versions": 1,
+ "start": "2026-12-08",
+ "last_seen": "2026-12-09",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Төлеңіз. Табыс табыңыз.  Жүлделі болыңыз. Саудалар 100₸ бастап. Бонустар 20% бастап.",
+ "title": "ForteApp – online bank",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com"
+}
