@@ -15,7 +15,29 @@
   "tg-texnomart-taf26",
   "tg-vod-2026-12-07",
   "tg-vod-2026-12-08",
-  "tg-welcome"
+  "tg-welcome",
+  "ig-korzinka-support-patyr",
+  "ig-kaspi-kasper",
+  "tg-news-tsara-sovet"
  ],
- "posts": []
+ "posts": [
+  {
+   "id": "ig-korzinka-support-patyr",
+   "where": "Instagram",
+   "result": "18019344962984593",
+   "at": "2026-12-09 16:49"
+  },
+  {
+   "id": "ig-kaspi-kasper",
+   "where": "Instagram",
+   "result": "18458544307133127",
+   "at": "2026-12-09 16:50"
+  },
+  {
+   "id": "tg-news-tsara-sovet",
+   "where": "Threads",
+   "result": "17987934890904559",
+   "at": "2026-12-09 16:51"
+  }
+ ]
 }
