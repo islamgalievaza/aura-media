@@ -188,7 +188,7 @@ async function pubStep(d: any, s: any) {
   });
   await tryStep("yt", () => ytUpload(d, video));
   const ig = await setting("ig_token"), uid = await setting("ig_user");
-  if (ig && uid) {
+  if (ig && uid && !s.ig) {
     await tryStep("ig_c", async () => (await form(`${FB}/${uid}/media`, { media_type: "REELS", video_url: video, caption: cap.slice(0, 2100), share_to_feed: "true", access_token: ig })).id);
     if (s.ig_c && !s.ig) await tryStep("ig", async () => {
       const st = (await form(`${FB}/${s.ig_c}?fields=status_code&access_token=${encodeURIComponent(ig)}`)).status_code;
@@ -197,10 +197,10 @@ async function pubStep(d: any, s: any) {
       const id = (await form(`${FB}/${uid}/media_publish`, { creation_id: s.ig_c, access_token: ig })).id;
       return (await form(`${FB}/${id}?fields=permalink&access_token=${encodeURIComponent(ig)}`)).permalink || "instagram:" + id;
     });
-  } else s.ig = s.ig || "skip";
+  } else if (!ig || !uid) s.ig = s.ig || "skip";
   try {
     const th = await thToken();
-    await tryStep("th_c", async () => (await form(`${TH}/me/threads`, { media_type: "VIDEO", video_url: video, text: cap.slice(0, 480), access_token: th })).id);
+    if (!s.th) await tryStep("th_c", async () => (await form(`${TH}/me/threads`, { media_type: "VIDEO", video_url: video, text: cap.slice(0, 480), access_token: th })).id);
     if (s.th_c && !s.th) await tryStep("th", async () => {
       const st = (await form(`${TH}/${s.th_c}?fields=status&access_token=${encodeURIComponent(th)}`)).status;
       if (st === "ERROR") { delete s.th_c; throw new Error("Threads не принял видео"); }
