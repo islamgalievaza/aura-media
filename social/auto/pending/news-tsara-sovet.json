@@ -1,0 +1,39 @@
+{
+ "path": "content/novosti/tsara-konsultativnyy-sovet-nalogi-zaprety-nehvatka-dannyh.json",
+ "content": {
+  "title": "ЦАРА собрала консультативный совет: налоги, запреты и нехватка данных мешают рекламному рынку Казахстана",
+  "dek": "Агентства, медиа и бренды на первой встрече совета Центрально-Азиатской рекламной ассоциации назвали главные проблемы рынка. На их основе ЦАРА готовит дорожную карту на 2027 год: открытые исследования, карту агентств и пилот сертификации.",
+  "rubric": "Рынок",
+  "tags": [
+   "рынок рекламы",
+   "ЦАРА",
+   "регулирование рекламы"
+  ],
+  "brands": [],
+  "country": "Казахстан",
+  "date": "2026-12-07",
+  "sources": [
+   "https://tribune.kz/nalogi-zaprety-i-nehvatka-dannyh-o-chyom-govorili-na-pervom-konsultativnom-sovete-tsara/",
+   "https://sovetreklama.org/2026/12/reklamnomu-rynku-nuzhna-ne-eshhjo-odna-ploshhadka-dlja-razgovorov-a-instrumenty/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "tsara-konsultativnyy-sovet-nalogi-zaprety-nehvatka-dannyh",
+   "content": {
+    "title": "Markaziy Osiyo reklama assotsiatsiyasi maslahat kengashini yig‘di: soliqlar, taqiqlar va ma’lumot yetishmasligi Qozog‘iston reklama bozoriga xalal bermoqda",
+    "dek": "Agentliklar, media va brendlar assotsiatsiya maslahat kengashining birinchi yig‘ilishida bozorning asosiy muammolarini aytib o‘tdi. Shu asosda assotsiatsiya 2027 yil uchun yo‘l xaritasini tayyorlamoqda: ochiq tadqiqotlar, agentliklar xaritasi va sertifikatlash pilot loyihasi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "tsara-konsultativnyy-sovet-nalogi-zaprety-nehvatka-dannyh",
+   "content": {
+    "title": "Central Asian Advertising Association convenes advisory council: taxes, bans and lack of data are holding back Kazakhstan's ad market",
+    "dek": "Agencies, media and brands named the market's main problems at the first meeting of the association's advisory council. Based on it, the association is drafting a 2027 roadmap: open market research, an agency map and a certification pilot."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу в i18n/*/novosti.json, обложку сделать tools/make_covers.py, затем tools/images.py."
+}
