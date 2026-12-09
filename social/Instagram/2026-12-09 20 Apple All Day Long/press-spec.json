@@ -1,129 +1,129 @@
 {
  "out": "press",
+ "style": "ref",
+ "mood": "cinema",
  "kicker": "МИРОВОЙ ХИТ · США",
  "rubric_name": "Мировой хит",
- "mood": "cinema",
+ "voice": "voice/dayana-1.mp3",
+ "voice_delay": 0.2,
+ "hook": "контраст",
  "shots": [
   {
-   "type": "news",
    "video": "~/Documents/aura-media-video-cache/B8vBySs1oqg.mp4",
-   "start": 11.5,
-   "lines": [
-    "*Родители* с инвалидностью",
-    "в новой рекламе Apple"
+   "start": 11.0,
+   "crop": [
+    0.33,
+    0.02,
+    0.32,
+    0.9
    ],
-   "t": [
-    2.2
-   ]
+   "big": "БЕЗ\nЖАЛОСТИ",
+   "cap": "Apple: родители с инвалидностью в новой рекламе",
+   "t": 5.74,
+   "at": "top"
   },
   {
-   "type": "news",
    "video": "~/Documents/aura-media-video-cache/B8vBySs1oqg.mp4",
    "start": 28.0,
-   "lines": [
-    "Не те, о ком заботятся,",
-    "а те, *кто заботится*"
-   ],
-   "t": [
-    0.9,
-    1.3
-   ],
    "crop": [
     0.15,
-    0.05,
+    0.02,
     0.285,
     0.9
-   ]
-  },
-  {
-   "type": "news",
-   "video": "~/Documents/aura-media-video-cache/B8vBySs1oqg.mp4",
-   "start": 68.5,
-   "lines": [
-    "Бардак, крики",
-    "и *спагетти в ванной*"
    ],
-   "t": [
-    0.8,
-    1.2
-   ]
+   "big": "НЕ ТЕ,\nО КОМ\nЗАБОТЯТСЯ",
+   "cap": "",
+   "t": 2.44,
+   "at": "top"
   },
   {
-   "type": "news",
    "video": "~/Documents/aura-media-video-cache/B8vBySs1oqg.mp4",
-   "start": 74.0,
-   "lines": [
-    "iPhone голосом описывает,",
-    "*что происходит*"
+   "start": 25.5,
+   "crop": [
+    0.25,
+    0.02,
+    0.32,
+    0.9
    ],
-   "t": [
-    0.9,
-    1.2
-   ]
+   "big": "А ТЕ,\nКТО\nЗАБОТИТСЯ",
+   "cap": "",
+   "t": 2.22,
+   "at": "top"
   },
   {
-   "type": "news",
    "video": "~/Documents/aura-media-video-cache/B8vBySs1oqg.mp4",
-   "start": 16.0,
-   "lines": [
-    "В кадре *настоящие*",
-    "родители и их семьи"
+   "start": 17.0,
+   "crop": [
+    0.34,
+    0.02,
+    0.32,
+    0.9
    ],
-   "t": [
-    0.9,
-    1.1
-   ]
+   "big": "НАСТОЯЩИЕ\nСЕМЬИ",
+   "cap": "в кадре настоящие мамы и папы со своими детьми",
+   "t": 3.26,
+   "at": "top"
   },
   {
-   "type": "news",
    "video": "~/Documents/aura-media-video-cache/B8vBySs1oqg.mp4",
-   "start": 45.0,
-   "lines": [
-    "Саундтрек: панк-группа Idles,",
-    "*«The Wheels on the Bus»*"
+   "start": 52.3,
+   "crop": [
+    0.2,
+    0.02,
+    0.32,
+    0.9
    ],
-   "t": [
-    0.9,
-    1.3
-   ]
+   "big": "ХАОС",
+   "cap": "крики, беспорядок…",
+   "t": 3.46,
+   "at": "top"
   },
   {
-   "type": "num",
    "video": "~/Documents/aura-media-video-cache/B8vBySs1oqg.mp4",
-   "start": 110.0,
+   "start": 68.3,
+   "crop": [
+    0.25,
+    0.02,
+    0.32,
+    0.9
+   ],
+   "big": "",
+   "cap": "…спагетти в ванной",
+   "t": 1.32
+  },
+  {
+   "big": "IPHONE\nОПИСЫВАЕТ\nВСЁ ВОКРУГ",
+   "cap": "",
+   "t": 4.78,
+   "at": "top",
+   "image": "img/phone.jpg",
+   "zoom": 1.1
+  },
+  {
+   "image": "img/slogan-119.3.jpg",
+   "zoom": 1.06,
+   "big": "",
+   "cap": "слоган: «Родительство стало доступным»",
+   "t": 3.5
+  },
+  {
+   "image": "img/slogan-120.6.jpg",
+   "zoom": 1.06,
+   "big": "",
+   "cap": "а слово «лёгким» — зачёркнуто",
+   "t": 2.26
+  },
+  {
+   "type": "field",
+   "color": "yellow",
    "big": "8,2 МЛН",
-   "sub": "просмотров за неделю",
-   "note": "официальный канал Apple на YouTube, 9 декабря",
-   "t": 1.8
-  },
-  {
-   "type": "credits",
-   "video": "~/Documents/aura-media-video-cache/B8vBySs1oqg.mp4",
-   "start": 114.5,
-   "rows": [
-    [
-     "бренд",
-     "Apple"
-    ],
-    [
-     "команда",
-     "Apple Marcom (in-house)"
-    ],
-    [
-     "режиссёр",
-     "François Rousselet"
-    ]
-   ],
-   "t": 1.6
+   "cap": "просмотров за неделю · канал Apple на YouTube",
+   "t": 3.58
   },
   {
    "type": "end",
-   "lines": [
-    "полный разбор",
-    "auramedia.uz"
-   ],
-   "t": 1.8
+   "line": "мы следим за всей рекламой Центральной Азии и лучшими роликами мира. Подписывайтесь на Aura Media",
+   "t": 7.38
   }
- ],
- "rubric": "Мировой хит · №000"
+ ]
 }

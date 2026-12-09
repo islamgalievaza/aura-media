@@ -70,7 +70,7 @@
    "title": "Korzinka перекричала спонсоров чемпионата мира обычным хлебом #Shorts",
    "desc": "Без бюджета главных спонсоров Korzinka после каждого матча Узбекистана пекла новый патыр с тем, что чувствует страна: «Imkon bor» после поражения, честный счёт 1:5 после отменённого гола. Итог, по данным агентства: 25 млн показов и +7,41% выручки. Полный разбор — на auramedia.uz",
    "folder": "social/Instagram/2026-12-09 Korzinka Support Patyr",
-   "status": "local"
+   "status": "replaced"
   },
   {
    "id": "short-2026-12-09-20-apple-all-day-long",
@@ -78,7 +78,7 @@
    "title": "Apple: родители с инвалидностью в новой рекламе «All Day Long» #Shorts",
    "desc": "Ролик снят к Международному дню людей с инвалидностью (3 декабря): реальные родители и их семьи, функции Voice Control и Live Recognition. Сделано командой Apple Marcom, режиссёр François Rousselet, саундтрек — Idles. Источники: Adweek, Ad Age. Полный разбор — на auramedia.uz",
    "folder": "social/Instagram/2026-12-09 20 Apple All Day Long",
-   "status": "local"
+   "status": "replaced"
   },
   {
    "id": "short-2026-12-09-12-tele2-frozen-price",
@@ -94,6 +94,22 @@
    "title": "Почему Kaspi снимает каждый ролик дважды #Shorts",
    "desc": "Kaspi.kz выпустил ролик про ИИ-помощника Kasper в двух версиях — на казахском и на русском. Закон РК «О языках» (ст. 21): реклама даётся на государственном, русском и, при необходимости, других языках. Казахская версия набрала 1,58 млн просмотров на YouTube, русская — 1,12 млн. Источники: adilet.zan.kz, YouTube Kaspi.kz. Полный разбор — на auramedia.uz",
    "folder": "social/Instagram/2026-12-09 16 Kaspi Two Languages",
+   "status": "local"
+  },
+  {
+   "id": "short-2026-12-09-korzinka-support-patyr-v3",
+   "video": null,
+   "title": "Korzinka перекричала спонсоров чемпионата мира обычным хлебом #Shorts",
+   "desc": "Узбекистан впервые играл на чемпионате мира, и Korzinka поддержала сборную по-своему: после каждого матча пекла новый патыр с тем, что чувствует страна — «Imkon bor» после поражения, честный счёт 1:5 после отменённого гола. Итог, по данным агентства: 25 млн показов и +7,41% выручки. Полный разбор — на auramedia.uz",
+   "folder": "social/Instagram/2026-12-09 Korzinka Support Patyr",
+   "status": "local"
+  },
+  {
+   "id": "short-2026-12-09-20-apple-all-day-long-v2",
+   "video": null,
+   "title": "Apple: реклама о родителях с инвалидностью — без капли жалости #Shorts",
+   "desc": "Ролик «All Day Long» снят к Международному дню людей с инвалидностью: настоящие родители и их семьи, iPhone описывает голосом, что происходит вокруг. Слоган — «Parenting made accessible», слово «easy» зачёркнуто. 8,2 млн просмотров за неделю. Команда Apple Marcom, режиссёр François Rousselet, саундтрек — Idles. Полный разбор — на auramedia.uz",
+   "folder": "social/Instagram/2026-12-09 20 Apple All Day Long",
    "status": "local"
   }
  ],

@@ -2,12 +2,13 @@
  "out": "press",
  "style": "ref",
  "mood": "fashion",
- "voice": "voice/dayana-1.mp3",
+ "voice": "voice/dayana-v2.mp3",
  "voice_delay": 0.2,
+ "hook": "контраст",
  "shots": [
   {
    "video": "~/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
-   "start": 42.5,
+   "start": 41.2,
    "crop": [
     0.34,
     0,
@@ -16,7 +17,7 @@
    ],
    "big": "ХЛЕБ\nПРОТИВ\nСПОНСОРОВ",
    "cap": "как Korzinka перекричала спонсоров чемпионата мира",
-   "t": 5.76,
+   "t": 6.02,
    "at": "top"
   },
   {
@@ -30,7 +31,7 @@
    ],
    "big": "ВПЕРВЫЕ",
    "cap": "Узбекистан на чемпионате мира",
-   "t": 2.98
+   "t": 2.9
   },
   {
    "video": "~/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
@@ -41,9 +42,9 @@
     0.34,
     0.85
    ],
-   "big": "БЕЗ\nБЮДЖЕТА",
-   "cap": "как у главных спонсоров",
-   "t": 3.24,
+   "big": "ПО-СВОЕМУ",
+   "cap": "Korzinka решила поддержать сборную",
+   "t": 3.6,
    "at": "top"
   },
   {
@@ -57,7 +58,7 @@
    ],
    "big": "НОВЫЙ\nПАТЫР",
    "cap": "после каждого матча",
-   "t": 3.4
+   "t": 2.92
   },
   {
    "video": "~/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
@@ -70,7 +71,7 @@
    ],
    "big": "НА ХЛЕБЕ",
    "cap": "то, что чувствует страна",
-   "t": 2.28,
+   "t": 2.5,
    "at": "top"
   },
   {
@@ -84,15 +85,15 @@
    ],
    "big": "ПОРАЖЕНИЕ",
    "cap": "от Колумбии",
-   "t": 2.06
+   "t": 1.7
   },
   {
-   "big": "IMKON\nBOR!",
-   "cap": "шанс ещё есть",
-   "t": 2.62,
-   "at": "top",
    "image": "img/imkon.jpg",
    "zoom": 1.12,
+   "big": "IMKON\nBOR!",
+   "cap": "шанс ещё есть",
+   "t": 3.18,
+   "at": "top",
    "bigColor": "#ea4a1f"
   },
   {
@@ -106,7 +107,7 @@
    ],
    "big": "ГОЛ\nОТМЕНИЛИ",
    "cap": "в матче с Португалией",
-   "t": 2.78
+   "t": 2.3
   },
   {
    "video": "~/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
@@ -119,7 +120,7 @@
    ],
    "big": "1:5",
    "cap": "счёт, который болельщики считали честным",
-   "t": 2.38,
+   "t": 3.06,
    "at": "top",
    "bigColor": "#ea4a1f"
   },
@@ -134,7 +135,7 @@
    ],
    "big": "",
    "cap": "а потом этот хлеб…",
-   "t": 1.56
+   "t": 1.62
   },
   {
    "video": "~/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
@@ -154,19 +155,19 @@
    "color": "yellow",
    "big": "25 МЛН",
    "cap": "показов · по данным агентства",
-   "t": 3.92
+   "t": 4.1
   },
   {
    "type": "field",
    "color": "orange",
    "big": "+7,41%",
    "cap": "выручки в магазинах-участниках",
-   "t": 2.46
+   "t": 2.56
   },
   {
    "type": "end",
    "line": "мы следим за всей рекламой Центральной Азии. Подписывайтесь на Aura Media",
-   "t": 5.92
+   "t": 5.8
   }
  ]
 }
