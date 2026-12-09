@@ -8,5 +8,25 @@
   "planned": "world",
   "hook": "",
   "hook_text": ""
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "12",
+  "rubric": "news",
+  "short": "short-2026-12-09-12-tele2-frozen-price",
+  "topic": "Tele2 заморозил цену на интернет до 2028",
+  "planned": "news",
+  "hook": "",
+  "hook_text": ""
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "16",
+  "rubric": "why",
+  "short": "short-2026-12-09-16-kaspi-two-languages",
+  "topic": "Почему Kaspi снимает рекламу на двух языках",
+  "planned": "why",
+  "hook": "",
+  "hook_text": ""
  }
 ]

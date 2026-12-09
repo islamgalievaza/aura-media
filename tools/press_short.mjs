@@ -64,7 +64,7 @@ function layer(s, body, opt = {}) {
     h('div', { position: 'absolute', left: 0, right: 0, top: 0, bottom: 0, background: opt.dim ? `rgba(0,0,0,${opt.dim})` : 'transparent' }),
     h('div', { position: 'absolute', left: 0, right: 0, bottom: 0, height: 1100, backgroundImage: 'linear-gradient(rgba(0,0,0,0), rgba(0,0,0,0.72))' }),
     opt.kicker ? kicker() : h('div', {}),
-    h('div', { position: 'absolute', left: PAD, right: PAD, top: opt.top ?? 760, bottom: 420, flexDirection: 'column', alignItems: 'center', justifyContent: opt.justify || 'flex-end', gap: 18, textAlign: 'center' }, ...body));
+    h('div', { position: 'absolute', left: PAD, right: PAD, top: opt.top ?? 760, bottom: opt.bottom ?? 420, flexDirection: 'column', alignItems: 'center', justifyContent: opt.justify || 'flex-end', gap: 18, textAlign: 'center' }, ...body));
 }
 
 function frames(s, i) {
@@ -73,7 +73,7 @@ function frames(s, i) {
     // первая ступень сразу показывает первую строку целиком: зритель с первого кадра видит, о чём ролик
     // первый кадр ролика (i === 0) показывает заголовок целиком сразу: зритель с первой секунды понимает, о чём ролик
     const steps = i === 0 || s.whole ? [s.lines.length - 1] : s.lines.map((_, k) => k);
-    return steps.map((k) => layer(s, s.lines.slice(0, k + 1).map((l) => line(l, size)), { kicker: i === 0 }));
+    return steps.map((k) => layer(s, s.lines.slice(0, k + 1).map((l) => line(l, size)), { kicker: i === 0, bottom: s.bottom, dim: s.dim }));   // s.bottom (по умолчанию 420) — опустить текст, если в кадре свой текст; s.dim 0–1 — затемнить кадр
   }
   if (s.type === 'num') return [layer(s, [
     caps(s.big, s.size || 270, OR, { lineHeight: 0.9 }),

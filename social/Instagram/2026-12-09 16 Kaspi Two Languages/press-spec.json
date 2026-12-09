@@ -1,0 +1,124 @@
+{
+ "out": "press",
+ "kicker": "ПОЧЕМУ? · КАЗАХСТАН",
+ "rubric_name": "Почему?",
+ "mood": "news",
+ "shots": [
+  {
+   "type": "news",
+   "video": "~/Documents/aura-media-video-cache/xU_TI8D8Pqs.mp4",
+   "start": 1.0,
+   "lines": [
+    "*Почему* Kaspi снимает",
+    "каждый ролик дважды?"
+   ],
+   "t": [
+    2.4
+   ]
+  },
+  {
+   "type": "news",
+   "video": "~/Documents/aura-media-video-cache/xU_TI8D8Pqs.mp4",
+   "start": 7.0,
+   "crop": [
+    0.64,
+    0.05,
+    0.285,
+    0.9
+   ],
+   "lines": [
+    "Реклама *на казахском*"
+   ],
+   "t": [
+    1.9
+   ],
+   "bottom": 290,
+   "dim": 0.45
+  },
+  {
+   "type": "news",
+   "video": "~/Documents/aura-media-video-cache/RC0LP1wKp30.mp4",
+   "start": 7.0,
+   "crop": [
+    0.64,
+    0.05,
+    0.285,
+    0.9
+   ],
+   "lines": [
+    "…и *на русском*"
+   ],
+   "t": [
+    1.4
+   ],
+   "bottom": 290,
+   "dim": 0.45
+  },
+  {
+   "type": "news",
+   "video": "~/Documents/aura-media-video-cache/RC0LP1wKp30.mp4",
+   "start": 12.0,
+   "lines": [
+    "Так требует закон",
+    "*«О языках»*"
+   ],
+   "t": [
+    0.8,
+    1.2
+   ]
+  },
+  {
+   "type": "news",
+   "video": "~/Documents/aura-media-video-cache/RC0LP1wKp30.mp4",
+   "start": 2.0,
+   "lines": [
+    "Реклама даётся на казахском,",
+    "*русском* и других языках"
+   ],
+   "t": [
+    1.0,
+    1.4
+   ]
+  },
+  {
+   "type": "num",
+   "video": "~/Documents/aura-media-video-cache/xU_TI8D8Pqs.mp4",
+   "start": 11.0,
+   "big": "1,58 МЛН",
+   "sub": "у казахской версии",
+   "note": "две публикации на YouTube, 9 декабря",
+   "t": 1.6
+  },
+  {
+   "type": "num",
+   "video": "~/Documents/aura-media-video-cache/RC0LP1wKp30.mp4",
+   "start": 11.0,
+   "big": "1,12 МЛН",
+   "sub": "у русской версии",
+   "note": "две публикации на YouTube, 9 декабря",
+   "t": 1.6
+  },
+  {
+   "type": "news",
+   "video": "~/Documents/aura-media-video-cache/xU_TI8D8Pqs.mp4",
+   "start": 9.0,
+   "lines": [
+    "Казахская версия набрала",
+    "*в 1,4 раза больше*"
+   ],
+   "t": [
+    0.9,
+    1.3
+   ]
+  },
+  {
+   "type": "end",
+   "lines": [
+    "полный разбор",
+    "auramedia.uz"
+   ],
+   "t": 1.8
+  }
+ ],
+ "rubric": "Почему? · №000"
+}

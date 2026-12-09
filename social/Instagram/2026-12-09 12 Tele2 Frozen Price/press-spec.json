@@ -1,0 +1,126 @@
+{
+ "out": "press",
+ "kicker": "НОВОСТЬ · КАЗАХСТАН",
+ "rubric_name": "Новость за 15 секунд",
+ "mood": "news",
+ "shots": [
+  {
+   "type": "news",
+   "video": "~/Documents/aura-media-video-cache/YJqEOX9-Jbo.mp4",
+   "start": 2.5,
+   "lines": [
+    "Tele2 *заморозил цену*",
+    "на интернет до 2028 года"
+   ],
+   "t": [
+    2.2
+   ],
+   "crop": [
+    0.3975,
+    0.16,
+    0.205,
+    0.65
+   ]
+  },
+  {
+   "type": "news",
+   "video": "~/Documents/aura-media-video-cache/YJqEOX9-Jbo.mp4",
+   "start": 5.0,
+   "lines": [
+    "В рекламе —",
+    "*«Стражи выгоды»*"
+   ],
+   "t": [
+    0.8,
+    1.2
+   ],
+   "crop": [
+    0.3975,
+    0.16,
+    0.205,
+    0.65
+   ]
+  },
+  {
+   "type": "news",
+   "video": "~/Documents/aura-media-video-cache/YJqEOX9-Jbo.mp4",
+   "start": 14.0,
+   "lines": [
+    "Что бы ни случилось,",
+    "*цена не изменится*"
+   ],
+   "t": [
+    0.8,
+    1.2
+   ],
+   "crop": [
+    0.3975,
+    0.16,
+    0.205,
+    0.65
+   ]
+  },
+  {
+   "type": "news",
+   "video": "~/Documents/aura-media-video-cache/YJqEOX9-Jbo.mp4",
+   "start": 9.0,
+   "lines": [
+    "Начнёте тренироваться,",
+    "выучите *5 языков*"
+   ],
+   "t": [
+    0.8,
+    1.2
+   ],
+   "crop": [
+    0.3975,
+    0.16,
+    0.205,
+    0.65
+   ]
+  },
+  {
+   "type": "news",
+   "video": "~/Documents/aura-media-video-cache/YJqEOX9-Jbo.mp4",
+   "start": 24.0,
+   "lines": [
+    "Подпись ролика:",
+    "*«Выгодно отличаемся»*"
+   ],
+   "t": [
+    0.8,
+    1.2
+   ],
+   "crop": [
+    0.3975,
+    0.16,
+    0.205,
+    0.65
+   ]
+  },
+  {
+   "type": "num",
+   "video": "~/Documents/aura-media-video-cache/YJqEOX9-Jbo.mp4",
+   "start": 18.5,
+   "big": "333 ТЫС.",
+   "sub": "просмотров за 2 дня",
+   "note": "YouTube Tele2 Kazakhstan, 9 декабря",
+   "t": 1.8,
+   "crop": [
+    0.3975,
+    0.16,
+    0.205,
+    0.65
+   ]
+  },
+  {
+   "type": "end",
+   "lines": [
+    "полный разбор",
+    "auramedia.uz"
+   ],
+   "t": 1.8
+  }
+ ],
+ "rubric": "Новость за 15 секунд · №000"
+}
