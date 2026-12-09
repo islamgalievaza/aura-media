@@ -25,9 +25,11 @@ STYLE = json.loads(spec.read_text(encoding="utf-8")).get("style")   # "ref" — 
 subprocess.run(["node", str(ROOT / ("tools/reel_short.mjs" if STYLE == "ref" else "tools/press_short.mjs")), str(spec)], check=True, cwd=ROOT)
 outdir = spec.parent / (json.loads(spec.read_text(encoding="utf-8")).get("out") or "press")
 plan = json.loads((outdir / "journal.json").read_text())
-# "layout": "fit" в спеке или --fit — горизонтальная реклама целиком на размытом фоне; без него — прежняя вертикальная вырезка
-LAYOUT = "fit" if "--fit" in sys.argv else json.loads(spec.read_text(encoding="utf-8")).get("layout", "crop")
-GRAIN = int(sys.argv[sys.argv.index("--grain") + 1]) if "--grain" in sys.argv else 11  # зерно сильно портит качество после сжатия в Telegram/Instagram
+# Основной вид с 09.12.2026 (решение Диеры): горизонтальная реклама целиком на размытом фоне, без растяжения ×2 и обрезки.
+# Прежняя узкая вертикальная вырезка — только если в спеке явно "layout": "crop" или флаг --crop.
+LAYOUT = "crop" if "--crop" in sys.argv else json.loads(spec.read_text(encoding="utf-8")).get("layout", "fit")
+import tempfile; TMP = pathlib.Path(tempfile.mkdtemp(prefix="aura-fit-"))  # промежуточные планы — во временной папке, не в репозитории
+GRAIN = int(sys.argv[sys.argv.index("--grain") + 1]) if "--grain" in sys.argv else 4  # зерно сильно портит качество после сжатия в Telegram/Instagram
 
 tot = {}
 for p in plan: tot[p["shot"]] = tot.get(p["shot"], 0) + round(p["t"] * FPS)
@@ -39,15 +41,18 @@ for i, p in enumerate(plan):
         # по умолчанию: верхние 86% кадра 16:9 (без субтитров), по центру, пропорция 9:16 → ширина 0.86·(9/16)·(9/16)
         hh = 0.86; w = hh * (9 / 16) * (9 / 16); x, y = (1 - w) / 2, 0.0
         if p.get("crop"): x, y, w, hh = p["crop"]
-        args += (["-reinit_filter", "0"] if LAYOUT == "fit" else []) + ["-ss", f"{p['start']:.2f}", "-t", f"{p['t']:.2f}", "-i", p["video"], "-i", str(outdir / p["file"])]
+        args += ["-ss", f"{p['start']:.2f}", "-t", f"{p['t']:.2f}", "-i", p["video"], "-i", str(outdir / p["file"])]
         vi, oi = len(args_inputs), len(args_inputs) + 1; args_inputs.extend([p["video"], p["file"]])
         if LAYOUT == "fit":
             # весь горизонтальный кадр целиком (без растяжения ×2 и без обрезки людей), фон — тот же кадр, размытый и затемнённый
-            # (жалоба Диеры 09.12.2026: «качество ужасное, обрезанные»)
-            flt.append(f"[{vi}:v]fps={FPS},trim=duration={p['t']:.2f},setpts=PTS-STARTPTS,split=2[s{i}a][s{i}b];"
-                       f"[s{i}a]scale=270:480:force_original_aspect_ratio=increase,crop=270:480,boxblur=10:2,eq=brightness=-0.2:saturation=0.85,scale=1080:1920[g{i}];"
-                       f"[s{i}b]crop=iw:ih*{hh}:0:ih*{y},scale=1080:-2:flags=lanczos[f{i}];"
-                       f"[g{i}][f{i}]overlay=0:(H-h)/2,setsar=1[b{i}];[b{i}][{oi}:v]overlay=0:0,format=yuv420p[c{i}]")
+            # (жалоба Диеры 09.12.2026: «качество ужасное, обрезанные»). Каждый план собирается отдельно: один большой граф ffmpeg падал.
+            clip = TMP / f"{i:03d}.mp4"
+            subprocess.run([FF, "-y", "-v", "error", "-ss", f"{p['start']:.2f}", "-t", f"{p['t']:.2f}", "-i", p["video"], "-filter_complex",
+                f"[0:v]fps={FPS},split=2[a][b];[a]scale=270:480:force_original_aspect_ratio=increase,crop=270:480,boxblur=10:2,"
+                f"eq=brightness=-0.2:saturation=0.85,scale=1080:1920[g];[b]crop=iw:ih*{hh}:0:ih*{y},scale=1080:-2:flags=lanczos[f];"
+                f"[g][f]overlay=0:(H-h)/2+90,setsar=1,format=yuv420p[o]", "-map", "[o]", "-an", "-c:v", "libx264", "-crf", "12", "-preset", "fast", str(clip)], check=True)
+            args[-8:-2] = ["-i", str(clip)]   # вместо исходника с -ss/-t — готовый план
+            flt.append(f"[{vi}:v]fps={FPS},trim=duration={p['t']:.2f},setpts=PTS-STARTPTS,setsar=1[b{i}];[b{i}][{oi}:v]overlay=0:0,format=yuv420p[c{i}]")
         else:
             flt.append(f"[{vi}:v]crop=iw*{w}:ih*{hh}:iw*{x}:ih*{y},scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,"
                        f"fps={FPS},trim=duration={p['t']:.2f},setpts=PTS-STARTPTS,setsar=1[b{i}];[b{i}][{oi}:v]overlay=0:0,format=yuv420p[c{i}]")
@@ -72,8 +77,10 @@ elif music:
     flt.append(f"[{amap}]atrim=0:{total:.2f},afade=t=out:st={max(total - 1.2, 0):.2f}:d=1.2[a]"); amap = "[a]"
 else:
     args += ["-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=r=44100:cl=stereo"]; amap = f"{len(args_inputs)}:a"
+# Telegram-бот не отправит файл больше 50 МБ: на длинных роликах потолок битрейта ниже
+MAXR = min(7.0, 320 / max(total, 1))
 out = pathlib.Path(sys.argv[sys.argv.index("--out") + 1]).resolve() if "--out" in sys.argv else spec.parent / "press.mp4"
 args += ["-filter_complex", ";".join(flt), "-map", "[v]", "-map", amap, "-t", f"{total:.2f}",
-         "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-maxrate", "7M", "-bufsize", "14M", "-g", "60", "-profile:v", "high", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(out)]
+         "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-maxrate", f"{MAXR:.1f}M", "-bufsize", f"{2 * MAXR:.1f}M", "-g", "60", "-profile:v", "high", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(out)]
 subprocess.run(args, check=True)
 print(out, f"{total:.1f} с, {len(plan)} кадров")
