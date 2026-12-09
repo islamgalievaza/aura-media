@@ -3,7 +3,7 @@
 2. До 3 лучших новостей. Для каждой:
    - файл новости по формату `content/novosti/*.json` (`title, dek, rubric, tags, brands, country, date, sources`) → `social/auto/pending/news-<slug>.json` = `{"path":"content/novosti/<slug>.json","content":{…}}`;
    - переводы uz/en подготовь в том же pending-файле: `"i18n":{"uz":{…},"en":{…}}` (правила — `content/i18n/ПРАВИЛА ПЕРЕВОДА.md`);
-   - черновики в бот одним файлом `social/queue/<дата>-news-<slug>.json`: статья (`article`, id `news-<slug>`) и пост Telegram (`telegram`, id `tg-news-<slug>`) с обложкой 1280×720 (`node tools/ig_carousel.mjs` по образцу `social/auto/video-day/*/cover-spec.json`, кадр рекламы бренда из базы `content/video/`). Посмотри обложку глазами.
+   - черновики в бот одним файлом `social/queue/<дата>-news-<slug>.json`: статья (`article`, id `news-<slug>`) и пост Telegram (`telegram`, id `tg-news-<slug>`) с обложка 1280×720 в стиле A: шаблон `hnews` (кадр рекламы бренда из базы `content/video/` или `field` yellow/orange без кадра) через `node tools/ig_carousel.mjs`; обложки сайта (`make_covers.py`) в соцсети не ставить. Посмотри обложку глазами.
 3. Только факты из источника, своими словами, без копирования абзацев. Слух — не факт.
 4. URL источников → `social/auto/news-seen.json`. Нет достойного — «пусто», ничего не отправляй.
 5. `bash cloud/finish.sh "Новости: N в бот"`.

@@ -1,4 +1,5 @@
-// «Пресс-ролик» Aura Media v1 (09.12.2026, по замечаниям Диеры к «Журналу»):
+// «Пресс-ролик» Aura Media v2 — стиль A «Asterisk» (09.12.2026): узкий капс Oswald, курсив Playfair, красно-оранжевый #ea4a1f + жёлтый #f3c234.
+// v1 (по замечаниям Диеры к «Журналу»):
 // с первого кадра понятно, о чём ролик (заголовок-новость поверх самого сильного кадра),
 // крупный текст в центре кадра, ключевые слова на жёлтой плашке, склейки в ритм музыки,
 // без шаблонного логотипа на каждом кадре — фирменный знак AURA только в финале.
@@ -6,7 +7,7 @@
 // Сборка видео: python3 -I tools/press_short.py <ролик.json> [--music трек.mp3]
 // JSON: { "out":"press", "kicker":"КАЗАХСТАН · РЕКЛАМА", "shots":[
 //   {"type":"news","video":"~/…/id.mp4","start":7,"crop":[x,y,w,h],"lines":["ЛЮДИ ЖИВОЙ ЦЕПЬЮ","*СПАСЛИ СОБАКУ*"],"t":[0.9,1.1]}
-//        — строки добавляются по одной; t — длительность каждой ступени (число или массив); *слово* — жёлтая плашка
+//        — строки добавляются по одной; t — длительность каждой ступени (число или массив); *слово* — красно-оранжевый капс; _слова_ — курсив
 //   {"type":"num","video":…,"start":…,"big":"1 МЛРД","sub":"просмотров без рекламы","note":"по данным кейса","t":1.5}
 //   {"type":"award","video":…,"big":"ГРАН-ПРИ","sub":"MAD STARS 2026","rows":["…","…"],"t":2}
 //   {"type":"credits","video":…,"rows":[["бренд","ForteBank"],…],"t":1.5}
@@ -24,31 +25,37 @@ const fonts = [500, 700, 800, 900].flatMap((w) => [
   { name: 'ITL', weight: w, data: F(`inter-tight-latin-${w}-normal.woff`) },
   { name: 'ITC', weight: w, data: F(`inter-tight-cyrillic-${w}-normal.woff`) },
 ]);
+// стиль A: узкий капс (Oswald 700) и курсив (Playfair Display Italic); если шрифтов нет — `npm ci`
+const FF = (pkg, f) => fs.readFileSync(path.join(root, 'node_modules/@fontsource', pkg, 'files', f));
+try { fonts.push({ name: 'OSL', weight: 700, data: FF('oswald', 'oswald-latin-700-normal.woff') }, { name: 'OSC', weight: 700, data: FF('oswald', 'oswald-cyrillic-700-normal.woff') },
+  { name: 'PFL', weight: 400, style: 'italic', data: FF('playfair-display', 'playfair-display-latin-400-italic.woff') }, { name: 'PFC', weight: 400, style: 'italic', data: FF('playfair-display', 'playfair-display-cyrillic-400-italic.woff') }); }
+catch { console.warn('⚠️ нет шрифтов Oswald / Playfair Display — выполни `npm ci` в папке проекта'); }
 const spec = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
 const base = path.dirname(path.resolve(process.argv[2]));
 const out = path.resolve(base, spec.out || 'press');
 fs.mkdirSync(out, { recursive: true });
-const W = 1080, H = 1920, PAD = 70, FONT = 'ITL, ITC';
-const Y = spec.accent || '#ffd60a', INK = '#0b0c0e';
+const W = 1080, H = 1920, PAD = 70, FONT = 'ITL, ITC', CAPS = 'OSL, OSC, ITL, ITC', SER = 'PFL, PFC, ITL, ITC';
+const OR = '#ea4a1f', Y = '#f3c234', INK = '#141414';
+const HI = spec.hi === 'yellow' ? Y : OR;   // "hi":"yellow" — если кадры сами красные/оранжевые
+const SH = '0 4px 26px rgba(0,0,0,0.6)';
+const caps = (t, px, color, extra = {}) => h('div', { fontFamily: CAPS, fontWeight: 700, textTransform: 'uppercase', fontSize: px, lineHeight: 0.95, color, textShadow: SH, ...extra }, t);
+const ser = (t, px, color = '#fff', extra = {}) => h('div', { fontFamily: SER, fontStyle: 'italic', fontWeight: 400, fontSize: px, lineHeight: 1.1, color, textShadow: SH, ...extra }, t);
 const h = (type, style, ...children) => ({ type, props: { style: { display: 'flex', ...style }, children: children.length === 1 ? children[0] : children } });
 const img64 = (p) => `data:image/${p.endsWith('.png') ? 'png' : 'jpeg'};base64,${fs.readFileSync(p).toString('base64')}`;
-const LOGO = 'data:image/svg+xml;base64,' + fs.readFileSync(path.join(root, 'social/brand/aura-media-white.svg')).toString('base64');
+const LOGO_D = img64(path.join(root, 'public/img/aura-word-dark.png'));
 
-// строка с *выделением*: выделенные слова на жёлтой плашке, остальные — белые с тенью
+// строка: обычные слова — белый узкий капс, *выделение* — красно-оранжевый капс, _фраза_ — белый курсив
 function line(text, size) {
-  const parts = text.split(/(\*[^*]+\*)/).filter(Boolean);
-  return h('div', { flexWrap: 'wrap', justifyContent: 'center', alignItems: 'center', gap: 0, rowGap: 10 },
+  const parts = text.split(/(\*[^*]+\*|_[^_]+_)/).filter(Boolean);
+  return h('div', { flexWrap: 'wrap', justifyContent: 'center', alignItems: 'baseline', rowGap: 4 },
     ...parts.flatMap((p) => {
-      const hi = p.startsWith('*');
-      const st = { padding: '2px 16px 8px', margin: '0 8px', fontSize: size, fontWeight: 900, lineHeight: 1.02, letterSpacing: -2 };
-      // выделенная фраза — одной плашкой; обычные слова по одному, чтобы строка переносилась
-      return hi ? [h('div', { ...st, background: Y, color: INK }, p.slice(1, -1))]
-        : p.trim().split(/\s+/).map((w) => h('div', { ...st, padding: '2px 0 8px', margin: '0 11px', color: '#fff', textShadow: '0 4px 24px rgba(0,0,0,0.55)' }, w));
+      if (p.startsWith('_')) return [ser(p.slice(1, -1), Math.round(size * 0.82), '#fff', { margin: '0 12px' })];
+      const hi = p.startsWith('*'); const words = hi ? [p.slice(1, -1)] : p.trim().split(/\s+/);
+      return words.map((w) => caps(w, Math.round(size * 1.12), hi ? HI : '#fff', { margin: '0 12px' }));
     }));
 }
-const kicker = () => spec.kicker ? h('div', { position: 'absolute', left: PAD, top: 150, alignItems: 'center', gap: 14, background: 'rgba(11,12,14,0.78)', padding: '12px 22px', borderRadius: 6 },
-  h('div', { width: 16, height: 16, borderRadius: 8, background: '#ff3b30' }),
-  h('div', { color: '#fff', fontSize: 36, fontWeight: 800, letterSpacing: 1 }, spec.kicker)) : h('div', {});
+const kicker = () => spec.kicker ? h('div', { position: 'absolute', left: PAD, top: 150, background: Y, padding: '10px 22px 12px' },
+  caps(spec.kicker, 40, INK, { textShadow: 'none', letterSpacing: 1 })) : h('div', {});
 
 // слой поверх видео: затемнение сверху и снизу, текст в средней-нижней трети (выше интерфейса Reels)
 function layer(s, body, opt = {}) {
@@ -69,27 +76,23 @@ function frames(s, i) {
     return steps.map((k) => layer(s, s.lines.slice(0, k + 1).map((l) => line(l, size)), { kicker: i === 0 }));
   }
   if (s.type === 'num') return [layer(s, [
-    h('div', { fontSize: s.size || 230, fontWeight: 900, color: Y, letterSpacing: -10, lineHeight: 0.9, textShadow: '0 6px 30px rgba(0,0,0,0.5)' }, s.big),
-    h('div', { fontSize: 66, fontWeight: 800, color: '#fff', lineHeight: 1.05, textAlign: 'center', justifyContent: 'center' }, s.sub || ''),
-    s.note ? h('div', { fontSize: 36, fontWeight: 600, color: 'rgba(255,255,255,0.8)', marginTop: 6, textAlign: 'center', justifyContent: 'center' }, s.note) : h('div', {})], { dim: 0.35, justify: 'center', top: 560 })];
+    caps(s.big, s.size || 270, OR, { lineHeight: 0.9 }),
+    ser(s.sub || '', 66, '#fff', { textAlign: 'center', justifyContent: 'center' }),
+    s.note ? h('div', { fontSize: 34, fontWeight: 600, color: 'rgba(255,255,255,0.8)', marginTop: 6, textAlign: 'center', justifyContent: 'center' }, s.note) : h('div', {})], { dim: 0.35, justify: 'center', top: 560 })];
   if (s.type === 'award') {
-    const head = [h('div', { fontSize: s.size || 170, fontWeight: 900, color: Y, letterSpacing: -7, lineHeight: 0.9 }, s.big),
-      h('div', { fontSize: 54, fontWeight: 800, color: '#fff' }, s.sub || '')];
+    const head = [caps(s.big, s.size || 200, Y, { lineHeight: 0.9 }), ser(s.sub || '', 60)];
     const rows = s.rows || [];
     return [0, ...rows.map((_, k) => k + 1)].map((k) => layer(s, [...head, ...rows.slice(0, k).map((r) =>
-      h('div', { fontSize: 50, fontWeight: 800, color: '#fff', borderTop: '3px solid rgba(255,255,255,0.5)', paddingTop: 12, marginTop: 8 }, r))], { dim: 0.45, justify: 'center', top: 520 }));
+      caps(r, 54, '#fff', { borderTop: '3px solid rgba(255,255,255,0.6)', paddingTop: 14, marginTop: 8 }))], { dim: 0.45, justify: 'center', top: 520 }));
   }
-  if (s.type === 'credits') return [layer(s, s.rows.map(([a, b]) => h('div', { flexDirection: 'column', alignItems: 'center', gap: 2 },
-    h('div', { fontSize: 28, fontWeight: 700, color: Y, textTransform: 'uppercase', letterSpacing: 3 }, a),
-    h('div', { fontSize: 64, fontWeight: 900, color: '#fff', letterSpacing: -2 }, b))), { dim: 0.4, justify: 'center', top: 560 })];
+  if (s.type === 'credits') return [layer(s, s.rows.map(([a, b]) => h('div', { flexDirection: 'column', alignItems: 'center', gap: 0 },
+    ser(a, 40, Y), caps(b, 76, '#fff'))), { dim: 0.45, justify: 'center', top: 560 })];
   if (s.type === 'end') {
-    // финал: настоящий знак AURA media крупно, без шаблонной шапки
+    // финал как поле стиля A: красно-оранжевый фон, тёмный знак AURA media, курсив + капс
     const lines = s.lines || ['полный разбор', 'auramedia.uz'];
-    return [h('div', { width: W, height: H, background: INK, fontFamily: FONT, flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 70 },
-      { type: 'img', props: { src: LOGO, width: 760, height: 347 } },
-      h('div', { flexDirection: 'column', alignItems: 'center', gap: 8 },
-        h('div', { fontSize: 44, fontWeight: 500, color: 'rgba(255,255,255,0.75)' }, lines[0]),
-        h('div', { fontSize: 76, fontWeight: 900, color: Y, letterSpacing: -2 }, lines[1] || '')))];
+    return [h('div', { width: W, height: H, background: OR, fontFamily: FONT, flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 60 },
+      h('div', { flexDirection: 'column', alignItems: 'center' }, { type: 'img', props: { src: LOGO_D, width: 720, height: 180 } }, ser('media', 110, INK, { textShadow: 'none', lineHeight: 1 })),
+      h('div', { flexDirection: 'column', alignItems: 'center', gap: 6 }, ser(lines[0], 60, INK, { textShadow: 'none' }), caps(lines[1] || '', 110, '#fff', { textShadow: 'none' })))];
   }
   throw new Error('неизвестный тип ' + s.type);
 }

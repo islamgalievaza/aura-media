@@ -1,4 +1,5 @@
-// «Ролик по референсам Диеры» (09.12.2026): текст — главный герой.
+// «Ролик по референсам Диеры» (09.12.2026), с вечера 09.12 — в стиле A «Asterisk»: огромное слово узким капсом Oswald, подпись курсивом Playfair,
+// красно-оранжевый #ea4a1f + жёлтый #f3c234. Текст — главный герой.
 // Огромное слово (1–2 слова, на всю ширину) + мелкая подпись, слова подписи появляются по одному в ритм.
 // 2–3 цвета: белый, чёрный и один акцент ролика. Цветные кадры-паузы с огромной цифрой. Финал — одна фраза на чёрном.
 // Первый кадр сразу сообщает новость: огромное слово + подпись целиком (без «угадайки»).
@@ -19,22 +20,26 @@ const fonts = [500, 600, 800, 900].flatMap((w) => [
   { name: 'ITL', weight: w, data: F(`inter-tight-latin-${w}-normal.woff`) },
   { name: 'ITC', weight: w, data: F(`inter-tight-cyrillic-${w}-normal.woff`) },
 ]);
+const FF = (pkg, f) => fs.readFileSync(path.join(root, 'node_modules/@fontsource', pkg, 'files', f));
+try { fonts.push({ name: 'OSL', weight: 700, data: FF('oswald', 'oswald-latin-700-normal.woff') }, { name: 'OSC', weight: 700, data: FF('oswald', 'oswald-cyrillic-700-normal.woff') },
+  { name: 'PFL', weight: 400, style: 'italic', data: FF('playfair-display', 'playfair-display-latin-400-italic.woff') }, { name: 'PFC', weight: 400, style: 'italic', data: FF('playfair-display', 'playfair-display-cyrillic-400-italic.woff') }); }
+catch { console.warn('⚠️ нет шрифтов Oswald / Playfair Display — выполни `npm ci` в папке проекта'); }
 const spec = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
 const base = path.dirname(path.resolve(process.argv[2]));
 const out = path.resolve(base, spec.out || 'press');
 fs.mkdirSync(out, { recursive: true });
 for (const f of fs.readdirSync(out)) if (f.endsWith('.png')) fs.unlinkSync(path.join(out, f));
 const W = 1080, H = 1920, FONT = 'ITL, ITC';
-const A = spec.accent || '#ff3b30', INK = '#0b0b0c';
+const A = '#ea4a1f', Y = '#f3c234', INK = '#141414';
 const h = (type, style, ...children) => ({ type, props: { style: { display: 'flex', ...style }, children: children.length === 1 ? children[0] : children } });
-const LOGO = 'data:image/svg+xml;base64,' + fs.readFileSync(path.join(root, 'social/brand/aura-media-white.svg')).toString('base64');
+const LOGO_D = 'data:image/png;base64,' + fs.readFileSync(path.join(root, 'public/img/aura-word-dark.png')).toString('base64');
 
 // размер огромного слова — чтобы самая длинная строка заняла ~всю ширину
-const bigSize = (txt, max = 340) => Math.min(max, Math.floor(960 / (Math.max(...txt.split("\n").map((l) => l.length)) * 0.74)));
+const bigSize = (txt, max = 340) => Math.min(max, Math.floor(960 / (Math.max(...txt.split("\n").map((l) => l.length)) * 0.56)));
 const big = (txt, color, size) => h('div', { flexDirection: 'column', alignItems: 'center' },
-  ...txt.split('\n').map((l) => h('div', { fontSize: size || bigSize(txt), fontWeight: 900, color, letterSpacing: -0.055 * (size || bigSize(txt)), lineHeight: 0.86, textTransform: 'uppercase' }, l)));
+  ...txt.split('\n').map((l) => h('div', { fontFamily: 'OSL, OSC, ITL, ITC', fontSize: size || bigSize(txt), fontWeight: 700, color, letterSpacing: -0.01 * (size || bigSize(txt)), lineHeight: 0.92, textTransform: 'uppercase', textShadow: '0 4px 26px rgba(0,0,0,0.45)' }, l)));
 const cap = (words, n, color = '#fff') => h('div', { flexWrap: 'wrap', justifyContent: 'center', maxWidth: 820 },
-  ...words.slice(0, n).map((w) => h('div', { fontSize: 44, fontWeight: 600, color, margin: '0 7px', lineHeight: 1.3, textShadow: '0 2px 14px rgba(0,0,0,0.6)' }, w)));
+  ...words.slice(0, n).map((w) => h('div', { fontFamily: 'PFL, PFC, ITL, ITC', fontStyle: 'italic', fontWeight: 400, fontSize: 54, color, margin: '0 8px', lineHeight: 1.25, textShadow: '0 2px 14px rgba(0,0,0,0.6)' }, w)));
 
 function onVideo(s, n) {
   const words = (s.cap || '').split(/\s+/).filter(Boolean);
@@ -46,13 +51,15 @@ function onVideo(s, n) {
 }
 function field(s, n) {
   const words = (s.cap || '').split(/\s+/).filter(Boolean);
-  return h('div', { width: W, height: H, background: s.color || A, fontFamily: FONT, flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 40 },
-    big(s.big, s.bigColor || '#fff'), words.length ? cap(words, n, s.capColor || '#fff') : h('div', {}));
+  // поле стиля A: жёлтое (тёмный курсив, красно-оранжевое слово) или красно-оранжевое (белое слово); "color":"orange"|"yellow"|"#hex"
+  const bg = s.color === 'orange' ? A : s.color === 'yellow' || !s.color ? Y : s.color, onY = bg === Y;
+  return h('div', { width: W, height: H, background: bg, fontFamily: FONT, flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 40 },
+    big(s.big, s.bigColor || (onY ? A : '#fff')), words.length ? cap(words, n, s.capColor || (onY ? INK : '#fff')) : h('div', {}));
 }
 function end(s, n) {
   const words = (s.line || 'полный разбор — на auramedia.uz').split(/\s+/);
-  return h('div', { width: W, height: H, background: INK, fontFamily: FONT, flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 60 },
-    cap(words, n), n >= words.length ? { type: 'img', props: { src: LOGO, width: 300, height: 137 } } : h('div', { height: 137 }));
+  return h('div', { width: W, height: H, background: A, fontFamily: FONT, flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 60 },
+    cap(words, n, INK), n >= words.length ? { type: 'img', props: { src: LOGO_D, width: 520, height: 131 } } : h('div', { height: 131 }));
 }
 
 const plan = []; let k = 0; const vpos = {};
