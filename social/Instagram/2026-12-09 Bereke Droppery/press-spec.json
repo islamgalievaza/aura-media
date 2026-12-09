@@ -1,0 +1,61 @@
+{
+ "out": "press",
+ "style": "ref",
+ "accent": "#12b76a",
+ "mood": "news",
+ "voice": "voice.wav",
+ "voice_delay": 0.2,
+ "shots": [
+  {
+   "video": "~/Documents/aura-media-video-cache/461s1tvzs8Q.mp4",
+   "start": 2.0,
+   "crop": [
+    0.15,
+    0,
+    0.7,
+    0.7
+   ],
+   "big": "СНИМИ\nЗА МЕНЯ",
+   "cap": "незнакомец у банкомата просит снять за него деньги",
+   "t": 3.56
+  },
+  {
+   "type": "field",
+   "big": "ДРОППЕР",
+   "cap": "так начинается эта схема",
+   "t": 2.4
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/461s1tvzs8Q.mp4",
+   "start": 16.0,
+   "crop": [
+    0.15,
+    0,
+    0.7,
+    0.7
+   ],
+   "big": "ЗВОНОК",
+   "cap": "а потом вас подозревают в правонарушении",
+   "t": 4.34
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/461s1tvzs8Q.mp4",
+   "start": 28.0,
+   "crop": [
+    0.15,
+    0,
+    0.7,
+    0.7
+   ],
+   "big": "НЕ\nСНИМАЙ",
+   "cap": "деньги для незнакомцев и предупредите близких",
+   "t": 4.09
+  },
+  {
+   "type": "end",
+   "line": "полный разбор — на auramedia.uz",
+   "t": 2.0
+  }
+ ],
+ "rubric": "Ролик дня · №000"
+}

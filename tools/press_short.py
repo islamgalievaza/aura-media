@@ -21,7 +21,8 @@ import datetime
 _mood = json.loads(spec.read_text(encoding="utf-8")).get("mood") or list(MOODS)[datetime.date.today().toordinal() % 3]
 DEFAULT_MUSIC = ROOT / "social/music" / MOODS.get(_mood, "AI Cinema.mp3")
 if not music and DEFAULT_MUSIC.exists(): music = str(DEFAULT_MUSIC); print("музыка:", _mood)
-subprocess.run(["node", str(ROOT / "tools/press_short.mjs"), str(spec)], check=True, cwd=ROOT)
+STYLE = json.loads(spec.read_text(encoding="utf-8")).get("style")   # "ref" — монтаж по референсам Диеры (tools/reel_short.mjs)
+subprocess.run(["node", str(ROOT / ("tools/reel_short.mjs" if STYLE == "ref" else "tools/press_short.mjs")), str(spec)], check=True, cwd=ROOT)
 outdir = spec.parent / (json.loads(spec.read_text(encoding="utf-8")).get("out") or "press")
 plan = json.loads((outdir / "journal.json").read_text())
 
@@ -45,7 +46,7 @@ for i, p in enumerate(plan):
                    f":d={n}:s=1080x1920:fps={FPS},setsar=1,format=yuv420p[c{i}]")
     off[p["shot"]] = o + n
 total = sum(tot.values()) / FPS
-flt.append("".join(f"[c{i}]" for i in range(len(plan))) + f"concat=n={len(plan)}:v=1:a=0,noise=alls=4:allf=t,eq=contrast=1.06:saturation=1.08,format=yuv420p[v]")
+flt.append("".join(f"[c{i}]" for i in range(len(plan))) + f"concat=n={len(plan)}:v=1:a=0," + ("noise=alls=11:allf=t,colorbalance=rs=0.05:bs=-0.05:rm=0.03:bm=-0.03,eq=contrast=1.08:saturation=0.95,vignette=PI/5" if STYLE == "ref" else "noise=alls=4:allf=t,eq=contrast=1.06:saturation=1.08") + ",format=yuv420p[v]")
 # голос Диеры (tools/voice.py say): поле "voice" в спеке или --voice; музыка под голосом тихо
 sp = json.loads(spec.read_text(encoding="utf-8"))
 voice = sys.argv[sys.argv.index("--voice") + 1] if "--voice" in sys.argv else (str(spec.parent / sp["voice"]) if sp.get("voice") else None)

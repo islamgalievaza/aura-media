@@ -1,0 +1,61 @@
+{
+ "out": "press",
+ "style": "ref",
+ "accent": "#c8102e",
+ "mood": "news",
+ "voice": "voice.wav",
+ "voice_delay": 0.2,
+ "shots": [
+  {
+   "video": "~/Documents/aura-media-video-cache/rD463-n85y0.mp4",
+   "start": 20.0,
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "big": "1400 КМ",
+   "cap": "столько chery обещает проехать на одном баке",
+   "t": 3.96
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/rD463-n85y0.mp4",
+   "start": 44.0,
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "big": "4,5 Л",
+   "cap": "расход в гибридном режиме, по данным бренда",
+   "t": 2.58
+  },
+  {
+   "type": "field",
+   "big": "350",
+   "cap": "лошадиных сил",
+   "t": 2.46
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/rD463-n85y0.mp4",
+   "start": 140.0,
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "big": "344,9\nМЛН",
+   "cap": "сумов — цена от",
+   "t": 3.53
+  },
+  {
+   "type": "end",
+   "line": "полный разбор — на auramedia.uz",
+   "t": 2.0
+  }
+ ],
+ "rubric": "Ролик дня · №000"
+}

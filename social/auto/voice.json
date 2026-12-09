@@ -1,0 +1,6 @@
+{
+ "profile_id": "33471b26",
+ "name": "Диера",
+ "engine": "mlx-audio",
+ "model": "mlx-community/VoxCPM2-8bit"
+}

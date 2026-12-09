@@ -1,0 +1,61 @@
+{
+ "out": "press",
+ "style": "ref",
+ "accent": "#e30613",
+ "mood": "fashion",
+ "voice": "voice.wav",
+ "voice_delay": 0.2,
+ "shots": [
+  {
+   "video": "~/Documents/aura-media-video-cache/q8MtJibZ0po.mp4",
+   "start": 18.0,
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "big": "GG",
+   "cap": "mobiuz запустил первый игровой тариф",
+   "t": 2.88
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/q8MtJibZ0po.mp4",
+   "start": 30.0,
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "big": "PUBG",
+   "cap": "безлимит на pubg mobile, telegram и instagram",
+   "t": 3.48
+  },
+  {
+   "type": "field",
+   "big": "150 ГБ",
+   "cap": "и промокоды на UC в игре",
+   "t": 3.16
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/q8MtJibZ0po.mp4",
+   "start": 44.0,
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "big": "80 000",
+   "cap": "сумов в месяц за всё это",
+   "t": 3.87
+  },
+  {
+   "type": "end",
+   "line": "полный разбор — на auramedia.uz",
+   "t": 2.0
+  }
+ ],
+ "rubric": "Ролик дня · №000"
+}

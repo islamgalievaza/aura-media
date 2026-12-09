@@ -7,6 +7,8 @@
   python3 -I tools/shorts.py make <карусель.json>      — запасной простой формат: кадры карусели 9:16 → <папка>/short.mp4
   python3 -I tools/shorts.py upload <папка> "<название>" "<описание>"
                                                        — загрузить СКРЫТЫМ (unlisted), id в <папка>/short.json
+  python3 -I tools/shorts.py local <папка> "<название>" "<описание>"
+                                                       — ОСНОВНОЙ путь с 09.12.2026: в YouTube не грузим до ОК; после ОК sync загрузит сам публичным
   python3 -I tools/shorts.py draft <папка>             — черновик в бот (kind instagram, id short-…): кадры + ссылка на скрытый ролик
   python3 -I tools/shorts.py sync                      — ролики, которые в боте получили ОК, сделать публичными
 
@@ -92,10 +94,23 @@ def upload(folder, title, desc):
     d["shorts"].append({"id": nid, "video": vid, "title": title, "status": "unlisted"}); save(d)
     print(vid)
 
+def local(folder, title, desc=""):
+    """Ролик готов, но на YouTube НЕ грузим (лимит загрузок тратим только на одобренные, решение 09.12.2026).
+    После ОК в боте sync() сам загрузит его на YouTube сразу публичным."""
+    folder = pathlib.Path(folder).resolve()
+    if "#shorts" not in title.lower(): title = (title[:90] + " #Shorts")
+    (folder / "short.json").write_text(json.dumps({"video": None, "title": title, "desc": desc}, ensure_ascii=False))
+    d = log(); base = "short-" + folder.name[-40:].lower().replace(" ", "-"); same = [x for x in d["shorts"] if x["id"].startswith(base)]
+    for x in same:
+        if x["status"] in ("unlisted", "local"): x["status"] = "replaced"
+    nid = base if not same else f"{base[:50]}-v{len(same) + 1}"
+    d["shorts"].append({"id": nid, "video": None, "title": title, "desc": desc, "folder": str(folder.relative_to(ROOT)), "status": "local"}); save(d)
+    print(nid)
+
 def draft(folder):
     folder = pathlib.Path(folder).resolve()
     s = json.loads((folder / "short.json").read_text())
-    rec = next(x for x in log()["shorts"] if x["video"] == s["video"])
+    rec = next(x for x in reversed(log()["shorts"]) if (x["video"] == s["video"] if s["video"] else x.get("folder") == str(folder.relative_to(ROOT))))
     if rec["status"] == "replaced": sys.exit("этот ролик заменён новой версией")
     # Черновик кладём в social/queue/ — после push GitHub Action сам отдаёт его боту (картинки берутся из публичного репозитория)
     did = rec["id"][:55]; q = ROOT / "social/queue"; img = q / "img" / did; img.mkdir(parents=True, exist_ok=True)
@@ -105,7 +120,8 @@ def draft(folder):
     frames = [os.path.relpath(img / "reels.mp4", q)]
     d = [{"id": did, "kind": "instagram", "title": "Shorts: " + s["title"].replace(" #Shorts", ""),
           "images": frames,
-          "text_html": f"{s['title'].replace(' #Shorts', '')}\n\nОК — выйдет на YouTube Shorts и в Instagram Reels.\nСмотреть на YouTube (пока скрыт): https://youtube.com/shorts/{s['video']}"}]
+          "text_html": f"{s['title'].replace(' #Shorts', '')}\n\n{s.get('desc', '')}\n\nОК — выйдет на YouTube Shorts, в Instagram Reels, Threads и Telegram-канал.".replace("\n\n\n\n", "\n\n")
+              + (f"\nСмотреть на YouTube (пока скрыт): https://youtube.com/shorts/{s['video']}" if s["video"] else "")}]
     p = q / f"{did}.json"; p.write_text(json.dumps(d, ensure_ascii=False, indent=1))
     print("черновик:", p.relative_to(ROOT), "— сделай commit и push, бот получит его через минуту")
 
@@ -121,6 +137,14 @@ def sync():
     for x in d["shorts"]:
         if x["status"] == "unlisted" and x["id"][:55] in ok:
             set_public(x["video"]); x["status"] = "public"; n += 1; print("публичный:", x["video"], x["title"])
+        elif x["status"] == "local" and x["id"][:55] in ok:
+            try:
+                vid = subprocess.run([sys.executable, "-I", str(ROOT / "tools/youtube_upload.py"), str(ROOT / x["folder"] / "short.mp4"),
+                    "--title", x["title"], "--description", (x.get("desc") or "") + "\n\nAura Media — независимое медиа о брендах Центральной Азии. auramedia.uz",
+                    "--privacy", "public"], check=True, capture_output=True, text=True).stdout.strip().splitlines()[-1]
+            except subprocess.CalledProcessError as e:
+                print("YouTube не принял (лимит?), попробую в следующий раз:", x["id"], (e.stderr or "")[-200:]); continue
+            x["video"] = vid; x["status"] = "public"; n += 1; print("загружен публичным:", vid, x["title"])
     save(d); print("готово, открыто:", n)
 
 if __name__ == "__main__":
@@ -130,5 +154,6 @@ if __name__ == "__main__":
     elif c == "press": journal(sys.argv[2], "press")
     elif c == "upload": upload(sys.argv[2], sys.argv[3], sys.argv[4] if len(sys.argv) > 4 else "")
     elif c == "draft": draft(sys.argv[2])
+    elif c == "local": local(sys.argv[2], sys.argv[3], sys.argv[4] if len(sys.argv) > 4 else "")
     elif c == "sync": sync()
     else: print(__doc__)
