@@ -5,7 +5,7 @@
   python3 -I tools/auto_video_day.py done <slug> — отметить ролик как опубликованный
 
 Порядок: сначала ролики с наградами и известным агентством, потом свежие по году. Уже опубликованные —
-social/auto/posted.json. Обложка: social/auto/video-day/<дата>/tg/*.png (шаблон hook стиля «Крючок»)."""
+social/auto/posted.json. Обложка: social/auto/video-day/<дата>/tg/*.png (запасная обложка hook; задача заменяет её на concept по «Стилю постов v5.0»)."""
 import datetime, json, glob, pathlib, subprocess, sys, urllib.request
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 POSTED = ROOT / "social/auto/posted.json"

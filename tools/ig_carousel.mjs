@@ -1,4 +1,5 @@
-// Картинки для соцсетей Aura Media. Действующий стиль — «Крючок A / Asterisk» (09.12.2026): шаблоны hook, points, field, hnews, hquote, hframe, about —
+// Картинки для соцсетей Aura Media. ДЕЙСТВУЮЩИЙ СТИЛЬ — «Сплит» (10.12.2026, social/Стиль постов v4.0.md): шаблон split — сверху поле цвета рубрики с заголовком, снизу кадр.
+// Прежний стиль «Крючок A / Asterisk» (09.12.2026): шаблоны hook, points, field, hnews, hquote, hframe, about —
 // поля и примеры в social/Стиль постов v3.1.md. Цвета: красно-оранжевый #ea4a1f, жёлтый #f3c234, чёрный; капс — узкий Oswald 700. Ниже — шаблоны прежнего стиля «Экран» (v2.0), оставлены для совместимости.
 // Запуск: node tools/ig_carousel.mjs <описание.json>.  Размер: "size": [W, H] (по умолчанию 1080×1350).
 // Шаблоны «Экран» (кадр на весь пост, белый текст, паспорт кампании):
@@ -132,7 +133,7 @@ function screen(s, k) {
 
 // ---------- «Крючок» A / Asterisk (выбор Диеры 09.12.2026: красно-оранжевый + жёлтый, узкий капс, вырезанный объект) ----------
 // Одна мысль: курсив (Playfair Display Italic) + огромное СЛОВО капсом (Inter Tight 800) + курсив. Зерно плёнки, внизу «логотип · сохрани · →».
-const HOOK = new Set(['hook', 'points', 'field', 'hnews', 'hquote', 'hframe', 'about']);
+const HOOK = new Set(['hook', 'points', 'field', 'hnews', 'hquote', 'hframe', 'about', 'split', 'concept']);
 const K = { or: '#ea4a1f', blue: '#3d7bff', brand: '#ea4a1f', yellow: '#f3c234', ink: '#141414', cream: '#f5efe2' };
 const ARROW = (c) => 'data:image/svg+xml;base64,' + Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="34" height="14" viewBox="0 0 34 14"><path d="M0 7h31M25 1l7 6-7 6" fill="none" stroke="${c}" stroke-width="1.6"/></svg>`).toString('base64');
 const GRAIN = img64(path.join(root, 'tools/assets/grain.png'));
@@ -160,8 +161,72 @@ function stack(s, o = {}) {
     caps(s.word, wpx, o.wcol || acc(s.color)),
     ...(s.bottom ? [serif(s.bottom, q(o.bot || M.bot), o.bcol || '#fff', { marginTop: q(18) })] : []));
 }
+// ---------- «Сплит» (выбор Диеры 10.12.2026) ----------
+// {"type":"split","image":"кадр.jpg","pos":"50% 40%","rubric":"Цифра недели","lead":"на одном баке","word":"1400 км","bottom":"столько обещает Chery"}
+// Цвет поля — по семейству рубрики (fam можно задать вручную: black|yellow|orange|paper). Последнее слово в word — акцентным цветом.
+const FAM = { black: { bg: '#141414', ink: '#ffffff', ac: '#ea4a1f', line: '#ea4a1f' }, yellow: { bg: '#f3c234', ink: '#141414', ac: '#ea4a1f', line: '#141414' },
+  orange: { bg: '#ea4a1f', ink: '#ffffff', ac: '#f3c234', line: '#f3c234' }, paper: { bg: '#efe8da', ink: '#141414', ac: '#ea4a1f', line: '#141414' } };
+const RUB_FAM = { black: ['новость', 'большая тема', 'экспансия', 'неделя'], yellow: ['цифра', 'топ', 'залетело', 'тренд', 'рейтинг'],
+  orange: ['разбор', 'почему', 'кто снял', 'было / стало', 'было/стало', 'было нормой'], paper: ['звезда', 'мировой хит', 'бренд в кино', 'или / или', 'или/или', 'кадры', 'новогодн'] };
+const famOf = (s) => s.fam || Object.keys(RUB_FAM).find((f) => RUB_FAM[f].some((w) => String(s.rubric || '').toLowerCase().startsWith(w))) || 'black';
+function splitSlide(s) {
+  const f = FAM[famOf(s)], dark = f.ink === '#141414';
+  const lg = (px) => h('div', { alignItems: 'flex-end', gap: Math.round(px * 0.3) }, { type: 'img', props: { src: dark ? LOGO_D : LOGO_L, width: Math.round(px * 4.9), height: Math.round(px * 1.25) } },
+    h('div', { fontFamily: 'ITL, ITC', fontSize: Math.round(px * 0.92), fontWeight: 500, lineHeight: 1, color: f.ink }, 'media'));
+  // зоны: портрет — поле сверху 44%; Reels/Stories — поле до 47%, текст внутри средней зоны 1080×1440; горизонт — поле слева 52%
+  const fieldH = LAND ? H : Math.round(H * (TALL ? 0.47 : 0.44)), fieldW = LAND ? Math.round(W * 0.52) : W;
+  const L = LAND ? Math.round(W * 0.045) : Math.round(W * 0.06), top0 = TALL ? Math.round(H * 0.135) : LAND ? Math.round(H * 0.08) : Math.round(W * 0.05);
+  const words = String(s.word || '').trim().split(/\s+/); let last = words.pop(), pre = words.join(' ');
+  if (pre && /\d$/.test(pre) && /^\d/.test(last)) { last = pre + ' ' + last; pre = ''; }   // «$600 000» — одним акцентом
+  const maxW = fieldW - 2 * L, wpx = Math.min(fit(s.word, maxW, Math.round(W * (LAND ? 0.085 : 0.15))), Math.round((LAND ? H * 0.2 : W * 0.15)));
+  const lpx = Math.round(W * (LAND ? 0.04 : TALL ? 0.072 : 0.068));
+  const title = h('div', { flexDirection: 'column', width: maxW },
+    ...(s.lead ? [serif(s.lead, lpx, f.ink, { lineHeight: 1, marginBottom: Math.round(lpx * 0.15) })] : []),
+    h('div', { flexWrap: 'wrap', alignItems: 'flex-end' }, ...(pre ? [caps(pre, wpx, f.ink, { marginRight: Math.round(wpx * 0.2) })] : []), caps(last, wpx, f.ac)),
+    ...(s.bottom ? [serif(s.bottom, Math.round(lpx * 0.6), f.ink, { marginTop: Math.round(lpx * 0.35), opacity: 0.85 })] : []));
+  const label = h('div', { fontFamily: 'ITL, ITC', fontSize: Math.round(W * (LAND ? 0.017 : 0.03)), fontWeight: 600, color: f.ink }, s.rubric || '');
+  const lineT = Math.max(6, Math.round(W * 0.016));
+  const ph = LAND ? { left: fieldW, top: 0, width: W - fieldW, height: H } : { left: 0, top: fieldH, width: W, height: H - fieldH };
+  const kids = [
+    h('div', { position: 'absolute', left: 0, top: 0, width: W, height: H, background: f.bg }),
+    { type: 'img', props: { src: img64(path.resolve(base, s.image)), width: ph.width, height: ph.height, style: { position: 'absolute', ...ph, objectFit: 'cover', objectPosition: s.pos || 'center' } } },
+    h('div', { position: 'absolute', ...(LAND ? { left: fieldW - lineT, top: 0, width: lineT, height: H } : { left: 0, top: fieldH - Math.round(lineT / 2), width: W, height: lineT }), background: f.line }),
+    h('div', { position: 'absolute', left: L, width: maxW, top: top0, justifyContent: 'space-between', alignItems: 'center' }, lg(Math.round(W * (LAND ? 0.017 : 0.028))), label),
+    (TALL ? h('div', { position: 'absolute', left: L, width: maxW, top: top0 + Math.round(W * 0.06), height: fieldH - top0 - Math.round(W * 0.06), alignItems: 'center' }, title)
+      : h('div', { position: 'absolute', left: L, width: maxW, ...(LAND ? { top: Math.round(H * 0.24) } : { top: top0 + Math.round(W * 0.1) }) }, title)),
+    grain()];
+  if (!LAND && !TALL) kids.push(h('div', { position: 'absolute', right: L, bottom: Math.round(W * 0.045), background: '#141414', color: '#fff', fontFamily: 'ITL, ITC', fontSize: Math.round(W * 0.026), fontWeight: 600, padding: `${Math.round(W * 0.013)}px ${Math.round(W * 0.022)}px`, borderRadius: 60, alignItems: 'center', gap: Math.round(W * 0.012) }, 'сохрани', { type: 'img', props: { src: ARROW('#ffffff'), width: Math.round(W * 0.03), height: Math.round(W * 0.012) } }));
+  return h('div', { width: W, height: H, position: 'relative', color: f.ink, fontFamily: 'ITL, ITC' }, ...kids);
+}
+// ---------- «Свой креатив» (референс 8AM, 10.12.2026): постановочный кадр с одним красно-оранжевым предметом ----------
+// {"type":"concept","image":"кадр.png","tone":"light|dark","lead":"Синдаров","word":"уже выиграл $600 000","bottom":"матч за корону мира","rubric":"Новость","pos":"center"}
+// tone light — тёмный текст (светлый кадр), dark — белый текст. Последнее слово (или число целиком) — красно-оранжевым; на оранжевом кадре ("onorange":true) — белым/чёрным.
+function conceptSlide(s) {
+  const dark = s.tone === 'dark', ink = dark ? '#ffffff' : '#141414';
+  const ac = s.onorange ? (dark ? '#141414' : '#ffffff') : '#ea4a1f';
+  const L = Math.round(W * (LAND ? 0.045 : 0.065)), top0 = TALL ? Math.round(H * 0.15) : Math.round(W * (LAND ? 0.06 : 0.075));
+  const maxW = LAND ? Math.round(W * 0.55) : W - 2 * L;
+  const words = String(s.word || '').trim().split(/\s+/); let last = words.pop(), pre = words.join(' ');
+  if (pre && /\d$/.test(pre)) { const m = pre.match(/^(.*?)\s*([\d$][\d\s$]*)$/); if (m) { last = m[2] + ' ' + last; pre = m[1]; } }
+  const len = Math.max(...String(s.word).split('\n').map((l) => l.length));
+  const wpx = Math.min(Math.round(W * (LAND ? 0.07 : 0.105)), Math.floor(maxW * 1.9 / Math.max(len, 8) / 0.62));
+  const capsW = (t, c) => h('div', { fontFamily: 'ITL, ITC', fontWeight: 800, textTransform: 'uppercase', fontSize: wpx, lineHeight: 0.95, letterSpacing: -wpx * 0.035, color: c, whiteSpace: 'pre-wrap' }, t);
+  const kids = [
+    { type: 'img', props: { src: img64(path.resolve(base, s.image)), width: W, height: H, style: { position: 'absolute', left: 0, top: 0, width: W, height: H, objectFit: 'cover', objectPosition: s.pos || 'center' } } },
+    h('div', { position: 'absolute', left: L, width: maxW, top: top0, flexDirection: 'column' },
+      ...(s.lead ? [serif(s.lead, Math.round(wpx * 0.55), ink, { lineHeight: 1, marginBottom: Math.round(wpx * 0.12) })] : []),
+      h('div', { flexWrap: 'wrap', columnGap: Math.round(wpx * 0.25) }, ...(pre ? pre.split(' ').map((w) => capsW(w, ink)) : []), capsW(last, ac)),
+      ...(s.bottom ? [serif(s.bottom, Math.round(wpx * 0.38), ink, { marginTop: Math.round(wpx * 0.3), opacity: 0.85 })] : [])),
+    grain()];
+  if (!TALL || true) kids.push(h('div', { position: 'absolute', left: L, right: L, bottom: TALL ? Math.round(H * 0.15) : Math.round(W * 0.05), justifyContent: 'space-between', alignItems: 'center', fontFamily: 'ITL, ITC', fontSize: Math.round(W * (LAND ? 0.016 : 0.026)), fontWeight: 600, color: s.footdark ? '#141414' : s.footlight ? '#fff' : ink },
+    h('div', { alignItems: 'flex-end', gap: 8 }, { type: 'img', props: { src: (s.footdark ? true : s.footlight ? false : !dark) ? LOGO_D : LOGO_L, width: Math.round(W * (LAND ? 0.07 : 0.11)), height: Math.round(W * (LAND ? 0.0178 : 0.028)) } }, h('div', { fontSize: Math.round(W * (LAND ? 0.016 : 0.026)), lineHeight: 1 }, 'media')),
+    h('div', {}, s.rubric || '')));
+  return h('div', { width: W, height: H, position: 'relative', background: '#141414', fontFamily: 'ITL, ITC' }, ...kids);
+}
 function hookSlide(s, k) {
   const L = q(56);
+  if (s.type === 'split') return splitSlide(s);
+  if (s.type === 'concept') return conceptSlide(s);
   if (s.type === 'hframe') return box(K.ink, [...photo(s.image, s.pos), grad('linear-gradient(180deg, rgba(0,0,0,0) 80%, rgba(0,0,0,0.5) 100%)')]);
   if (s.type === 'hook') return box(K.ink, [...photo(s.image, s.pos, 0.22), grad(LAND ? LEFTG : TOPG),
     h('div', { position: 'absolute', ...(LAND ? { left: L, top: Math.round(H * 0.2), width: Math.round(W * 0.6) } : { left: q(40), right: q(40), top: TALL ? Math.round(H * 0.12) : q(90) }) }, stack(s))]);
