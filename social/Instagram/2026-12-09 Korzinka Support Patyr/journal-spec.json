@@ -1,0 +1,158 @@
+{
+ "out": "journal",
+ "accent": "#f2d93b",
+ "shots": [
+  {
+   "type": "page",
+   "lines": [
+    "Как",
+    "Как поддержать",
+    "Как поддержать сборную",
+    "Как поддержать сборную хлебом?"
+   ],
+   "t": 0.45
+  },
+  {
+   "type": "photo",
+   "video": "~/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+   "start": 17.0,
+   "crop": [
+    0.364,
+    0.0,
+    0.272,
+    0.86
+   ],
+   "t": 1.4,
+   "big": "KORZINKA",
+   "size": 150
+  },
+  {
+   "type": "photo",
+   "video": "~/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+   "start": 12.3,
+   "crop": [
+    0.214,
+    0.0,
+    0.272,
+    0.86
+   ],
+   "t": 0.75,
+   "subs": [
+    "первый чемпионат мира",
+    "первый чемпионат мира для Узбекистана"
+   ]
+  },
+  {
+   "type": "photo",
+   "video": "~/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+   "start": 34.5,
+   "crop": [
+    0.264,
+    0.0,
+    0.272,
+    0.86
+   ],
+   "t": 0.75,
+   "subs": [
+    "после каждого матча",
+    "после каждого матча — новый патыр"
+   ]
+  },
+  {
+   "type": "photo",
+   "video": "~/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+   "start": 46.5,
+   "crop": [
+    0.364,
+    0.0,
+    0.272,
+    0.86
+   ],
+   "t": 0.75,
+   "subs": [
+    "с надписью о том,",
+    "с надписью о том, что чувствует страна"
+   ]
+  },
+  {
+   "type": "photo",
+   "video": "~/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+   "start": 81.0,
+   "crop": [
+    0.444,
+    0.0,
+    0.272,
+    0.86
+   ],
+   "t": 0.9,
+   "subs": [
+    "«IMKON BOR»",
+    "«IMKON BOR», «BOOOOOSSS!»"
+   ]
+  },
+  {
+   "type": "color",
+   "big": "25 МЛН",
+   "sub": "показов — по данным агентства",
+   "t": 1.4
+  },
+  {
+   "type": "facts",
+   "rows": [
+    [
+     "Выручка",
+     "+7,41% в участвующих магазинах"
+    ],
+    [
+     "Ad Black Sea 2026",
+     "бронза: Retail, Media"
+    ]
+   ],
+   "t": 0.9
+  },
+  {
+   "type": "photo",
+   "video": "~/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+   "start": 78.5,
+   "crop": [
+    0.364,
+    0.0,
+    0.272,
+    0.86
+   ],
+   "t": 1.2
+  },
+  {
+   "type": "credits",
+   "rows": [
+    [
+     "бренд",
+     "Korzinka"
+    ],
+    [
+     "агентство",
+     "Ogilvy Kazakhstan"
+    ],
+    [
+     "BTL",
+     "GForce Uzbekistan"
+    ],
+    [
+     "страна",
+     "Узбекистан"
+    ]
+   ],
+   "t": 1.5
+  },
+  {
+   "type": "end",
+   "lines": [
+    "полный разбор —",
+    "auramedia.uz"
+   ],
+   "t": 0.9
+  }
+ ],
+ "no": 3,
+ "rubric": "Ролик дня · №003"
+}
