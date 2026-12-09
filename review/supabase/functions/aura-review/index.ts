@@ -362,8 +362,16 @@ Deno.serve(async (req) => {
     // служебный доступ Claude: отправка и список черновиков
     // публикация согласованных Reels/Shorts: сразу после ОК и подстраховкой каждые 5 минут
     if (api === "pubtick") return json(await pubTick());
-    if (api === "submit" || api === "list" || api === "publish" || api === "notify" || api === "setkeys") {
+    if (api === "submit" || api === "list" || api === "publish" || api === "notify" || api === "setkeys" || api === "repub") {
       if (req.headers.get("x-aura-secret") !== await setting("submit_secret")) return json({ error: "forbidden" }, 403);
+      // допубликовать согласованный ролик в облаке; done — площадки, где он уже вышел ({"yt": "ссылка", "ig": "…"})
+      if (api === "repub") {
+        const b = await req.json(); const d = await getDraft(b.id);
+        if (!d || !["approved", "publishing"].includes(d.status)) return json({ error: "ролик не согласован" }, 400);
+        await setSetting(`pub:${d.id}`, JSON.stringify(b.done || {}));
+        await sql`update aura.drafts set status = 'publishing', updated_at = now() where id = ${d.id}`;
+        return json(await pubTick());
+      }
       // ключи соцсетей для облачной публикации (значения не возвращаются)
       if (api === "setkeys") {
         const b = await req.json(); const allowed = ["ig_token", "ig_user", "th_token", "yt_client_id", "yt_client_secret", "yt_refresh"];
