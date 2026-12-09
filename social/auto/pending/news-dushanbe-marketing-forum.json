@@ -1,0 +1,39 @@
+{
+ "path": "content/novosti/dushanbe-iv-marketing-forum-2026.json",
+ "content": {
+  "title": "В Душанбе 12 декабря пройдёт IV Marketing Forum: маркетологи Казахстана, Узбекистана и Кыргызстана поделятся кейсами",
+  "dek": "Форум проводит Рекламная ассоциация Таджикистана. В программе — как местным брендам конкурировать с импортом, как выходить на рынки Центральной Азии, России и Китая, и кейсы директоров по маркетингу из соседних стран. Ждут 500 участников.",
+  "rubric": "Индустрия",
+  "tags": [
+   "форум",
+   "маркетинг",
+   "ассоциации"
+  ],
+  "brands": [],
+  "country": "Таджикистан",
+  "date": "2026-12-09",
+  "sources": [
+   "https://sovetreklama.org/2026/12/forum-budet-sposobstvovat-razvitiju-mezhotraslevyh-i-mezhdunarodnyh-delovyh-svjazej/",
+   "https://mktb.pro/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "dushanbe-iv-marketing-forum-2026",
+   "content": {
+    "title": "Dushanbeda 12-dekabr kuni IV Marketing Forum boʻlib oʻtadi: Qozogʻiston, Oʻzbekiston va Qirgʻiziston marketologlari keyslar bilan oʻrtoqlashadi",
+    "dek": "Forumni Tojikiston reklamachilar assotsiatsiyasi oʻtkazadi. Dasturda — mahalliy brendlar import bilan qanday raqobatlashishi, Markaziy Osiyo, Rossiya va Xitoy bozorlariga qanday chiqish hamda qoʻshni davlatlar marketing direktorlarining keyslari. 500 nafar ishtirokchi kutilmoqda."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "dushanbe-iv-marketing-forum-2026",
+   "content": {
+    "title": "Dushanbe to host IV Marketing Forum on 12 December, with marketers from Kazakhstan, Uzbekistan and Kyrgyzstan sharing cases",
+    "dek": "The forum is organised by the Advertising Association of Tajikistan. The programme covers how local brands can compete with imports, how to enter markets in Central Asia, Russia and China, and case studies from marketing directors in neighbouring countries. 500 attendees are expected."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу в i18n/*/novosti.json, обложку сделать tools/make_covers.py, затем tools/images.py. Подпись к обложке: Иллюстрация: кадр рекламы Tcell"
+}

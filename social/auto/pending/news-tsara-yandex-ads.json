@@ -1,0 +1,40 @@
+{
+ "path": "content/novosti/tsara-yandex-ads-strategicheskiy-partner.json",
+ "content": {
+  "title": "Yandex Ads стала стратегическим партнёром Центрально-Азиатской рекламной ассоциации",
+  "dek": "Рекламная платформа Yandex Ads вошла в ЦАРА как стратегический партнёр. Вместе они обещают развивать рекламные технологии и digital-экспертизу, помогать местным компаниям выходить на новые рынки и привлекать в регион международный бизнес.",
+  "rubric": "Индустрия",
+  "tags": [
+   "ЦАРА",
+   "Yandex Ads",
+   "рынок рекламы"
+  ],
+  "brands": [
+   "Yandex Ads"
+  ],
+  "country": "Центральная Азия",
+  "date": "2026-12-09",
+  "sources": [
+   "https://sovetreklama.org/2026/12/cara-i-yandex-ads-stali-strategicheskimi-partnjorami/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "tsara-yandex-ads-strategicheskiy-partner",
+   "content": {
+    "title": "Yandex Ads Markaziy Osiyo reklama assotsiatsiyasining strategik hamkoriga aylandi",
+    "dek": "Yandex Ads reklama platformasi Markaziy Osiyo reklama assotsiatsiyasiga (ЦАРА) strategik hamkor sifatida qoʻshildi. Ular reklama texnologiyalari va digital-ekspertizani rivojlantirish, mahalliy kompaniyalarga yangi bozorlarga chiqishda yordam berish va mintaqaga xalqaro biznesni jalb qilishni vaʼda qilmoqda."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "tsara-yandex-ads-strategicheskiy-partner",
+   "content": {
+    "title": "Yandex Ads becomes a strategic partner of the Central Asian Advertising Association",
+    "dek": "The Yandex Ads platform has joined the Central Asian Advertising Association (CAAA) as a strategic partner. Together they plan to develop ad tech and digital expertise, help local companies enter new markets and attract international business to the region."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу в i18n/*/novosti.json, обложку сделать tools/make_covers.py, затем tools/images.py. Подпись к обложке: Иллюстрация: кадр рекламы Yandex Uzbekistan"
+}
