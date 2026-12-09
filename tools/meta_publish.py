@@ -63,7 +63,8 @@ def drafts():
 
 def approved():
     out = subprocess.run([sys.executable, "-I", str(ROOT / "review/tools/review.py"), "status"], capture_output=True, text=True, cwd=ROOT).stdout
-    return [l.split()[2].rstrip(":") for l in out.splitlines() if len(l.split()) > 2 and l.split()[0] in ("approved", "published")]
+    # Reels/Shorts (short-…) со статусом published выложил облачный бот — их здесь не трогаем (с 09.12.2026)
+    return [l.split()[2].rstrip(":") for l in out.splitlines() if len(l.split()) > 2 and (l.split()[0] == "approved" or (l.split()[0] == "published" and not l.split()[2].startswith("short-")))]
 
 def public(paths):
     """Файлы → публичные ссылки raw.githubusercontent (png → jpg для Instagram), push при необходимости."""
@@ -111,6 +112,14 @@ def ig_reel(d, tok, uid):
     rec = next((x for x in json.loads((ROOT / "social/auto/shorts.json").read_text())["shorts"] if x["id"][:55] == d["id"]), None)
     if not rec: raise RuntimeError("нет записи в shorts.json")
     if rec.get("status") == "replaced": raise RuntimeError("заменён новой версией — не выкладываем")
+    ready = ROOT / "social/queue/img" / d["id"] / "reels.mp4"   # видео, которое уже ушло в бот (лежит в репозитории)
+    if ready.exists():
+        cap = rec["title"].replace(" #Shorts", "") + "\n\nПолный разбор — на auramedia.uz"
+        if DRY: return "Reels " + d["id"]
+        u = public([ready])[0]
+        c = req(f"{FB}/{uid}/media", {"media_type": "REELS", "video_url": u, "caption": cap, "share_to_feed": "true", "access_token": tok})["id"]
+        ig_wait(c, tok)
+        return req(f"{FB}/{uid}/media_publish", {"creation_id": c, "access_token": tok})["id"]
     sj = next((f for f in glob.glob(str(ROOT / "social/**/short.json"), recursive=True)
                if json.loads(pathlib.Path(f).read_text()).get("video") == rec["video"]), None)
     mp4 = pathlib.Path(sj).with_name("short.mp4") if sj else None

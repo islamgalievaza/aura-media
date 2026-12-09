@@ -1,0 +1,12 @@
+# Подстраховка облачной публикации: каждые 5 минут бот доделывает выкладку согласованных Reels/Shorts
+# (YouTube, Instagram Reels, Threads, Telegram-канал). Основной запуск — сразу после ОК в боте. Компьютер не нужен.
+name: Публикация согласованного
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl -sf -m 170 -X POST "https://zsdtutbqiyrzwrzhqlql.supabase.co/functions/v1/aura-review?api=pubtick" || true

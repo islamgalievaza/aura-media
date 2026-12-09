@@ -84,6 +84,15 @@ def main():
         for d in call("list"):
             print(f'{d["status"]:11} {d["kind"]:9} {d["id"]}: {d["title"]}')
             for c in d.get("comments") or []: print("      ", "✏️" if c["mode"] == "edit" else "💬", c["text"])
+    elif cmd == "setkeys":
+        # ключи соцсетей → в облачного бота, чтобы он сам публиковал Reels/Shorts после ОК (значения не печатаются)
+        H = pathlib.Path.home(); rd = lambda n: (H / n).read_text().strip() if (H / n).exists() else ""
+        sys.path.insert(0, str(HERE.parent / "tools")); import meta_publish
+        b = {"ig_token": rd(".meta_aura_publish_key"), "ig_user": str(meta_publish.IG_ID), "th_token": rd(".threads_aura_key")}
+        if (H / ".youtube_aura_client.json").exists() and (H / ".youtube_aura_token.json").exists():
+            c = json.loads(rd(".youtube_aura_client.json"))["installed"]; t = json.loads(rd(".youtube_aura_token.json"))
+            b.update(yt_client_id=c["client_id"], yt_client_secret=c["client_secret"], yt_refresh=t["refresh_token"])
+        print("записано в облако:", call("setkeys", b).get("set"))
     elif cmd == "miniapp":
         print(upload(HERE / "miniapp" / "index.html", "index.html"))
 

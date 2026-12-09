@@ -27,7 +27,7 @@ async function setSetting(key: string, value: string | null) {
 const reviewers = async () => (await setting("reviewers") ?? "").split(",").map((s) => s.trim()).filter(Boolean);
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const KIND: Record<string, string> = { telegram: "Пост в Telegram", instagram: "Пост в Instagram", article: "Статья на сайт" };
-const STATUS: Record<string, string> = { sent: "ждёт решения", approved: "согласовано", published: "опубликовано", needs_edit: "на правке", rejected: "отклонено" };
+const STATUS: Record<string, string> = { sent: "ждёт решения", approved: "согласовано", publishing: "публикуется", published: "опубликовано", needs_edit: "на правке", rejected: "отклонено" };
 
 function keyboard(d: any) {
   return { inline_keyboard: [
@@ -102,6 +102,14 @@ async function approve(d: any, chat: string | number): Promise<string> {
     await finishButtons(d, "✅ Опубликовано — открыть", url);
     return "Опубликовано в канале";
   }
+  // Reels / Shorts выкладывает сам бот в облаке (компьютер не нужен, решение Диёры 09.12.2026):
+  // статус publishing → pubTick() публикует на YouTube, в Instagram Reels, Threads и канал, потом published.
+  if (d.kind === "instagram" && (d.images || []).some(isVideo)) {
+    await sql`update aura.drafts set status = 'publishing', updated_at = now() where id = ${d.id}`;
+    await finishButtons(d, "⏳ Согласовано — публикую");
+    EdgeRuntime.waitUntil(pubTick().catch((e) => console.error("pubTick", e)));
+    return "Согласовано: публикую на YouTube, в Reels, Threads и канал — пришлю ссылки";
+  }
   await sql`update aura.drafts set status = 'approved', updated_at = now() where id = ${d.id}`;
   if (d.kind === "instagram") {
     await finishButtons(d, "✅ Согласовано");
@@ -119,6 +127,119 @@ async function addComment(d: any, text: string, mode: "edit" | "comment") {
   if (mode === "edit") await finishButtons(d, "✏️ На правке — пришлю новую версию");
 }
 const getDraft = async (id: string) => (await sql`select * from aura.drafts where id = ${id}`)[0];
+
+// ───────── Публикация Reels/Shorts из облака ─────────
+// Ключи лежат в aura.settings (кладутся командой review.py setkeys с Мака, в коде и репозитории их нет).
+// Каждый шаг (канал, YouTube, Instagram, Threads) делается один раз; состояние — в settings `pub:<id>`.
+// pubTick запускается сразу после ОК и подстраховкой каждые 5 минут (GitHub Actions → api=pubtick).
+declare const EdgeRuntime: { waitUntil(p: Promise<unknown>): void };
+const FB = "https://graph.facebook.com/v24.0", TH = "https://graph.threads.net/v1.0";
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+async function form(url: string, data?: Record<string, string>) {
+  const r = await fetch(url, data ? { method: "POST", body: new URLSearchParams(data) } : undefined);
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok || j.error) throw new Error(JSON.stringify(j.error ?? j).slice(0, 300));
+  return j;
+}
+function parts(d: any) {
+  const title = String(d.title || "").replace(/^Shorts:\s*/, "");
+  const body = String(d.text_html || "").split(/\n\nОК —/)[0].replace(/<[^>]+>/g, "");
+  const desc = body.startsWith(title) ? body.slice(title.length).trim() : body.trim();
+  return { title, desc };
+}
+async function ytUpload(d: any, video: string) {
+  const [cid, cs, rt] = [await setting("yt_client_id"), await setting("yt_client_secret"), await setting("yt_refresh")];
+  if (!cid || !cs || !rt) throw new Error("нет ключа YouTube");
+  const at = (await form("https://oauth2.googleapis.com/token", { client_id: cid, client_secret: cs, refresh_token: rt, grant_type: "refresh_token" })).access_token;
+  const { title, desc } = parts(d);
+  const data = new Uint8Array(await (await fetch(video)).arrayBuffer());
+  const meta = { snippet: { title: (title.slice(0, 90) + " #Shorts"), description: (desc + "\n\nAura Media — независимое медиа о брендах Центральной Азии. auramedia.uz").slice(0, 4900), categoryId: "22", defaultLanguage: "ru" },
+    status: { privacyStatus: "public", selfDeclaredMadeForKids: false, embeddable: true } };
+  const init = await fetch("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", { method: "POST",
+    headers: { Authorization: "Bearer " + at, "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": String(data.length) }, body: JSON.stringify(meta) });
+  const loc = init.headers.get("location");
+  if (!loc) throw new Error("YouTube: " + (await init.text()).slice(0, 200));
+  const res = await (await fetch(loc, { method: "PUT", headers: { "Content-Type": "video/mp4" }, body: data })).json();
+  if (!res.id) throw new Error("YouTube: " + JSON.stringify(res).slice(0, 200));
+  return "https://youtube.com/shorts/" + res.id;
+}
+async function thToken() {
+  let t = await setting("th_token"); if (!t) throw new Error("нет ключа Threads");
+  const last = Number(await setting("th_refreshed") || 0);
+  if (Date.now() - last > 7 * 86400e3) {   // ключ Threads живёт 60 дней — продлеваем раз в неделю
+    try { t = (await form(`https://graph.threads.net/refresh_access_token?grant_type=th_refresh_token&access_token=${encodeURIComponent(t)}`)).access_token; await setSetting("th_token", t!); await setSetting("th_refreshed", String(Date.now())); }
+    catch (e) { console.error("th refresh", e); }
+  }
+  return t!;
+}
+async function pubStep(d: any, s: any) {
+  const video = (d.images || []).find(isVideo); const { title, desc } = parts(d);
+  const cap = `${title}\n\n${desc}`.trim();
+  const tryStep = async (k: string, fn: () => Promise<unknown>) => {
+    if (s[k] || (s.err?.[k] ?? 0) >= 6) return;
+    try { s[k] = await fn(); } catch (e) { s.err = { ...(s.err || {}), [k]: (s.err?.[k] ?? 0) + 1 }; s.last = { ...(s.last || {}), [k]: String(e).slice(0, 200) }; console.error(k, e); }
+  };
+  await tryStep("tg", async () => {
+    const channel = (await setting("channel"))!;
+    const m = await tgVideo(channel, video, `<b>${esc(title)}</b>\n\n${esc(desc)}`.slice(0, 1024));
+    if (!m.ok) throw new Error(m.description);
+    return `https://t.me/${channel.replace("@", "")}/${m.result.message_id}`;
+  });
+  await tryStep("yt", () => ytUpload(d, video));
+  const ig = await setting("ig_token"), uid = await setting("ig_user");
+  if (ig && uid) {
+    await tryStep("ig_c", async () => (await form(`${FB}/${uid}/media`, { media_type: "REELS", video_url: video, caption: cap.slice(0, 2100), share_to_feed: "true", access_token: ig })).id);
+    if (s.ig_c && !s.ig) await tryStep("ig", async () => {
+      const st = (await form(`${FB}/${s.ig_c}?fields=status_code&access_token=${encodeURIComponent(ig)}`)).status_code;
+      if (st === "ERROR") { delete s.ig_c; throw new Error("Instagram не принял видео"); }
+      if (st !== "FINISHED") return undefined;
+      const id = (await form(`${FB}/${uid}/media_publish`, { creation_id: s.ig_c, access_token: ig })).id;
+      return (await form(`${FB}/${id}?fields=permalink&access_token=${encodeURIComponent(ig)}`)).permalink || "instagram:" + id;
+    });
+  } else s.ig = s.ig || "skip";
+  try {
+    const th = await thToken();
+    await tryStep("th_c", async () => (await form(`${TH}/me/threads`, { media_type: "VIDEO", video_url: video, text: cap.slice(0, 480), access_token: th })).id);
+    if (s.th_c && !s.th) await tryStep("th", async () => {
+      const st = (await form(`${TH}/${s.th_c}?fields=status&access_token=${encodeURIComponent(th)}`)).status;
+      if (st === "ERROR") { delete s.th_c; throw new Error("Threads не принял видео"); }
+      if (st !== "FINISHED") return undefined;
+      const id = (await form(`${TH}/me/threads_publish`, { creation_id: s.th_c, access_token: th })).id;
+      return (await form(`${TH}/${id}?fields=permalink&access_token=${encodeURIComponent(th)}`)).permalink || "threads:" + id;
+    });
+  } catch { s.th = s.th || "skip"; }
+}
+const stepDone = (s: any, k: string) => !!s[k] || (s.err?.[k] ?? 0) >= 6;
+async function pubTick() {
+  // замок, чтобы два запуска не выложили одно и то же дважды
+  const until = new Date(Date.now() + 170e3).toISOString(), now = new Date().toISOString();
+  const got = await sql`insert into aura.settings(key, value) values ('pub_lock', ${until}) on conflict (key) do update set value = excluded.value where aura.settings.value < ${now} returning key`;
+  if (!got.length) return { ok: true, busy: true };
+  const report: any[] = [];
+  try {
+    const t0 = Date.now();
+    for (let round = 0; round < 8; round++) {
+      const list = await sql`select * from aura.drafts where status = 'publishing' order by updated_at`;
+      if (!list.length) break;
+      let waiting = false;
+      for (const d of list) {
+        const s = JSON.parse(await setting(`pub:${d.id}`) || "{}");
+        await pubStep(d, s);
+        await setSetting(`pub:${d.id}`, JSON.stringify(s));
+        if (["tg", "yt", "ig", "th"].every((k) => stepDone(s, k))) {
+          await sql`update aura.drafts set status = 'published', updated_at = now() where id = ${d.id}`;
+          const link = (k: string, n: string) => s[k] && s[k] !== "skip" ? `\n${n}: ${s[k]}` : (s.err?.[k] ? `\n${n}: не вышло — ${esc(s.last?.[k] || "")}` : "");
+          await finishButtons(d, "✅ Опубликовано — открыть", s.tg || s.yt);
+          for (const c of await reviewers()) await tg("sendMessage", { chat_id: c, text: `🚀 Вышло: «${esc(parts(d).title)}»${link("yt", "YouTube")}${link("ig", "Instagram")}${link("th", "Threads")}${link("tg", "Канал")}`, link_preview_options: { is_disabled: true } });
+          report.push({ id: d.id, done: s });
+        } else waiting = true;
+      }
+      if (!waiting || Date.now() - t0 > 110e3) break;
+      await sleep(12e3);   // Instagram и Threads обрабатывают видео 30–90 секунд
+    }
+  } finally { await sql`update aura.settings set value = '' where key = 'pub_lock'`; }
+  return { ok: true, published: report };
+}
 
 // проверка подписи мини-приложения Telegram
 async function hmac(key: ArrayBuffer | Uint8Array, data: string) {
@@ -216,7 +337,7 @@ async function syncQueue() {
       const d = { ...b, photo_url: url(b.photo) ?? b.photo_url ?? null, images: (b.images || []).map((x: string) => url(x)) };
       const h = await sha(JSON.stringify(d));
       const cur = await getDraft(d.id);
-      if (cur && (cur.src_hash === h || cur.status === "published" || cur.status === "approved")) continue;
+      if (cur && (cur.src_hash === h || cur.status === "published" || cur.status === "approved" || cur.status === "publishing")) continue;
       await sql`insert into aura.drafts (id, kind, title, text_html, body_html, photo_url, images, link, status, src_hash)
         values (${d.id}, ${d.kind}, ${d.title}, ${d.text_html ?? null}, ${d.body_html ?? null}, ${d.photo_url}, ${sql.json(d.images)}, ${d.link ?? null}, 'sent', ${h})
         on conflict (id) do update set kind = excluded.kind, title = excluded.title, text_html = excluded.text_html, body_html = excluded.body_html,
@@ -239,8 +360,18 @@ Deno.serve(async (req) => {
       return new Response("ok");
     }
     // служебный доступ Claude: отправка и список черновиков
-    if (api === "submit" || api === "list" || api === "publish" || api === "notify") {
+    // публикация согласованных Reels/Shorts: сразу после ОК и подстраховкой каждые 5 минут
+    if (api === "pubtick") return json(await pubTick());
+    if (api === "submit" || api === "list" || api === "publish" || api === "notify" || api === "setkeys") {
       if (req.headers.get("x-aura-secret") !== await setting("submit_secret")) return json({ error: "forbidden" }, 403);
+      // ключи соцсетей для облачной публикации (значения не возвращаются)
+      if (api === "setkeys") {
+        const b = await req.json(); const allowed = ["ig_token", "ig_user", "th_token", "yt_client_id", "yt_client_secret", "yt_refresh"];
+        const set = Object.keys(b).filter((k) => allowed.includes(k) && typeof b[k] === "string" && b[k]);
+        for (const k of set) await setSetting(k, b[k]);
+        if (set.includes("th_token")) await setSetting("th_refreshed", String(Date.now()));
+        return json({ ok: true, set });
+      }
       if (api === "list") return json(await sql`select id, kind, title, status, comments, published_message_id, updated_at from aura.drafts order by created_at desc limit 100`);
       const b = await req.json();
       // сообщение обоим редакторам (еженедельный отчёт, «что вышло сегодня»)
