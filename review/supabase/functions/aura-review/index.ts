@@ -37,8 +37,10 @@ function keyboard(d: any) {
 }
 
 // Видео бот скачивает сам и отправляет файлом: по ссылке Telegram не всегда принимает mp4 с GitHub.
-async function tgVideo(chat: string, url: string, caption: string, kb?: unknown) {
+async function tgVideo(chat: string, url: string, caption: string, kb?: unknown, cover?: string) {
   const f = new FormData();
+  // Обложка «Свой креатив» (стиль v5.0, 10.12.2026) — её видно в канале и в боте до запуска ролика
+  if (cover) f.append("cover", await (await fetch(cover)).blob(), "cover.jpg");
   f.append("chat_id", chat); f.append("caption", caption); f.append("parse_mode", "HTML"); f.append("supports_streaming", "true");
   // Без размеров Telegram показывает вертикальный ролик сплющенным (правка Диёры 09.12.2026)
   f.append("width", "1080"); f.append("height", "1920");
@@ -49,6 +51,8 @@ async function tgVideo(chat: string, url: string, caption: string, kb?: unknown)
   return j;
 }
 const isVideo = (u: string) => /\.(mp4|mov)(\?|$)/i.test(u);
+// Обложка ролика — картинка cover.jpg рядом с видео в черновике (shorts.py draft кладёт её сам)
+const coverOf = (d: any) => (d.images || []).find((u: string) => /\/cover\.(jpg|jpeg|png)(\?|$)/i.test(u));
 
 // Материал приходит редактору так, как его увидят читатели: Reels — видео, пост — картинка с подписью, карусель — альбом.
 async function sendReview(d: any, only?: string[]) {
@@ -61,7 +65,10 @@ async function sendReview(d: any, only?: string[]) {
     let m: any = null;
     if (d.kind === "instagram" && video) {
       const cap = `🎬 <b>На согласование</b> · Reels / Shorts\n\n<b>${esc(d.title)}</b>\n\n${preview}`;
-      m = await tgVideo(chat, video, cap.length <= 1024 ? cap : cap.slice(0, 1000) + "…", keyboard(d));
+      const cover = coverOf(d);
+      if (cover) await tg("sendPhoto", { chat_id: chat, photo: cover, caption: "🖼 Обложка ролика — так он будет выглядеть в ленте" });
+      else await tg("sendMessage", { chat_id: chat, text: "⚠️ Ролик пришёл без своей обложки (стиль v5.0)" });
+      m = await tgVideo(chat, video, cap.length <= 1024 ? cap : cap.slice(0, 1000) + "…", keyboard(d), cover);
     } else if (d.kind === "instagram" && photos.length) {
       const cap = (d.text_html || "").replace(/<[^>]+>/g, "");
       await tg("sendMediaGroup", { chat_id: chat, media: photos.slice(0, 10).map((u, i) => ({ type: "photo", media: u, ...(i === 0 && cap.length <= 1024 ? { caption: cap } : {}) })) });
@@ -162,6 +169,12 @@ async function ytUpload(d: any, video: string) {
   if (!loc) throw new Error("YouTube: " + (await init.text()).slice(0, 200));
   const res = await (await fetch(loc, { method: "PUT", headers: { "Content-Type": "video/mp4" }, body: data })).json();
   if (!res.id) throw new Error("YouTube: " + JSON.stringify(res).slice(0, 200));
+  const cover = coverOf(d);
+  if (cover) {
+    const t = await fetch(`https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=${res.id}&uploadType=media`, { method: "POST",
+      headers: { Authorization: "Bearer " + at, "Content-Type": "image/jpeg" }, body: new Uint8Array(await (await fetch(cover)).arrayBuffer()) });
+    if (!t.ok) console.error("yt thumb", t.status, (await t.text()).slice(0, 200));
+  }
   return "https://youtube.com/shorts/" + res.id;
 }
 async function thToken() {
@@ -182,14 +195,14 @@ async function pubStep(d: any, s: any) {
   };
   await tryStep("tg", async () => {
     const channel = (await setting("channel"))!;
-    const m = await tgVideo(channel, video, `<b>${esc(title)}</b>\n\n${esc(desc)}`.slice(0, 1024));
+    const m = await tgVideo(channel, video, `<b>${esc(title)}</b>\n\n${esc(desc)}`.slice(0, 1024), undefined, coverOf(d));
     if (!m.ok) throw new Error(m.description);
     return `https://t.me/${channel.replace("@", "")}/${m.result.message_id}`;
   });
   await tryStep("yt", () => ytUpload(d, video));
   const ig = await setting("ig_token"), uid = await setting("ig_user");
   if (ig && uid && !s.ig) {
-    await tryStep("ig_c", async () => (await form(`${FB}/${uid}/media`, { media_type: "REELS", video_url: video, caption: cap.slice(0, 2100), share_to_feed: "true", access_token: ig })).id);
+    await tryStep("ig_c", async () => (await form(`${FB}/${uid}/media`, { media_type: "REELS", video_url: video, caption: cap.slice(0, 2100), share_to_feed: "true", ...(coverOf(d) ? { cover_url: coverOf(d) } : {}), access_token: ig })).id);
     if (s.ig_c && !s.ig) await tryStep("ig", async () => {
       const st = (await form(`${FB}/${s.ig_c}?fields=status_code&access_token=${encodeURIComponent(ig)}`)).status_code;
       if (st === "ERROR") { delete s.ig_c; throw new Error("Instagram не принял видео"); }
