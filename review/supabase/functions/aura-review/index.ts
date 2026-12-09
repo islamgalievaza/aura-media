@@ -103,9 +103,10 @@ async function approve(d: any, chat: string | number): Promise<string> {
     return "Опубликовано в канале";
   }
   // Reels / Shorts выкладывает сам бот в облаке (компьютер не нужен, решение Диёры 09.12.2026):
-  // статус publishing → pubTick() публикует на YouTube, в Instagram Reels, Threads и канал, потом published.
+  // отметка pub:<id> в settings → pubTick() публикует на YouTube, в Instagram Reels, Threads и канал, потом published.
   if (d.kind === "instagram" && (d.images || []).some(isVideo)) {
-    await sql`update aura.drafts set status = 'publishing', updated_at = now() where id = ${d.id}`;
+    await sql`update aura.drafts set status = 'approved', updated_at = now() where id = ${d.id}`;
+    if (!(await setting(`pub:${d.id}`))) await setSetting(`pub:${d.id}`, "{}");   // отметка «публикует облако»
     await finishButtons(d, "⏳ Согласовано — публикую");
     EdgeRuntime.waitUntil(pubTick().catch((e) => console.error("pubTick", e)));
     return "Согласовано: публикую на YouTube, в Reels, Threads и канал — пришлю ссылки";
@@ -219,7 +220,7 @@ async function pubTick() {
   try {
     const t0 = Date.now();
     for (let round = 0; round < 8; round++) {
-      const list = await sql`select * from aura.drafts where status = 'publishing' order by updated_at`;
+      const list = await sql`select d.* from aura.drafts d join aura.settings s on s.key = 'pub:' || d.id where d.status = 'approved' order by d.updated_at`;
       if (!list.length) break;
       let waiting = false;
       for (const d of list) {
@@ -367,9 +368,8 @@ Deno.serve(async (req) => {
       // допубликовать согласованный ролик в облаке; done — площадки, где он уже вышел ({"yt": "ссылка", "ig": "…"})
       if (api === "repub") {
         const b = await req.json(); const d = await getDraft(b.id);
-        if (!d || !["approved", "publishing"].includes(d.status)) return json({ error: "ролик не согласован" }, 400);
+        if (!d || d.status !== "approved") return json({ error: "ролик не согласован" }, 400);
         await setSetting(`pub:${d.id}`, JSON.stringify(b.done || {}));
-        await sql`update aura.drafts set status = 'publishing', updated_at = now() where id = ${d.id}`;
         return json(await pubTick());
       }
       // ключи соцсетей для облачной публикации (значения не возвращаются)

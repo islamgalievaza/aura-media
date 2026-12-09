@@ -133,7 +133,7 @@ def set_public(vid):
 def sync():
     out = subprocess.run([sys.executable, "-I", str(ROOT / "review/tools/review.py"), "status"], capture_output=True, text=True, cwd=ROOT).stdout
     # только «approved»: ролики со статусом publishing/published выкладывает облачный бот сам (с 09.12.2026)
-    ok = {l.split()[2].rstrip(":") for l in out.splitlines() if len(l.split()) > 2 and l.split()[0] == "approved"}
+    ok = {l.split()[2].rstrip(":") for l in out.splitlines() if len(l.split()) > 2 and l.split()[0] == "approved" and not l.split()[2].startswith("short-")}
     d = log(); n = 0
     for x in d["shorts"]:
         if x["status"] == "unlisted" and x["id"][:55] in ok:

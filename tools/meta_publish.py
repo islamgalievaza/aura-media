@@ -64,7 +64,7 @@ def drafts():
 def approved():
     out = subprocess.run([sys.executable, "-I", str(ROOT / "review/tools/review.py"), "status"], capture_output=True, text=True, cwd=ROOT).stdout
     # Reels/Shorts (short-…) со статусом published выложил облачный бот — их здесь не трогаем (с 09.12.2026)
-    return [l.split()[2].rstrip(":") for l in out.splitlines() if len(l.split()) > 2 and (l.split()[0] == "approved" or (l.split()[0] == "published" and not l.split()[2].startswith("short-")))]
+    return [l.split()[2].rstrip(":") for l in out.splitlines() if len(l.split()) > 2 and l.split()[0] in ("approved", "published") and not l.split()[2].startswith("short-")]
 
 def public(paths):
     """Файлы → публичные ссылки raw.githubusercontent (png → jpg для Instagram), push при необходимости."""
