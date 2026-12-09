@@ -86,7 +86,7 @@
    "title": "Tele2 заморозил цену на домашний интернет до 2028 года #Shorts",
    "desc": "Новый ролик Tele2 Kazakhstan: «Стражи выгоды» обещают, что цена на домашний интернет не изменится до 2028 года. Подпись — «Выгодно отличаемся». 333 тыс. просмотров на YouTube за 2 дня. Источник: YouTube Tele2 Kazakhstan. Полный разбор — на auramedia.uz",
    "folder": "social/Instagram/2026-12-09 12 Tele2 Frozen Price",
-   "status": "local"
+   "status": "replaced"
   },
   {
    "id": "short-2026-12-09-16-kaspi-two-languages",
@@ -94,7 +94,7 @@
    "title": "Почему Kaspi снимает каждый ролик дважды #Shorts",
    "desc": "Kaspi.kz выпустил ролик про ИИ-помощника Kasper в двух версиях — на казахском и на русском. Закон РК «О языках» (ст. 21): реклама даётся на государственном, русском и, при необходимости, других языках. Казахская версия набрала 1,58 млн просмотров на YouTube, русская — 1,12 млн. Источники: adilet.zan.kz, YouTube Kaspi.kz. Полный разбор — на auramedia.uz",
    "folder": "social/Instagram/2026-12-09 16 Kaspi Two Languages",
-   "status": "local"
+   "status": "replaced"
   },
   {
    "id": "short-2026-12-09-korzinka-support-patyr-v3",
@@ -118,6 +118,22 @@
    "title": "В Харбине ёлку украсили настоящим хлебом #Shorts",
    "desc": "Пекарня в Харбине нарядила 6-метровую уличную ёлку ржаными буханками вместо игрушек. Хлеб пекут без добавок, а воробьи уже вьют в нём гнёзда; буханки регулярно меняют.\nИсточники: People's Daily, Sixth Tone. Видео: China News Service / соцсети Китая.\nНовости брендов и креатива — на auramedia.uz",
    "folder": "social/Instagram/2026-12-09 Harbin Bread Tree",
+   "status": "local"
+  },
+  {
+   "id": "short-2026-12-09-12-tele2-frozen-price-v2",
+   "video": null,
+   "title": "Tele2 пообещал за вас: цена на интернет не изменится до 2028 года #Shorts",
+   "desc": "Новогодний ролик Tele2 Kazakhstan обыгрывает обещания «с Нового года»: «Стражи выгоды» перечисляют тренировки, пять языков и звонки родным, а обещают одно — цена на домашний интернет не изменится до 2028 года. Подпись — «Выгодно отличаемся». 335 тыс. просмотров на YouTube за 2 дня. Источник: YouTube Tele2 Kazakhstan. Полный разбор — на auramedia.uz",
+   "folder": "social/Instagram/2026-12-09 12 Tele2 Frozen Price",
+   "status": "local"
+  },
+  {
+   "id": "short-2026-12-09-16-kaspi-two-languages-v2",
+   "video": null,
+   "title": "Kaspi рекламирует свой ИИ не роботом, а котёнком #Shorts",
+   "desc": "В ролике Kaspi.kz мама просит ИИ-помощника Kasper подготовить квартиру к появлению котёнка — и он сразу собирает список: миски, когтеточки. Ролик вышел на русском и казахском: 398 тыс. и 204 тыс. просмотров на YouTube (9 декабря). Источник: YouTube Kaspi.kz. Полный разбор — на auramedia.uz",
+   "folder": "social/Instagram/2026-12-09 16 Kaspi Two Languages",
    "status": "local"
   }
  ],

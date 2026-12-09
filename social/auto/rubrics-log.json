@@ -13,20 +13,20 @@
   "date": "2026-12-09",
   "slot": "12",
   "rubric": "news",
-  "short": "short-2026-12-09-12-tele2-frozen-price",
-  "topic": "Tele2 заморозил цену на интернет до 2028",
+  "short": "short-2026-12-09-12-tele2-frozen-price-v2",
+  "topic": "Tele2: обещания с Нового года и заморозка цены до 2028",
   "planned": "news",
-  "hook": "",
-  "hook_text": ""
+  "hook": "люди",
+  "hook_text": "Теле два знает: с Нового года вы не начнёте новую жизнь. Поэтому пообещал за вас."
  },
  {
   "date": "2026-12-09",
   "slot": "16",
   "rubric": "why",
-  "short": "short-2026-12-09-16-kaspi-two-languages",
-  "topic": "Почему Kaspi снимает рекламу на двух языках",
+  "short": "short-2026-12-09-16-kaspi-two-languages-v2",
+  "topic": "Kaspi: ИИ-помощник Kasper показан через котёнка",
   "planned": "why",
-  "hook": "",
-  "hook_text": ""
+  "hook": "контраст",
+  "hook_text": "Каспи рекламирует свой искусственный интеллект не роботами, а котёнком."
  }
 ]

@@ -1,126 +1,167 @@
 {
  "out": "press",
- "kicker": "НОВОСТЬ · КАЗАХСТАН",
- "rubric_name": "Новость за 15 секунд",
+ "style": "ref",
  "mood": "news",
+ "voice": "voice/dayana-1.mp3",
+ "voice_delay": 0.2,
+ "hook": "люди",
  "shots": [
   {
-   "type": "news",
    "video": "~/Documents/aura-media-video-cache/YJqEOX9-Jbo.mp4",
-   "start": 2.5,
-   "lines": [
-    "Tele2 *заморозил цену*",
-    "на интернет до 2028 года"
-   ],
-   "t": [
-    2.2
-   ],
+   "start": 10.0,
    "crop": [
-    0.3975,
-    0.16,
-    0.205,
-    0.65
-   ]
+    0.36,
+    0.02,
+    0.27,
+    0.85
+   ],
+   "big": "ОБЕЩАЛ\nЗА ВАС",
+   "cap": "Tele2 знает: новую жизнь с Нового года вы не начнёте",
+   "t": 6.92,
+   "at": "top"
   },
   {
-   "type": "news",
    "video": "~/Documents/aura-media-video-cache/YJqEOX9-Jbo.mp4",
-   "start": 5.0,
-   "lines": [
-    "В рекламе —",
-    "*«Стражи выгоды»*"
-   ],
-   "t": [
-    0.8,
-    1.2
-   ],
+   "start": 0.3,
    "crop": [
-    0.3975,
-    0.16,
-    0.205,
-    0.65
-   ]
+    0.3,
+    0.02,
+    0.27,
+    0.85
+   ],
+   "big": "С НОВОГО\nГОДА",
+   "cap": "время громких обещаний себе",
+   "t": 3.1,
+   "at": "top"
   },
   {
-   "type": "news",
+   "video": "~/Documents/aura-media-video-cache/YJqEOX9-Jbo.mp4",
+   "start": 4.2,
+   "crop": [
+    0.36,
+    0.02,
+    0.27,
+    0.85
+   ],
+   "big": "",
+   "cap": "и Tele2 обыграл это в новом ролике",
+   "t": 2.78
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/YJqEOX9-Jbo.mp4",
+   "start": 2.4,
+   "crop": [
+    0.3,
+    0.02,
+    0.27,
+    0.85
+   ],
+   "big": "СТРАЖИ",
+   "cap": "выгоды — герои в светящихся костюмах",
+   "t": 3.64,
+   "at": "top"
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/YJqEOX9-Jbo.mp4",
+   "start": 8.3,
+   "crop": [
+    0.36,
+    0.02,
+    0.27,
+    0.85
+   ],
+   "big": "ТРЕНИРОВКИ",
+   "cap": "«будете регулярно тренироваться»",
+   "t": 3.06,
+   "at": "top"
+  },
+  {
    "video": "~/Documents/aura-media-video-cache/YJqEOX9-Jbo.mp4",
    "start": 14.0,
-   "lines": [
-    "Что бы ни случилось,",
-    "*цена не изменится*"
-   ],
-   "t": [
-    0.8,
-    1.2
-   ],
    "crop": [
-    0.3975,
-    0.16,
-    0.205,
-    0.65
-   ]
+    0.5,
+    0.02,
+    0.27,
+    0.85
+   ],
+   "big": "5 ЯЗЫКОВ",
+   "cap": "«выучите пять языков»",
+   "t": 1.4,
+   "at": "top"
   },
   {
-   "type": "news",
    "video": "~/Documents/aura-media-video-cache/YJqEOX9-Jbo.mp4",
-   "start": 9.0,
-   "lines": [
-    "Начнёте тренироваться,",
-    "выучите *5 языков*"
-   ],
-   "t": [
-    0.8,
-    1.2
-   ],
+   "start": 18.0,
    "crop": [
-    0.3975,
-    0.16,
-    0.205,
-    0.65
-   ]
+    0.36,
+    0.02,
+    0.27,
+    0.85
+   ],
+   "big": "ЗВОНКИ",
+   "cap": "родным каждый день",
+   "t": 2.6,
+   "at": "top"
   },
   {
-   "type": "news",
    "video": "~/Documents/aura-media-video-cache/YJqEOX9-Jbo.mp4",
-   "start": 24.0,
-   "lines": [
-    "Подпись ролика:",
-    "*«Выгодно отличаемся»*"
-   ],
-   "t": [
-    0.8,
-    1.2
-   ],
+   "start": 20.6,
    "crop": [
-    0.3975,
-    0.16,
-    0.205,
-    0.65
-   ]
+    0.36,
+    0.02,
+    0.27,
+    0.85
+   ],
+   "big": "БАБУШКА —\nЗВЕЗДА",
+   "cap": "своего канала",
+   "t": 3.06,
+   "at": "top"
   },
   {
-   "type": "num",
    "video": "~/Documents/aura-media-video-cache/YJqEOX9-Jbo.mp4",
-   "start": 18.5,
-   "big": "333 ТЫС.",
-   "sub": "просмотров за 2 дня",
-   "note": "YouTube Tele2 Kazakhstan, 9 декабря",
-   "t": 1.8,
+   "start": 5.8,
    "crop": [
-    0.3975,
-    0.16,
-    0.205,
-    0.65
-   ]
+    0.36,
+    0.02,
+    0.27,
+    0.85
+   ],
+   "big": "ОДНО\nОБЕЩАНИЕ",
+   "cap": "его точно сдержат",
+   "t": 4.08,
+   "at": "top"
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/YJqEOX9-Jbo.mp4",
+   "start": 26.6,
+   "crop": [
+    0.55,
+    0.02,
+    0.27,
+    0.85
+   ],
+   "big": "",
+   "cap": "цена на домашний интернет не изменится",
+   "t": 2.42
+  },
+  {
+   "type": "field",
+   "color": "yellow",
+   "big": "ДО 2028",
+   "cap": "цена заморожена · Tele2 Kazakhstan",
+   "t": 2.7
+  },
+  {
+   "type": "field",
+   "color": "orange",
+   "big": "335 ТЫС.",
+   "cap": "просмотров за 2 дня · YouTube Tele2 Kazakhstan",
+   "t": 3.16
   },
   {
    "type": "end",
-   "lines": [
-    "полный разбор",
-    "auramedia.uz"
-   ],
-   "t": 1.8
+   "line": "мы следим за всей рекламой Центральной Азии. Подписывайтесь на Aura Media",
+   "t": 6.0
   }
- ],
- "rubric": "Новость за 15 секунд · №000"
+ ]
 }

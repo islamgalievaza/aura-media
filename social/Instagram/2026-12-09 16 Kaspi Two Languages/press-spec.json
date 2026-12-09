@@ -1,124 +1,181 @@
 {
  "out": "press",
- "kicker": "ПОЧЕМУ? · КАЗАХСТАН",
- "rubric_name": "Почему?",
- "mood": "news",
+ "style": "ref",
+ "mood": "fashion",
+ "voice": "voice/dayana-1.mp3",
+ "voice_delay": 0.2,
+ "hook": "контраст",
  "shots": [
   {
-   "type": "news",
+   "video": "~/Documents/aura-media-video-cache/RC0LP1wKp30.mp4",
+   "start": 0.0,
+   "crop": [
+    0.33,
+    0.05,
+    0.285,
+    0.9
+   ],
+   "big": "НЕ РОБОТ,\nА КОТЁНОК",
+   "cap": "так Kaspi рекламирует свой ИИ",
+   "t": 3.0,
+   "at": "top"
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/xU_TI8D8Pqs.mp4",
+   "start": 0.2,
+   "crop": [
+    0.33,
+    0.05,
+    0.285,
+    0.9
+   ],
+   "big": "НЕ РОБОТ,\nА КОТЁНОК",
+   "cap": "",
+   "t": 2.04,
+   "at": "top"
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/RC0LP1wKp30.mp4",
+   "start": 16.3,
+   "crop": [
+    0.33,
+    0.05,
+    0.285,
+    0.9
+   ],
+   "big": "KASPER",
+   "cap": "так зовут помощника",
+   "t": 1.84,
+   "at": "top"
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/RC0LP1wKp30.mp4",
+   "start": 4.2,
+   "crop": [
+    0.36,
+    0.05,
+    0.285,
+    0.9
+   ],
+   "big": "",
+   "cap": "живёт прямо в приложении Kaspi",
+   "t": 2.4
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/RC0LP1wKp30.mp4",
+   "start": 6.5,
+   "crop": [
+    0.1,
+    0.05,
+    0.285,
+    0.9
+   ],
+   "big": "",
+   "cap": "девочка и рыжий котёнок на заднем сиденье",
+   "t": 4.5
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/RC0LP1wKp30.mp4",
+   "start": 9.8,
+   "crop": [
+    0.62,
+    0.05,
+    0.285,
+    0.9
+   ],
+   "big": "",
+   "cap": "«помоги подготовить квартиру»",
+   "t": 4.5,
+   "at": "top"
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/xU_TI8D8Pqs.mp4",
+   "start": 11.2,
+   "crop": [
+    0.62,
+    0.05,
+    0.285,
+    0.9
+   ],
+   "big": "",
+   "cap": "сразу собирает список",
+   "t": 4.18,
+   "at": "top"
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/RC0LP1wKp30.mp4",
+   "start": 12.3,
+   "crop": [
+    0.62,
+    0.05,
+    0.285,
+    0.9
+   ],
+   "big": "",
+   "cap": "и помогает всё подобрать",
+   "t": 4.14,
+   "at": "top"
+  },
+  {
    "video": "~/Documents/aura-media-video-cache/xU_TI8D8Pqs.mp4",
    "start": 1.0,
-   "lines": [
-    "*Почему* Kaspi снимает",
-    "каждый ролик дважды?"
-   ],
-   "t": [
-    2.4
-   ]
-  },
-  {
-   "type": "news",
-   "video": "~/Documents/aura-media-video-cache/xU_TI8D8Pqs.mp4",
-   "start": 7.0,
    "crop": [
-    0.64,
+    0.25,
     0.05,
     0.285,
     0.9
    ],
-   "lines": [
-    "Реклама *на казахском*"
-   ],
-   "t": [
-    1.9
-   ],
-   "bottom": 290,
-   "dim": 0.45
+   "big": "БЕЗ\nТЕХНОЛОГИЙ",
+   "cap": "на экране",
+   "t": 2.32,
+   "at": "top"
   },
   {
-   "type": "news",
-   "video": "~/Documents/aura-media-video-cache/RC0LP1wKp30.mp4",
-   "start": 7.0,
+   "video": "~/Documents/aura-media-video-cache/xU_TI8D8Pqs.mp4",
+   "start": 7.5,
    "crop": [
-    0.64,
+    0.3,
     0.05,
     0.285,
     0.9
    ],
-   "lines": [
-    "…и *на русском*"
-   ],
-   "t": [
-    1.4
-   ],
-   "bottom": 290,
-   "dim": 0.45
+   "big": "ОДИН\nВОПРОС",
+   "cap": "и бытовая задача решена",
+   "t": 3.78,
+   "at": "top"
   },
   {
-   "type": "news",
-   "video": "~/Documents/aura-media-video-cache/RC0LP1wKp30.mp4",
-   "start": 12.0,
-   "lines": [
-    "Так требует закон",
-    "*«О языках»*"
-   ],
-   "t": [
-    0.8,
-    1.2
-   ]
-  },
-  {
-   "type": "news",
-   "video": "~/Documents/aura-media-video-cache/RC0LP1wKp30.mp4",
-   "start": 2.0,
-   "lines": [
-    "Реклама даётся на казахском,",
-    "*русском* и других языках"
-   ],
-   "t": [
-    1.0,
-    1.4
-   ]
-  },
-  {
-   "type": "num",
    "video": "~/Documents/aura-media-video-cache/xU_TI8D8Pqs.mp4",
-   "start": 11.0,
-   "big": "1,58 МЛН",
-   "sub": "у казахской версии",
-   "note": "две публикации на YouTube, 9 декабря",
-   "t": 1.6
-  },
-  {
-   "type": "num",
-   "video": "~/Documents/aura-media-video-cache/RC0LP1wKp30.mp4",
-   "start": 11.0,
-   "big": "1,12 МЛН",
-   "sub": "у русской версии",
-   "note": "две публикации на YouTube, 9 декабря",
-   "t": 1.6
-  },
-  {
-   "type": "news",
-   "video": "~/Documents/aura-media-video-cache/xU_TI8D8Pqs.mp4",
-   "start": 9.0,
-   "lines": [
-    "Казахская версия набрала",
-    "*в 1,4 раза больше*"
+   "start": 10.0,
+   "crop": [
+    0.3,
+    0.05,
+    0.285,
+    0.9
    ],
-   "t": [
-    0.9,
-    1.3
-   ]
+   "big": "ДВА\nЯЗЫКА",
+   "cap": "ролик вышел на русском и казахском",
+   "t": 2.24,
+   "at": "top"
+  },
+  {
+   "type": "field",
+   "color": "yellow",
+   "big": "398 ТЫС.",
+   "cap": "русская версия · YouTube Kaspi.kz, 9 декабря",
+   "t": 3.64
+  },
+  {
+   "type": "field",
+   "color": "orange",
+   "big": "204 ТЫС.",
+   "cap": "казахская версия · YouTube Kaspi.kz, 9 декабря",
+   "t": 1.98
   },
   {
    "type": "end",
-   "lines": [
-    "полный разбор",
-    "auramedia.uz"
-   ],
-   "t": 1.8
+   "line": "мы следим за всей рекламой Центральной Азии. Подписывайтесь на Aura Media",
+   "t": 5.86
   }
- ],
- "rubric": "Почему? · №000"
+ ]
 }
