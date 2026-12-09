@@ -2,7 +2,7 @@
   {
     "taskId": "aura-vitrina",
     "title": "Aura Media — Витрина рекламы (сбор и YouTube)",
-    "description": "Каждый день 09:00: новые кампании брендов из библиотеки Meta → витрина на сайте, до 6 роликов на YouTube @auramedia_asia (разрешено Азаматом 06.12)",
+    "description": "Каждый день 09:00: новые кампании брендов из библиотеки Meta → витрина на сайте, до 3 роликов на YouTube @auramedia_asia (с 10.12.2026: 3 загрузки оставляем на Shorts по рубрикам)",
     "cronExpression": "0 9 * * *",
     "prompt_file": "mac-tasks/aura-vitrina.md"
   },
@@ -54,5 +54,26 @@
     "description": "Понедельник 10:00: посетители из Метрики, радар, канал → короткий отчёт Азамату и Диёре в бот",
     "cronExpression": "0 10 * * 1",
     "prompt_file": "mac-tasks/aura-report.md"
+  },
+  {
+    "taskId": "aura-shorts-12",
+    "title": "Aura Media — Shorts по рубрикам, эфир 12:00 (через бот)",
+    "description": "Каждый день 10:30: ролик рубрики эфира 12:00 по сетке social/auto/rubrics.json → в бот; после ОК облачный бот выкладывает в YouTube Shorts, Reels, Threads, Telegram (проверка гипотезы 10–27.12.2026)",
+    "cronExpression": "30 10 * * *",
+    "prompt_file": "mac-tasks/aura-shorts-12.md"
+  },
+  {
+    "taskId": "aura-shorts-16",
+    "title": "Aura Media — Shorts по рубрикам, эфир 16:00 (через бот)",
+    "description": "Каждый день 14:30: ролик рубрики эфира 16:00 по сетке social/auto/rubrics.json → в бот; после ОК облачный бот выкладывает в YouTube Shorts, Reels, Threads, Telegram (проверка гипотезы 10–27.12.2026)",
+    "cronExpression": "30 14 * * *",
+    "prompt_file": "mac-tasks/aura-shorts-16.md"
+  },
+  {
+    "taskId": "aura-shorts-20",
+    "title": "Aura Media — Shorts по рубрикам, эфир 20:00 (через бот)",
+    "description": "Каждый день 18:30: ролик рубрики эфира 20:00 по сетке social/auto/rubrics.json → в бот; после ОК облачный бот выкладывает в YouTube Shorts, Reels, Threads, Telegram (проверка гипотезы 10–27.12.2026)",
+    "cronExpression": "30 18 * * *",
+    "prompt_file": "mac-tasks/aura-shorts-20.md"
   }
 ]
