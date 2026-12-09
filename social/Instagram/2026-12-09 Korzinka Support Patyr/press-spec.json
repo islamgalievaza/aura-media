@@ -1,0 +1,172 @@
+{
+ "out": "press",
+ "style": "ref",
+ "mood": "fashion",
+ "voice": "voice/dayana-1.mp3",
+ "voice_delay": 0.2,
+ "shots": [
+  {
+   "video": "~/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+   "start": 42.5,
+   "crop": [
+    0.34,
+    0,
+    0.32,
+    0.85
+   ],
+   "big": "ХЛЕБ\nПРОТИВ\nСПОНСОРОВ",
+   "cap": "как Korzinka перекричала спонсоров чемпионата мира",
+   "t": 5.76,
+   "at": "top"
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+   "start": 12.0,
+   "crop": [
+    0.3,
+    0.15,
+    0.32,
+    0.7
+   ],
+   "big": "ВПЕРВЫЕ",
+   "cap": "Узбекистан на чемпионате мира",
+   "t": 2.98
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+   "start": 16.0,
+   "crop": [
+    0.3,
+    0,
+    0.34,
+    0.85
+   ],
+   "big": "БЕЗ\nБЮДЖЕТА",
+   "cap": "как у главных спонсоров",
+   "t": 3.24,
+   "at": "top"
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+   "start": 39.6,
+   "crop": [
+    0.42,
+    0,
+    0.32,
+    0.85
+   ],
+   "big": "НОВЫЙ\nПАТЫР",
+   "cap": "после каждого матча",
+   "t": 3.4
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+   "start": 30.0,
+   "crop": [
+    0.34,
+    0,
+    0.32,
+    0.85
+   ],
+   "big": "НА ХЛЕБЕ",
+   "cap": "то, что чувствует страна",
+   "t": 2.28,
+   "at": "top"
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+   "start": 52.6,
+   "crop": [
+    0.15,
+    0,
+    0.32,
+    0.85
+   ],
+   "big": "ПОРАЖЕНИЕ",
+   "cap": "от Колумбии",
+   "t": 2.06
+  },
+  {
+   "big": "IMKON\nBOR!",
+   "cap": "шанс ещё есть",
+   "t": 2.62,
+   "at": "top",
+   "image": "img/imkon.jpg",
+   "zoom": 1.12,
+   "bigColor": "#ea4a1f"
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+   "start": 56.2,
+   "crop": [
+    0.4,
+    0,
+    0.32,
+    0.85
+   ],
+   "big": "ГОЛ\nОТМЕНИЛИ",
+   "cap": "в матче с Португалией",
+   "t": 2.78
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+   "start": 60.0,
+   "crop": [
+    0.62,
+    0,
+    0.32,
+    0.85
+   ],
+   "big": "1:5",
+   "cap": "счёт, который болельщики считали честным",
+   "t": 2.38,
+   "at": "top",
+   "bigColor": "#ea4a1f"
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+   "start": 78.3,
+   "crop": [
+    0.12,
+    0,
+    0.4,
+    0.85
+   ],
+   "big": "",
+   "cap": "а потом этот хлеб…",
+   "t": 1.56
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/sQ6itRTtzSU.mp4",
+   "start": 80.2,
+   "crop": [
+    0.3,
+    0,
+    0.32,
+    0.85
+   ],
+   "big": "НА\nТРИБУНАХ",
+   "cap": "ломали вместе перед матчем",
+   "t": 1.96
+  },
+  {
+   "type": "field",
+   "color": "yellow",
+   "big": "25 МЛН",
+   "cap": "показов · по данным агентства",
+   "t": 3.92
+  },
+  {
+   "type": "field",
+   "color": "orange",
+   "big": "+7,41%",
+   "cap": "выручки в магазинах-участниках",
+   "t": 2.46
+  },
+  {
+   "type": "end",
+   "line": "мы следим за всей рекламой Центральной Азии. Подписывайтесь на Aura Media",
+   "t": 5.92
+  }
+ ]
+}

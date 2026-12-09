@@ -39,12 +39,14 @@ const bigSize = (txt, max = 340) => Math.min(max, Math.floor(960 / (Math.max(...
 const big = (txt, color, size) => h('div', { flexDirection: 'column', alignItems: 'center' },
   ...txt.split('\n').map((l) => h('div', { fontFamily: 'OSL, OSC, ITL, ITC', fontSize: size || bigSize(txt), fontWeight: 700, color, letterSpacing: -0.01 * (size || bigSize(txt)), lineHeight: 0.92, textTransform: 'uppercase', textShadow: '0 4px 26px rgba(0,0,0,0.45)' }, l)));
 const cap = (words, n, color = '#fff') => h('div', { flexWrap: 'wrap', justifyContent: 'center', maxWidth: 820 },
-  ...words.slice(0, n).map((w) => h('div', { fontFamily: 'PFL, PFC, ITL, ITC', fontStyle: 'italic', fontWeight: 400, fontSize: 54, color, margin: '0 8px', lineHeight: 1.25, textShadow: '0 2px 14px rgba(0,0,0,0.6)' }, w)));
+  ...words.slice(0, n).map((w) => h('div', { fontFamily: 'PFL, PFC, ITL, ITC', fontStyle: 'italic', fontWeight: 400, fontSize: 62, color, margin: '0 8px', lineHeight: 1.22, textShadow: '0 2px 16px rgba(0,0,0,0.85)' }, w)));
 
 function onVideo(s, n) {
   const words = (s.cap || '').split(/\s+/).filter(Boolean);
   const top = s.at === 'top';
-  return h('div', { width: W, height: H, position: 'relative', fontFamily: FONT },
+  // фото вместо видео: "image":"файл.jpg" (кадр-стоп, медленный наезд) — когда нужный момент в видео слишком короткий
+  const still = s.image ? { type: 'img', props: { src: 'data:image/jpeg;base64,' + fs.readFileSync(path.resolve(base, s.image)).toString('base64'), width: W, height: H, style: { position: 'absolute', left: 0, top: 0, width: W, height: H, objectFit: 'cover', objectPosition: s.pos || 'center' } } } : h('div', {});
+  return h('div', { width: W, height: H, position: 'relative', fontFamily: FONT, background: s.image ? INK : 'transparent' }, still,
     h('div', { position: 'absolute', left: 0, right: 0, bottom: 0, height: 900, backgroundImage: 'linear-gradient(rgba(0,0,0,0), rgba(0,0,0,0.55))' }),
     s.big ? h('div', { position: 'absolute', left: 0, right: 0, top: top ? 260 : 700, justifyContent: 'center' }, big(s.big, s.bigColor || '#fff')) : h('div', {}),
     words.length ? h('div', { position: 'absolute', left: 0, right: 0, top: 1330, justifyContent: 'center' }, cap(words, n)) : h('div', {}));

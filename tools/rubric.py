@@ -2,7 +2,9 @@
 """Сетка рубрик Shorts/Reels Aura Media (проверка гипотезы с 10.12.2026, см. АВТОЗАДАЧИ §13).
 
   python3 -I tools/rubric.py today 12|16|20      — какая рубрика в этот эфир сегодня + что уже было в ней (не повторяться)
-  python3 -I tools/rubric.py log 12 <рубрика> <short-id> "<тема>"   — записать сделанный ролик в social/auto/rubrics-log.json
+  python3 -I tools/rubric.py log 12 <рубрика> <short-id> "<тема>" [<тип хука> "<первая фраза голоса>"]
+                                                 — записать сделанный ролик в social/auto/rubrics-log.json
+                                                   типы хуков — social/auto/hooks.md (контраст, цифра, впервые, люди, скандал, деньги)
   python3 -I tools/rubric.py report [дней=7]     — просмотры YouTube и лайки Instagram по рубрикам (для отчёта по понедельникам)
 
 Сетка и правила рубрик — social/auto/rubrics.json. Учёт роликов — social/auto/shorts.json (id short-… → id видео YouTube).
@@ -47,11 +49,15 @@ def today(slot):
     if already: print("сегодня уже:", "; ".join(f"{x['slot']}:00 {x['topic']}" for x in already))
 
 
-def log(slot, rid, sid, topic):
+HOOKS = ["контраст", "цифра", "впервые", "люди", "скандал", "деньги"]
+
+
+def log(slot, rid, sid, topic, hook="", hook_text=""):
     if rid not in CONF["rubrics"]: sys.exit(f"нет рубрики {rid}")
+    if hook and hook not in HOOKS: sys.exit(f"тип хука {hook}? есть: {', '.join(HOOKS)}")
     L = load_log()
     L.append({"date": datetime.date.today().isoformat(), "slot": slot, "rubric": rid, "short": sid, "topic": topic,
-              "planned": rubric_for(datetime.date.today(), slot)})
+              "planned": rubric_for(datetime.date.today(), slot), "hook": hook, "hook_text": hook_text})
     LOG.write_text(json.dumps(L, ensure_ascii=False, indent=1), encoding="utf-8")
     print("записано:", rid, sid)
 
@@ -113,8 +119,17 @@ def report(days=7):
     print("рубрика | сделано | вышло | медиана YouTube | медиана лайков IG | к нашей медиане")
     for t in tab:
         print(f"{CONF['rubrics'][t[0]]['name']} | {t[1]} | {t[2]} | {t[3] if t[3] is not None else '—'} | {t[4] if t[4] is not None else '—'} | {f'{t[5]:.1f}×' if t[5] is not None else '—'}")
+    hk = {}
+    for r in pub:
+        if r.get("hook"): hk.setdefault(r["hook"], []).append(r["yt"])
+    if hk:
+        print("тип хука | роликов | медиана YouTube | к нашей медиане")
+        for h, ys in sorted(hk.items(), key=lambda t: -statistics.median(t[1])):
+            m = statistics.median(ys); print(f"{h} | {len(ys)} | {m:.0f} | {f'{m / med:.1f}×' if med else '—'}")
     best = sorted(pub, key=lambda r: -r["yt"])[:3]
-    if best: print("лучшие ролики:", "; ".join(f"{r['topic']} ({r['yt']})" for r in best))
+    if best: print("лучшие ролики:", "; ".join(f"{r['topic']} ({r['yt']}) — хук: «{r.get('hook_text') or '?'}»" for r in best))
+    worst = sorted(pub, key=lambda r: r["yt"])[:3] if len(pub) > 5 else []
+    if worst: print("худшие ролики:", "; ".join(f"{r['topic']} ({r['yt']}) — хук: «{r.get('hook_text') or '?'}»" for r in worst))
     skipped = [r for r in rows if not r["published"]]
     if skipped: print("не вышли (❌ или ждут ОК):", "; ".join(r["topic"] for r in skipped))
 
@@ -123,6 +138,6 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     if not a: sys.exit(__doc__)
     if a[0] == "today": today(a[1])
-    elif a[0] == "log": log(a[1], a[2], a[3], a[4] if len(a) > 4 else "")
+    elif a[0] == "log": log(a[1], a[2], a[3], a[4] if len(a) > 4 else "", a[5] if len(a) > 5 else "", a[6] if len(a) > 6 else "")
     elif a[0] == "report": report(int(a[1]) if len(a) > 1 else 7)
     else: sys.exit(__doc__)

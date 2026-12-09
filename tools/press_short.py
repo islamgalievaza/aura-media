@@ -51,12 +51,13 @@ flt.append("".join(f"[c{i}]" for i in range(len(plan))) + f"concat=n={len(plan)}
 sp = json.loads(spec.read_text(encoding="utf-8"))
 voice = sys.argv[sys.argv.index("--voice") + 1] if "--voice" in sys.argv else (str(spec.parent / sp["voice"]) if sp.get("voice") else None)
 if music and voice:
-    mi = len(args_inputs); args += ["-i", music, "-i", voice]
+    # музыка по кругу: треки по ~26 с, а ролик с голосом бывает длиннее (иначе звук обрывался вместе с голосом)
+    mi = len(args_inputs); args += ["-stream_loop", "-1", "-i", music, "-i", voice]
     flt.append(f"[{mi}:a]atrim=0:{total:.2f},volume=0.16,afade=t=out:st={max(total - 1.2, 0):.2f}:d=1.2[m];"
                f"[{mi + 1}:a]adelay={int(sp.get('voice_delay', 0.3) * 1000)}|{int(sp.get('voice_delay', 0.3) * 1000)},aresample=44100,volume=1.0[vo];"
                f"[m][vo]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]"); amap = "[a]"
 elif music:
-    args += ["-ss", f"{MSTART:.2f}", "-i", music]; amap = f"{len(args_inputs)}:a"
+    args += ["-stream_loop", "-1", "-ss", f"{MSTART:.2f}", "-i", music]; amap = f"{len(args_inputs)}:a"
     flt.append(f"[{amap}]atrim=0:{total:.2f},afade=t=out:st={max(total - 1.2, 0):.2f}:d=1.2[a]"); amap = "[a]"
 else:
     args += ["-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=r=44100:cl=stereo"]; amap = f"{len(args_inputs)}:a"
