@@ -37,7 +37,7 @@ const base = path.dirname(path.resolve(process.argv[2]));
 const out = path.resolve(base, spec.out || 'journal');
 fs.mkdirSync(out, { recursive: true });
 const W = 1080, H = 1920, PAD = 72;
-const C = { paper: '#efede6', ink: '#111418', faint: 'rgba(17,20,24,0.10)', blue: '#004aad', accent: spec.accent || '#f2d93b', black: '#0b0c0e' };
+const C = { paper: '#efede6', ink: '#111418', faint: 'rgba(17,20,24,0.10)', blue: '#ea4a1f', accent: spec.accent || '#f2d93b', black: '#0b0c0e' };
 const h = (type, style, ...children) => ({ type, props: { style: { display: 'flex', ...style }, children: children.length === 1 ? children[0] : children } });
 const img64 = (p) => `data:image/${p.endsWith('.png') ? 'png' : 'jpeg'};base64,${fs.readFileSync(p).toString('base64')}`;
 const LOGO_D = img64(path.join(root, 'public/img/aura-word-dark.png'));

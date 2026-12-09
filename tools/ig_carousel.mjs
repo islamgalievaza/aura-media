@@ -40,7 +40,7 @@ const out = path.resolve(base, spec.out);
 fs.mkdirSync(out, { recursive: true });
 
 const [W, H] = spec.size || [1080, 1350]; const PAD = Math.round(W * 0.066);
-const C = { ink: '#111418', ink2: '#3a4150', muted: 'rgba(17,20,24,0.55)', bg: '#f4f7fb', card: '#ffffff', brand: '#004aad', cream: '#f5efe2', panel: '#12151b', line: 'rgba(17,20,24,0.12)' };
+const C = { ink: '#111418', ink2: '#3a4150', muted: 'rgba(17,20,24,0.55)', bg: '#f3efe8', card: '#fffdf9', brand: '#ea4a1f', cream: '#f5efe2', panel: '#12151b', line: 'rgba(17,20,24,0.12)' };
 const h = (type, style, ...children) => ({ type, props: { style: { display: 'flex', ...style }, children: children.length === 1 ? children[0] : children } });
 const img64 = (p) => `data:image/${p.endsWith('.png') ? 'png' : 'jpeg'};base64,${fs.readFileSync(p).toString('base64')}`;
 const LOGO_D = img64(path.join(root, 'public/img/aura-word-dark.png'));
@@ -249,7 +249,7 @@ function hookSlide(s, k) {
       { type: 'img', props: { src: LOGO_D, width: q(600), height: q(150), style: { margin: `${q(24)}px 0` } } },
       serif(s.bottom || 'реклама Центральной Азии —\nс именами тех, кто её сделал', q(44), K.ink, { textAlign: 'center' }))], true);
   if (s.type === 'field') {
-    const bgc = s.bg === 'yellow' ? K.yellow : s.bg === 'orange' ? K.or : s.bg === 'blue' ? '#004aad' : K.ink, dark = s.bg === 'yellow';
+    const bgc = s.bg === 'yellow' ? K.yellow : s.bg === 'orange' ? K.or : s.bg === 'blue' ? K.or : K.ink, dark = s.bg === 'yellow';
     const ink = dark ? K.ink : '#fff', ac = s.bg === 'yellow' ? K.or : (s.bg === 'orange' || s.bg === 'blue') ? K.yellow : acc(s.color);
     const left = s.align === 'left' || (!s.cutout && (s.bg === 'dark' || !s.bg));
     const kids = [];
