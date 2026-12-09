@@ -5,7 +5,7 @@
   python3 -I tools/auto_video_day.py done <slug> — отметить ролик как опубликованный
 
 Порядок: сначала ролики с наградами и известным агентством, потом свежие по году. Уже опубликованные —
-social/auto/posted.json. Обложка: social/auto/video-day/<дата>/tg/*.png (шаблон wcover, как в ручных постах)."""
+social/auto/posted.json. Обложка: social/auto/video-day/<дата>/tg/*.png (шаблон hook стиля «Крючок»)."""
 import datetime, json, glob, pathlib, subprocess, sys, urllib.request
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 POSTED = ROOT / "social/auto/posted.json"
@@ -34,10 +34,11 @@ for q in ("maxresdefault", "maxres2", "sddefault", "hqdefault"):
 by = [x for x in (v.get("agency"), v.get("production")) if x]
 sub = (("Агентство " + by[0].split("(")[0].strip()) if by else v["brand"]) + (f" · {v['awards'].split(';')[0].strip()}" if v.get("awards") else "")
 pas = [["Бренд", v["brand"]]] + ([["Агентство", by[0].split("(")[0].strip()[:28]]] if by else []) + (lambda a: [["Награда" if any(w in a.lower() for w in ("золот", "серебр", "бронз", "гран-при")) else "Фестиваль", a[:30]]] if a and "заявк" not in a.lower() else ([["Страна", v["country"]]] if v.get("country") else []))((v.get("awards") or "").split(";")[0].strip())
-# стиль «Экран»: заголовок + паспорт кампании (Бренд · Агентство · Награда/Страна)
-spec = {"out": "tg", "size": [1280, 720], "slides": [{"type": "wcover", "image": "cover.jpg", "title": f"{v['brand']}: {v['title']}"[:90], "pass": pas}]}
+# стиль «Крючок» (09.12.2026): курсив «ролик дня» + БРЕНД капсом синим + курсив с названием и агентством
+bottom = v["title"][:60] + (f"\nагентство {by[0].split('(')[0].strip()}" if by else "")
+spec = {"out": "tg", "size": [1280, 720], "slides": [{"type": "hook", "image": "cover.jpg", "top": "ролик дня", "word": v["brand"][:14], "bottom": bottom, "title": f"{v['brand']}: {v['title']}"[:90], "pass": pas}]}
 (day / "cover-spec.json").write_text(json.dumps(spec, ensure_ascii=False))
 subprocess.run(["node", str(ROOT / "tools/ig_carousel.mjs"), str(day / "cover-spec.json")], check=True, cwd=ROOT, capture_output=True)
 png = sorted((day / "tg").glob("*.png"))[0]
 print(json.dumps({**{k: v.get(k) for k in ("slug", "title", "brand", "industry", "country", "year", "dek", "agency", "production", "director", "awards", "sources", "yt", "channel")},
-                  "url": f"https://auramedia.uz/video/{v['slug']}/", "cover": str(png), "cover_title_used": spec["slides"][0]["title"], "left_after": len(left) - 1}, ensure_ascii=False, indent=1))
+                  "url": f"https://auramedia.uz/video/{v['slug']}/", "cover": str(png), "cover_title_used": spec["slides"][0]["bottom"], "left_after": len(left) - 1}, ensure_ascii=False, indent=1))
