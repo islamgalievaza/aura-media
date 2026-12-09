@@ -1,5 +1,5 @@
-// Картинки для соцсетей Aura Media. Действующий стиль — «Крючок» (09.12.2026): шаблоны hook, points, field, hnews, hquote, hframe, about —
-// поля и примеры в social/Стиль постов v3.0.md. Ниже — шаблоны прежнего стиля «Экран» (v2.0), оставлены для совместимости.
+// Картинки для соцсетей Aura Media. Действующий стиль — «Крючок A / Asterisk» (09.12.2026): шаблоны hook, points, field, hnews, hquote, hframe, about —
+// поля и примеры в social/Стиль постов v3.1.md. Цвета: красно-оранжевый #ea4a1f, жёлтый #f3c234, чёрный; капс — узкий Oswald 700. Ниже — шаблоны прежнего стиля «Экран» (v2.0), оставлены для совместимости.
 // Запуск: node tools/ig_carousel.mjs <описание.json>.  Размер: "size": [W, H] (по умолчанию 1080×1350).
 // Шаблоны «Экран» (кадр на весь пост, белый текст, паспорт кампании):
 //   {"type":"wcover","image":"кадр.jpg","title":"Агентство сделало X для бренда Y","pass":[["Бренд","…"],["Агентство","…"],["Страна","…"]],"label":"","pill":""}
@@ -29,6 +29,9 @@ const fonts = [400, 500, 600, 700].flatMap((w) => [
 const PF = (f) => fs.readFileSync(path.join(root, 'node_modules/@fontsource/playfair-display/files', f));
 try { fonts.push({ name: 'PFL', weight: 400, style: 'italic', data: PF('playfair-display-latin-400-italic.woff') }, { name: 'PFC', weight: 400, style: 'italic', data: PF('playfair-display-cyrillic-400-italic.woff') }); }
 catch { console.warn('⚠️ нет шрифта Playfair Display — выполни `npm ci` в папке проекта; курсив временно Inter Tight'); fonts.push({ name: 'PFL', weight: 400, style: 'italic', data: F('inter-tight-latin-400-normal.woff') }, { name: 'PFC', weight: 400, style: 'italic', data: F('inter-tight-cyrillic-400-normal.woff') }); }
+const OS = (f) => fs.readFileSync(path.join(root, 'node_modules/@fontsource/oswald/files', f));
+try { fonts.push({ name: 'OSL', weight: 700, data: OS('oswald-latin-700-normal.woff') }, { name: 'OSC', weight: 700, data: OS('oswald-cyrillic-700-normal.woff') }); }
+catch { console.warn('⚠️ нет шрифта Oswald — выполни `npm ci` в папке проекта; капс временно Inter Tight'); }
 for (const w of [800]) fonts.push({ name: 'ITL', weight: w, data: F(`inter-tight-latin-${w}-normal.woff`) }, { name: 'ITC', weight: w, data: F(`inter-tight-cyrillic-${w}-normal.woff`) });
 const spec = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
 const base = path.dirname(path.resolve(process.argv[2]));
@@ -127,19 +130,19 @@ function screen(s, k) {
       h('div', { background: C.brand, color: '#fff', fontSize: z(20), fontWeight: 600, letterSpacing: 2, textTransform: 'uppercase', padding: `${z(10)}px ${z(18)}px`, borderRadius: 40 }, s.button || 'Ссылка в профиле'))]);
 }
 
-// ---------- «Крючок» v1 (выбор Диеры 09.12.2026, синий акцент) ----------
+// ---------- «Крючок» A / Asterisk (выбор Диеры 09.12.2026: красно-оранжевый + жёлтый, узкий капс, вырезанный объект) ----------
 // Одна мысль: курсив (Playfair Display Italic) + огромное СЛОВО капсом (Inter Tight 800) + курсив. Зерно плёнки, внизу «логотип · сохрани · →».
 const HOOK = new Set(['hook', 'points', 'field', 'hnews', 'hquote', 'hframe', 'about']);
-const K = { blue: '#3d7bff', brand: '#004aad', yellow: '#f3c234', ink: '#141414', cream: '#f5efe2' };
+const K = { or: '#ea4a1f', blue: '#3d7bff', brand: '#ea4a1f', yellow: '#f3c234', ink: '#141414', cream: '#f5efe2' };
 const ARROW = (c) => 'data:image/svg+xml;base64,' + Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="34" height="14" viewBox="0 0 34 14"><path d="M0 7h31M25 1l7 6-7 6" fill="none" stroke="${c}" stroke-width="1.6"/></svg>`).toString('base64');
 const GRAIN = img64(path.join(root, 'tools/assets/grain.png'));
-const M = LAND ? { s: 0.8, top: 58, word: 170, bot: 44 } : TALL ? { s: 1, top: 78, word: 180, bot: 56 } : { s: W / 1080, top: 64, word: 250, bot: 46 };
+const M = LAND ? { s: 0.8, top: 58, word: 230, bot: 44 } : TALL ? { s: 1, top: 78, word: 180, bot: 56 } : { s: W / 1080, top: 64, word: 250, bot: 46 };
 const q = (v) => Math.round(v * M.s);
 const serif = (t, px, color = '#fff', extra = {}) => h('div', { fontFamily: 'PFL, PFC', fontStyle: 'italic', fontWeight: 400, fontSize: px, lineHeight: 1.12, color, whiteSpace: 'pre-wrap', ...extra }, t);
-const fit = (t, maxW, base) => Math.min(base, Math.floor(maxW / (Math.max(...String(t).split('\n').map((l) => l.length)) * 0.7)));
-const caps = (t, px, color, extra = {}) => h('div', { fontFamily: 'ITL, ITC', fontWeight: 800, textTransform: 'uppercase', fontSize: px, lineHeight: 0.88, letterSpacing: -px * 0.045, color, whiteSpace: 'pre-wrap', ...extra }, t);
-const acc = (c) => (c === 'yellow' ? K.yellow : K.blue);
-const grain = () => ({ type: 'img', props: { src: GRAIN, width: W, height: H, style: { position: 'absolute', left: 0, top: 0, width: W, height: H, opacity: 0.07, objectFit: 'cover' } } });
+const fit = (t, maxW, base) => Math.min(base, Math.floor(maxW / (Math.max(...String(t).split('\n').map((l) => l.length)) * 0.56)));
+const caps = (t, px, color, extra = {}) => h('div', { fontFamily: 'OSL, OSC, ITL, ITC', fontWeight: 700, textTransform: 'uppercase', fontSize: px, lineHeight: 0.92, letterSpacing: -px * 0.01, color, whiteSpace: 'pre-wrap', ...extra }, t);
+const acc = (c) => (c === 'yellow' ? K.yellow : c === 'blue' ? K.blue : K.or);
+const grain = () => ({ type: 'img', props: { src: GRAIN, width: W, height: H, style: { position: 'absolute', left: 0, top: 0, width: W, height: H, opacity: 0.1, objectFit: 'cover' } } });
 const hfoot = (dark) => (LAND || TALL) ? h('div', {}, '') : h('div', { position: 'absolute', left: q(48), right: q(48), bottom: q(40), justifyContent: 'space-between', alignItems: 'center', fontFamily: 'ITL, ITC', fontSize: q(19), fontWeight: 500, color: dark ? K.ink : '#fff', opacity: 0.85 },
   h('div', { alignItems: 'flex-end', gap: 7 }, { type: 'img', props: { src: dark ? LOGO_D : LOGO_L, width: q(96), height: q(24) } }, h('div', { fontSize: q(19), lineHeight: 1 }, 'media')),
   h('div', {}, 'сохрани'), { type: 'img', props: { src: ARROW(dark ? K.ink : '#fff'), width: q(34), height: q(14) } });
@@ -176,20 +179,24 @@ function hookSlide(s, k) {
       serif(`«${s.text}`, q(66), '#fff', { textAlign: 'center' }),
       caps(`${s.word}»`, fit(s.word + '»', W - 2 * q(60), q(150)), acc(s.color), { margin: `${q(14)}px 0` }),
       h('div', { fontSize: q(22), opacity: 0.7 }, s.source || ''))]);
-  if (s.type === 'about') return box(K.brand, [h('div', { position: 'absolute', left: 0, right: 0, top: 0, height: H, flexDirection: 'column', alignItems: 'center', justifyContent: 'center' },
-      serif(s.top || 'что такое', q(72), K.cream),
-      { type: 'img', props: { src: LOGO_L, width: q(600), height: q(150), style: { margin: `${q(24)}px 0` } } },
-      serif(s.bottom || 'реклама Центральной Азии —\nс именами тех, кто её сделал', q(44), K.cream, { textAlign: 'center' }))]);
+  if (s.type === 'about') return box(K.or, [h('div', { position: 'absolute', left: 0, right: 0, top: 0, height: H, flexDirection: 'column', alignItems: 'center', justifyContent: 'center' },
+      serif(s.top || 'что такое', q(72), K.ink),
+      { type: 'img', props: { src: LOGO_D, width: q(600), height: q(150), style: { margin: `${q(24)}px 0` } } },
+      serif(s.bottom || 'реклама Центральной Азии —\nс именами тех, кто её сделал', q(44), K.ink, { textAlign: 'center' }))], true);
   if (s.type === 'field') {
-    const bgc = s.bg === 'yellow' ? K.yellow : s.bg === 'blue' ? K.brand : K.ink, dark = s.bg === 'yellow';
-    const ink = dark ? K.ink : '#fff', ac = s.bg === 'yellow' ? K.brand : s.bg === 'blue' ? K.yellow : acc(s.color);
-    const left = s.align === 'left' || s.bg === 'dark' || !s.bg;
+    const bgc = s.bg === 'yellow' ? K.yellow : s.bg === 'orange' ? K.or : s.bg === 'blue' ? '#004aad' : K.ink, dark = s.bg === 'yellow';
+    const ink = dark ? K.ink : '#fff', ac = s.bg === 'yellow' ? K.or : (s.bg === 'orange' || s.bg === 'blue') ? K.yellow : acc(s.color);
+    const left = s.align === 'left' || (!s.cutout && (s.bg === 'dark' || !s.bg));
     const kids = [];
     if (s.top) kids.push(serif(s.top, q(M.top), ink, { marginBottom: -q(6) }));
+    // огромный курсив-заголовок, как «hello» / «The» у asterisk: "lead":"хлеб"
+    if (s.lead) kids.push(serif(s.lead, Math.min(q(LAND ? 170 : 210), fit(s.lead, W - 2 * L, q(210)) * 1.15), ink, { lineHeight: 0.95, marginBottom: q(4) }));
     if (s.caps) kids.push(caps(s.caps, fit(s.caps, W - 2 * L, q(118)), ink));
     if (s.word) kids.push(caps(s.word, fit(s.word, W - 2 * L, q(330)), ac));
     if (s.accent) kids.push(serif(s.accent, q(190), ac, { lineHeight: 1 }));
     if (s.bottom) kids.push(serif(s.bottom, q(44), ink, { marginTop: q(26) }));
+    // вырезанный объект в круге (патыр, продукт): "cutout":"файл.jpg", объект по центру кадра
+    if (s.cutout) { const cs = q(s.cutsize || (LAND ? 420 : 600)); kids.push({ type: 'img', props: { src: img64(path.resolve(base, s.cutout)), width: cs, height: cs, style: { width: cs, height: cs, borderRadius: cs, objectFit: 'cover', marginTop: q(40) } } }); }
     if (s.credit) kids.push(h('div', { marginTop: q(60), fontSize: q(26), fontWeight: 600, letterSpacing: 2, textTransform: 'uppercase', color: ink }, s.credit));
     if (s.source) kids.push(h('div', { marginTop: q(14), fontSize: q(22), color: dark ? 'rgba(20,20,20,0.6)' : 'rgba(255,255,255,0.55)' }, s.source));
     return box(bgc, [h('div', { position: 'absolute', left: L, right: L, top: 0, height: H, flexDirection: 'column', justifyContent: 'center', alignItems: left ? 'flex-start' : 'center', textAlign: left ? 'left' : 'center' }, ...kids)], dark);
