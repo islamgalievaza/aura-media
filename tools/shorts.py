@@ -124,7 +124,7 @@ def draft(folder):
     if cov:
         subprocess.run([str(pathlib.Path.home() / ".local/bin/ffmpeg"), "-loglevel", "error", "-y", "-i", str(cov), "-q:v", "3", str(img / "cover.jpg")], check=True)
         frames.append(os.path.relpath(img / "cover.jpg", q))
-    else: print("⚠️ нет cover.png в папке ролика — обложку v5.0 сделай до draft")
+    else: sys.exit("⛔ нет cover.png в папке ролика — без обложки в бот не отправляем (Диера 10.12.2026). Сделай concept 1080×1920 и повтори draft")
     d = [{"id": did, "kind": "instagram", "title": "Shorts: " + s["title"].replace(" #Shorts", ""),
           "images": frames,
           "text_html": f"{s['title'].replace(' #Shorts', '')}\n\n{s.get('desc', '')}\n\nОК — выйдет на YouTube Shorts, в Instagram Reels, Threads и Telegram-канал.".replace("\n\n\n\n", "\n\n")
