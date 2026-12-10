@@ -79,7 +79,8 @@ def log(slot, rid, sid, topic, hook="", hook_text=""):
     if hook and hook not in HOOKS: sys.exit(f"тип хука {hook}? есть: {', '.join(HOOKS)}")
     L = load_log()
     L.append({"date": datetime.date.today().isoformat(), "slot": slot, "rubric": rid, "short": sid, "topic": topic,
-              "planned": rubric_for(datetime.date.today(), slot), "hook": hook, "hook_text": hook_text})
+              "planned": rubric_for(datetime.date.today(), slot), "hook": hook, "hook_text": hook_text,
+              "order": (order_for(datetime.date.today(), "shorts-" + slot)[0] or {}).get("id", "")})
     LOG.write_text(json.dumps(L, ensure_ascii=False, indent=1), encoding="utf-8")
     print("записано:", rid, sid)
 
@@ -152,6 +153,14 @@ def report(days=7):
     if best: print("лучшие ролики:", "; ".join(f"{r['topic']} ({r['yt']}) — хук: «{r.get('hook_text') or '?'}»" for r in best))
     worst = sorted(pub, key=lambda r: r["yt"])[:3] if len(pub) > 5 else []
     if worst: print("худшие ролики:", "; ".join(f"{r['topic']} ({r['yt']}) — хук: «{r.get('hook_text') or '?'}»" for r in worst))
+    orr = [r for r in pub if r.get("order")]; base = [r["yt"] for r in pub if not r.get("order")]
+    if orr:
+        mb = statistics.median(base) if base else 0
+        print("Разборы из радара трендов (заказы редакции) против обычных роликов сетки:")
+        for r in orr:
+            k = f" ({r['yt'] / mb:.1f}× к обычным)" if mb else ""
+            print(f"  {r['topic']} — {r['yt']} просмотров{k}")
+        print(f"  медиана разборов: {statistics.median([r['yt'] for r in orr]):.0f}, обычных: {mb:.0f}")
     skipped = [r for r in rows if not r["published"]]
     if skipped: print("не вышли (❌ или ждут ОК):", "; ".join(r["topic"] for r in skipped))
 
