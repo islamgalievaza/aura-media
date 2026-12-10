@@ -1,0 +1,509 @@
+[
+ {
+  "file": "01.png",
+  "t": 5.12,
+  "shot": 0,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 30.6,
+  "crop": null
+ },
+ {
+  "file": "02.png",
+  "t": 0.24,
+  "shot": 1,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 22.5,
+  "crop": null
+ },
+ {
+  "file": "03.png",
+  "t": 0.24,
+  "shot": 1,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 22.74,
+  "crop": null
+ },
+ {
+  "file": "04.png",
+  "t": 1.78,
+  "shot": 1,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 22.979999999999997,
+  "crop": null
+ },
+ {
+  "file": "05.png",
+  "t": 0.24,
+  "shot": 2,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 19,
+  "crop": null
+ },
+ {
+  "file": "06.png",
+  "t": 0.24,
+  "shot": 2,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 19.24,
+  "crop": null
+ },
+ {
+  "file": "07.png",
+  "t": 0.24,
+  "shot": 2,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 19.479999999999997,
+  "crop": null
+ },
+ {
+  "file": "08.png",
+  "t": 0.24,
+  "shot": 2,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 19.719999999999995,
+  "crop": null
+ },
+ {
+  "file": "09.png",
+  "t": 0.24,
+  "shot": 2,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 19.959999999999994,
+  "crop": null
+ },
+ {
+  "file": "10.png",
+  "t": 0.24,
+  "shot": 2,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 20.199999999999992,
+  "crop": null
+ },
+ {
+  "file": "11.png",
+  "t": 2.92,
+  "shot": 2,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 20.43999999999999,
+  "crop": null
+ },
+ {
+  "file": "12.png",
+  "t": 0.24,
+  "shot": 3,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 28.2,
+  "crop": null
+ },
+ {
+  "file": "13.png",
+  "t": 0.24,
+  "shot": 3,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 28.439999999999998,
+  "crop": null
+ },
+ {
+  "file": "14.png",
+  "t": 0.24,
+  "shot": 3,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 28.679999999999996,
+  "crop": null
+ },
+ {
+  "file": "15.png",
+  "t": 0.24,
+  "shot": 3,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 28.919999999999995,
+  "crop": null
+ },
+ {
+  "file": "16.png",
+  "t": 2.6,
+  "shot": 3,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 29.159999999999993,
+  "crop": null
+ },
+ {
+  "file": "17.png",
+  "t": 0.24,
+  "shot": 4,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 36.9,
+  "crop": null
+ },
+ {
+  "file": "18.png",
+  "t": 0.24,
+  "shot": 4,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 37.14,
+  "crop": null
+ },
+ {
+  "file": "19.png",
+  "t": 0.24,
+  "shot": 4,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 37.38,
+  "crop": null
+ },
+ {
+  "file": "20.png",
+  "t": 0.24,
+  "shot": 4,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 37.620000000000005,
+  "crop": null
+ },
+ {
+  "file": "21.png",
+  "t": 1.62,
+  "shot": 4,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 37.86000000000001,
+  "crop": null
+ },
+ {
+  "file": "22.png",
+  "t": 0.24,
+  "shot": 5,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 77,
+  "crop": null
+ },
+ {
+  "file": "23.png",
+  "t": 0.24,
+  "shot": 5,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 77.24,
+  "crop": null
+ },
+ {
+  "file": "24.png",
+  "t": 0.24,
+  "shot": 5,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 77.47999999999999,
+  "crop": null
+ },
+ {
+  "file": "25.png",
+  "t": 0.24,
+  "shot": 5,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 77.71999999999998,
+  "crop": null
+ },
+ {
+  "file": "26.png",
+  "t": 0.24,
+  "shot": 5,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 77.95999999999998,
+  "crop": null
+ },
+ {
+  "file": "27.png",
+  "t": 1.62,
+  "shot": 5,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 78.19999999999997,
+  "crop": null
+ },
+ {
+  "file": "28.png",
+  "t": 0.24,
+  "shot": 6,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 63.9,
+  "crop": null
+ },
+ {
+  "file": "29.png",
+  "t": 0.24,
+  "shot": 6,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 64.14,
+  "crop": null
+ },
+ {
+  "file": "30.png",
+  "t": 0.24,
+  "shot": 6,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 64.38,
+  "crop": null
+ },
+ {
+  "file": "31.png",
+  "t": 2.52,
+  "shot": 6,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 64.61999999999999,
+  "crop": null
+ },
+ {
+  "file": "32.png",
+  "t": 0.24,
+  "shot": 7,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 39.9,
+  "crop": null
+ },
+ {
+  "file": "33.png",
+  "t": 0.24,
+  "shot": 7,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 40.14,
+  "crop": null
+ },
+ {
+  "file": "34.png",
+  "t": 0.24,
+  "shot": 7,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 40.38,
+  "crop": null
+ },
+ {
+  "file": "35.png",
+  "t": 0.24,
+  "shot": 7,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 40.620000000000005,
+  "crop": null
+ },
+ {
+  "file": "36.png",
+  "t": 1.46,
+  "shot": 7,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 40.86000000000001,
+  "crop": null
+ },
+ {
+  "file": "37.png",
+  "t": 0.24,
+  "shot": 8,
+  "zoom": 1.06
+ },
+ {
+  "file": "38.png",
+  "t": 0.24,
+  "shot": 8,
+  "zoom": 1.06
+ },
+ {
+  "file": "39.png",
+  "t": 0.24,
+  "shot": 8,
+  "zoom": 1.06
+ },
+ {
+  "file": "40.png",
+  "t": 0.24,
+  "shot": 8,
+  "zoom": 1.06
+ },
+ {
+  "file": "41.png",
+  "t": 2.88,
+  "shot": 8,
+  "zoom": 1.06
+ },
+ {
+  "file": "42.png",
+  "t": 0.24,
+  "shot": 9,
+  "zoom": 1.06
+ },
+ {
+  "file": "43.png",
+  "t": 0.24,
+  "shot": 9,
+  "zoom": 1.06
+ },
+ {
+  "file": "44.png",
+  "t": 0.24,
+  "shot": 9,
+  "zoom": 1.06
+ },
+ {
+  "file": "45.png",
+  "t": 0.24,
+  "shot": 9,
+  "zoom": 1.06
+ },
+ {
+  "file": "46.png",
+  "t": 0.24,
+  "shot": 9,
+  "zoom": 1.06
+ },
+ {
+  "file": "47.png",
+  "t": 0.24,
+  "shot": 9,
+  "zoom": 1.06
+ },
+ {
+  "file": "48.png",
+  "t": 3.4,
+  "shot": 9,
+  "zoom": 1.06
+ },
+ {
+  "file": "49.png",
+  "t": 0.24,
+  "shot": 10,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 76,
+  "crop": null
+ },
+ {
+  "file": "50.png",
+  "t": 0.24,
+  "shot": 10,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 76.24,
+  "crop": null
+ },
+ {
+  "file": "51.png",
+  "t": 0.24,
+  "shot": 10,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 76.47999999999999,
+  "crop": null
+ },
+ {
+  "file": "52.png",
+  "t": 0.24,
+  "shot": 10,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 76.71999999999998,
+  "crop": null
+ },
+ {
+  "file": "53.png",
+  "t": 1.64,
+  "shot": 10,
+  "zoom": 1.06,
+  "video": "/Users/dayana/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+  "start": 76.95999999999998,
+  "crop": null
+ },
+ {
+  "file": "54.png",
+  "t": 0.24,
+  "shot": 11,
+  "zoom": 1.06
+ },
+ {
+  "file": "55.png",
+  "t": 0.24,
+  "shot": 11,
+  "zoom": 1.06
+ },
+ {
+  "file": "56.png",
+  "t": 0.24,
+  "shot": 11,
+  "zoom": 1.06
+ },
+ {
+  "file": "57.png",
+  "t": 0.24,
+  "shot": 11,
+  "zoom": 1.06
+ },
+ {
+  "file": "58.png",
+  "t": 0.24,
+  "shot": 11,
+  "zoom": 1.06
+ },
+ {
+  "file": "59.png",
+  "t": 0.24,
+  "shot": 11,
+  "zoom": 1.06
+ },
+ {
+  "file": "60.png",
+  "t": 0.24,
+  "shot": 11,
+  "zoom": 1.06
+ },
+ {
+  "file": "61.png",
+  "t": 0.24,
+  "shot": 11,
+  "zoom": 1.06
+ },
+ {
+  "file": "62.png",
+  "t": 0.24,
+  "shot": 11,
+  "zoom": 1.06
+ },
+ {
+  "file": "63.png",
+  "t": 0.24,
+  "shot": 11,
+  "zoom": 1.06
+ },
+ {
+  "file": "64.png",
+  "t": 3.2,
+  "shot": 11,
+  "zoom": 1.06
+ }
+]

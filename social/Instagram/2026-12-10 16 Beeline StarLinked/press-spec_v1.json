@@ -1,0 +1,108 @@
+{
+ "out": "press",
+ "style": "ref",
+ "mood": "cinema",
+ "kicker": "КТО СНЯЛ · КАЗАХСТАН",
+ "rubric_name": "Кто снял",
+ "voice": "voice/dayana-1.mp3",
+ "voice_delay": 0.2,
+ "hook": "контраст",
+ "sources": [
+  "https://www.youtube.com/watch?v=845SGilXFjI",
+  "https://auramedia.uz/video/beeline-kazakhstan-starlinked-billboards-keys-845s/"
+ ],
+ "shots": [
+  {
+   "video": "~/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+   "start": 42.6,
+   "big": "СИГНАЛ\nВ КОСМОС",
+   "cap": "Beeline Kazakhstan продлил полоску сигнала с билборда в небо",
+   "t": 5.12,
+   "at": "top"
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+   "start": 22.5,
+   "big": "КТО СНЯЛ",
+   "cap": "рубрика Aura Media",
+   "t": 2.26,
+   "at": "top"
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+   "start": 19.0,
+   "big": "STARLINK",
+   "cap": "первая в стране мобильная связь через спутники",
+   "t": 4.36,
+   "at": "top"
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+   "start": 27.6,
+   "big": "ПРОЖЕКТОР",
+   "cap": "на билборды с индикатором сигнала",
+   "t": 3.56,
+   "at": "top"
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+   "start": 35.5,
+   "big": "ЛУЧ\nВ НЕБО",
+   "cap": "ночью луч продолжал полоску вверх",
+   "t": 2.58,
+   "at": "top"
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+   "start": 77.6,
+   "big": "ОТОВСЮДУ",
+   "cap": "луч видно из любой точки города",
+   "t": 2.82,
+   "at": "top"
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+   "start": 64.4,
+   "big": "НА КАМЕРУ",
+   "cap": "прохожие останавливались и снимали",
+   "t": 3.24,
+   "at": "top"
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+   "start": 31.5,
+   "big": "ИСТОРИЯ",
+   "cap": "а начинается кейс с истории",
+   "t": 2.42,
+   "at": "top"
+  },
+  {
+   "type": "field",
+   "color": "orange",
+   "big": "БАЙКОНУР",
+   "cap": "первый космодром построили в Казахстане",
+   "t": 3.84
+  },
+  {
+   "type": "field",
+   "color": "yellow",
+   "big": "3 МЛН",
+   "cap": "подписок за месяц · по данным кейса",
+   "t": 4.84
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/845SGilXFjI.mp4",
+   "start": 76.0,
+   "big": "GFORCE\nGREY",
+   "cap": "агентство · идея и кейс",
+   "t": 2.6,
+   "at": "top"
+  },
+  {
+   "type": "end",
+   "line": "мы следим за всей рекламой Центральной Азии. Подписывайтесь на Aura Media",
+   "t": 5.6
+  }
+ ],
+ "rubric": "Кто снял · №000"
+}

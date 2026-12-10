@@ -48,5 +48,16 @@
   "planned": "hr",
   "hook": "контраст",
   "hook_text": "Уже завтра Алиф начинает распродажу, где скидку дают не на товар, а на рассрочку."
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "16",
+  "rubric": "who",
+  "short": "short-2026-12-10-16-beeline-starlinked",
+  "topic": "Beeline Kazakhstan: StarLinked Billboards, агентство GForce Grey",
+  "planned": "who",
+  "hook": "контраст",
+  "hook_text": "Билайн в Казахстане провёл полоску сигнала с билборда прямо в космос.",
+  "order": ""
  }
 ]
