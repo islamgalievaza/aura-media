@@ -30,6 +30,45 @@ const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 const KIND: Record<string, string> = { telegram: "Пост в Telegram", instagram: "Пост в Instagram", article: "Статья на сайт", threads: "Пост в Threads", comments: "Комментарии" };
 const STATUS: Record<string, string> = { sent: "ждёт решения", approved: "согласовано", publishing: "публикуется", published: "опубликовано", needs_edit: "на правке", rejected: "отклонено" };
 
+// ── Автовыкладка без ОК (решение Азамата 10.12.2026: «как у Formada, кнопки ОК не надо»). Настройка autopub = "on".
+// У черновика время выхода due:<id>: ролик short-<дата>-<12|16|20>-… — в свой эфир; tg-brief — 08:30, tg-num — 16:00, tg-eve — 20:00 своей даты;
+// остальное — сразу. pubTick (каждые 5 минут) сам выкладывает всё, чему пришло время; редакторам — превью «выйдет сам» и «вышло».
+const autoOn = async () => (await setting("autopub")) === "on";
+function dueOf(d: any): Date {
+  const now = new Date(); const id = String(d.id);
+  const day = id.match(/(\d{4}-\d{2}-\d{2})/)?.[1];
+  let hm: string | null = null;
+  if (/^tg-brief-/.test(id)) hm = "08:30"; else if (/^tg-num-/.test(id)) hm = "16:00"; else if (/^tg-eve-/.test(id)) hm = "20:00";
+  else if (d.kind === "instagram") { const h = id.match(/\d{4}-\d{2}-\d{2}-(12|16|20)(?:-|$)/)?.[1]; if (h) hm = `${h}:00`; }
+  if (!day || !hm) return now;
+  const t = new Date(`${day}T${hm}:00+05:00`);
+  return t > now ? t : now;
+}
+const hhmm = (t: Date) => { const z = new Date(t.getTime() + 5 * 3600e3); const n = new Date(Date.now() + 5 * 3600e3);
+  const dd = z.toISOString().slice(0, 10) === n.toISOString().slice(0, 10) ? "" : ` ${z.toISOString().slice(8, 10)}.${z.toISOString().slice(5, 7)}`;
+  return z.toISOString().slice(11, 16) + dd; };
+async function schedule(d: any) {
+  if (!(await autoOn()) || d.kind === "article") return;
+  const t = await setting(`due:${d.id}`); if (!t) await setSetting(`due:${d.id}`, dueOf(d).toISOString());
+}
+async function autoTick() {
+  if (!(await autoOn())) return [];
+  const now = new Date().toISOString(); const out: string[] = [];
+  const list = await sql`select d.* from aura.drafts d join aura.settings s on s.key = 'due:' || d.id where d.status = 'sent' and s.value <> '' and s.value <= ${now} order by s.value`;
+  for (const d of list) {
+    await sql`update aura.settings set value = '' where key = ${"due:" + d.id}`;
+    const res = await approve(d, "auto"); out.push(`${d.id}: ${res}`);
+    const fresh = await getDraft(d.id);
+    if (d.kind === "telegram" && fresh?.status === "published") {
+      const ch = (await setting("channel"))!.replace("@", "");
+      for (const c of await reviewers()) await tg("sendMessage", { chat_id: c, text: `🚀 Вышло в канал: «${esc(d.title)}»\nhttps://t.me/${ch}/${fresh.published_message_id}`, link_preview_options: { is_disabled: true } });
+    } else if (d.kind !== "instagram" || !(d.images || []).some(isVideo)) {
+      for (const c of await reviewers()) await tg("sendMessage", { chat_id: c, text: `🤖 Автовыкладка: «${esc(d.title)}» — ${esc(res)}` });
+    }
+  }
+  return out;
+}
+
 function keyboard(d: any) {
   return { inline_keyboard: [
     [{ text: "✅ ОК", callback_data: `ok:${d.id}` }, { text: "✏️ На правку", callback_data: `edit:${d.id}` }],
@@ -57,7 +96,11 @@ const coverOf = (d: any) => (d.images || []).find((u: string) => /\/cover\.(jpg|
 
 // Материал приходит редактору так, как его увидят читатели: Reels — видео, пост — картинка с подписью, карусель — альбом.
 async function sendReview(d: any, only?: string[]) {
-  const head = `📝 <b>На согласование</b> · ${KIND[d.kind]}\n\n<b>${esc(d.title)}</b>\n\n`;
+  const due = await setting(`due:${d.id}`); const auto = !!due && (await autoOn());
+  const LBL = auto ? `🗓 <b>Выйдет сам в ${hhmm(new Date(due!))}</b>` : `📝 <b>На согласование</b>`;
+  const kb = auto ? { inline_keyboard: [[{ text: `⏳ Выйдет сам в ${hhmm(new Date(due!))}`, callback_data: "noop" }],
+    [{ text: "⛔ Не выкладывать", callback_data: `stop:${d.id}` }, { text: "📖 Открыть", web_app: { url: `${MINIAPP}?id=${encodeURIComponent(d.id)}` } }]] } : keyboard(d);
+  const head = `${LBL} · ${KIND[d.kind]}\n\n<b>${esc(d.title)}</b>\n\n`;
   let preview = d.kind === "article" ? (d.text_html || "") + "\n\nПолный текст — кнопка «Открыть полностью»."
     : d.kind === "threads" ? thPreview(d) : d.kind === "comments" ? cmPreview(d) : d.text_html || "";
   if ((head + preview).length > 3800) preview = preview.slice(0, 3500) + "…\n\nДальше — «Открыть полностью».";
@@ -66,21 +109,21 @@ async function sendReview(d: any, only?: string[]) {
   for (const chat of only ?? await reviewers()) {
     let m: any = null;
     if (d.kind === "instagram" && video) {
-      const cap = `🎬 <b>На согласование</b> · Reels / Shorts\n\n<b>${esc(d.title)}</b>\n\n${preview}`;
+      const cap = `${auto ? "🎬 " + LBL : "🎬 <b>На согласование</b>"} · Reels / Shorts\n\n<b>${esc(d.title)}</b>\n\n${preview}`;
       const cover = coverOf(d);
       if (cover) await tg("sendPhoto", { chat_id: chat, photo: cover, caption: "🖼 Обложка ролика — так он будет выглядеть в ленте" });
       else await tg("sendMessage", { chat_id: chat, text: "⚠️ Ролик пришёл без своей обложки (стиль v5.0)" });
-      m = await tgVideo(chat, video, cap.length <= 1024 ? cap : cap.slice(0, 1000) + "…", keyboard(d), cover);
+      m = await tgVideo(chat, video, cap.length <= 1024 ? cap : cap.slice(0, 1000) + "…", kb, cover);
     } else if (d.kind === "instagram" && photos.length) {
       const cap = (d.text_html || "").replace(/<[^>]+>/g, "");
       await tg("sendMediaGroup", { chat_id: chat, media: photos.slice(0, 10).map((u, i) => ({ type: "photo", media: u, ...(i === 0 && cap.length <= 1024 ? { caption: cap } : {}) })) });
     } else if (d.kind === "telegram" && d.photo_url && preview.length <= 1024) {
-      await tg("sendMessage", { chat_id: chat, text: `📝 <b>На согласование</b> · ${KIND[d.kind]} — так он выйдет в канале:`, parse_mode: "HTML" });
-      m = await tg("sendPhoto", { chat_id: chat, photo: d.photo_url, caption: preview, parse_mode: "HTML", reply_markup: keyboard(d) });
+      await tg("sendMessage", { chat_id: chat, text: `${LBL} · ${KIND[d.kind]} — так он выйдет в канале:`, parse_mode: "HTML" });
+      m = await tg("sendPhoto", { chat_id: chat, photo: d.photo_url, caption: preview, parse_mode: "HTML", reply_markup: kb });
     } else if (d.photo_url) {
       await tg("sendPhoto", { chat_id: chat, photo: d.photo_url });
     }
-    if (!m?.ok) m = await tg("sendMessage", { chat_id: chat, text: head + preview, parse_mode: "HTML", link_preview_options: { is_disabled: true }, reply_markup: keyboard(d) });
+    if (!m?.ok) m = await tg("sendMessage", { chat_id: chat, text: head + preview, parse_mode: "HTML", link_preview_options: { is_disabled: true }, reply_markup: kb });
     if (m.ok) await sql`update aura.drafts set review_chat_id = ${chat}, review_message_id = ${m.result.message_id},
       review_msgs = review_msgs || ${sql.json([{ chat: Number(chat), mid: m.result.message_id }])} where id = ${d.id}`;
   }
@@ -320,6 +363,7 @@ async function pubTick() {
   if (!got.length) return { ok: true, busy: true };
   const report: any[] = [];
   try {
+    const autod = await autoTick(); if (autod.length) report.push({ auto: autod });
     const t0 = Date.now();
     for (let round = 0; round < 8; round++) {
       const list = await sql`select d.* from aura.drafts d join aura.settings s on s.key = 'pub:' || d.id where d.status = 'approved' order by d.updated_at`;
@@ -370,6 +414,14 @@ async function onUpdate(u: any) {
     if (act === "noop") return tg("answerCallbackQuery", { callback_query_id: cq.id });
     const d = await getDraft(id);
     if (!d) return tg("answerCallbackQuery", { callback_query_id: cq.id, text: "Черновик не найден" });
+    if (act === "stop") {
+      if (d.status !== "sent") return tg("answerCallbackQuery", { callback_query_id: cq.id, text: "Уже " + (STATUS[d.status] || d.status) });
+      await sql`update aura.drafts set status = 'rejected', updated_at = now() where id = ${d.id}`;
+      await sql`update aura.settings set value = '' where key = ${"due:" + d.id}`;
+      await finishButtons(d, "⛔ Не выйдет — остановлено");
+      await notifyOthers(chat, `⛔ ${esc(nameOf(cq.from))} остановил(а): «${esc(d.title)}» не выйдет.`);
+      return tg("answerCallbackQuery", { callback_query_id: cq.id, text: "Остановлено, не выйдет" });
+    }
     if (act === "ok") {
       const res = await approve(d, chat);
       await notifyOthers(chat, `✅ ${esc(nameOf(cq.from))}: «${esc(d.title)}» — ${res.toLowerCase()}.`);
@@ -445,6 +497,7 @@ async function syncQueue() {
         values (${d.id}, ${d.kind}, ${d.title}, ${d.text_html ?? null}, ${d.body_html ?? null}, ${d.photo_url}, ${sql.json(d.images)}, ${d.link ?? null}, 'sent', ${h})
         on conflict (id) do update set kind = excluded.kind, title = excluded.title, text_html = excluded.text_html, body_html = excluded.body_html,
           photo_url = excluded.photo_url, images = excluded.images, link = excluded.link, status = 'sent', src_hash = excluded.src_hash, updated_at = now()`;
+      await schedule(await getDraft(d.id));
       await sendReview(await getDraft(d.id));
       done.push(d.id);
     }
@@ -529,6 +582,7 @@ Deno.serve(async (req) => {
         values (${b.id}, ${b.kind}, ${b.title}, ${b.text_html ?? null}, ${b.body_html ?? null}, ${b.photo_url ?? null}, ${sql.json(b.images ?? [])}, ${b.link ?? null}, 'sent')
         on conflict (id) do update set kind = excluded.kind, title = excluded.title, text_html = excluded.text_html, body_html = excluded.body_html,
           photo_url = excluded.photo_url, images = excluded.images, link = excluded.link, status = 'sent', updated_at = now()`;
+      await schedule(await getDraft(b.id));
       await sendReview(await getDraft(b.id));
       return json({ ok: true });
     }
