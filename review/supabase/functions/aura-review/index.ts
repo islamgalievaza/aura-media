@@ -51,13 +51,37 @@ async function schedule(d: any) {
   if (!(await autoOn()) || /^temy-/.test(String(d.id))) return;   // «Темы дня» — подборка для редакторов, не публикация
   const t = await setting(`due:${d.id}`); if (!t) await setSetting(`due:${d.id}`, dueOf(d).toISOString());
 }
+// Разбор охватов 10.12.2026: второй и третий ролик, вышедшие в те же минуты, получают охват 2–10 вместо 70–170,
+// а повторная заливка того же ролика (v2, v3) — дубль, за который YouTube режет показы. Поэтому:
+// не больше одного ролика за 40 минут и никогда — второй версии уже вышедшего ролика.
+const baseId = (id: string) => String(id).replace(/-v\d+$/, "");
+async function reelGate(d: any): Promise<string | null> {
+  if (!(d.kind === "instagram" && (d.images || []).some(isVideo))) return null;
+  const b = baseId(d.id);
+  const twin = await sql`select id from aura.drafts where id <> ${d.id} and (id = ${b} or id ~ ${"^" + b.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "-v[0-9]+$"}) and status in ('published', 'approved', 'publishing') limit 1`;
+  if (twin.length) return "dup:" + twin[0].id;
+  const recent = await sql`select d.id from aura.drafts d join aura.settings s on s.key = 'pub:' || d.id
+    where d.status in ('approved', 'publishing', 'published') and d.updated_at > now() - interval '40 minutes' and d.kind = 'instagram' limit 1`;
+  return recent.length ? "wait" : null;
+}
 async function autoTick() {
   if (!(await autoOn())) return [];
   const now = new Date().toISOString(); const out: string[] = [];
   const list = await sql`select d.* from aura.drafts d join aura.settings s on s.key = 'due:' || d.id where d.status = 'sent' and s.value <> '' and s.value <= ${now} order by s.value`;
+  let reelGone = false;
   for (const d of list) {
+    const gate = await reelGate(d);
+    if (gate?.startsWith("dup:")) {
+      await sql`update aura.drafts set status = 'rejected', updated_at = now() where id = ${d.id}`;
+      await sql`update aura.settings set value = '' where key = ${"due:" + d.id}`;
+      await finishButtons(d, "⛔ Не выложено: другая версия уже вышла");
+      for (const c of await reviewers()) await tg("sendMessage", { chat_id: c, text: `⛔ «${esc(d.title)}» не выложен: другая версия этого ролика уже вышла (${esc(gate.slice(4))}). Повторная заливка = дубль, за него YouTube и Instagram режут охват.` });
+      out.push(`${d.id}: дубль, не выкладываю`); continue;
+    }
+    if (gate === "wait" || (reelGone && (d.images || []).some(isVideo))) { out.push(`${d.id}: жду 40 мин после прошлого ролика`); continue; }
     await sql`update aura.settings set value = '' where key = ${"due:" + d.id}`;
     const res = await approve(d, "auto"); out.push(`${d.id}: ${res}`);
+    if ((d.images || []).some(isVideo)) reelGone = true;
     const fresh = await getDraft(d.id);
     if (d.kind === "telegram" && fresh?.status === "published") {
       const ch = (await setting("channel"))!.replace("@", "");
