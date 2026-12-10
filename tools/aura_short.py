@@ -106,12 +106,13 @@ def frame_box(sh):
         col = {"left": L, "right": R, "top": 300}
         cap = {"left": L, "right": R, "top": y + bh - 190, "align": "left", "size": 52}
     else:         # широкий или квадратный: снизу (текст сверху) или сверху (текст снизу)
-        bw = 950; bh = int(bw / a) // 2 * 2
-        if bh > 620: bh = 620; bw = int(bh * a) // 2 * 2
+        bw = 1080; bh = int(bw / a) // 2 * 2          # широкий — во всю ширину экрана, крупно
+        if bh > 700: bh = 700; bw = int(bh * a) // 2 * 2
         x = (1080 - bw) // 2 // 2 * 2
         if pos == "top":
             y = 300; col = {"left": 76, "right": 76, "top": y + bh + 50}; cap = {"top": 1250}
             return (x, y, bw, bh), col, cap
+        y = 1210 - bh
         col = {"left": 76, "right": 76, "top": 300}
         cap = {"top": 1250}
     return (x, y, bw, bh), col, cap
@@ -215,13 +216,13 @@ def base_args(sh, d):
     if sh.get("type") == "clip":
         return ["-f", "lavfi", "-i", f"color=c={SHADE}:s=1080x1920:r={FPS}:d={d}", "-ss", str(sh["start"]), "-t", str(d), "-i", str(P(sh["video"]))], \
             f"[1:v]scale=1080:-2,fps={FPS},setsar=1[cv];[0:v][cv]overlay=0:(H-h)/2+20:shortest=1,setsar=1"
-    if sh.get("image"):
-        return ["-loop", "1", "-t", str(d), "-i", str(P(sh["image"]))], f"[0:v]{cover},fps={FPS}" + (f",{DUO}" if sh.get("duo") else "") + ",setsar=1"
     if sh.get("_box"):   # реклама в рамке в родном цвете, вокруг — её кадр в тёмном размытом дуотоне
         (x, y, bw, bh), _, _ = sh["_box"]
         inp = ["-loop", "1", "-t", str(d + 0.1), "-i", str(P(sh["image"]))] if sh.get("image") else ["-ss", str(sh.get("start", 0)), "-t", str(d + 0.1), "-i", str(P(sh["video"]))]
         return inp, (f"[0:v]fps={FPS},split=2[ga][gb];[ga]{cover},{DUO},boxblur=18:2,eq=brightness=-0.22[gg];[gb]scale={bw}:{bh}:flags=lanczos,setsar=1[gf];"
                      f"[gg][gf]overlay={x}:{y},drawbox=x={x - 3}:y={y - 3}:w={bw + 6}:h={bh + 6}:color=0x9cc0ff@0.55:t=3,trim=duration={d},setpts=PTS-STARTPTS,setsar=1")
+    if sh.get("image"):
+        return ["-loop", "1", "-t", str(d), "-i", str(P(sh["image"]))], f"[0:v]{cover},fps={FPS}" + (f",{DUO}" if sh.get("duo") else "") + ",setsar=1"
     return ["-ss", str(sh.get("start", 0)), "-t", str(d + 0.1), "-i", str(P(sh["video"]))], f"[0:v]{cover},fps={FPS}" + (f",{DUO}" if sh.get("duo") else "") + f",trim=duration={d},setpts=PTS-STARTPTS,setsar=1"
 
 clips = []

@@ -1,0 +1,191 @@
+{
+ "mood": "cinema",
+ "tempo": 1.0,
+ "cap_fix": {
+  "Кока-Кола": "Coca-Cola",
+  "Кока-Колы": "Coca-Cola",
+  "Телеграм-канале": "Телеграм-канале"
+ },
+ "segments": [
+  {
+   "voice": "voice/dayana-1.mp3",
+   "shots": [
+    {
+     "image": "img/penguins.jpg",
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Угадай бренд"
+      },
+      {
+       "k": "big",
+       "text": "Чья это *реклама?*"
+      },
+      {
+       "k": "sub",
+       "text": "Подсказка 1: пингвины смотрят на огни"
+      }
+     ]
+    },
+    {
+     "from": "тюлени",
+     "image": "img/seals.jpg",
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Угадай бренд"
+      },
+      {
+       "k": "big",
+       "text": "Подсказка *2*"
+      },
+      {
+       "k": "sub",
+       "text": "Тюлени встречают колонну с моря"
+      }
+     ]
+    },
+    {
+     "from": "щенки",
+     "image": "img/puppies.jpg",
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Угадай бренд"
+      },
+      {
+       "k": "big",
+       "text": "Подсказка *3*"
+      },
+      {
+       "k": "sub",
+       "text": "Щенки ждут у окна"
+      }
+     ]
+    },
+    {
+     "from": "к",
+     "image": "img/penguins.jpg",
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Угадай бренд"
+      },
+      {
+       "k": "big",
+       "text": "Колонна *в огнях*"
+      },
+      {
+       "k": "sub",
+       "text": "Каждую зиму — одни и те же грузовики"
+      }
+     ]
+    },
+    {
+     "from": "думайте",
+     "type": "field",
+     "color": "blue",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Угадай бренд"
+      },
+      {
+       "k": "big",
+       "text": "Ваш *ответ?*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pause": 3,
+   "text": [
+    {
+     "k": "rub",
+     "text": "Угадай бренд"
+    },
+    {
+     "k": "big",
+     "text": "Думайте…"
+    }
+   ]
+  },
+  {
+   "voice": "voice/dayana-2.mp3",
+   "shots": [
+    {
+     "image": "img/truck.jpg",
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Ответ"
+      },
+      {
+       "k": "big",
+       "text": "*Coca-Cola*"
+      },
+      {
+       "k": "src",
+       "text": "«Holidays Are Coming» · «Праздник к нам приходит»"
+      }
+     ]
+    },
+    {
+     "from": "грузовики",
+     "image": "img/truck-1995c.jpg",
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "С 1995 года"
+      },
+      {
+       "k": "big",
+       "text": "*31* год"
+      },
+      {
+       "k": "src",
+       "text": "Ролик 1995 года — агентство W.B. Doner. Источник: The Drum"
+      }
+     ]
+    },
+    {
+     "from": "в#2",
+     "image": "img/truck.jpg",
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "2024 и 2025"
+      },
+      {
+       "k": "big",
+       "text": "Сделано *нейросетью*"
+      },
+      {
+       "k": "src",
+       "text": "Источник: NBC News, ноябрь 2025"
+      }
+     ]
+    },
+    {
+     "from": "разборы",
+     "type": "pack"
+    }
+   ]
+  }
+ ]
+}
