@@ -127,7 +127,7 @@ def draft(folder):
     else: sys.exit("⛔ нет cover.png в папке ролика — без обложки в бот не отправляем (Диера 10.12.2026). Сделай duo 1080×1920 (Стиль постов v6.0) и повтори draft")
     d = [{"id": did, "kind": "instagram", "title": "Shorts: " + s["title"].replace(" #Shorts", ""),
           "images": frames,
-          "text_html": f"{s['title'].replace(' #Shorts', '')}\n\n{s.get('desc', '')}\n\nОК — выйдет на YouTube Shorts, в Instagram Reels, Threads и Telegram-канал.".replace("\n\n\n\n", "\n\n")
+          "text_html": f"{s['title'].replace(' #Shorts', '')}\n\n{s.get('desc', '')}\n\nОК — выйдет на YouTube Shorts и в Instagram Reels.".replace("\n\n\n\n", "\n\n")
               + (f"\nСмотреть на YouTube (пока скрыт): https://youtube.com/shorts/{s['video']}" if s["video"] else "")}]
     p = q / f"{did}.json"; p.write_text(json.dumps(d, ensure_ascii=False, indent=1))
     print("черновик:", p.relative_to(ROOT), "— сделай commit и push, бот получит его через минуту")
