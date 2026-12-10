@@ -5,8 +5,8 @@
   python3 -I tools/auto_video_day.py done <slug> — отметить ролик как опубликованный
 
 Порядок: сначала ролики с наградами и известным агентством, потом свежие по году. Уже опубликованные —
-social/auto/posted.json. Обложка: social/auto/video-day/<дата>/tg/*.png (запасная обложка hook; задача заменяет её на concept по «Стилю постов v5.0»)."""
-import datetime, json, glob, pathlib, subprocess, sys, urllib.request
+social/auto/posted.json. Обложка: social/auto/video-day/<дата>/tg/*.png (шаблон duo plain «Классика» v6.0 — сам, без Higgsfield)."""
+import re, datetime, json, glob, pathlib, subprocess, sys, urllib.request
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 POSTED = ROOT / "social/auto/posted.json"
 posted = json.loads(POSTED.read_text()) if POSTED.exists() else {"videos": []}
@@ -34,9 +34,11 @@ for q in ("maxresdefault", "maxres2", "sddefault", "hqdefault"):
 by = [x for x in (v.get("agency"), v.get("production")) if x]
 sub = (("Агентство " + by[0].split("(")[0].strip()) if by else v["brand"]) + (f" · {v['awards'].split(';')[0].strip()}" if v.get("awards") else "")
 pas = [["Бренд", v["brand"]]] + ([["Агентство", by[0].split("(")[0].strip()[:28]]] if by else []) + (lambda a: [["Награда" if any(w in a.lower() for w in ("золот", "серебр", "бронз", "гран-при")) else "Фестиваль", a[:30]]] if a and "заявк" not in a.lower() else ([["Страна", v["country"]]] if v.get("country") else []))((v.get("awards") or "").split(";")[0].strip())
-# стиль «Крючок» (09.12.2026): курсив «ролик дня» + БРЕНД капсом синим + курсив с названием и агентством
 bottom = v["title"][:60] + (f"\nагентство {by[0].split('(')[0].strip()}" if by else "")
-spec = {"out": "tg", "size": [1280, 720], "slides": [{"type": "hook", "image": "cover.jpg", "top": "ролик дня", "word": v["brand"][:14], "bottom": bottom, "title": f"{v['brand']}: {v['title']}"[:90], "pass": pas}]}
+# Telegram — «Классика» (v6.0, 10.12.2026): настоящий кадр в родном цвете + белый заголовок «Бренд: название», без синего
+ttl = v["title"] if v["title"].lower().startswith(v["brand"].lower()) else f"{v['brand']}: {v['title']}"
+ttl = re.sub(r"\s*\((case study|кейс)\)", "", ttl, flags=re.I); ttl = re.sub(r"\s+20\d\d\s*$", "", ttl).replace(" - ", ": ", 1).strip()
+spec = {"out": "tg", "size": [1280, 720], "slides": [{"type": "duo", "plain": True, "image": "cover.jpg", "rubric": "Ролик дня", "title": ttl[:80], "sub": sub[:70], "bottom": ttl[:80], "pass": pas}]}
 (day / "cover-spec.json").write_text(json.dumps(spec, ensure_ascii=False))
 subprocess.run(["node", str(ROOT / "tools/ig_carousel.mjs"), str(day / "cover-spec.json")], check=True, cwd=ROOT, capture_output=True)
 png = sorted((day / "tg").glob("*.png"))[0]

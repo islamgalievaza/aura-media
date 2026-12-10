@@ -118,13 +118,13 @@ def draft(folder):
     shutil.copyfile(folder / "short.mp4", img / "reels.mp4")
     for old in img.glob("*.jpg"): old.unlink()
     frames = [os.path.relpath(img / "reels.mp4", q)]
-    # Обложка «Свой креатив» (v5.0): <папка>/cover.png или cover.jpg (concept 1080×1920) → в бот, Reels, YouTube и канал
+    # Обложка «Синий дуотон» (v6.0): <папка>/cover.png или cover.jpg (duo 1080×1920) → в бот, Reels, YouTube и канал
     cov = next((folder / n for n in ("cover.jpg", "cover.png") if (folder / n).exists()), None)
     for old in img.glob("cover.*"): old.unlink()
     if cov:
         subprocess.run([str(pathlib.Path.home() / ".local/bin/ffmpeg"), "-loglevel", "error", "-y", "-i", str(cov), "-q:v", "3", str(img / "cover.jpg")], check=True)
         frames.append(os.path.relpath(img / "cover.jpg", q))
-    else: sys.exit("⛔ нет cover.png в папке ролика — без обложки в бот не отправляем (Диера 10.12.2026). Сделай concept 1080×1920 и повтори draft")
+    else: sys.exit("⛔ нет cover.png в папке ролика — без обложки в бот не отправляем (Диера 10.12.2026). Сделай duo 1080×1920 (Стиль постов v6.0) и повтори draft")
     d = [{"id": did, "kind": "instagram", "title": "Shorts: " + s["title"].replace(" #Shorts", ""),
           "images": frames,
           "text_html": f"{s['title'].replace(' #Shorts', '')}\n\n{s.get('desc', '')}\n\nОК — выйдет на YouTube Shorts, в Instagram Reels, Threads и Telegram-канал.".replace("\n\n\n\n", "\n\n")

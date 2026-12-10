@@ -1,4 +1,5 @@
-// Картинки для соцсетей Aura Media. ДЕЙСТВУЮЩИЙ СТИЛЬ — «Сплит» (10.12.2026, social/Стиль постов v4.0.md): шаблон split — сверху поле цвета рубрики с заголовком, снизу кадр.
+// Картинки для соцсетей Aura Media. ДЕЙСТВУЮЩИЙ СТИЛЬ — «Синий дуотон» v6.0 (10.12.2026, social/Стиль постов v6.0.md): шаблон duo — настоящий кадр в синем Aura + белый заголовок.
+// Ниже старые шаблоны (concept v5.0, split v4.0, hook v3.1, «Экран» v2.0) — оставлены для совместимости.
 // Прежний стиль «Крючок A / Asterisk» (09.12.2026): шаблоны hook, points, field, hnews, hquote, hframe, about —
 // поля и примеры в social/Стиль постов v3.1.md. Цвета: красно-оранжевый #ea4a1f, жёлтый #f3c234, чёрный; капс — узкий Oswald 700. Ниже — шаблоны прежнего стиля «Экран» (v2.0), оставлены для совместимости.
 // Запуск: node tools/ig_carousel.mjs <описание.json>.  Размер: "size": [W, H] (по умолчанию 1080×1350).
@@ -133,7 +134,7 @@ function screen(s, k) {
 
 // ---------- «Крючок» A / Asterisk (выбор Диеры 09.12.2026: красно-оранжевый + жёлтый, узкий капс, вырезанный объект) ----------
 // Одна мысль: курсив (Playfair Display Italic) + огромное СЛОВО капсом (Inter Tight 800) + курсив. Зерно плёнки, внизу «логотип · сохрани · →».
-const HOOK = new Set(['hook', 'points', 'field', 'hnews', 'hquote', 'hframe', 'about', 'split', 'concept']);
+const HOOK = new Set(['duo', 'hook', 'points', 'field', 'hnews', 'hquote', 'hframe', 'about', 'split', 'concept']);
 const K = { or: '#ea4a1f', blue: '#3d7bff', brand: '#ea4a1f', yellow: '#f3c234', ink: '#141414', cream: '#f5efe2' };
 const ARROW = (c) => 'data:image/svg+xml;base64,' + Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="34" height="14" viewBox="0 0 34 14"><path d="M0 7h31M25 1l7 6-7 6" fill="none" stroke="${c}" stroke-width="1.6"/></svg>`).toString('base64');
 const GRAIN = img64(path.join(root, 'tools/assets/grain.png'));
@@ -223,8 +224,51 @@ function conceptSlide(s) {
     h('div', {}, s.rubric || '')));
   return h('div', { width: W, height: H, position: 'relative', background: '#141414', fontFamily: 'ITL, ITC' }, ...kids);
 }
+// ---------- «Синий дуотон» v6.0 (выбор Азамата 10.12.2026, social/Стиль постов v6.0.md) ----------
+// {"type":"duo","image":"кадр.jpg","pos":"30% 50%","rubric":"Ролик недели","title":"Kaspi.kz: помощник Kasper и *котёнок*","sub":"382 тыс. просмотров"}
+// Любой настоящий кадр перекрашивается в синий Aura (тени #001a4d → середина #004aad → света #d0e1ff), сверху белый заголовок Inter Tight 800.
+// Слово в *звёздочках* — светло-голубым #9cc0ff (одно, обычно цифра). "color":true — оставить кадр в цвете (реклама про цвет/упаковку), затемнение синее.
+// "plain":true — «Классика» для Telegram и сайта: кадр в родном цвете, чёрное затемнение, весь текст белый, без синего.
+const DUO_F = '<feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="linear" slope="1.18" intercept="-0.08"/><feFuncG type="linear" slope="1.18" intercept="-0.08"/><feFuncB type="linear" slope="1.18" intercept="-0.08"/></feComponentTransfer>'
+  + '<feComponentTransfer><feFuncR type="table" tableValues="0 0 0.08 0.82"/><feFuncG type="table" tableValues="0.1 0.2 0.36 0.89"/><feFuncB type="table" tableValues="0.3 0.52 0.74 1"/></feComponentTransfer>';
+function duoImage(src, pos, color) {
+  const p = String(pos || 'center').split(/\s+/)[0], x = /%$/.test(p) ? parseFloat(p) : p === 'left' ? 0 : p === 'right' ? 100 : 50;
+  const py = String(pos || 'center').split(/\s+/)[1] || '50%', y = /%$/.test(py) ? parseFloat(py) : py === 'top' ? 0 : py === 'bottom' ? 100 : 50;
+  const ax = x < 34 ? 'xMin' : x > 66 ? 'xMax' : 'xMid', ay = y < 34 ? 'YMin' : y > 66 ? 'YMax' : 'YMid';
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${W}" height="${H}"><defs><filter id="d" color-interpolation-filters="sRGB">${DUO_F}</filter></defs>`
+    + `<image width="${W}" height="${H}" preserveAspectRatio="${ax}${ay} slice" xlink:href="${img64(path.resolve(base, src))}"${color ? '' : ' filter="url(#d)"'}/></svg>`;
+  return 'data:image/png;base64,' + new Resvg(svg, { fitTo: { mode: 'width', value: W } }).render().asPng().toString('base64');
+}
+const LOGO_W = 'data:image/png;base64,' + new Resvg(fs.readFileSync(path.join(root, 'social/brand/aura-media-white.svg'), 'utf8'), { fitTo: { mode: 'width', value: 600 } }).render().asPng().toString('base64');
+function duoSlide(s) {
+  const plain = !!s.plain, sh = plain ? '0,0,0' : '0,26,77';
+  const L = Math.round(W * (LAND ? 0.05 : 0.07));
+  const maxW = LAND ? Math.round(W * 0.62) : W - 2 * L;
+  const t = String(s.title || ''), len = t.replace(/\*/g, '').length;
+  const base0 = Math.round(W * (LAND ? 0.066 : TALL ? 0.096 : 0.092));
+  const px = Math.max(Math.round(base0 * 0.6), Math.min(base0, Math.floor(maxW * 3.2 / (len * 0.56))));
+  const words = t.split(/\s+/).filter(Boolean).map((w) => {
+    const hi = /^\*.*\*[.,:!?]?$/.test(w) || /^\*/.test(w) || /\*$/.test(w);
+    return h('div', { color: hi && !plain ? '#9cc0ff' : '#ffffff' }, w.replace(/\*/g, ''));
+  });
+  const sm = Math.round(px * 0.36);
+  const lw = Math.round(W * (LAND ? 0.13 : 0.2));
+  const logo = { type: 'img', props: { src: LOGO_W, width: lw, height: Math.round(lw * 272 / 596), style: { position: 'absolute', left: L - Math.round(lw * 0.08), top: TALL ? Math.round(H * 0.09) : Math.round(W * (LAND ? 0.03 : 0.045)) } } };
+  const text = h('div', { position: 'absolute', left: L, width: maxW, ...(LAND ? { bottom: Math.round(H * 0.1) } : { bottom: TALL ? Math.round(H * 0.27) : Math.round(W * 0.075) }), flexDirection: 'column', gap: Math.round(px * 0.22) },
+    ...(s.rubric ? [h('div', { fontSize: sm, fontWeight: 600, color: plain ? 'rgba(255,255,255,0.85)' : '#bcd3ff' }, s.rubric)] : []),
+    h('div', { flexWrap: 'wrap', columnGap: Math.round(px * 0.24), fontSize: px, fontWeight: 800, lineHeight: 1.0, letterSpacing: -px * 0.03 }, ...words),
+    ...(s.sub ? [h('div', { fontSize: sm, fontWeight: 500, color: 'rgba(255,255,255,0.82)', marginTop: Math.round(px * 0.06) }, String(s.sub).replace(/\*/g, ''))] : []));
+  const shadeG = LAND ? `linear-gradient(90deg, rgba(${sh},0.88) 0%, rgba(${sh},0.5) 48%, rgba(${sh},0) 78%)`
+    : TALL ? `linear-gradient(180deg, rgba(${sh},0.35) 0%, rgba(${sh},0) 18%, rgba(${sh},0) 38%, rgba(${sh},0.82) 72%, rgba(${sh},0.6) 100%)`
+      : `linear-gradient(180deg, rgba(${sh},0.35) 0%, rgba(${sh},0) 20%, rgba(${sh},0) 42%, rgba(${sh},0.88) 100%)`;
+  return h('div', { width: W, height: H, position: 'relative', background: plain ? '#111418' : '#004aad', fontFamily: 'ITL, ITC', color: '#fff' },
+    { type: 'img', props: { src: duoImage(s.image, s.pos, s.color || plain), width: W, height: H, style: { position: 'absolute', left: 0, top: 0, width: W, height: H } } },
+    h('div', { position: 'absolute', left: 0, top: 0, width: W, height: H, backgroundImage: shadeG }),
+    logo, text);
+}
 function hookSlide(s, k) {
   const L = q(56);
+  if (s.type === 'duo') return duoSlide(s);
   if (s.type === 'split') return splitSlide(s);
   if (s.type === 'concept') return conceptSlide(s);
   if (s.type === 'hframe') return box(K.ink, [...photo(s.image, s.pos), grad('linear-gradient(180deg, rgba(0,0,0,0) 80%, rgba(0,0,0,0.5) 100%)')]);
