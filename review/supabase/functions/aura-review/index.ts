@@ -48,7 +48,7 @@ const hhmm = (t: Date) => { const z = new Date(t.getTime() + 5 * 3600e3); const 
   const dd = z.toISOString().slice(0, 10) === n.toISOString().slice(0, 10) ? "" : ` ${z.toISOString().slice(8, 10)}.${z.toISOString().slice(5, 7)}`;
   return z.toISOString().slice(11, 16) + dd; };
 async function schedule(d: any) {
-  if (!(await autoOn()) || d.kind === "article") return;
+  if (!(await autoOn()) || /^temy-/.test(String(d.id))) return;   // «Темы дня» — подборка для редакторов, не публикация
   const t = await setting(`due:${d.id}`); if (!t) await setSetting(`due:${d.id}`, dueOf(d).toISOString());
 }
 async function autoTick() {
