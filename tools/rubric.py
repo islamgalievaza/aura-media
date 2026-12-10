@@ -4,7 +4,7 @@
   python3 -I tools/rubric.py today 12|16|20      — какая рубрика в этот эфир сегодня + что уже было в ней (не повторяться)
   python3 -I tools/rubric.py log 12 <рубрика> <short-id> "<тема>" [<тип хука> "<первая фраза голоса>"]
                                                  — записать сделанный ролик в social/auto/rubrics-log.json
-                                                   типы хуков — social/auto/hooks.md (контраст, цифра, впервые, люди, скандал, деньги)
+                                                   типы хуков — social/auto/hooks.md (контраст, цифра, впервые, люди, скандал, деньги, перевёртыш, странный пример, закулисье, вопрос-ответ, стоп, звезда)
   python3 -I tools/rubric.py orders <задача>      — заказ редакции на сегодня для задачи (shorts-12|shorts-16|shorts-20|ig|seo|news-09:30|news-16:30)
   python3 -I tools/rubric.py report [дней=7]     — просмотры YouTube и лайки Instagram по рубрикам (для отчёта по понедельникам)
 
@@ -34,7 +34,7 @@ def orders(task):
     d = datetime.date.today(); o, p = order_for(d, task)
     if not o: print(f"заказа редакции на {d.isoformat()} для {task} нет — работай по своему разделу"); return
     print(f"⭐ ЗАКАЗ РЕДАКЦИИ ({CONF.get('orders_note','')})")
-    print(f"тема: {o['title']}\nчто сделать сегодня: {p['what']}\nбриф: {o['brief']}\nобразец у мировых изданий: {o.get('world_ref','—')}")
+    print(f"тема: {o['title']}\nчто сделать сегодня: {p['what']}\nбриф: {o['brief']}\nобразец у мировых изданий: {o.get('world_ref','—')}\nидея хука (проверь по hooks.md): {o.get('hook_idea','—')}")
     other = [f"{x['date']} {x['task']}: {x['what']}" for x in o["parts"] if x is not p]
     if other: print("другие части этой темы (не делать сегодня):", "; ".join(other))
 
@@ -71,7 +71,7 @@ def today(slot):
     if already: print("сегодня уже:", "; ".join(f"{x['slot']}:00 {x['topic']}" for x in already))
 
 
-HOOKS = ["контраст", "цифра", "впервые", "люди", "скандал", "деньги"]
+HOOKS = ["контраст", "цифра", "впервые", "люди", "скандал", "деньги", "перевёртыш", "странный пример", "закулисье", "вопрос-ответ", "стоп", "звезда"]
 
 
 def log(slot, rid, sid, topic, hook="", hook_text=""):
