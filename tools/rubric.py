@@ -34,7 +34,7 @@ def orders(task):
     d = datetime.date.today(); o, p = order_for(d, task)
     if not o: print(f"заказа редакции на {d.isoformat()} для {task} нет — работай по своему разделу"); return
     print(f"⭐ ЗАКАЗ РЕДАКЦИИ ({CONF.get('orders_note','')})")
-    print(f"тема: {o['title']}\nчто сделать сегодня: {p['what']}\nбриф: {o['brief']}")
+    print(f"тема: {o['title']}\nчто сделать сегодня: {p['what']}\nбриф: {o['brief']}\nобразец у мировых изданий: {o.get('world_ref','—')}")
     other = [f"{x['date']} {x['task']}: {x['what']}" for x in o["parts"] if x is not p]
     if other: print("другие части этой темы (не делать сегодня):", "; ".join(other))
 
@@ -57,7 +57,7 @@ def today(slot):
     print(f"Эфир {slot}:00, {d.isoformat()} ({'идёт проверка гипотезы до ' + t['to'] if t['from'] <= d.isoformat() <= t['to'] else ('проверка начнётся ' + t['from'] if d.isoformat() < t['from'] else 'проверка закончена — сетку пересматриваем')})")
     print(f"РУБРИКА: {rid} — {r['name']} ({r['family']})")
     o, p = order_for(d, "shorts-" + slot)
-    if o: print(f"⭐ ЗАКАЗ РЕДАКЦИИ, тема задана: {o['title']}\n   сегодня: {p['what']}\n   бриф: {o['brief']}")
+    if o: print(f"⭐ ЗАКАЗ РЕДАКЦИИ, тема задана: {o['title']}\n   сегодня: {p['what']}\n   бриф: {o['brief']}\n   образец у мировых изданий: {o.get('world_ref','—')}")
     print(f"kicker: «{r['kicker']} · <СТРАНА>»   длина: {r['len']}   mood: {r['mood']}")
     print(f"что делать: {r['do']}")
     print(f"факты брать: {r['src']}")
