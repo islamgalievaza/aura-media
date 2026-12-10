@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-09",
- "analysis": null,
+ "analysis": {
+  "ru": "ForteBank в карусели продвигает новогоднюю акцию через приложение ForteApp: «Оплачивайте. Зарабатывайте. Участвуйте», покупки от 100 ₸, бонусы до 20%. Приём — короткая формула из трёх глаголов и низкий порог участия, кнопка «Установить» ведёт в Google Play. Похоже, рассчитано на привлечение новых пользователей приложения под праздничные покупки.",
+  "uz": "ForteBank karuselda ForteApp ilovasi orqali yangi yil aksiyasini targʻib qiladi: «Toʻlang. Ishlang. Qatnashing», xaridlar 100 ₸ dan, bonuslar 20% gacha. Usul — uch feʼldan iborat qisqa formula va qatnashishning past chegarasi, «Oʻrnatish» tugmasi Google Playʼga olib boradi. Koʻrinishidan, bayram xaridlari uchun ilovaga yangi foydalanuvchilarni jalb qilishga moʻljallangan.",
+  "en": "In a carousel ForteBank promotes its New Year campaign through the ForteApp: “Pay. Earn. Take part”, purchases from 100 ₸, bonuses up to 20%. The device is a short three-verb formula and a low entry threshold; the “Install” button leads to Google Play. It seems aimed at bringing new app users in for holiday shopping."
+ },
  "ads": [
   "2153249612221574"
  ],

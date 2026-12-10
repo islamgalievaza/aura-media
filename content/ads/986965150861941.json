@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-09",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Kazakhstan продвигает домашний интернет за 3750 ₸ в месяц и просит оставить заявку на подключение. Приём — цена в первой строке и призыв «прямо сейчас», кнопка ведёт на beeline.kz. Похоже, рассчитано на семьи, которые выбирают или меняют домашнего провайдера.",
+  "uz": "Beeline Kazakhstan oyiga 3750 ₸ lik uy internetini targʻib qiladi va ulanish uchun ariza qoldirishni soʻraydi. Usul — birinchi qatordagi narx va «hoziroq» chaqirigʻi, tugma beeline.kz ga olib boradi. Koʻrinishidan, uy provayderini tanlayotgan yoki almashtirayotgan oilalarga moʻljallangan.",
+  "en": "Beeline Kazakhstan promotes home internet for 3,750 ₸ a month and asks people to apply for a connection. The device is the price in the first line and a “right now” call to action; the button leads to beeline.kz. It seems aimed at households choosing or switching a home provider."
+ },
  "ads": [
   "1879438780137320"
  ],

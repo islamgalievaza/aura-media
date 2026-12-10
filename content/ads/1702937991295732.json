@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": "@mbankkgz",
  "first_seen": "2026-12-09",
- "analysis": null,
+ "analysis": {
+  "ru": "MBANK показывает интервью с очередным победителем акции «Маниполия» — владельцем iPhone 17 от Mastercard: как победитель узнал о выигрыше и копил ли билеты специально. Приём — реальный победитель как доказательство, что призы действительно получают, текст на кыргызском. Похоже, рассчитано на держателей карт, которых подталкивают чаще платить картой Mastercard.",
+  "uz": "MBANK «Manipoliya» aksiyasining navbatdagi gʻolibi — Mastercarddan iPhone 17 egasi bilan intervyuni koʻrsatadi: yutuq haqida qanday bilgani va chiptalarni ataylab yigʻganmi. Usul — sovgʻalar haqiqatan ham berilishining isboti sifatida haqiqiy gʻolib, matn qirgʻiz tilida. Koʻrinishidan, Mastercard kartasi bilan koʻproq toʻlashga undalayotgan karta egalariga moʻljallangan.",
+  "en": "MBANK shows an interview with another winner of its “Manipoliya” promotion — the owner of an iPhone 17 from Mastercard: how the winner found out and whether the tickets were collected on purpose. The device is a real winner as proof that prizes really are handed out; the copy is in Kyrgyz. It seems aimed at cardholders being nudged to pay with their Mastercard more often."
+ },
  "ads": [
   "29174811705472774"
  ],

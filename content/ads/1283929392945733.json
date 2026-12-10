@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@kaspi.kz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Kaspi.kz продвигает сервис Kaspi Работа для работодателей: более 200 000 резюме и 900 000+ соискателей в месяц, фильтры по опыту и графику, чат с кандидатом. Приём — масштаб в цифрах в первой строке и пошаговый сценарий найма. Похоже, рассчитано на малый и средний бизнес, которому нужен быстрый найм; объявление в эфире с конца августа.",
+  "uz": "Kaspi.kz ish beruvchilar uchun Kaspi Rabota xizmatini targʻib qiladi: oyiga 200 000 dan ortiq rezyume va 900 000+ ish izlovchi, tajriba va grafik boʻyicha filtrlar, nomzod bilan chat. Usul — birinchi qatordagi raqamlardagi koʻlam va ishga olishning qadamma-qadam ssenariysi. Koʻrinishidan, tez xodim topishi kerak boʻlgan kichik va oʻrta biznesga moʻljallangan; eʼlon avgust oxiridan beri efirda.",
+  "en": "Kaspi.kz promotes its Kaspi Rabota service for employers: more than 200,000 CVs and 900,000+ job seekers a month, filters by experience and schedule, and chat with candidates. The device is scale in numbers in the first line plus a step-by-step hiring scenario. It seems aimed at small and medium businesses that need to hire fast; the ad has been running since late August."
+ },
  "ads": [
   "1463888468898320"
  ],

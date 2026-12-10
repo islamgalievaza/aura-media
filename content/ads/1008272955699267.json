@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-09",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif анонсирует акцию «Alif Juma» только на 11–15 декабря: наценка рассрочки до 50% ниже, без первоначального взноса и до 24 месяцев. Приём — ограниченное окно дат прямо в заголовке, текст на узбекском, кнопка ведёт в Google Play. Похоже, рассчитано на тех, кто откладывал крупную покупку до конца года.",
+  "uz": "Alif «Alif Juma» aksiyasini faqat 11–15-dekabr kunlariga eʼlon qiladi: muddatli toʻlov ustamasi 50% gacha arzonroq, boshlangʻich toʻlovsiz va 24 oygacha. Usul — sarlavhadagi cheklangan sanalar oynasi, matn oʻzbek tilida, tugma Google Playʼga olib boradi. Koʻrinishidan, katta xaridni yil oxirigacha qoldirganlarga moʻljallangan.",
+  "en": "Alif announces its “Alif Juma” promotion for 11–15 December only: an instalment mark-up up to 50% lower, no down payment and terms of up to 24 months. The device is a limited date window right in the headline; the copy is in Uzbek and the button leads to Google Play. It seems aimed at people who put off a big purchase until the end of the year."
+ },
  "ads": [
   "1008272955699267"
  ],

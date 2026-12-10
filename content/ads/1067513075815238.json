@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Paynet предлагает платить за электричество, воду и газ через приложение и получать деньги обратно на карту. Приём — кешбэк на обязательные ежемесячные платежи, текст на узбекском, кнопка «Установить». Похоже, рассчитано на массовую аудиторию, которая платит за коммуналку каждый месяц; объявление в эфире с августа.",
+  "uz": "Paynet elektr, suv va gaz uchun ilova orqali toʻlashni va pulni kartaga qaytarib olishni taklif qiladi. Usul — majburiy oylik toʻlovlarga keshbek, matn oʻzbek tilida, «Oʻrnatish» tugmasi. Koʻrinishidan, har oy kommunal toʻlov qiladigan keng auditoriyaga moʻljallangan; eʼlon avgustdan beri efirda.",
+  "en": "Paynet offers to pay for electricity, water and gas through its app and get money back to your card. The device is cashback on mandatory monthly bills; the copy is in Uzbek with an “Install” button. It seems aimed at the mass audience that pays utility bills every month; the ad has been running since August."
+ },
  "ads": [
   "1592905195798241"
  ],

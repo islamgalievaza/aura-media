@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": "@mbankkgz",
  "first_seen": "2026-12-09",
- "analysis": null,
+ "analysis": {
+  "ru": "MBANK на кыргызском отвечает на частые вопросы об акции «Маниполия»: призы в «Магазине» обновляются каждый четверг, а «Мани» стоит копить к следующему обновлению. Приём — работа с разочарованием тех, кому не хватило приза, в формате видео-FAQ. Похоже, рассчитано на уже вовлечённых участников акции, чтобы они не бросили выполнять задания.",
+  "uz": "MBANK qirgʻiz tilida «Manipoliya» aksiyasi haqidagi koʻp soʻraladigan savollarga javob beradi: «Doʻkon»dagi sovgʻalar har payshanba yangilanadi, «Mani»ni esa keyingi yangilanishga yigʻib borish kerak. Usul — video-FAQ formatida sovgʻaga ulgurmaganlarning hafsalasi pir boʻlishi bilan ishlash. Koʻrinishidan, topshiriqlarni bajarishni tashlab qoʻymasliklari uchun aksiyaga allaqachon jalb qilingan ishtirokchilarga moʻljallangan.",
+  "en": "In Kyrgyz, MBANK answers frequent questions about its “Manipoliya” promotion: prizes in the “Shop” are restocked every Thursday, and “Mani” should be saved for the next update. The device is handling the disappointment of people who missed a prize, in a video-FAQ format. It seems aimed at participants already involved, so they keep completing tasks."
+ },
  "ads": [
   "1225732339985036"
  ],

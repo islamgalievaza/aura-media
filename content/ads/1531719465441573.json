@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-09",
- "analysis": null,
+ "analysis": {
+  "ru": "Yandex Go Uzbekistan запускает видео-игру «Тест на слух: какой вариант правильный?» на узбекском и русском. Приём — интерактив и вовлечение вместо прямого оффера: зрителя просят угадать, кнопка «Скачать» ведёт к установке приложения. Похоже, рассчитано на широкую аудиторию в ленте, которую сначала нужно остановить вопросом.",
+  "uz": "Yandex Go Uzbekistan oʻzbek va rus tillarida «Eshitishingizni sinab koʻring: qaysi variant toʻgʻri?» video-oʻyinini ishga tushiradi. Usul — toʻgʻridan-toʻgʻri taklif oʻrniga interaktiv va jalb qilish: tomoshabindan topish soʻraladi, «Yuklab olish» tugmasi ilovani oʻrnatishga olib boradi. Koʻrinishidan, avval savol bilan toʻxtatish kerak boʻlgan lentadagi keng auditoriyaga moʻljallangan.",
+  "en": "Yandex Go Uzbekistan runs a video game “Hearing test: which option is right?” in Uzbek and Russian. The device is interactivity and engagement instead of a direct offer: viewers are asked to guess, and the “Download” button leads to an app install. It seems aimed at a broad feed audience that first has to be stopped by a question."
+ },
  "ads": [
   "1531719465441573"
  ],

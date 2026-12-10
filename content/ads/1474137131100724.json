@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@uzum.market",
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Uzum Market на узбекском зовёт открыть пункт выдачи заказов и «получать доход уже в первый месяц». Приём — обещание быстрого заработка, кнопка «Подать заявку» ведёт на promo.uzum.uz. Похоже, рассчитано на начинающих предпринимателей в регионах, через которых маркетплейс расширяет сеть ПВЗ.",
+  "uz": "Uzum Market oʻzbek tilida buyurtma berish punktini ochishga va «birinchi oyning oʻzida daromad olishga» chaqiradi. Usul — tez daromad vaʼdasi, «Ariza berish» tugmasi promo.uzum.uz ga olib boradi. Koʻrinishidan, marketpleys BTP tarmogʻini kengaytirayotgan hududlardagi boshlovchi tadbirkorlarga moʻljallangan.",
+  "en": "In Uzbek, Uzum Market invites people to open an order pick-up point and “earn income in the very first month”. The device is a promise of quick earnings; the “Apply” button leads to promo.uzum.uz. It seems aimed at first-time entrepreneurs in the regions through whom the marketplace expands its pick-up network."
+ },
  "ads": [
   "2068127527472581",
   "924751247318155"

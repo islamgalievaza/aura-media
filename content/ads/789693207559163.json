@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@clickuz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Click зовёт скачать Click SuperApp ради «удобных переводов и платежей без очередей». Приём — противопоставление очереди и приложения, обращение на «ты», кнопка ведёт в Google Play. Похоже, рассчитано на тех, кто ещё платит за услуги офлайн; объявление в эфире с конца мая.",
+  "uz": "Click «navbatlarsiz qulay oʻtkazmalar va toʻlovlar» uchun Click SuperAppʼni yuklab olishga chaqiradi. Usul — navbat va ilovani qarama-qarshi qoʻyish, «sen» deb murojaat, tugma Google Playʼga olib boradi. Koʻrinishidan, xizmatlar uchun hali oflayn toʻlayotganlarga moʻljallangan; eʼlon may oxiridan beri efirda.",
+  "en": "Click invites people to download Click SuperApp for “convenient transfers and payments without queues”. The device is setting the queue against the app, with an informal address; the button leads to Google Play. It seems aimed at people who still pay for services offline; the ad has been running since late May."
+ },
  "ads": [
   "963814293210622"
  ],

@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@tele2kazakhstan",
  "first_seen": "2026-12-09",
- "analysis": null,
+ "analysis": {
+  "ru": "Tele2 Kazakhstan предлагает безлимитный домашний интернет и семейный тариф с 5G-роутером за 10 ₸ при контракте на 12 месяцев и обещает не повышать цены до 2028 года. Приём — символическая цена роутера и гарантия цены как защита от подорожания. Похоже, рассчитано на семьи, которых беспокоит рост тарифов; это та же линия, что и «Frozen Price».",
+  "uz": "Tele2 Kazakhstan 12 oylik shartnoma tuzilganda 10 ₸ ga 5G-router bilan cheksiz uy interneti va oilaviy tarifni taklif qiladi hamda 2028-yilgacha narxlarni oshirmaslikka vaʼda beradi. Usul — routerning ramziy narxi va qimmatlashuvdan himoya sifatida narx kafolati. Koʻrinishidan, tariflar oʻsishidan xavotirdagi oilalarga moʻljallangan; bu «Frozen Price» bilan bir xil yoʻnalish.",
+  "en": "Tele2 Kazakhstan offers unlimited home internet and a family plan with a 5G router for 10 ₸ on a 12-month contract, and promises no price rises until 2028. The device is a token router price plus a price guarantee as protection against increases. It seems aimed at families worried about rising tariffs; it is the same line as “Frozen Price”."
+ },
  "ads": [
   "1100491349691286",
   "1181301337809010",

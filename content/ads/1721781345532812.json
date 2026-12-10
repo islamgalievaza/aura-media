@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@uzum.market",
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Uzum Market на русском зовёт «зарабатывать вместе» — открыть ПВЗ и получить доход уже в первый месяц. Приём — партнёрство вместо покупки: маркетплейс рекламирует себя как источник дохода, кнопка «Подать заявку» ведёт на promo.uzum.uz. Похоже, рассчитано на предпринимателей, ищущих франшизу с быстрым стартом; объявление в эфире с июля.",
+  "uz": "Uzum Market rus tilida «birga daromad qilishga» — BTP ochib, birinchi oydayoq daromad olishga chaqiradi. Usul — xarid oʻrniga hamkorlik: marketpleys oʻzini daromad manbai sifatida reklama qiladi, «Ariza berish» tugmasi promo.uzum.uz ga olib boradi. Koʻrinishidan, tez boshlanadigan franshiza izlayotgan tadbirkorlarga moʻljallangan; eʼlon iyuldan beri efirda.",
+  "en": "In Russian, Uzum Market invites people to “earn together” by opening a pick-up point and earning in the first month. The device is partnership instead of purchase: the marketplace advertises itself as a source of income, and the “Apply” button leads to promo.uzum.uz. It seems aimed at entrepreneurs looking for a quick-start franchise; the ad has been running since July."
+ },
  "ads": [
   "1043571041460991",
   "2155769508300588"

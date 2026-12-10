@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-09",
- "analysis": null,
+ "analysis": {
+  "ru": "Paynet в формате уличного опроса спрашивает прохожих, знали ли они, что в приложении, кроме платежей и переводов, можно проводить операции с криптоактивами и оформить eSIM для поездок; ответившим дарят подарки. Приём — стрит-интервью и подарки, текст на узбекском и русском, кнопка ведёт в Instagram-профиль. Похоже, рассчитано на действующих пользователей, которым рассказывают о новых функциях.",
+  "uz": "Paynet koʻcha soʻrovi formatida oʻtkinchilardan ilovada toʻlov va pul oʻtkazmalaridan tashqari kriptoaktivlar bilan operatsiyalar qilish va sayohat uchun eSIM rasmiylashtirish mumkinligini bilarmidingiz, deb soʻraydi; javob berganlarga sovgʻalar beriladi. Usul — strit-intervyu va sovgʻalar, matn oʻzbek va rus tillarida, tugma Instagram profiliga olib boradi. Koʻrinishidan, yangi funksiyalar haqida aytilayotgan amaldagi foydalanuvchilarga moʻljallangan.",
+  "en": "In a street-poll format Paynet asks passers-by whether they knew that, besides payments and transfers, the app lets them trade crypto assets and get an eSIM for travel; those who answer receive gifts. The device is street interviews and gifts, with copy in Uzbek and Russian and a button leading to the Instagram profile. It seems aimed at existing users being told about new features."
+ },
  "ads": [
   "2357821301618887"
  ],

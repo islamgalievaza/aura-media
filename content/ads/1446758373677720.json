@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "TBC Bank Uzbekistan продвигает приложение TBC Biznes: отдельные счета под разные задачи, платежи и выписки без визита в банк. Приём — обещание порядка и спокойствия в делах вместо ставки или бонуса, текст на узбекском, ссылка на app.tbcbusiness.uz. Похоже, рассчитано на предпринимателей малого бизнеса; объявление крутится с апреля.",
+  "uz": "TBC Bank Uzbekistan TBC Biznes ilovasini targʻib qiladi: turli vazifalar uchun alohida hisoblar, bankka bormasdan toʻlovlar va koʻchirmalar. Usul — stavka yoki bonus oʻrniga ishlarda tartib va xotirjamlik vaʼdasi, matn oʻzbek tilida, havola app.tbcbusiness.uz ga. Koʻrinishidan, kichik biznes tadbirkorlariga moʻljallangan; eʼlon apreldan beri aylanmoqda.",
+  "en": "TBC Bank Uzbekistan promotes the TBC Biznes app: separate accounts for different tasks, payments and statements without visiting a branch. The device is a promise of order and peace of mind rather than a rate or bonus; the copy is in Uzbek and links to app.tbcbusiness.uz. It seems aimed at small-business owners; the ad has been running since April."
+ },
  "ads": [
   "29414398478209683",
   "924977383649340"

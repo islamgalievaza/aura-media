@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Halyk Bank в карусели продвигает депозиты в Halyk SuperApp под заголовком «Надёжность, проверенная временем». Приём — опора на репутацию и историю банка вместо ставки: в тексте объявления процентов нет. Похоже, рассчитано на осторожных вкладчиков, для которых важнее надёжность, чем доходность.",
+  "uz": "Halyk Bank karuselda «Vaqt sinovidan oʻtgan ishonchlilik» sarlavhasi ostida Halyk SuperAppʼdagi depozitlarni targʻib qiladi. Usul — stavka oʻrniga bankning obroʻsi va tarixiga tayanish: eʼlon matnida foizlar yoʻq. Koʻrinishidan, daromaddan koʻra ishonchlilik muhimroq boʻlgan ehtiyotkor omonatchilarga moʻljallangan.",
+  "en": "In a carousel Halyk Bank promotes deposits in Halyk SuperApp under the headline “Reliability proven by time”. The device is leaning on the bank’s reputation and history instead of a rate: the ad copy gives no interest figures. It seems aimed at cautious savers who value reliability over yield."
+ },
  "ads": [
   "1086775167438099"
  ],

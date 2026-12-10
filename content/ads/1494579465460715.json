@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@clickuz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Click продвигает быстрые и безопасные переводы с карты на карту в Click SuperApp. Приём — короткий функциональный текст без оффера и кнопка «Установить» в Google Play. Похоже, это постоянное объявление на установку для новых пользователей: оно в эфире с середины мая.",
+  "uz": "Click Click SuperAppʼda kartadan kartaga tez va xavfsiz oʻtkazmalarni targʻib qiladi. Usul — taklifsiz qisqa funksional matn va Google Playʼdagi «Oʻrnatish» tugmasi. Koʻrinishidan, bu yangi foydalanuvchilar uchun oʻrnatishga qaratilgan doimiy eʼlon: u may oʻrtasidan beri efirda.",
+  "en": "Click promotes fast and secure card-to-card transfers in Click SuperApp. The device is short functional copy with no offer and an “Install” button to Google Play. It looks like an always-on install ad for new users: it has been running since mid-May."
+ },
  "ads": [
   "963484359803185"
  ],

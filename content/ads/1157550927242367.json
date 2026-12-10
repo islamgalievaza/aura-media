@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": "@optimabank.kg",
  "first_seen": "2026-12-09",
- "analysis": null,
+ "analysis": {
+  "ru": "Оптима Банк продвигает онлайн-кредит до 200 000 сомов в приложении Optima24 со ставкой от 16% и решением за 2 минуты. Приём — пошаговая инструкция «скачайте — зарегистрируйтесь — заполните форму» и скорость как главный аргумент; сноска оговаривает индивидуальные условия. Похоже, рассчитано на частных клиентов с повседневными тратами, кнопка ведёт в App Store.",
+  "uz": "Optima Bank Optima24 ilovasida 16% dan stavkali va 2 daqiqada qaror chiqadigan 200 000 somgacha onlayn kreditni targʻib qiladi. Usul — «yuklab oling — roʻyxatdan oʻting — formani toʻldiring» qadamma-qadam yoʻriqnomasi va asosiy dalil sifatida tezlik; izohda individual shartlar qoʻllanilishi aytilgan. Koʻrinishidan, kundalik xarajatlari bor xususiy mijozlarga moʻljallangan, tugma App Storeʼga olib boradi.",
+  "en": "Optima Bank promotes an online loan of up to 200,000 soms in the Optima24 app, with rates from 16% and a decision in 2 minutes. The device is a step-by-step “download — register — fill in the form” guide with speed as the main argument; a footnote says individual terms apply. It seems aimed at retail customers with everyday expenses; the button leads to the App Store."
+ },
  "ads": [
   "1187697417113813"
  ],
