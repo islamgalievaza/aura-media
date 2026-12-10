@@ -1,0 +1,41 @@
+{
+ "path": "content/novosti/legendy-biznesa-2026-brave-products.json",
+ "content": {
+  "title": "Гран-при премии «Легенды бизнеса 2026» получила Brave Products, adidas победил в номинации Digital",
+  "dek": "Премию провели Яндекс Go для бизнеса и Yandex Qazaqstan. На неё подали 252 заявки. Главный приз ушёл казахстанскому бренду подгузников Brave Products за проект «Мама Знает», а в номинации Digital победила кампания adidas Inherited Culture о культурном наследии Казахстана.",
+  "rubric": "Индустрия",
+  "tags": [
+   "премии",
+   "бренды",
+   "Яндекс"
+  ],
+  "brands": [
+   "Brave Products",
+   "adidas"
+  ],
+  "country": "Казахстан",
+  "date": "2026-12-10",
+  "sources": [
+   "https://kapital.kz/business/156657/premiyu-legendy-biznesa-2026-poluchil-proekt-kazahstanskogo-brenda-brave-products.html"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "legendy-biznesa-2026-brave-products",
+   "content": {
+    "title": "«Legendy biznesa 2026» mukofotining Gran-prisi Brave Productsga berildi, Digital nominatsiyasida adidas gʻolib boʻldi",
+    "dek": "Mukofotni Yandex Go для бизнеса va Yandex Qazaqstan oʻtkazdi, unga 252 ta ariza topshirildi. Asosiy sovrinni qozogʻistonlik Brave Products bolalar tagliklari brendi «Мама Знает» loyihasi uchun oldi, Digital nominatsiyasida esa adidas brendining Qozogʻiston madaniy merosi haqidagi Inherited Culture kampaniyasi gʻolib boʻldi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "legendy-biznesa-2026-brave-products",
+   "content": {
+    "title": "Brave Products wins the Grand Prix at Business Legends 2026, adidas takes the Digital category",
+    "dek": "The award was run by Yandex Go for Business and Yandex Qazaqstan and received 252 entries. The Grand Prix went to Kazakh diaper brand Brave Products for its «Мама Знает» project, while adidas won the Digital category with Inherited Culture, a campaign about Kazakhstan's cultural heritage."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу в i18n/*/novosti.json, обложку сделать tools/make_covers.py, затем tools/images.py."
+}
