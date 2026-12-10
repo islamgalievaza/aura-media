@@ -1,0 +1,48 @@
+{
+ "path": "content/novosti/keysy-kazahstana-2026-case-lab.json",
+ "content": {
+  "title": "Таксист Джеки Чан, ИИ-хакатон и бронзовая цепь: 10 маркетинговых кейсов Казахстана 2026 года",
+  "dek": "Издание The Steppe собрало десять маркетинговых проектов года, отмеченных Case Lab: от рекламы Kaspi с Джеки Чаном до скульптуры Humanity Chain от Forte и кампании adidas, снятой командой из Актау.",
+  "rubric": "Кампании",
+  "tags": [
+   "итоги года",
+   "кейсы",
+   "Case Lab"
+  ],
+  "brands": [
+   "Kaspi.kz",
+   "ForteBank",
+   "adidas",
+   "Orbit",
+   "Yandex Music",
+   "BI Group",
+   "Aviasales",
+   "Guess",
+   "Higgsfield"
+  ],
+  "country": "Казахстан",
+  "date": "2026-12-10",
+  "sources": [
+   "https://the-steppe.com/business/gromkeemarketengoviekyeyisivkazahstaneza2026"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "keysy-kazahstana-2026-case-lab",
+   "content": {
+    "title": "Taksichi Jeki Chan, SI-xakaton va bronza zanjir: Qozogʻistonning 2026-yilgi 10 ta marketing keysi",
+    "dek": "The Steppe nashri Case Lab eʼtirof etgan yilning oʻnta marketing loyihasini jamladi: Jeki Chan ishtirokidagi Kaspi reklamasidan Forte'ning Humanity Chain haykali va Aqtovdagi jamoa suratga olgan adidas kampaniyasigacha."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "keysy-kazahstana-2026-case-lab",
+   "content": {
+    "title": "A taxi-driving Jackie Chan, an AI hackathon and a bronze chain: Kazakhstan's 10 marketing cases of 2026",
+    "dek": "The Steppe has rounded up ten marketing projects of the year recognised by Case Lab, from Kaspi's ads with Jackie Chan to Forte's Humanity Chain sculpture and an adidas campaign shot by a team from Aktau."
+   }
+  }
+ },
+ "note": "Новость рынка. После согласования: положить content, добавить переводы по ключу в i18n/*/novosti.json, обложку сделать tools/make_covers.py, затем tools/images.py. Подпись к обложке: Иллюстрация: кадр рекламы Kaspi.kz «Жакежан» (yt jNl3Q_RaYy4)"
+}

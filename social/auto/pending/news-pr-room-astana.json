@@ -1,0 +1,42 @@
+{
+ "path": "content/novosti/forum-pr-room-astana-2026.json",
+ "content": {
+  "title": "В Астане прошёл форум креативных индустрий PR room",
+  "dek": "Представители Freedom, MEGA Silk Way, фонда Halyk и xChief рассказали, как организуют и продвигают большие события и почему проекты начинаются с идеи, а не с бюджета.",
+  "rubric": "Индустрия",
+  "tags": [
+   "форум",
+   "PR",
+   "события"
+  ],
+  "brands": [
+   "Freedom",
+   "MEGA Silk Way",
+   "xChief"
+  ],
+  "country": "Казахстан",
+  "date": "2026-12-10",
+  "sources": [
+   "https://sovetreklama.org/2026/12/na-forume-delilis-realnymi-kejsami/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "forum-pr-room-astana-2026",
+   "content": {
+    "title": "Astanada PR room kreativ industriyalar forumi boʻlib oʻtdi",
+    "dek": "Freedom, MEGA Silk Way, Halyk jamgʻarmasi va xChief vakillari yirik tadbirlarni qanday tashkil qilish va targʻib etish, loyihalar nega byudjetdan emas, gʻoyadan boshlanishi haqida soʻzlab berdi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "forum-pr-room-astana-2026",
+   "content": {
+    "title": "Astana hosts the PR room creative industries forum",
+    "dek": "Speakers from Freedom, MEGA Silk Way, the Halyk foundation and xChief discussed how big events are organised and promoted, and why projects start with an idea rather than a budget."
+   }
+  }
+ },
+ "note": "Новость рынка. После согласования: положить content, добавить переводы по ключу в i18n/*/novosti.json, обложку сделать tools/make_covers.py, затем tools/images.py. Подпись к обложке: Иллюстрация: фото с форума, источник sovetreklama.org"
+}
