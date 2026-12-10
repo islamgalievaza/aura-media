@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Один раз: вход канала Aura Media Asia (@auramedia_asia) для загрузки роликов.
+"""Один раз: вход канала Aura Media Asia (@auramedia_asia) для загрузки роликов и комментариев (force-ssl, с 10.12.2026).
   python3 -I tools/youtube_auth.py   → печатает ссылку; открыть её под auramedia.asia@gmail.com, нажать «Разрешить».
 Ключ приложения: ~/.youtube_aura_client.json; результат (refresh token): ~/.youtube_aura_token.json. Ничего не печатает из ключей."""
 import http.server, json, os, pathlib, secrets, sys, threading, urllib.parse, urllib.request
@@ -16,7 +16,7 @@ class H(http.server.BaseHTTPRequestHandler):
     def log_message(self, *a): pass
 srv = http.server.HTTPServer(("127.0.0.1", PORT), H)
 url = "https://accounts.google.com/o/oauth2/v2/auth?" + urllib.parse.urlencode({"client_id": C["client_id"], "redirect_uri": REDIRECT, "response_type": "code",
-    "scope": "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube", "access_type": "offline", "prompt": "consent",
+    "scope": "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.force-ssl", "access_type": "offline", "prompt": "consent",
     "state": state, "login_hint": "auramedia.asia@gmail.com"})
 print("AUTH_URL", url, flush=True)
 while "code" not in got: srv.handle_request()

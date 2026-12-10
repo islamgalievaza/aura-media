@@ -27,7 +27,7 @@ async function setSetting(key: string, value: string | null) {
 }
 const reviewers = async () => (await setting("reviewers") ?? "").split(",").map((s) => s.trim()).filter(Boolean);
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-const KIND: Record<string, string> = { telegram: "Пост в Telegram", instagram: "Пост в Instagram", article: "Статья на сайт", threads: "Пост в Threads" };
+const KIND: Record<string, string> = { telegram: "Пост в Telegram", instagram: "Пост в Instagram", article: "Статья на сайт", threads: "Пост в Threads", comments: "Комментарии" };
 const STATUS: Record<string, string> = { sent: "ждёт решения", approved: "согласовано", publishing: "публикуется", published: "опубликовано", needs_edit: "на правке", rejected: "отклонено" };
 
 function keyboard(d: any) {
@@ -59,7 +59,7 @@ const coverOf = (d: any) => (d.images || []).find((u: string) => /\/cover\.(jpg|
 async function sendReview(d: any, only?: string[]) {
   const head = `📝 <b>На согласование</b> · ${KIND[d.kind]}\n\n<b>${esc(d.title)}</b>\n\n`;
   let preview = d.kind === "article" ? (d.text_html || "") + "\n\nПолный текст — кнопка «Открыть полностью»."
-    : d.kind === "threads" ? thPreview(d) : d.text_html || "";
+    : d.kind === "threads" ? thPreview(d) : d.kind === "comments" ? cmPreview(d) : d.text_html || "";
   if ((head + preview).length > 3800) preview = preview.slice(0, 3500) + "…\n\nДальше — «Открыть полностью».";
   if (!only) await sql`update aura.drafts set review_msgs = '[]' where id = ${d.id}`;
   const imgs: string[] = d.images || []; const video = imgs.find(isVideo); const photos = imgs.filter((u) => !isVideo(u));
@@ -106,6 +106,15 @@ async function approve(d: any, chat: string | number): Promise<string> {
       await finishButtons(d, "✅ Опубликовано в Threads — открыть", url);
       return "Опубликовано в Threads";
     } catch (e) { return "Не получилось опубликовать в Threads: " + String(e).slice(0, 200); }
+  }
+  if (d.kind === "comments") {
+    await finishButtons(d, "⏳ Согласовано — отправляю");
+    const r = await cmSend(d);
+    await sql`update aura.drafts set status = 'published', updated_at = now() where id = ${d.id}`;
+    await setSetting(`cm:${d.id}`, JSON.stringify(r));
+    await finishButtons(d, `✅ Отправлено: ${r.done.length}` + (r.bad.length ? `, не вышло: ${r.bad.length}` : ""));
+    if (r.bad.length) for (const c of await reviewers()) await tg("sendMessage", { chat_id: c, text: "⚠️ Не отправились комментарии:\n" + r.bad.join("\n").slice(0, 3500) });
+    return `Отправлено ${r.done.length}` + (r.bad.length ? `, не вышло ${r.bad.length}` : "");
   }
   if (d.kind === "telegram") {
     const channel = (await setting("channel"))!;
@@ -205,6 +214,45 @@ function thPreview(d: any) {
   const m = thMeta(d); const poll = (m.poll || []) as string[];
   return esc(plainText(d.text_html)) + (poll.length ? "\n\n📊 Опрос: " + poll.map((o, i) => `${i + 1}) ${esc(o)}`).join(" · ") : "")
     + (m.topic ? `\n🏷 Тема: ${esc(m.topic)}` : "") + (m.reply || d.link ? `\n\n↳ Первый ответ: ${esc(m.reply || "")}${d.link ? " " + esc(d.link) : ""}` : "");
+}
+// ── Комментарии (kind comments, с 10.12.2026, решение Азамата): ответы под нашими роликами, первый комментарий-вопрос под новым роликом,
+// комментарии у больших YouTube-каналов. body_html — JSON {"items": [{"platform": "instagram"|"youtube", "op": "reply"|"top",
+// "id": id комментария (reply) или медиа/видео (top), "author", "quote" (что написал человек), "post" (ссылка), "big": true (чужой канал), "text"}]}.
+// После ОК бот сам отправляет всё по очереди; результат — в settings cm:<id>.
+function cmItems(d: any): any[] { try { return JSON.parse(d.body_html || "{}").items || []; } catch { return []; } }
+function cmPreview(d: any) {
+  const pl = (x: any) => x.platform === "youtube" ? "YouTube" : "Instagram";
+  return cmItems(d).map((x: any, i: number) => x.op === "reply"
+    ? `${i + 1}. ${pl(x)} · ${esc(x.author || "")}: «${esc(String(x.quote || "").slice(0, 220))}»\n↪️ <b>${esc(x.text)}</b>${x.tr ? `\n<i>${esc(x.tr)}</i>` : ""}`
+    : `${i + 1}. ${pl(x)} · ${x.big ? "у канала " + esc(x.author || "") : "наш первый комментарий"}${x.post ? " · " + esc(x.post) : ""}\n💬 <b>${esc(x.text)}</b>${x.tr ? `\n<i>${esc(x.tr)}</i>` : ""}`
+  ).join("\n\n") + (d.text_html ? "\n\n" + d.text_html : "");
+}
+async function ytAccess() {
+  const [cid, cs, rt] = [await setting("yt_client_id"), await setting("yt_client_secret"), await setting("yt_refresh")];
+  if (!cid || !cs || !rt) throw new Error("нет ключа YouTube");
+  return (await form("https://oauth2.googleapis.com/token", { client_id: cid, client_secret: cs, refresh_token: rt, grant_type: "refresh_token" })).access_token as string;
+}
+async function cmSend(d: any) {
+  const ig = await setting("ig_token"); let at = ""; const done: string[] = [], bad: string[] = [];
+  for (const x of cmItems(d)) {
+    const k = `${x.platform}:${x.op}:${x.id}`;
+    try {
+      if (x.platform === "instagram") {
+        if (!ig) throw new Error("нет ключа Instagram");
+        await form(`${FB}/${x.id}/${x.op === "reply" ? "replies" : "comments"}`, { message: String(x.text), access_token: ig });
+      } else if (x.platform === "youtube") {
+        at = at || await ytAccess();
+        const reply = x.op === "reply";
+        const r = await fetch(`https://www.googleapis.com/youtube/v3/${reply ? "comments" : "commentThreads"}?part=snippet`, { method: "POST",
+          headers: { Authorization: "Bearer " + at, "Content-Type": "application/json" },
+          body: JSON.stringify(reply ? { snippet: { parentId: x.id, textOriginal: x.text } } : { snippet: { videoId: x.id, topLevelComment: { snippet: { textOriginal: x.text } } } }) });
+        if (!r.ok) throw new Error(`YouTube ${r.status} ${(await r.text()).slice(0, 200)}`);
+      } else throw new Error("неизвестная площадка");
+      done.push(k);
+      await sleep(4e3);   // не строчим подряд
+    } catch (e) { bad.push(`${k} — ${String(e).slice(0, 180)}`); }
+  }
+  return { done, bad };
 }
 async function thPublish(d: any) {
   const th = await thToken(); const m = thMeta(d); const poll = ((m.poll || []) as string[]).slice(0, 4);
