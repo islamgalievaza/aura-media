@@ -1,0 +1,140 @@
+{
+ "mood": "fashion",
+ "tempo": 1.05,
+ "cap_fix": {
+  "Шимкенте": "Шымкенте",
+  "Будда-спа": "Buddha Spa",
+  "актера": "актёра",
+  "идет": "идёт",
+  "перекрестка": "перекрёстка",
+  "телеграм-канале": "Телеграм-канале"
+ },
+ "segments": [
+  {
+   "voice": "voice/dayana-1.mp3",
+   "shots": [
+    {
+     "video": "~/Documents/aura-media-video-cache/vbyuL_JDPEg.mp4",
+     "start": 0.3,
+     "fit": "height",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Странная реклама · Казахстан"
+      },
+      {
+       "k": "big",
+       "text": "Массаж *в пробке*"
+      },
+      {
+       "k": "sub",
+       "text": "Buddha Spa, экран у перекрёстка в Шымкенте"
+      }
+     ]
+    },
+    {
+     "from": "на",
+     "video": "~/Documents/aura-media-video-cache/vbyuL_JDPEg.mp4",
+     "start": 1.6,
+     "fit": "height",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Что на экране"
+      },
+      {
+       "k": "sub",
+       "text": "мастерица разминает плечи водителю прямо в машине"
+      }
+     ]
+    },
+    {
+     "from": "а",
+     "video": "~/Documents/aura-media-video-cache/vbyuL_JDPEg.mp4",
+     "start": 4.3,
+     "fit": "height",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Навигатор перестраивает маршрут"
+      },
+      {
+       "k": "big",
+       "text": "*4 мин*"
+      },
+      {
+       "k": "sub",
+       "text": "до нового филиала"
+      }
+     ]
+    },
+    {
+     "from": "ни",
+     "type": "field",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Как сделано"
+      },
+      {
+       "k": "big",
+       "text": "*0* актёров"
+      },
+      {
+       "k": "sub",
+       "text": "все кадры с людьми сделала нейросеть"
+      },
+      {
+       "k": "src",
+       "text": "Продакшен: BVP studio"
+      }
+     ]
+    },
+    {
+     "from": "ролик",
+     "video": "~/Documents/aura-media-video-cache/vbyuL_JDPEg.mp4",
+     "start": 6.8,
+     "fit": "height",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Длина ролика"
+      },
+      {
+       "k": "big",
+       "text": "*10* секунд",
+       "at": "10"
+      },
+      {
+       "k": "sub",
+       "text": "для того, кто стоит на светофоре рядом с экраном",
+       "at": "10"
+      },
+      {
+       "k": "src",
+       "text": "Видео: BVP studio для Buddha Spa"
+      }
+     ]
+    },
+    {
+     "from": "реклама#2",
+     "type": "field",
+     "color": "shade",
+     "top": 620,
+     "text": [
+      {
+       "k": "big",
+       "text": "Реклама знает, *где вы стоите*",
+       "size": 104
+      }
+     ]
+    },
+    {
+     "from": "а#2",
+     "type": "pack"
+    }
+   ]
+  }
+ ],
+ "cap_top": 1330
+}

@@ -12,10 +12,12 @@
  "mood": "news" | "fashion" | "cinema",          музыка: AI Pulse / AI Runway / AI Cinema
  "tempo": 1.0,                                    ускорение голоса (1.0–1.12)
  "cap_fix": {"суммов": "сумов"},                  поправки слов в субтитрах (Whisper пишет цифры — это хорошо)
+ "cap_top": 1250,                                  высота субтитров; 1330 — если на 1200–1300 px свой текст рекламы
  "segments": [
   {"voice": "voice/dayana-1.mp3", "shots": [      голос + кадры; кадр начинается со слова "from" ("слово" или "слово#2"), первый — с 0
      {"video": "~/…/id.mp4", "start": 12.0, "x": 0.5, "duo": false, "text": [ … ]},
      {"image": "кадр.jpg", "duo": true, "text": [ … ]},
+     {"video": "…", "start": 1, "fit": "height", "text": [ … ]}   узкий/квадратный ролик целиком по центру, по бокам — дуотон
      {"type": "field", "color": "blue" | "shade", "from": "делим", "text": [ … ]},
      {"type": "pack", "from": "подписывайтесь"}      пэкшот под концовку голоса (если его нет — пэкшот 3,5 с добавится после голоса)
   ]},
@@ -47,6 +49,7 @@ P = lambda s: pathlib.Path(os.path.expanduser(s)) if str(s).startswith("~") or s
 TMP = pathlib.Path(tempfile.mkdtemp(prefix="aura-short-"))
 TEMPO = float(spec.get("tempo", 1.0))
 FIX = spec.get("cap_fix", {"суммов": "сумов", "суммы": "сумы"})
+CAP_TOP = int(spec.get("cap_top", 1250))   # 1330 — если внизу кадра свой текст рекламы (ниже нельзя: граница безопасной зоны 1402)
 
 def ff(*a): subprocess.run([FF, "-nostdin", "-loglevel", "error", "-y", *map(str, a)], check=True)
 def dur(p): return float(subprocess.run([shutil.which("ffprobe") or FF.replace("ffmpeg", "ffprobe"), "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(p)], capture_output=True, text=True).stdout.strip())
@@ -65,7 +68,11 @@ def words_for(mp3):
         j = json.loads((TMP / (mp3.stem + ".json")).read_text())
         ws = [{"w": w["word"].strip(), "s": w["start"], "e": w["end"]} for sg in j["segments"] for w in sg.get("words", [])]
         wj.write_text(json.dumps(ws, ensure_ascii=False, indent=0))
-    return [w for w in json.loads(wj.read_text()) if norm(w["w"])]
+    ws = []
+    for w in json.loads(wj.read_text()):
+        if ws and w["w"].startswith("-"): ws[-1] = {**ws[-1], "w": ws[-1]["w"] + w["w"], "e": w["e"]}   # «Телеграм» + «-канале»
+        elif norm(w["w"]): ws.append(w)
+    return ws
 
 def find(words, key, after=0.0):
     k, n = (key.split("#") + ["1"])[:2]; k = norm(k); hits = [w for w in words if norm(w["w"]) == k and w["s"] >= after - 0.01]
@@ -110,7 +117,7 @@ def groups(ws, tf, hard_end):
         txt = [cap_word(x["w"]) for x in g]
         for wi, x in enumerate(g):
             s = tf(x["s"]) if wi else tf(g[0]["s"]); en = tf(g[wi + 1]["s"]) if wi + 1 < len(g) else e
-            out.append((s, en, layer({"kind": "cap", "words": txt, "hi": wi})))
+            out.append((s, en, layer({"kind": "cap", "words": txt, "hi": wi, "top": CAP_TOP})))
     return out
 
 # ---------- сборка таймлайна
@@ -167,6 +174,9 @@ def base_args(sh, d):
             f"[1:v]scale=1080:-2,fps={FPS},setsar=1[cv];[0:v][cv]overlay=0:(H-h)/2+20:shortest=1,setsar=1"
     if sh.get("image"):
         return ["-loop", "1", "-t", str(d), "-i", str(P(sh["image"]))], f"[0:v]{cover},fps={FPS}" + (f",{DUO}" if sh.get("duo") else "") + ",setsar=1"
+    if sh.get("fit") == "height":   # узкий или квадратный ролик целиком по центру, по бокам — тот же кадр в дуотоне
+        return ["-ss", str(sh.get("start", 0)), "-t", str(d + 0.1), "-i", str(P(sh["video"]))], \
+            f"[0:v]fps={FPS},split=2[ga][gb];[ga]{cover},{DUO},eq=brightness=-0.12[gg];[gb]scale=-2:1920:flags=lanczos[gf];[gg][gf]overlay=(W-w)/2:0,trim=duration={d},setpts=PTS-STARTPTS,setsar=1"
     return ["-ss", str(sh.get("start", 0)), "-t", str(d + 0.1), "-i", str(P(sh["video"]))], f"[0:v]{cover},fps={FPS}" + (f",{DUO}" if sh.get("duo") else "") + f",trim=duration={d},setpts=PTS-STARTPTS,setsar=1"
 
 clips = []
