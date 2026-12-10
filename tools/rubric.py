@@ -5,6 +5,7 @@
   python3 -I tools/rubric.py log 12 <рубрика> <short-id> "<тема>" [<тип хука> "<первая фраза голоса>"]
                                                  — записать сделанный ролик в social/auto/rubrics-log.json
                                                    типы хуков — social/auto/hooks.md (контраст, цифра, впервые, люди, скандал, деньги)
+  python3 -I tools/rubric.py orders <задача>      — заказ редакции на сегодня для задачи (shorts-12|shorts-16|shorts-20|ig|seo|news-09:30|news-16:30)
   python3 -I tools/rubric.py report [дней=7]     — просмотры YouTube и лайки Instagram по рубрикам (для отчёта по понедельникам)
 
 Сетка и правила рубрик — social/auto/rubrics.json. Учёт роликов — social/auto/shorts.json (id short-… → id видео YouTube).
@@ -21,8 +22,27 @@ def load_log():
     return json.loads(LOG.read_text(encoding="utf-8")) if LOG.exists() else []
 
 
+def order_for(day, task):
+    """Заказ редакции (rubrics.json → orders) на этот день для задачи. Важнее сетки и сезона."""
+    for o in CONF.get("orders", []):
+        for p in o["parts"]:
+            if p["date"] == day.isoformat() and p["task"] == task: return o, p
+    return None, None
+
+
+def orders(task):
+    d = datetime.date.today(); o, p = order_for(d, task)
+    if not o: print(f"заказа редакции на {d.isoformat()} для {task} нет — работай по своему разделу"); return
+    print(f"⭐ ЗАКАЗ РЕДАКЦИИ ({CONF.get('orders_note','')})")
+    print(f"тема: {o['title']}\nчто сделать сегодня: {p['what']}\nбриф: {o['brief']}")
+    other = [f"{x['date']} {x['task']}: {x['what']}" for x in o["parts"] if x is not p]
+    if other: print("другие части этой темы (не делать сегодня):", "; ".join(other))
+
+
 def rubric_for(day, slot):
     """day — datetime.date, slot — '12'|'16'|'20'."""
+    o, p = order_for(day, "shorts-" + slot)
+    if o and p.get("rubric"): return p["rubric"]
     i = CONF["slots"].index(slot)
     rid = CONF["grid"][str(day.isoweekday())][i]
     s = CONF.get("season") or {}
@@ -36,6 +56,8 @@ def today(slot):
     t = CONF["test"]
     print(f"Эфир {slot}:00, {d.isoformat()} ({'идёт проверка гипотезы до ' + t['to'] if t['from'] <= d.isoformat() <= t['to'] else ('проверка начнётся ' + t['from'] if d.isoformat() < t['from'] else 'проверка закончена — сетку пересматриваем')})")
     print(f"РУБРИКА: {rid} — {r['name']} ({r['family']})")
+    o, p = order_for(d, "shorts-" + slot)
+    if o: print(f"⭐ ЗАКАЗ РЕДАКЦИИ, тема задана: {o['title']}\n   сегодня: {p['what']}\n   бриф: {o['brief']}")
     print(f"kicker: «{r['kicker']} · <СТРАНА>»   длина: {r['len']}   mood: {r['mood']}")
     print(f"что делать: {r['do']}")
     print(f"факты брать: {r['src']}")
@@ -138,6 +160,7 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     if not a: sys.exit(__doc__)
     if a[0] == "today": today(a[1])
+    elif a[0] == "orders": orders(a[1])
     elif a[0] == "log": log(a[1], a[2], a[3], a[4] if len(a) > 4 else "", a[5] if len(a) > 5 else "", a[6] if len(a) > 6 else "")
     elif a[0] == "report": report(int(a[1]) if len(a) > 1 else 7)
     else: sys.exit(__doc__)
