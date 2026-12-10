@@ -7,7 +7,7 @@ import postgres from "npm:postgres@3.4.4";
 const sql = postgres(Deno.env.get("SUPABASE_DB_URL")!, { prepare: false });
 const TOKEN = Deno.env.get("AURA_TG_TOKEN")!;
 const MINIAPP = "https://islamgalievaza.github.io/aura-review/";
-const CORS = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "content-type, x-init-data, x-aura-secret", "Access-Control-Allow-Methods": "GET, POST, OPTIONS" };
+const CORS = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "content-type, x-init-data, x-aura-secret, x-hq-secret", "Access-Control-Allow-Methods": "GET, POST, OPTIONS" };
 const json = (d: unknown, s = 200) => new Response(JSON.stringify(d), { status: s, headers: { ...CORS, "Content-Type": "application/json" } });
 
 async function tg(method: string, body: Record<string, unknown>) {
@@ -372,6 +372,24 @@ Deno.serve(async (req) => {
       if (req.headers.get("x-telegram-bot-api-secret-token") !== await setting("webhook_secret")) return new Response("forbidden", { status: 403 });
       await onUpdate(await req.json());
       return new Response("ok");
+    }
+    // Пульт Aura (islamgalievaza.github.io/aura-hq, 10.12.2026): живой список и решения как в боте. Ключ hq_secret — только внутри зашифрованных данных пульта.
+    if (api === "hq_list" || api === "hq_act") {
+      const hs = await setting("hq_secret");
+      if (!hs || req.headers.get("x-hq-secret") !== hs) return json({ error: "forbidden" }, 403);
+      if (api === "hq_list") return json({ drafts: await sql`select id, kind, title, status, text_html, photo_url, images, link, comments, published_message_id, updated_at from aura.drafts order by created_at desc limit 150` });
+      const b = await req.json(); const d = await getDraft(String(b.id || ""));
+      if (!d) return json({ error: "Не найдено" }, 404);
+      if (b.act === "ok") { const res = await approve(d, "hq"); await notifyOthers("", `🖥 Пульт: «${esc(d.title)}» — ${res.toLowerCase()}.`); return json({ ok: true, message: res }); }
+      if (b.act === "no") {
+        await sql`update aura.drafts set status = 'rejected', updated_at = now() where id = ${d.id}`;
+        await finishButtons(d, "🚫 Не надо — решено в пульте");
+        await notifyOthers("", `🖥 Пульт: «${esc(d.title)}» — не публикуем.`);
+        return json({ ok: true, message: "Не публикуем" });
+      }
+      if (!String(b.text || "").trim()) return json({ error: "Напишите текст" }, 400);
+      await addComment(d, String(b.text).trim(), b.act === "edit" ? "edit" : "comment");
+      return json({ ok: true, message: b.act === "edit" ? "Отправлено на правку" : "Комментарий записан" });
     }
     // служебный доступ Claude: отправка и список черновиков
     // публикация согласованных Reels/Shorts: сразу после ОК и подстраховкой каждые 5 минут
