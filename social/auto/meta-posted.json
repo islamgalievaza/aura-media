@@ -18,7 +18,9 @@
   "tg-welcome",
   "ig-korzinka-support-patyr",
   "ig-kaspi-kasper",
-  "tg-news-tsara-sovet"
+  "tg-news-tsara-sovet",
+  "tg-news-tsara-yandex-ads",
+  "tg-news-dushanbe-marketing-forum"
  ],
  "posts": [
   {
@@ -38,6 +40,18 @@
    "where": "Threads",
    "result": "17987934890904559",
    "at": "2026-12-09 16:51"
+  },
+  {
+   "id": "tg-news-tsara-yandex-ads",
+   "where": "Threads",
+   "result": "18202759501382588",
+   "at": "2026-12-10 11:42"
+  },
+  {
+   "id": "tg-news-dushanbe-marketing-forum",
+   "where": "Threads",
+   "result": "18151276780605492",
+   "at": "2026-12-10 11:43"
   }
  ]
 }
