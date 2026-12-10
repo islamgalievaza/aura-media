@@ -16,7 +16,7 @@
     {
      "video": "~/Documents/aura-media-video-cache/vbyuL_JDPEg.mp4",
      "start": 0.3,
-     "fit": "height",
+     "fit": "frame",
      "text": [
       {
        "k": "rub",
@@ -36,7 +36,7 @@
      "from": "на",
      "video": "~/Documents/aura-media-video-cache/vbyuL_JDPEg.mp4",
      "start": 1.6,
-     "fit": "height",
+     "fit": "frame",
      "text": [
       {
        "k": "rub",
@@ -52,7 +52,7 @@
      "from": "а",
      "video": "~/Documents/aura-media-video-cache/vbyuL_JDPEg.mp4",
      "start": 4.3,
-     "fit": "height",
+     "fit": "frame",
      "text": [
       {
        "k": "rub",
@@ -94,7 +94,7 @@
      "from": "ролик",
      "video": "~/Documents/aura-media-video-cache/vbyuL_JDPEg.mp4",
      "start": 6.8,
-     "fit": "height",
+     "fit": "frame",
      "text": [
       {
        "k": "rub",
@@ -135,6 +135,5 @@
     }
    ]
   }
- ],
- "cap_top": 1330
+ ]
 }

@@ -108,6 +108,7 @@ async function approve(d: any, chat: string | number): Promise<string> {
     } catch (e) { return "Не получилось опубликовать в Threads: " + String(e).slice(0, 200); }
   }
   if (d.kind === "comments") {
+    if (d.status === "rejected") { await finishButtons(d, "🚫 Заявка отменена"); return "Эта заявка отменена"; }
     await finishButtons(d, "⏳ Согласовано — отправляю");
     const r = await cmSend(d);
     await sql`update aura.drafts set status = 'published', updated_at = now() where id = ${d.id}`;

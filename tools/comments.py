@@ -3,8 +3,7 @@
 Всё уходит в бот @auramedia_press_bot одной заявкой (kind "comments"); после ОК бот сам отправляет ответы. Компьютер после ОК не нужен.
 
   python3 -I tools/comments.py inbox [--days 7]   — новые комментарии под НАШИМИ постами и роликами без нашего ответа (JSON)
-  python3 -I tools/comments.py fresh [--days 3]   — наши новые ролики/посты без нашего первого комментария (JSON)
-  python3 -I tools/comments.py big [--hours 48]   — свежие ролики больших каналов брендов ЦА на YouTube (RSS радара), где нас ещё нет (JSON)
+  fresh / big — ОТКЛЮЧЕНЫ (Азамат 10.12.2026): свои первые комментарии и комментарии у чужих каналов не пишем, только ответы людям.
   python3 -I tools/comments.py send <items.json>  — отправить заявку в бот: [{"platform","op":"reply"|"top","id","author","quote","post","big","text","tr"}]
   python3 -I tools/comments.py skip <platform> <id>…   — просмотрено без ответа (спам, «👍», реклама)
   python3 -I tools/comments.py hide <id>…         — скрыть явный спам в Instagram (вернуть можно в приложении) и пометить просмотренным
@@ -116,7 +115,7 @@ def big(hours):
 def send(path):
     items = json.loads(pathlib.Path(path).read_text(encoding="utf-8")); st = load(); today = dt.date.today().isoformat()
     for x in items:
-        if x.get("platform") not in ("instagram", "youtube") or x.get("op") not in ("reply", "top") or not x.get("id") or not x.get("text"):
+        if x.get("platform") not in ("instagram", "youtube") or x.get("op") != "reply" or not x.get("id") or not x.get("text"):
             sys.exit(f"⛔ плохая строка: {x}")
         if re.search(r"https?://|t\.me/|auramedia\.uz", x["text"]) and x.get("big"): sys.exit("⛔ у чужих каналов — без ссылок")
     big_today = sum(1 for v in st["big"].values() if v.get("date") == today) + sum(1 for x in items if x.get("big"))
@@ -140,8 +139,7 @@ if __name__ == "__main__":
     if not a: sys.exit(__doc__)
     opt = lambda n, dflt: int(a[a.index(n) + 1]) if n in a else dflt
     if a[0] == "inbox": inbox(opt("--days", 7))
-    elif a[0] == "fresh": fresh(opt("--days", 3))
-    elif a[0] == "big": big(opt("--hours", 48))
+    elif a[0] in ("fresh", "big"): sys.exit("⛔ отключено (Азамат 10.12.2026): пишем только ответы на комментарии людей — inbox")
     elif a[0] == "send": send(a[1])
     elif a[0] == "skip":
         st = load(); [st["seen"].__setitem__(f"{a[1]}:{i}", int(time.time())) for i in a[2:]]; save(st); print("помечено", len(a) - 2)

@@ -17,7 +17,11 @@
   {"voice": "voice/dayana-1.mp3", "shots": [      голос + кадры; кадр начинается со слова "from" ("слово" или "слово#2"), первый — с 0
      {"video": "~/…/id.mp4", "start": 12.0, "x": 0.5, "duo": false, "text": [ … ]},
      {"image": "кадр.jpg", "duo": true, "text": [ … ]},
-     {"video": "…", "start": 1, "fit": "height", "text": [ … ]}   узкий/квадратный ролик целиком по центру, по бокам — дуотон
+     {"video": "…", "start": 1, "fit": "frame", "text": [ … ]}    РЕКЛАМА В РАМКЕ (правило Азамата 10.12.2026: наш текст не закрывает чужую рекламу):
+                                                                   ролик целиком в рамке, по краям — его же кадр в тёмном дуотоне; заголовки и
+                                                                   субтитры только вне рамки. Узкий ролик — справа, текст колонкой слева;
+                                                                   широкий/квадратный — снизу, текст сверху. "fit":"height" = то же самое.
+                                                                   Кадры, где видно саму рекламу бренда в родном цвете, делаем ТОЛЬКО так.
      {"type": "field", "color": "blue" | "shade", "from": "делим", "text": [ … ]},
      {"type": "pack", "from": "подписывайтесь"}      пэкшот под концовку голоса (если его нет — пэкшот 3,5 с добавится после голоса)
   ]},
@@ -81,13 +85,35 @@ def find(words, key, after=0.0):
 
 # ---------- слои текста (node tools/aura_short.mjs)
 JOBS, CACHE = [], {}
+def vsize(p):
+    r = subprocess.run([shutil.which("ffprobe") or FF.replace("ffmpeg", "ffprobe"), "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+                        "-of", "csv=p=0", str(p)], capture_output=True, text=True).stdout.strip().split(",")
+    return int(r[0]), int(r[1])
+def framed(sh): return sh.get("fit") in ("frame", "height") and (sh.get("video") or sh.get("image"))
+def frame_box(sh):
+    """где стоит реклама (x, y, w, h) и куда можно текст: (left, right, top) колонки и стиль субтитров"""
+    w, h = vsize(P(sh.get("video") or sh.get("image"))); a = w / h
+    if a < 0.8:   # узкий: справа, во всю безопасную высоту
+        bh = 1180; bw = int(bh * a) // 2 * 2
+        if bw > 520: bw = 520; bh = int(bw / a) // 2 * 2
+        x, y = 1015 - bw, 210
+        col = {"left": 65, "right": 1080 - (x - 40), "top": 300}
+        cap = {"left": 65, "right": 1080 - (x - 40), "top": y + bh - 190, "align": "left", "size": 52}
+    else:         # широкий или квадратный: снизу, текст сверху
+        bw = 950; bh = int(bw / a) // 2 * 2
+        if bh > 620: bh = 620; bw = int(bh * a) // 2 * 2
+        x, y = (1080 - bw) // 2 // 2 * 2, 1220 - bh
+        col = {"left": 76, "right": 76, "top": 300}
+        cap = {"top": 1250}
+    return (x, y, bw, bh), col, cap
+
 def layer(el):
     key = json.dumps(el, ensure_ascii=False, sort_keys=True)
     if key not in CACHE:
         CACHE[key] = TMP / f"l{len(CACHE):04d}.png"; JOBS.append({"out": str(CACHE[key]), "el": el})
     return CACHE[key]
 
-def text_layers(items, rel_at, top=300, align="left"):
+def text_layers(items, rel_at, top=300, align="left", col=None):
     """поэтапное появление: слой k = строки 0..k видимы, остальные занимают место невидимо"""
     out, auto = [], [0.0, 0.08, 0.3, 0.45, 0.55, 0.65, 0.75, 0.85]
     times = [rel_at(it["at"]) if "at" in it else auto[min(i, len(auto) - 1)] for i, it in enumerate(items)]
@@ -96,7 +122,7 @@ def text_layers(items, rel_at, top=300, align="left"):
     for i in order:
         shown.add(i)
         its = [{**{k: v for k, v in it.items() if k != "at"}, "vis": j in shown} for j, it in enumerate(items)]
-        out.append((layer({"kind": "stack", "top": top, "align": align, "items": its}), max(times[i], 0.0), True))
+        out.append((layer({"kind": "stack", "top": top, "align": align, "items": its, **(col or {})}), max(times[i], 0.0), True))
     return out
 
 # ---------- субтитры
@@ -117,7 +143,7 @@ def groups(ws, tf, hard_end):
         txt = [cap_word(x["w"]) for x in g]
         for wi, x in enumerate(g):
             s = tf(x["s"]) if wi else tf(g[0]["s"]); en = tf(g[wi + 1]["s"]) if wi + 1 < len(g) else e
-            out.append((s, en, layer({"kind": "cap", "words": txt, "hi": wi, "top": CAP_TOP})))
+            out.append((s, en, {"kind": "cap", "words": txt, "hi": wi, "top": CAP_TOP}))
     return out
 
 # ---------- сборка таймлайна
@@ -137,8 +163,11 @@ for si, sg in enumerate(segs):
             b = (tf(starts[i + 1]) - 0.05) if i + 1 < len(sg["shots"]) else T + seg_len
             rel = lambda x, a=a: (float(x) if isinstance(x, (int, float)) else tf(find(ws, x)) - a)
             lay = []
-            if sh.get("type") != "pack" and (sh.get("video") or sh.get("image")) and sh.get("grad", True): lay.append((layer({"kind": "grad"}), 0.0, False))
-            if sh.get("text"): lay += text_layers(sh["text"], rel, sh.get("top", 300), sh.get("align", "left"))
+            col = None
+            if framed(sh):
+                sh = {**sh, "_box": frame_box(sh)}; col = {k: v for k, v in sh["_box"][1].items() if k != "top"}
+            elif sh.get("type") != "pack" and (sh.get("video") or sh.get("image")) and sh.get("grad", True): lay.append((layer({"kind": "grad"}), 0.0, False))
+            if sh.get("text"): lay += text_layers(sh["text"], rel, sh.get("top", 300), sh.get("align", "left"), col)
             SHOTS.append((round(a, 3), round(b - a, 3), sh, lay))
         CAPS.extend(groups(ws, tf, T + seg_len))
         T += seg_len
@@ -147,7 +176,7 @@ for si, sg in enumerate(segs):
         lay = text_layers([x for x in [{"k": "rub", "text": c.get("rub", "")}, {"k": "sub", "text": c.get("title", ""), "size": 52}] if x["text"]], lambda x: float(x), top=390)
         if c.get("credit"): lay.append((layer({"kind": "stack", "top": 1218, "items": [{"k": "src", "text": c["credit"]}]}), 0.0, False))
         SHOTS.append((round(T, 3), round(L, 3), {"type": "clip", **c}, lay))
-        for s, e, line in c.get("sub", []): CAPS.append((T + s, T + e, layer({"kind": "cap", "words": line.split(), "hi": -1})))
+        for s, e, line in c.get("sub", []): CAPS.append((T + s, T + e, {"kind": "cap", "words": line.split(), "hi": -1}))
         if has_audio(P(c["video"])): AUDIO.append(("clip", c, T))
         T += L + 0.25
     elif "pause" in sg:
@@ -159,6 +188,11 @@ for si, sg in enumerate(segs):
         SHOTS.append((round(T, 3), PACK_LEN, {"type": "pack"}, [])); T += PACK_LEN
 END = round(T, 2)
 
+# субтитры: у кадра с рекламой в рамке — своё место (вне рамки)
+SHOT_CAPS = []
+for a, d, sh, lay in SHOTS:
+    st = sh["_box"][2] if sh.get("_box") else {}
+    SHOT_CAPS.append([(max(s - a, 0), min(e - a, d), layer({**el, **st})) for s, e, el in CAPS if s < a + d and e > a])
 (TMP / "jobs.json").write_text(json.dumps(JOBS, ensure_ascii=False))
 subprocess.run(["node", str(ROOT / "tools/aura_short.mjs"), str(TMP / "jobs.json")], check=True, cwd=ROOT)
 
@@ -174,16 +208,17 @@ def base_args(sh, d):
             f"[1:v]scale=1080:-2,fps={FPS},setsar=1[cv];[0:v][cv]overlay=0:(H-h)/2+20:shortest=1,setsar=1"
     if sh.get("image"):
         return ["-loop", "1", "-t", str(d), "-i", str(P(sh["image"]))], f"[0:v]{cover},fps={FPS}" + (f",{DUO}" if sh.get("duo") else "") + ",setsar=1"
-    if sh.get("fit") == "height":   # узкий или квадратный ролик целиком по центру, по бокам — тот же кадр в дуотоне
-        return ["-ss", str(sh.get("start", 0)), "-t", str(d + 0.1), "-i", str(P(sh["video"]))], \
-            f"[0:v]fps={FPS},split=2[ga][gb];[ga]{cover},{DUO},eq=brightness=-0.12[gg];[gb]scale=-2:1920:flags=lanczos[gf];[gg][gf]overlay=(W-w)/2:0,trim=duration={d},setpts=PTS-STARTPTS,setsar=1"
+    if sh.get("_box"):   # реклама в рамке в родном цвете, вокруг — её кадр в тёмном размытом дуотоне
+        (x, y, bw, bh), _, _ = sh["_box"]
+        inp = ["-loop", "1", "-t", str(d + 0.1), "-i", str(P(sh["image"]))] if sh.get("image") else ["-ss", str(sh.get("start", 0)), "-t", str(d + 0.1), "-i", str(P(sh["video"]))]
+        return inp, (f"[0:v]fps={FPS},split=2[ga][gb];[ga]{cover},{DUO},boxblur=18:2,eq=brightness=-0.22[gg];[gb]scale={bw}:{bh}:flags=lanczos,setsar=1[gf];"
+                     f"[gg][gf]overlay={x}:{y},drawbox=x={x - 3}:y={y - 3}:w={bw + 6}:h={bh + 6}:color=0x9cc0ff@0.55:t=3,trim=duration={d},setpts=PTS-STARTPTS,setsar=1")
     return ["-ss", str(sh.get("start", 0)), "-t", str(d + 0.1), "-i", str(P(sh["video"]))], f"[0:v]{cover},fps={FPS}" + (f",{DUO}" if sh.get("duo") else "") + f",trim=duration={d},setpts=PTS-STARTPTS,setsar=1"
 
 clips = []
-for k, (a, d, sh, lay) in enumerate(SHOTS):
+for k, ((a, d, sh, lay), caps) in enumerate(zip(SHOTS, SHOT_CAPS)):
     args, flt = base_args(sh, d)
     n0 = args.count("-i"); fl = [flt + "[v0]"]; cur = "v0"
-    caps = [(max(s - a, 0), min(e - a, d), png) for s, e, png in CAPS if s < a + d and e > a]
     items = [(png, t0, fade, None) if len(L) == 3 else (L[0], L[1], False, L[3]) for L in lay for png, t0, fade in [L[:3]]]
     for j, (png, t0, fade, until) in enumerate(items + [(png, s, False, e) for s, e, png in caps]):
         args += ["-loop", "1", "-t", f"{d:.3f}", "-i", str(png)]; ii = n0 + j

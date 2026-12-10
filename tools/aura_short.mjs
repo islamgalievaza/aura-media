@@ -33,11 +33,11 @@ function rich(text, style) {
 }
 const bigSize = (t) => { const n = String(t).replace(/\*/g, '').length; return n <= 7 ? 190 : n <= 10 ? 160 : n <= 14 ? 130 : n <= 22 ? 104 : n <= 34 ? 88 : 76; };
 
-function item(it, align) {
+function item(it, align, colW = 928) {
   const op = it.vis === false ? 0 : 1, ta = align === 'center' ? 'center' : 'left', jc = align === 'center' ? 'center' : 'flex-start';
   const shadow = '0 2px 18px rgba(0,26,77,0.55)';
   if (it.k === 'rub') return rich(it.text, { opacity: op, fontSize: it.size || 40, fontWeight: 600, color: RUB, letterSpacing: -0.4, justifyContent: jc, textAlign: ta, textShadow: shadow });
-  if (it.k === 'big') { const s = it.size || bigSize(it.text); return rich(it.text, { opacity: op, fontSize: s, fontWeight: 800, color: '#fff', letterSpacing: -0.03 * s, lineHeight: 1.0, marginTop: 12, justifyContent: jc, textAlign: ta, textShadow: shadow }); }
+  if (it.k === 'big') { const n = String(it.text).replace(/\*/g, '').length; const s = it.size || Math.min(bigSize(it.text), Math.floor(colW / Math.max(n, 4) / 0.56)); return rich(it.text, { opacity: op, fontSize: s, fontWeight: 800, color: '#fff', letterSpacing: -0.03 * s, lineHeight: 1.0, marginTop: 12, justifyContent: jc, textAlign: ta, textShadow: shadow }); }
   if (it.k === 'sub') return rich(it.text, { opacity: op, fontSize: it.size || 40, fontWeight: 500, color: 'rgba(255,255,255,0.9)', lineHeight: 1.22, marginTop: 22, justifyContent: jc, textAlign: ta, textShadow: shadow });
   if (it.k === 'note') return rich(it.text, { opacity: op, fontSize: it.size || 34, fontWeight: 500, color: LIGHT, lineHeight: 1.25, marginTop: 40, justifyContent: jc, textAlign: ta, textShadow: shadow });
   if (it.k === 'src') return rich(it.text, { opacity: op, fontSize: it.size || 24, fontWeight: 500, color: 'rgba(255,255,255,0.66)', lineHeight: 1.3, marginTop: 18, justifyContent: jc, textAlign: ta });
@@ -50,10 +50,10 @@ function item(it, align) {
 function el(e) {
   if (e.kind === 'grad') return h('div', { width: W, height: H, backgroundImage: `linear-gradient(180deg, ${SHADE}e6 0%, ${SHADE}a6 30%, ${SHADE}00 52%, ${SHADE}00 58%, ${SHADE}cc 76%, ${SHADE}f2 100%)` });
   if (e.kind === 'stack') return h('div', { width: W, height: H, position: 'relative', fontFamily: FONT },
-    h('div', { position: 'absolute', left: 76, right: 76, top: e.top ?? 300, flexDirection: 'column' }, ...e.items.map((it) => item(it, e.align))));
+    h('div', { position: 'absolute', left: e.left ?? 76, right: e.right ?? 76, top: e.top ?? 300, flexDirection: 'column' }, ...e.items.map((it) => item(it, e.align, W - (e.left ?? 76) - (e.right ?? 76)))));
   if (e.kind === 'cap') return h('div', { width: W, height: H, position: 'relative', fontFamily: FONT },
-    h('div', { position: 'absolute', left: 76, right: 76, top: e.top ?? 1250, justifyContent: 'center', flexWrap: 'wrap' },
-      ...e.words.map((w, i) => h('span', { fontSize: e.size || 62, fontWeight: 700, letterSpacing: -1.2, lineHeight: 1.1, margin: '0 10px', color: i === e.hi ? ACC : '#fff', textShadow: `0 3px 0 ${SHADE}, 0 0 22px ${SHADE}` }, w))));
+    h('div', { position: 'absolute', left: e.left ?? 76, right: e.right ?? 76, top: e.top ?? 1250, justifyContent: e.align === 'left' ? 'flex-start' : 'center', flexWrap: 'wrap' },
+      ...e.words.map((w, i) => h('span', { fontSize: e.size || 62, fontWeight: 700, letterSpacing: -1.2, lineHeight: 1.1, margin: e.align === 'left' ? '0 16px 0 0' : '0 10px', color: i === e.hi ? ACC : '#fff', textShadow: `0 3px 0 ${SHADE}, 0 0 22px ${SHADE}` }, w))));
   throw new Error('неизвестный слой ' + e.kind);
 }
 
