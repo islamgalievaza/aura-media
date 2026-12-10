@@ -21,6 +21,7 @@
                                                                    ролик целиком в рамке, по краям — его же кадр в тёмном дуотоне; заголовки и
                                                                    субтитры только вне рамки. Узкий ролик — справа, текст колонкой слева;
                                                                    широкий/квадратный — снизу, текст сверху. "fit":"height" = то же самое.
+                                                                   "pos": right | left | bottom | top — где рамка; выбирай по кадру, чтобы было понятнее.
                                                                    Кадры, где видно саму рекламу бренда в родном цвете, делаем ТОЛЬКО так.
      {"type": "field", "color": "blue" | "shade", "from": "делим", "text": [ … ]},
      {"type": "pack", "from": "подписывайтесь"}      пэкшот под концовку голоса (если его нет — пэкшот 3,5 с добавится после голоса)
@@ -93,16 +94,24 @@ def framed(sh): return sh.get("fit") in ("frame", "height") and (sh.get("video")
 def frame_box(sh):
     """где стоит реклама (x, y, w, h) и куда можно текст: (left, right, top) колонки и стиль субтитров"""
     w, h = vsize(P(sh.get("video") or sh.get("image"))); a = w / h
-    if a < 0.8:   # узкий: справа, во всю безопасную высоту
+    pos = sh.get("pos") or ("right" if a < 0.8 else "bottom")   # right | left — узкий; bottom | top — широкий
+    if pos in ("right", "left"):   # узкий: сбоку, во всю безопасную высоту, текст колонкой с другой стороны
         bh = 1180; bw = int(bh * a) // 2 * 2
         if bw > 520: bw = 520; bh = int(bw / a) // 2 * 2
-        x, y = 1015 - bw, 210
-        col = {"left": 65, "right": 1080 - (x - 40), "top": 300}
-        cap = {"left": 65, "right": 1080 - (x - 40), "top": y + bh - 190, "align": "left", "size": 52}
-    else:         # широкий или квадратный: снизу, текст сверху
+        y = 210
+        if pos == "right":
+            x = 1015 - bw; L, R = 65, 1080 - (x - 40)
+        else:
+            x = 65; L, R = x + bw + 40, 65
+        col = {"left": L, "right": R, "top": 300}
+        cap = {"left": L, "right": R, "top": y + bh - 190, "align": "left", "size": 52}
+    else:         # широкий или квадратный: снизу (текст сверху) или сверху (текст снизу)
         bw = 950; bh = int(bw / a) // 2 * 2
         if bh > 620: bh = 620; bw = int(bh * a) // 2 * 2
-        x, y = (1080 - bw) // 2 // 2 * 2, 1220 - bh
+        x = (1080 - bw) // 2 // 2 * 2
+        if pos == "top":
+            y = 300; col = {"left": 76, "right": 76, "top": y + bh + 50}; cap = {"top": 1250}
+            return (x, y, bw, bh), col, cap
         col = {"left": 76, "right": 76, "top": 300}
         cap = {"top": 1250}
     return (x, y, bw, bh), col, cap
