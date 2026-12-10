@@ -5,7 +5,8 @@
   python3 -I tools/meta_publish.py sync    — опубликовать то, что получило ОК в боте и ещё не выходило:
         • карусели (kind instagram, id ig-…)      → карусель в Instagram
         • Shorts   (kind instagram, id short-…)   → Reels в Instagram
-        • посты    (kind telegram)                → пост в Threads (картинка + короткий текст)
+        • посты Telegram в Threads больше НЕ копируем (план контента v1.1, 10.12.2026): у Threads свои
+          текстовые посты (kind threads), их публикует сам облачный бот сразу после ОК.
   python3 -I tools/meta_publish.py sync --dry  — показать, что было бы опубликовано
 
 Черновики берутся из social/queue/*.json, учёт — social/auto/meta-posted.json.
@@ -183,8 +184,7 @@ def sync():
                 if not can_ig: continue
                 r = ig_carousel(d, ig, uid); where = "Instagram"
             elif d["kind"] == "telegram":
-                if not can_th: continue
-                r = threads(d, th); where = "Threads"
+                continue   # план контента v1.1: Telegram не дублируем в Threads
             else:
                 continue
         except Exception as e:

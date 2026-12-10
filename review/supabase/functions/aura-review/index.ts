@@ -1,6 +1,7 @@
 // Aura Media — согласование материалов в боте @auramedia_press_bot.
 // Claude присылает черновик (api=submit) → бот шлёт его Азамату с кнопками ОК / На правку / Комментарий / Открыть полностью.
 // ОК по посту для Telegram → публикация в @auramedia_asia. ОК по Instagram / Reels → статус approved, выкладывает Claude (Instagram, YouTube, Threads).
+// ОК по посту Threads (kind threads, с 10.12.2026) → бот сам публикует текст (+опрос, тема) и первым ответом — ссылку.
 // ОК по статье → статус approved, на сайт выкладывает Claude. Все решения и комментарии лежат в aura.drafts.
 import postgres from "npm:postgres@3.4.4";
 
@@ -26,7 +27,7 @@ async function setSetting(key: string, value: string | null) {
 }
 const reviewers = async () => (await setting("reviewers") ?? "").split(",").map((s) => s.trim()).filter(Boolean);
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-const KIND: Record<string, string> = { telegram: "Пост в Telegram", instagram: "Пост в Instagram", article: "Статья на сайт" };
+const KIND: Record<string, string> = { telegram: "Пост в Telegram", instagram: "Пост в Instagram", article: "Статья на сайт", threads: "Пост в Threads" };
 const STATUS: Record<string, string> = { sent: "ждёт решения", approved: "согласовано", publishing: "публикуется", published: "опубликовано", needs_edit: "на правке", rejected: "отклонено" };
 
 function keyboard(d: any) {
@@ -57,7 +58,8 @@ const coverOf = (d: any) => (d.images || []).find((u: string) => /\/cover\.(jpg|
 // Материал приходит редактору так, как его увидят читатели: Reels — видео, пост — картинка с подписью, карусель — альбом.
 async function sendReview(d: any, only?: string[]) {
   const head = `📝 <b>На согласование</b> · ${KIND[d.kind]}\n\n<b>${esc(d.title)}</b>\n\n`;
-  let preview = d.kind === "article" ? (d.text_html || "") + "\n\nПолный текст — кнопка «Открыть полностью»." : d.text_html || "";
+  let preview = d.kind === "article" ? (d.text_html || "") + "\n\nПолный текст — кнопка «Открыть полностью»."
+    : d.kind === "threads" ? thPreview(d) : d.text_html || "";
   if ((head + preview).length > 3800) preview = preview.slice(0, 3500) + "…\n\nДальше — «Открыть полностью».";
   if (!only) await sql`update aura.drafts set review_msgs = '[]' where id = ${d.id}`;
   const imgs: string[] = d.images || []; const video = imgs.find(isVideo); const photos = imgs.filter((u) => !isVideo(u));
@@ -97,6 +99,14 @@ async function notifyOthers(except: string, text: string) {
 
 async function approve(d: any, chat: string | number): Promise<string> {
   if (d.status === "published") return "Уже опубликовано";
+  if (d.kind === "threads") {
+    try {
+      const url = await thPublish(d);
+      await sql`update aura.drafts set status = 'published', updated_at = now() where id = ${d.id}`;
+      await finishButtons(d, "✅ Опубликовано в Threads — открыть", url);
+      return "Опубликовано в Threads";
+    } catch (e) { return "Не получилось опубликовать в Threads: " + String(e).slice(0, 200); }
+  }
   if (d.kind === "telegram") {
     const channel = (await setting("channel"))!;
     const text = d.text_html || `<b>${esc(d.title)}</b>`;
@@ -116,7 +126,7 @@ async function approve(d: any, chat: string | number): Promise<string> {
     if (!(await setting(`pub:${d.id}`))) await setSetting(`pub:${d.id}`, "{}");   // отметка «публикует облако»
     await finishButtons(d, "⏳ Согласовано — публикую");
     EdgeRuntime.waitUntil(pubTick().catch((e) => console.error("pubTick", e)));
-    return "Согласовано: публикую на YouTube, в Reels, Threads и канал — пришлю ссылки";
+    return "Согласовано: публикую на YouTube и в Reels — пришлю ссылки";
   }
   await sql`update aura.drafts set status = 'approved', updated_at = now() where id = ${d.id}`;
   if (d.kind === "instagram") {
@@ -186,6 +196,32 @@ async function thToken() {
   }
   return t!;
 }
+const REELS_TO_TG = false, REELS_TO_TH = false;
+// ── Threads: текстовый пост (kind threads). Поля черновика: text_html — текст поста (до 500 знаков, без ссылок),
+// body_html — JSON {"poll": ["вариант", …] (2–4), "topic": "Маркетинг", "reply": "строка-продолжение"}, link — ссылка для первого ответа.
+function thMeta(d: any) { try { return JSON.parse(d.body_html || "{}"); } catch { return {}; } }
+const plainText = (h: string) => String(h || "").replace(/<br\s*\/?>/gi, "\n").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").trim();
+function thPreview(d: any) {
+  const m = thMeta(d); const poll = (m.poll || []) as string[];
+  return esc(plainText(d.text_html)) + (poll.length ? "\n\n📊 Опрос: " + poll.map((o, i) => `${i + 1}) ${esc(o)}`).join(" · ") : "")
+    + (m.topic ? `\n🏷 Тема: ${esc(m.topic)}` : "") + (m.reply || d.link ? `\n\n↳ Первый ответ: ${esc(m.reply || "")}${d.link ? " " + esc(d.link) : ""}` : "");
+}
+async function thPublish(d: any) {
+  const th = await thToken(); const m = thMeta(d); const poll = ((m.poll || []) as string[]).slice(0, 4);
+  const data: Record<string, string> = { media_type: "TEXT", text: plainText(d.text_html).slice(0, 500), access_token: th };
+  if (m.topic) data.topic_tag = String(m.topic).replace(/[.&]/g, "").slice(0, 50);
+  if (poll.length >= 2) data.poll_attachment = JSON.stringify(Object.fromEntries(poll.map((o, i) => ["option_" + "abcd"[i], o.slice(0, 25)])));
+  const c = (await form(`${TH}/me/threads`, data)).id;
+  await sleep(3e3);
+  const id = (await form(`${TH}/me/threads_publish`, { creation_id: c, access_token: th })).id;
+  const reply = [m.reply, d.link].filter(Boolean).join(" ").trim();
+  if (reply) try {
+    await sleep(5e3);
+    const rc = (await form(`${TH}/me/threads`, { media_type: "TEXT", text: reply.slice(0, 500), reply_to_id: id, access_token: th })).id;
+    await sleep(3e3); await form(`${TH}/me/threads_publish`, { creation_id: rc, access_token: th });
+  } catch (e) { console.error("th reply", e); }
+  return (await form(`${TH}/${id}?fields=permalink&access_token=${encodeURIComponent(th)}`)).permalink || "https://www.threads.com/@auramedia.asia";
+}
 async function pubStep(d: any, s: any) {
   const video = (d.images || []).find(isVideo); const { title, desc } = parts(d);
   const cap = `${title}\n\n${desc}`.trim();
@@ -193,6 +229,10 @@ async function pubStep(d: any, s: any) {
     if (s[k] || (s.err?.[k] ?? 0) >= 6) return;
     try { s[k] = await fn(); } catch (e) { s.err = { ...(s.err || {}), [k]: (s.err?.[k] ?? 0) + 1 }; s.last = { ...(s.last || {}), [k]: String(e).slice(0, 200) }; console.error(k, e); }
   };
+  // План контента v1.1 (Азамат, 10.12.2026): ролики — только YouTube Shorts и Instagram Reels.
+  // В Telegram у канала свои рубрики (бриф, разбор, цифра дня, вечерний), в Threads — свои текстовые посты.
+  if (!REELS_TO_TG) s.tg = s.tg || "skip";
+  if (!REELS_TO_TH) s.th = s.th || "skip";
   await tryStep("tg", async () => {
     const channel = (await setting("channel"))!;
     const m = await tgVideo(channel, video, `<b>${esc(title)}</b>\n\n${esc(desc)}`.slice(0, 1024), undefined, coverOf(d));
