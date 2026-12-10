@@ -334,10 +334,12 @@ async function pubStep(d: any, s: any) {
   await tryStep("yt", () => ytUpload(d, video));
   const ig = await setting("ig_token"), uid = await setting("ig_user");
   if (ig && uid && !s.ig) {
-    await tryStep("ig_c", async () => (await form(`${FB}/${uid}/media`, { media_type: "REELS", video_url: video, caption: cap.slice(0, 2100), share_to_feed: "true", ...(coverOf(d) ? { cover_url: coverOf(d) } : {}), access_token: ig })).id);
+    // Повтор Instagram (10.12.2026): со 2-й попытки — без своей обложки (частая причина отказа), причину пишем в отчёт
+    const noCover = (s.err?.ig ?? 0) >= 1;
+    await tryStep("ig_c", async () => (await form(`${FB}/${uid}/media`, { media_type: "REELS", video_url: video, caption: cap.slice(0, 2100), share_to_feed: "true", ...(coverOf(d) && !noCover ? { cover_url: coverOf(d) } : {}), access_token: ig })).id);
     if (s.ig_c && !s.ig) await tryStep("ig", async () => {
-      const st = (await form(`${FB}/${s.ig_c}?fields=status_code&access_token=${encodeURIComponent(ig)}`)).status_code;
-      if (st === "ERROR") { delete s.ig_c; throw new Error("Instagram не принял видео"); }
+      const j = await form(`${FB}/${s.ig_c}?fields=status_code,status&access_token=${encodeURIComponent(ig)}`); const st = j.status_code;
+      if (st === "ERROR") { delete s.ig_c; throw new Error("Instagram не принял видео: " + String(j.status || "").slice(0, 120)); }
       if (st !== "FINISHED") return undefined;
       const id = (await form(`${FB}/${uid}/media_publish`, { creation_id: s.ig_c, access_token: ig })).id;
       return (await form(`${FB}/${id}?fields=permalink&access_token=${encodeURIComponent(ig)}`)).permalink || "instagram:" + id;
@@ -356,6 +358,37 @@ async function pubStep(d: any, s: any) {
   } catch { s.th = s.th || "skip"; }
 }
 const stepDone = (s: any, k: string) => !!s[k] || (s.err?.[k] ?? 0) >= 6;
+// Сводка «вышло сегодня / выйдет завтра» обоим редакторам, раз в день после 21:00 Ташкента (Азамат 10.12.2026)
+async function digest() {
+  const z = new Date(Date.now() + 5 * 3600e3); if (z.getUTCHours() < 21) return null;
+  const day = z.toISOString().slice(0, 10); if (await setting(`digest:${day}`)) return null;
+  await setSetting(`digest:${day}`, "1");
+  const from = new Date(`${day}T00:00:00+05:00`).toISOString();
+  const out = await sql`select d.id, d.kind, d.title, d.images, d.published_message_id, pu.value as pub from aura.drafts d left join aura.settings pu on pu.key = 'pub:' || d.id
+    where d.status = 'published' and d.updated_at >= ${from} and d.kind <> 'comments' order by d.updated_at`;
+  const ch = (await setting("channel"))!.replace("@", "");
+  const lines = out.map((d: any) => {
+    let p: any = {}; try { p = JSON.parse(d.pub || "{}"); } catch { /* */ }
+    const L = [["yt", "YouTube"], ["ig", "Instagram"], ["th", "Threads"]].filter(([k]) => /^https?:/.test(p[k] || "")).map(([k, n]) => `<a href="${p[k]}">${n}</a>`);
+    if (d.published_message_id) L.push(`<a href="https://t.me/${ch}/${d.published_message_id}">Telegram</a>`);
+    const ic = (d.images || []).some(isVideo) ? "🎬" : d.kind === "threads" ? "🧵" : d.kind === "article" ? "📰" : "📣";
+    return `${ic} ${esc(d.title)}${L.length ? " — " + L.join(" · ") : ""}`;
+  });
+  const cm = (await sql`select value from aura.settings where key like 'cm:cm-%' and key like ${"cm:cm-" + day + "%"}`).reduce((a: number, r: any) => { try { return a + (JSON.parse(r.value).done || []).length; } catch { return a; } }, 0);
+  const tm = new Date(z.getTime() + 864e5); const tday = tm.toISOString().slice(0, 10);
+  let plan = "";
+  try {
+    const R = await (await fetch(RAW + "social/auto/rubrics.json?t=" + Date.now())).json();
+    const wd = String(tm.getUTCDay() || 7); const ids: string[] = R.grid[wd] || [];
+    const ord = (slot: string) => (R.orders || []).flatMap((o: any) => o.parts.filter((x: any) => x.date === tday && x.task === "shorts-" + slot).map((x: any) => x.rubric)).find(Boolean);
+    plan = R.slots.map((sl: string, i: number) => { const id = ord(sl) || ids[i]; return `${sl}:00 — ${esc(R.rubrics[id]?.name || id || "?")}`; }).join("\n");
+  } catch { plan = "12:00, 16:00, 20:00 — ролики по сетке"; }
+  const ready = await sql`select d.title, s.value from aura.drafts d join aura.settings s on s.key = 'due:' || d.id where d.status = 'sent' and s.value <> '' order by s.value`;
+  const text = `📊 <b>Aura за ${day.slice(8)}.${day.slice(5, 7)}</b>\n\n<b>Вышло сегодня: ${lines.length}</b>\n${lines.join("\n") || "ничего"}${cm ? `\n💬 ответов на комментарии: ${cm}` : ""}\n\n<b>Завтра в эфире</b>\n08:30 — утренний бриф\n${plan}\n16:00 — цифра дня · 20:00 — вечерний пост${ready.length ? `\n\nУже готово: ${ready.map((r: any) => esc(r.title)).join("; ")}` : ""}\n\nВсё выходит само. Пульт → вкладка «Эфир».`;
+  for (const c of await reviewers()) await tg("sendMessage", { chat_id: c, text, parse_mode: "HTML", link_preview_options: { is_disabled: true } });
+  return lines.length;
+}
+
 async function pubTick() {
   // замок, чтобы два запуска не выложили одно и то же дважды
   const until = new Date(Date.now() + 170e3).toISOString(), now = new Date().toISOString();
@@ -364,6 +397,7 @@ async function pubTick() {
   const report: any[] = [];
   try {
     const autod = await autoTick(); if (autod.length) report.push({ auto: autod });
+    try { const dg = await digest(); if (dg !== null) report.push({ digest: dg }); } catch (e) { console.error("digest", e); }
     const t0 = Date.now();
     for (let round = 0; round < 8; round++) {
       const list = await sql`select d.* from aura.drafts d join aura.settings s on s.key = 'pub:' || d.id where d.status = 'approved' order by d.updated_at`;
