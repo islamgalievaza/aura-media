@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """YouTube Shorts Aura Media из карусели (те же кадры, формат 9:16).
 
-  python3 -I tools/shorts.py press <press-spec.json>     — ОСНОВНОЙ формат с 09.12.2026 «Пресс-ролик» (заголовок-новость с 1-го кадра, музыка «Кино», см. АВТОЗАДАЧИ §11)
+  python3 -I tools/shorts.py aura <папка>/aura-spec.json  — ЕДИНСТВЕННЫЙ формат с 10.12.2026: стиль «Синий дуотон» + пэкшот (tools/aura_short.py, АВТОЗАДАЧИ §11)
+  python3 -I tools/shorts.py press <spec>                 — старый «Пресс-ролик» (оранжевый Asterisk) ОТКЛЮЧЁН решением Азамата 10.12.2026; spec с "segments" собирается как aura
   python3 -I tools/shorts.py journal <journal-spec.json> — прежний формат «Журнал Aura» (живое видео + текст, см. АВТОЗАДАЧИ §11):
                                                        ролик <папка>/short.mp4 и кадры для бота в <папка>/short/; номер рубрики ставится сам
   python3 -I tools/shorts.py make <карусель.json>      — запасной простой формат: кадры карусели 9:16 → <папка>/short.mp4
@@ -159,7 +160,13 @@ if __name__ == "__main__":
     c = sys.argv[1] if len(sys.argv) > 1 else ""
     if c == "make": make(sys.argv[2])
     elif c == "journal": journal(sys.argv[2])
-    elif c == "press": journal(sys.argv[2], "press")
+    elif c == "aura" or (c == "press" and "segments" in json.loads(pathlib.Path(sys.argv[2]).read_text(encoding="utf-8"))):
+        sp = pathlib.Path(sys.argv[2]).resolve()
+        subprocess.run([sys.executable, "-I", str(ROOT / "tools/aura_short.py"), str(sp)], check=True, cwd=ROOT)
+        sh = sp.parent / "short"; sh.mkdir(exist_ok=True)
+        for f in sh.glob("*.png"): f.unlink()
+        for k in range(6): subprocess.run([FF, "-v", "error", "-y", "-ss", f"{3 + k * 6}", "-i", str(sp.parent / "short.mp4"), "-frames:v", "1", str(sh / f"{k + 1:02d}.png")])
+    elif c == "press": sys.exit("⛔ «Пресс-ролик» в оранжевом стиле отключён (Азамат, 10.12.2026). Пиши <папка>/aura-spec.json по АВТОЗАДАЧИ §11 и запускай: shorts.py aura <папка>/aura-spec.json")
     elif c == "upload": upload(sys.argv[2], sys.argv[3], sys.argv[4] if len(sys.argv) > 4 else "")
     elif c == "draft": draft(sys.argv[2])
     elif c == "local": local(sys.argv[2], sys.argv[3], sys.argv[4] if len(sys.argv) > 4 else "")

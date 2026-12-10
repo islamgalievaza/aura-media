@@ -1,0 +1,187 @@
+{
+ "mood": "news",
+ "tempo": 1.1,
+ "segments": [
+  {
+   "voice": "voice/dayana-1.mp3",
+   "shots": [
+    {
+     "video": "~/Documents/aura-media-video-cache/ZVZNZUNC0cQ.mp4",
+     "start": 0.5,
+     "x": 0.3,
+     "text": [
+      {
+       "k": "rub",
+       "text": "Сколько стоит реклама · Super Bowl LX"
+      },
+      {
+       "k": "big",
+       "text": "1 секунда = *37 лет*",
+       "at": "37"
+      },
+      {
+       "k": "sub",
+       "text": "средней зарплаты в Узбекистане",
+       "at": "средней"
+      },
+      {
+       "k": "src",
+       "text": "Видео: NFL Films"
+      }
+     ]
+    },
+    {
+     "from": "30",
+     "video": "~/Documents/aura-media-video-cache/ZVZNZUNC0cQ.mp4",
+     "start": 78,
+     "x": 0.55,
+     "text": [
+      {
+       "k": "rub",
+       "text": "30 секунд эфира · NBC · 2026"
+      },
+      {
+       "k": "big",
+       "text": "$8 млн"
+      },
+      {
+       "k": "sub",
+       "text": "в среднем"
+      },
+      {
+       "k": "src",
+       "text": "Financial Times, WSJ"
+      }
+     ]
+    },
+    {
+     "from": "это#2",
+     "video": "~/Documents/aura-media-video-cache/ZVZNZUNC0cQ.mp4",
+     "start": 246,
+     "duo": true,
+     "grad": false,
+     "text": [
+      {
+       "k": "rub",
+       "text": "Смета эфира"
+      },
+      {
+       "k": "row",
+       "l": "30 секунд на NBC",
+       "v": "$8 000 000"
+      },
+      {
+       "k": "row",
+       "l": "по курсу ЦБ",
+       "v": "97 млрд сум",
+       "at": "почти"
+      },
+      {
+       "k": "row",
+       "l": "это зарплата",
+       "v": "*1 110 лет*",
+       "at": "больше"
+      },
+      {
+       "k": "src",
+       "text": "$1 = 12 121,40 сум (ЦБ) · средняя зарплата 7,27 млн сум (Нацкомстат)",
+       "at": "больше"
+      }
+     ]
+    },
+    {
+     "from": "зачем",
+     "video": "~/Documents/aura-media-video-cache/ZVZNZUNC0cQ.mp4",
+     "start": 150,
+     "text": [
+      {
+       "k": "rub",
+       "text": "Зачем платят"
+      },
+      {
+       "k": "big",
+       "text": "*125 млн*",
+       "at": "смотрели"
+      },
+      {
+       "k": "sub",
+       "text": "зрителей смотрели матч",
+       "at": "смотрели"
+      }
+     ]
+    },
+    {
+     "from": "делим",
+     "type": "field",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Цена одного зрителя"
+      },
+      {
+       "k": "big",
+       "text": "< *800 сум*",
+       "at": "меньше"
+      },
+      {
+       "k": "sub",
+       "text": "$8 млн ÷ 125 млн зрителей"
+      },
+      {
+       "k": "note",
+       "text": "На тысячу зрителей — около $64. Это и есть CPM*",
+       "at": "меньше"
+      },
+      {
+       "k": "src",
+       "text": "* CPM — цена тысячи показов рекламы",
+       "at": "меньше"
+      }
+     ]
+    },
+    {
+     "from": "вот",
+     "type": "field",
+     "color": "shade",
+     "top": 600,
+     "text": [
+      {
+       "k": "rub",
+       "text": "Реклама с этого матча"
+      },
+      {
+       "k": "big",
+       "text": "Lay’s · *«Последний урожай»*",
+       "size": 96
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "clip": {
+    "video": "~/Documents/aura-media-video-cache/EBnLXlvrNng.mp4",
+    "start": 44.4,
+    "end": 52.6,
+    "rub": "Lay’s · «Last Harvest» · Super Bowl LX",
+    "title": "Отец отдаёт ферму дочери",
+    "credit": "Видео: Lay’s · перевод Aura Media",
+    "sub": [
+     [
+      3.6,
+      5.6,
+      "Теперь это твоя ферма."
+     ]
+    ]
+   }
+  },
+  {
+   "voice": "voice/dayana-2.mp3",
+   "shots": [
+    {
+     "type": "pack"
+    }
+   ]
+  }
+ ]
+}
