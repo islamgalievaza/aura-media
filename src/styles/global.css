@@ -4,12 +4,12 @@
 :root{
   color-scheme:light;
   --ink:#111418; --ink2:#3a4150; --muted:rgba(17,20,24,.58); --line:rgba(17,20,24,.1);
-  --bg:#f3efe8; --bg2:#e9e3d8; --card:#fffdf9; --pill:rgba(243,239,232,.92);
-  --brand:#ea4a1f; --brand-h:#c93a12; --brand-soft:#fbe4dc;   /* стиль v5.0 «Свой креатив», 10.12.2026 (было синее #004aad) */
+  --bg:#f4f7fb; --bg2:#eaeff6; --card:#fff; --pill:rgba(244,247,251,.9);
+  --brand:#004aad; --brand-h:#0a5fd1; --brand-soft:#e4ecf8;
   --cream:#f5efe2; --panel:#12151b; --panel2:#1e2128; --btn:#16191f;
   --rose:#FBF4F1; --sand:#D4C2A3;
   --font:"Inter Tight",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --serif:"Playfair Display",Georgia,serif;
+  --serif:"Fraunces",Georgia,serif;
   --ease:cubic-bezier(.22,.61,.36,1);
 }
 *{box-sizing:border-box}
