@@ -1,0 +1,82 @@
+{
+ "out": "press",
+ "style": "ref",
+ "mood": "news",
+ "kicker": "НОВОСТЬ · УЗБЕКИСТАН",
+ "rubric_name": "Новость за 15 секунд",
+ "voice": "voice/dayana-1.mp3",
+ "voice_delay": 0.2,
+ "hook": "контраст",
+ "sources": [
+  "https://www.youtube.com/watch?v=UQtQP7mGuZY"
+ ],
+ "shots": [
+  {
+   "video": "~/Documents/aura-media-video-cache/UQtQP7mGuZY.mp4",
+   "start": 0.2,
+   "big": "СКИДКА НА\nРАССРОЧКУ",
+   "cap": "Alif начинает распродажу уже завтра",
+   "t": 6.1,
+   "at": "top"
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/UQtQP7mGuZY.mp4",
+   "start": 2.0,
+   "big": "11–15\nДЕКАБРЯ",
+   "cap": "распродажа Alif Juma",
+   "t": 3.62,
+   "at": "top"
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/UQtQP7mGuZY.mp4",
+   "start": 4.0,
+   "big": "АКЦИЯ\nГОДА",
+   "cap": "так её называет сам Alif",
+   "t": 3.28,
+   "at": "top"
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/UQtQP7mGuZY.mp4",
+   "start": 6.5,
+   "big": "ТЕХНИКА",
+   "cap": "электроника и товары для дома",
+   "t": 2.98,
+   "at": "top"
+  },
+  {
+   "type": "field",
+   "color": "orange",
+   "big": "ДО −50%",
+   "cap": "скидка на наценку за рассрочку · Alif",
+   "t": 3.96
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/UQtQP7mGuZY.mp4",
+   "start": 10.0,
+   "big": "ОДЕЖДА",
+   "cap": "обувь, парфюмерия и украшения",
+   "t": 3.04,
+   "at": "top"
+  },
+  {
+   "type": "field",
+   "color": "yellow",
+   "big": "ДО ×2",
+   "cap": "дольше рассрочка без процентов · Alif",
+   "t": 3.06
+  },
+  {
+   "video": "~/Documents/aura-media-video-cache/UQtQP7mGuZY.mp4",
+   "start": 14.8,
+   "big": "",
+   "cap": "главная мысль: покупки — не на следующий год",
+   "t": 5.14
+  },
+  {
+   "type": "end",
+   "line": "мы следим за всей рекламой Центральной Азии. Подписывайтесь на Aura Media",
+   "t": 6.24
+  }
+ ],
+ "rubric": "Новость за 15 секунд · №000"
+}
