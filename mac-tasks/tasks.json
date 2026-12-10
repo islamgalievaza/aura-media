@@ -8,7 +8,7 @@
  },
  {
   "taskId": "aura-news",
-  "title": "Aura Media — Новости рынка (через бот)",
+  "title": "Aura Media — Новости рынка (сам)",
   "description": "09:30 и 16:30: выложить согласованное на сайт; найти свежие новости рекламы ЦА → черновики в бот",
   "cronExpression": "30 9,16 * * *",
   "prompt_file": "mac-tasks/aura-news.md"
@@ -29,14 +29,14 @@
  },
  {
   "taskId": "aura-ig",
-  "title": "Aura Media — Карусель Instagram (через бот)",
+  "title": "Aura Media — Карусель Instagram (сам)",
   "description": "Пн, ср, пт 13:00: карусель о лучшем ролике недели → пакет в бот для ручной выкладки",
   "cronExpression": "0 13 * * 1,3,5",
   "prompt_file": "mac-tasks/aura-ig.md"
  },
  {
   "taskId": "aura-seo",
-  "title": "Aura Media — Статья под поиск (через бот)",
+  "title": "Aura Media — Статья под поиск (сам)",
   "description": "Среда 11:00: статья под поисковый запрос из списка тем → на согласование в бот",
   "cronExpression": "0 11 * * 3",
   "prompt_file": "mac-tasks/aura-seo.md"
@@ -57,56 +57,56 @@
  },
  {
   "taskId": "aura-shorts-12",
-  "title": "Aura Media — Shorts по рубрикам, эфир 12:00 (через бот)",
-  "description": "Каждый день 10:30: ролик рубрики эфира 12:00 по сетке social/auto/rubrics.json → в бот; после ОК облачный бот выкладывает в YouTube Shorts и Reels (с 10.12 не в Threads и не в канал) (проверка гипотезы 10–27.12.2026)",
+  "title": "Aura Media — Shorts по рубрикам, эфир 12:00 (сам)",
+  "description": "Каждый день 10:30: ролик рубрики эфира 12:00 по сетке social/auto/rubrics.json → очередь, бот сам выкладывает в эфир в YouTube Shorts и Reels (с 10.12 не в Threads и не в канал) (проверка гипотезы 10–27.12.2026)",
   "cronExpression": "30 10 * * *",
   "prompt_file": "mac-tasks/aura-shorts-12.md"
  },
  {
   "taskId": "aura-shorts-16",
-  "title": "Aura Media — Shorts по рубрикам, эфир 16:00 (через бот)",
-  "description": "Каждый день 14:30: ролик рубрики эфира 16:00 по сетке social/auto/rubrics.json → в бот; после ОК облачный бот выкладывает в YouTube Shorts и Reels (с 10.12 не в Threads и не в канал) (проверка гипотезы 10–27.12.2026)",
+  "title": "Aura Media — Shorts по рубрикам, эфир 16:00 (сам)",
+  "description": "Каждый день 14:30: ролик рубрики эфира 16:00 по сетке social/auto/rubrics.json → очередь, бот сам выкладывает в эфир в YouTube Shorts и Reels (с 10.12 не в Threads и не в канал) (проверка гипотезы 10–27.12.2026)",
   "cronExpression": "30 14 * * *",
   "prompt_file": "mac-tasks/aura-shorts-16.md"
  },
  {
   "taskId": "aura-shorts-20",
-  "title": "Aura Media — Shorts по рубрикам, эфир 20:00 (через бот)",
-  "description": "Каждый день 18:30: ролик рубрики эфира 20:00 по сетке social/auto/rubrics.json → в бот; после ОК облачный бот выкладывает в YouTube Shorts и Reels (с 10.12 не в Threads и не в канал) (проверка гипотезы 10–27.12.2026)",
+  "title": "Aura Media — Shorts по рубрикам, эфир 20:00 (сам)",
+  "description": "Каждый день 18:30: ролик рубрики эфира 20:00 по сетке social/auto/rubrics.json → очередь, бот сам выкладывает в эфир в YouTube Shorts и Reels (с 10.12 не в Threads и не в канал) (проверка гипотезы 10–27.12.2026)",
   "cronExpression": "30 18 * * *",
   "prompt_file": "mac-tasks/aura-shorts-20.md"
  },
  {
   "taskId": "aura-tg-brief",
-  "title": "Aura Media — Telegram: утренний бриф (через бот)",
-  "description": "Каждый день 07:45: 3 новости рекламы ЦА одним постом → бот, после ОК в канал ~8:30 (план v1.1, §14)",
+  "title": "Aura Media — Telegram: утренний бриф (сам)",
+  "description": "Каждый день 07:45: 3 новости рекламы ЦА одним постом → очередь, бот сам выкладывает в канал ~8:30 (план v1.1, §14)",
   "cronExpression": "45 7 * * *",
   "prompt_file": "mac-tasks/aura-tg-brief.md"
  },
  {
   "taskId": "aura-tg-number",
-  "title": "Aura Media — Telegram: цифра дня (через бот)",
-  "description": "Каждый день 15:00: цифра рекламного рынка с картинкой → бот, после ОК в канал ~16:00 (§14)",
+  "title": "Aura Media — Telegram: цифра дня (сам)",
+  "description": "Каждый день 15:00: цифра рекламного рынка с картинкой → очередь, бот сам выкладывает в канал ~16:00 (§14)",
   "cronExpression": "0 15 * * *",
   "prompt_file": "mac-tasks/aura-tg-number.md"
  },
  {
   "taskId": "aura-tg-evening",
-  "title": "Aura Media — Telegram: вечерняя рубрика (через бот)",
-  "description": "Каждый день 19:00: рубрика по дню недели → бот, после ОК в канал ~20:00 (§14)",
+  "title": "Aura Media — Telegram: вечерняя рубрика (сам)",
+  "description": "Каждый день 19:00: рубрика по дню недели → очередь, бот сам выкладывает в канал ~20:00 (§14)",
   "cronExpression": "0 19 * * *",
   "prompt_file": "mac-tasks/aura-tg-evening.md"
  },
  {
   "taskId": "aura-threads",
-  "title": "Aura Media — Threads: текстовый пост (через бот)",
-  "description": "08:15, 12:15, 16:15, 20:15: один текстовый пост с вопросом/опросом → бот, после ОК бот сам публикует в Threads (§14)",
+  "title": "Aura Media — Threads: текстовый пост (сам)",
+  "description": "08:15, 12:15, 16:15, 20:15: один текстовый пост с вопросом/опросом → очередь, бот сам публикует в Threads (§14)",
   "cronExpression": "15 8,12,16,20 * * *",
   "prompt_file": "mac-tasks/aura-threads.md"
  },
  {
   "taskId": "aura-comments",
-  "title": "Aura Media — Комментарии Instagram и YouTube (через бот)",
+  "title": "Aura Media — Комментарии Instagram и YouTube (сам)",
   "description": "11:00, 15:00, 21:00: только ответы на комментарии людей под нашими постами и роликами Instagram и YouTube → одна заявка в бот (§15). Работает на Mac Азамата.",
   "cronExpression": "0 11,15,21 * * *",
   "prompt_file": "mac-tasks/aura-comments.md"

@@ -519,13 +519,14 @@ Deno.serve(async (req) => {
     if (api === "hq_list" || api === "hq_act") {
       const hs = await setting("hq_secret");
       if (!hs || req.headers.get("x-hq-secret") !== hs) return json({ error: "forbidden" }, 403);
-      if (api === "hq_list") return json({ drafts: await sql`select id, kind, title, status, text_html, photo_url, images, link, comments, published_message_id, updated_at from aura.drafts order by created_at desc limit 150` });
+      if (api === "hq_list") return json({ auto: await autoOn(), drafts: await sql`select d.id, d.kind, d.title, d.status, d.text_html, d.photo_url, d.images, d.link, d.comments, d.published_message_id, d.updated_at, nullif(du.value, '') as due, pu.value as pub from aura.drafts d left join aura.settings du on du.key = 'due:' || d.id left join aura.settings pu on pu.key = 'pub:' || d.id order by d.created_at desc limit 150` });
       const b = await req.json(); const d = await getDraft(String(b.id || ""));
       if (!d) return json({ error: "Не найдено" }, 404);
-      if (b.act === "ok") { const res = await approve(d, "hq"); await notifyOthers("", `🖥 Пульт: «${esc(d.title)}» — ${res.toLowerCase()}.`); return json({ ok: true, message: res }); }
+      if (b.act === "ok") { await sql`update aura.settings set value = '' where key = ${"due:" + d.id}`; const res = await approve(d, "hq"); await notifyOthers("", `🖥 Пульт: «${esc(d.title)}» — ${res.toLowerCase()}.`); return json({ ok: true, message: res }); }
       if (b.act === "no") {
         await sql`update aura.drafts set status = 'rejected', updated_at = now() where id = ${d.id}`;
-        await finishButtons(d, "🚫 Не надо — решено в пульте");
+        await sql`update aura.settings set value = '' where key = ${"due:" + d.id}`;
+        await finishButtons(d, "⛔ Не выйдет — остановлено в пульте");
         await notifyOthers("", `🖥 Пульт: «${esc(d.title)}» — не публикуем.`);
         return json({ ok: true, message: "Не публикуем" });
       }
@@ -553,7 +554,7 @@ Deno.serve(async (req) => {
         if (set.includes("th_token")) await setSetting("th_refreshed", String(Date.now()));
         return json({ ok: true, set });
       }
-      if (api === "list") return json(await sql`select id, kind, title, status, comments, published_message_id, updated_at from aura.drafts order by created_at desc limit 100`);
+      if (api === "list") return json(await sql`select d.id, d.kind, d.title, d.status, d.comments, d.published_message_id, d.updated_at, nullif(du.value, '') as due, pu.value as pub from aura.drafts d left join aura.settings du on du.key = 'due:' || d.id left join aura.settings pu on pu.key = 'pub:' || d.id order by d.created_at desc limit 100`);
       const b = await req.json();
       // сообщение обоим редакторам (еженедельный отчёт, «что вышло сегодня»)
       if (api === "notify") {
