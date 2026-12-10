@@ -1,0 +1,32 @@
+{
+ "id": "1774655606963064",
+ "brand": "Alif",
+ "page_id": "113344817203609",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-10",
+ "analysis": null,
+ "ads": [
+  "1774655606963064"
+ ],
+ "versions": 1,
+ "start": "2026-12-08",
+ "last_seen": "2026-12-10",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "С 11 по 15 декабря оплачивайте коммунальные услуги — в рассрочку 0% на 20 дней.",
+ "title": "Платите сейчас, а деньги вернёте через 20 дней",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1774655606963064.webp"
+}

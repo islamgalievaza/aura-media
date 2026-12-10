@@ -1,0 +1,30 @@
+{
+ "id": "1109838922015547",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-10",
+ "analysis": null,
+ "ads": [
+  "1486028493451830",
+  "30339034629048447"
+ ],
+ "versions": 2,
+ "start": "2026-12-09",
+ "last_seen": "2026-12-10",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "payme'da elektr energiyasi uchun to‘lang va 3% keshbek oling. Faqat 31-dekabrgacha!",
+ "title": "Elektrga to‘lang va tejang",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1109838922015547.webp"
+}

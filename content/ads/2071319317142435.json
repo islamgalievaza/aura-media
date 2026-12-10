@@ -12,20 +12,18 @@
  ],
  "versions": 2,
  "start": "2026-12-04",
- "last_seen": "2026-12-09",
+ "last_seen": "2026-12-10",
  "active": true,
  "platforms": [
-  "AUDIENCE_NETWORK",
   "FACEBOOK",
-  "INSTAGRAM",
-  "THREADS"
+  "INSTAGRAM"
  ],
  "format": "carousel",
  "catalog": false,
  "body": "Kartani qo‘shish atigi bir necha soniya oladi, lekin imkoniyatlar ancha kengayadi. Sevimli do‘konlaringizda payme go orqali to‘lang va \"Keyinroq to‘lash\" limitini oshiring",
  "title": "payme'ni o'rnatish uchun knopka orqali o'ting",
  "cta": "Установить",
- "link_domain": "itunes.apple.com",
+ "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2071319317142435.webp",
  "video_src": null,
  "video_exp": null

@@ -1,0 +1,29 @@
+{
+ "id": "1923147325523166",
+ "brand": "ForteBank",
+ "page_id": "190555857738884",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-10",
+ "analysis": null,
+ "ads": [
+  "1666409208297367"
+ ],
+ "versions": 1,
+ "start": "2026-12-09",
+ "last_seen": "2026-12-10",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Оплачивайте. Зарабатывайте. Участвуйте. Покупки от 100₸. Бонусы до 20%",
+ "title": "Оплачивайте Зарабатывайте Выигрывайте",
+ "cta": "Узнать больше",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "bank.forte.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1923147325523166.webp"
+}

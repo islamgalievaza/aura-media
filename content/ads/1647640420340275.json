@@ -12,9 +12,10 @@
  ],
  "versions": 2,
  "start": "2026-12-04",
- "last_seen": "2026-12-09",
+ "last_seen": "2026-12-10",
  "active": true,
  "platforms": [
+  "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
   "THREADS"
@@ -22,10 +23,10 @@
  "format": "carousel",
  "catalog": false,
  "body": "Ищите и бронируйте авиабилеты на любые рейсы в payme travel, а оплату делите на 3 месяца. Чтобы узнать подробнее, перейдите по кнопке",
- "title": "Aviabilet va samolyot biletlarini online xarid qiling | Payme Travel",
- "cta": "Узнать больше",
+ "title": "Авиабилеты в payme travel",
+ "cta": "Установить",
  "video_src": null,
  "video_exp": null,
- "link_domain": "payme.uz",
+ "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1647640420340275.webp"
 }

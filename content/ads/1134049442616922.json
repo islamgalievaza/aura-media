@@ -12,9 +12,10 @@
  ],
  "versions": 2,
  "start": "2026-12-04",
- "last_seen": "2026-12-09",
+ "last_seen": "2026-12-10",
  "active": true,
  "platforms": [
+  "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
   "THREADS"
@@ -23,9 +24,9 @@
  "catalog": false,
  "body": "Билеты уже нашли — осталось купить! Оформляйте их в рассрочку в payme на 3 месяца без первоначального взноса. Забирайте билеты сейчас, а первый платёж — через месяц",
  "title": "Авиабилеты в payme travel",
- "cta": "Узнать больше",
+ "cta": "Установить",
  "video_src": null,
  "video_exp": null,
- "link_domain": "payme.uz",
+ "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1134049442616922.webp"
 }
