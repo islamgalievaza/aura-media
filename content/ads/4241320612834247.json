@@ -1,0 +1,31 @@
+{
+ "id": "4241320612834247",
+ "brand": "Uzum Market",
+ "page_id": "102276249221552",
+ "country": "Узбекистан",
+ "instagram": "@uzum.market",
+ "first_seen": "2026-12-11",
+ "analysis": null,
+ "ads": [
+  "4241320612834247"
+ ],
+ "versions": 1,
+ "start": "2026-12-10",
+ "last_seen": "2026-12-11",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": true,
+ "body": "Uzum Market ilovasida foydali narxlarda tovarlarga yetkazib berish bilan buyurtma bering.",
+ "title": null,
+ "cta": "В магазин",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "uzum.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/4241320612834247.webp"
+}

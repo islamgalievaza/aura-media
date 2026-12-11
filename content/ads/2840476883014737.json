@@ -1,0 +1,32 @@
+{
+ "id": "2840476883014737",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-11",
+ "analysis": null,
+ "ads": [
+  "1803771297581894"
+ ],
+ "versions": 1,
+ "start": "2026-12-10",
+ "last_seen": "2026-12-11",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Sovg‘alar va anchadan beri olmoqchi bo‘lgan narsalaringizni TBC Osmon kredit kartasi bilan xarid qiling. 55 kungacha pulni foizsiz qaytarishingiz mumkin. Kartani bepul chiqarib, uyingizgacha yetkazib beramiz.",
+ "title": "Yangi yilga tayyor turing",
+ "cta": "Использовать приложение",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2840476883014737.webp"
+}

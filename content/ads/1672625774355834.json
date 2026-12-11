@@ -1,0 +1,30 @@
+{
+ "id": "1672625774355834",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-11",
+ "analysis": null,
+ "ads": [
+  "1168576349049930",
+  "2589087431557281"
+ ],
+ "versions": 2,
+ "start": "2026-12-09",
+ "last_seen": "2026-12-11",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Оплачивайте электричество в payme — и получайте кешбэк 3%. Только до 31 декабря",
+ "title": "Платите за свет и экономьте",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1672625774355834.webp"
+}

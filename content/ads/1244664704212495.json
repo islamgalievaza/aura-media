@@ -11,8 +11,8 @@
  ],
  "versions": 1,
  "start": "2026-12-04",
- "last_seen": "2026-12-09",
- "active": false,
+ "last_seen": "2026-12-11",
+ "active": true,
  "platforms": [
   "FACEBOOK",
   "INSTAGRAM"
@@ -22,8 +22,8 @@
  "body": "Выбирайте подписку payme plus и получите:\n- кешбэк до 1% на оплаты\n- бесплатные переводы\n- доступ к Yandex Plus и Setanta Sports\n- продвинутый мониторинг расходов\n\nПодключайте payme plus сейчас",
  "title": "Максимум, за минимум",
  "cta": "Установить",
- "video_src": "https://video.ftas2-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQMhnE-QC6otXwDJlAAcSeSYffU0MtsnuG0Sq4-ga0Mf4_38QnRj--If8_4ujLNPF28bZBqQ6nh_Tam_7a4Y1uSVyxrqVVvc0QjrHcMMRVftEw.mp4?_nc_cat=104&_nc_oc=AdrJiYbdf61veuV7Y930ZA3siVphSl8xuAx9nN5TYbQSLQ14ZUlRdDhQmRBj9uv3lrk&_nc_sid=b66105&_nc_ht=video.ftas2-1.fna.fbcdn.net&_nc_ohc=tnHglAIiY-MQ7kNvwEkQqCV&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMjM1NTM3NzYyMzExNzUsImFzc2V0X2FnZV9kYXlzIjozODksInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=a40f0e6e9340e3bc&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xMjQ1QUU2MTM4RUFCMDc4ODIwOTkxOTQ2MjgyNzNCRF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Y4NDM2MTE5MDk3NzgzMUZFMzQ2QjZGQUE3MTJENUEyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaOjL_7t_f-AxUCKAJDMywXQC4AAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=Cc-rVdLsqF2qiWzlQk2y6w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U41w0kTqeMcCRm7ArH8MOJuUE2nTkEq1cdw4U6IF8yKQ58jNVMcxeVh_yOTWJQ8SYU7GJ7Kv2AHQCYunzGqbCoFHd1PtJclV2YMuPW3_XbOfg7JGhSzbyPWnGz0&oh=00_AQUCpbnXHKc0gXPnP7W3bYWDoZfkhlv0sGXGgP7Kwa54eg&oe=6B1EC344",
- "video_exp": "2026-12-13T16:09",
+ "video_src": "https://video.ftas2-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQMhnE-QC6otXwDJlAAcSeSYffU0MtsnuG0Sq4-ga0Mf4_38QnRj--If8_4ujLNPF28bZBqQ6nh_Tam_7a4Y1uSVyxrqVVvc0QjrHcMMRVftEw.mp4?_nc_cat=104&_nc_oc=AdrycWfJ32OTcvOEMWVwGw3jbdWLL5K1xxodhNnGtOSrqSZU3ywo5gzzBWEaaKFGm_4&_nc_sid=b66105&_nc_ht=video.ftas2-1.fna.fbcdn.net&_nc_ohc=tnHglAIiY-MQ7kNvwG9lEPt&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMjM1NTM3NzYyMzExNzUsImFzc2V0X2FnZV9kYXlzIjozOTEsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=a40f0e6e9340e3bc&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8xMjQ1QUU2MTM4RUFCMDc4ODIwOTkxOTQ2MjgyNzNCRF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0Y4NDM2MTE5MDk3NzgzMUZFMzQ2QjZGQUE3MTJENUEyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaOjL_7t_f-AxUCKAJDMywXQC4AAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=zcMNP0h0JQutCxUJfFZIXg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Ux9KvqbZnC9U1_BS4zJM_vUzx1EmZ-2GkBl3wfCfk6NW_7ZxaUWiL6ptJp-7-znkFEqhs2MWXRDnZMTLBGy6hSBRbkft050-vhEVhhuo2vNci7j42IkmFbcqd3Y&oh=00_AQXZsLU-5Ov2kxy1NrECYaLQ878drWNDzI8Ber8jilTM3A&oe=6B216644",
+ "video_exp": "2026-12-15T16:09",
  "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1244664704212495.webp",
  "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1244664704212495.mp4",

@@ -7,11 +7,12 @@
  "first_seen": "2026-12-09",
  "analysis": null,
  "ads": [
-  "1509036414650000"
+  "1509036414650000",
+  "2283612462589732"
  ],
- "versions": 1,
+ "versions": 2,
  "start": "2026-12-08",
- "last_seen": "2026-12-10",
+ "last_seen": "2026-12-11",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
@@ -24,7 +25,7 @@
  "body": "Visa Travel картасымен шекарасыз әсерлер. Саяхатқа — 2 000 000 ₸ және BORK техникасына сертификаттар. Картаны ашыңыз",
  "title": "Visa Travel: шекарасыз әсер",
  "cta": "Заказать",
- "video_src": "https://video.ftas1-2.fna.fbcdn.net/o1/v/t2/f2/m366/AQNik_04u7sy4LQcInjcCXKLVgc5dA7BvBezOGAgkeq92PV9ud_bs5xjyUqatElzpi3Kv7l-MHA52JdPKyVSOVrDAk3tBQbd3DzLCMmGfSrjOQ.mp4?_nc_cat=110&_nc_oc=AdrH76IikSwrSJNcvk-MpejimSj4Snlt2tE_z_oEG7OEFhVIT92lQKOdgenDDaJwAAw&_nc_sid=b66105&_nc_ht=video.ftas1-2.fna.fbcdn.net&_nc_ohc=mOaVAllXY5kQ7kNvwFzTRPx&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIwNzM3MzM3NjMzMzQyMDIsImFzc2V0X2FnZV9kYXlzIjoxLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=f7678c58cc191dd7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FOTZDREFCMUU1NTQ0QjlDOTJBRDQ4NDhBNkFBM0QzM19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0FFOUE2NjhGOTc5RDRGMDhCQzQxNUIxOUQ1NzQ2OTkxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb0gJTFmIOvBxUCKAJDMywXQCQAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=9J3NcotDZbcWJJsVwN1taw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0M9pou8w0L5J9Ok2A5PpDBhDh-1ZwZ8N-PGDo7zwjhb0hUx3iGHykBi4JkaSWv3_daVZjFOfXW6AnbUaiUPFgnvTr6QtYrIOmNyJsGwvpde5D1muGOrs40T7mE&oh=00_AQW3fTltOmzeO3Jyy86_dBhEgtmtDp-qhtpjCaB1Fs9HwQ&oe=6B202256",
- "video_exp": "2026-12-14T17:07",
+ "video_src": "https://video.ftas1-2.fna.fbcdn.net/o1/v/t2/f2/m366/AQNik_04u7sy4LQcInjcCXKLVgc5dA7BvBezOGAgkeq92PV9ud_bs5xjyUqatElzpi3Kv7l-MHA52JdPKyVSOVrDAk3tBQbd3DzLCMmGfSrjOQ.mp4?_nc_cat=110&_nc_oc=AdpO_lp7XbgIScFSZXAEdzdFuodiz1M7UzJ9uB2L1wUG_UvtIpWR847m3bTsk4UayB4&_nc_sid=b66105&_nc_ht=video.ftas1-2.fna.fbcdn.net&_nc_ohc=mOaVAllXY5kQ7kNvwGYS2E0&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIwNzM3MzM3NjMzMzQyMDIsImFzc2V0X2FnZV9kYXlzIjoyLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=f7678c58cc191dd7&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FOTZDREFCMUU1NTQ0QjlDOTJBRDQ4NDhBNkFBM0QzM19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0FFOUE2NjhGOTc5RDRGMDhCQzQxNUIxOUQ1NzQ2OTkxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb0gJTFmIOvBxUCKAJDMywXQCQAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=DN-Yc9ExSyioJ8E8O0p-5w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9PHmS0FevZpxqbdvjD9Ry3vLFRhvgiRn-JJrWkAkpDrWJfJ-uqaQspIubaH5uQWWVxfeSKvP3svVWBMnNNzsH-WG9zKrwPHMgEGvwfdeibovNlyqfnoY4vfCRQ&oh=00_AQUf3jAlskwNQJAANp_cS9LqlgEdG19HU1g3aX0Osr8M3A&oe=6B2173D6",
+ "video_exp": "2026-12-15T17:07",
  "link_domain": "play.google.com"
 }

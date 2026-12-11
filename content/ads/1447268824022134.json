@@ -12,9 +12,10 @@
  ],
  "versions": 2,
  "start": "2026-12-04",
- "last_seen": "2026-12-10",
+ "last_seen": "2026-12-11",
  "active": true,
  "platforms": [
+  "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
   "THREADS"
@@ -23,9 +24,9 @@
  "catalog": false,
  "body": "Chiptalarni topdingiz — endi xarid qilish qoldi! payme’da ularni boshlangʻich toʻlovsiz 3 oylik nasiyaga oling. Birinchi toʻlovni bir oydan keyin to'laysiz",
  "title": "payme travel'da aviachiptalar",
- "cta": "Узнать больше",
+ "cta": "Установить",
  "video_src": null,
  "video_exp": null,
- "link_domain": "payme.uz",
+ "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1447268824022134.webp"
 }

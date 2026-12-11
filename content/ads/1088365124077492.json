@@ -12,9 +12,10 @@
  ],
  "versions": 2,
  "start": "2026-12-04",
- "last_seen": "2026-12-10",
+ "last_seen": "2026-12-11",
  "active": true,
  "platforms": [
+  "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
   "THREADS"
@@ -22,10 +23,10 @@
  "format": "carousel",
  "catalog": false,
  "body": "payme travel’da istalgan reyslarga avia chiptalarni qidiring va band qiling, toʻlovni esa 3 oyga boʻling. Batafsil maʼlumot olish uchun knopka orqali o'ting",
- "title": "Aviabilet va samolyot biletlarini online xarid qiling | Payme Travel",
- "cta": "Узнать больше",
+ "title": "payme travel'da aviachiptalar",
+ "cta": "Установить",
  "video_src": null,
  "video_exp": null,
- "link_domain": "payme.uz",
+ "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1088365124077492.webp"
 }

@@ -13,9 +13,10 @@
  ],
  "versions": 3,
  "start": "2026-12-04",
- "last_seen": "2026-12-10",
+ "last_seen": "2026-12-11",
  "active": true,
  "platforms": [
+  "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
   "THREADS"
@@ -24,8 +25,8 @@
  "catalog": false,
  "body": "Hamyonbop chiptalarni topdingiz, lekin kartada pul yetmayaptimi? Ularni payme travel'da \"Keyinroq to'lash\" xizmati bilan xarid qiling. Chiptani bugun olasiz, pulini esa 10 kun ichida hech qanday komissiyasiz qaytarasiz",
  "title": "payme travel'da aviachiptalar",
- "cta": "Узнать больше",
- "link_domain": "payme.uz",
+ "cta": "Установить",
+ "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1663529962135928.webp",
  "video_src": null,
  "video_exp": null

@@ -12,8 +12,8 @@
  ],
  "versions": 2,
  "start": "2026-12-04",
- "last_seen": "2026-12-09",
- "active": false,
+ "last_seen": "2026-12-11",
+ "active": true,
  "platforms": [
   "FACEBOOK",
   "INSTAGRAM"
@@ -23,8 +23,8 @@
  "body": "Сервис «Оплатить позже» выручит, когда это особенно нужно. Оплачивайте покупки сразу, а потраченную сумму можно вернуть в течение 10 дней — без комиссии. Попробуйте в приложении",
  "title": "Установить и попробовать",
  "cta": "Установить",
- "video_src": "https://video.ftas1-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQPbQCDvtooL85bwxJwkN-uckpFluIfvjqceGfwTDkjEqMIpzIRE-cIH7S5REp3FMLWr_HhJAKKUwjeHvEox6uVq8z1nSPfg7YCNbesRzERXLw.mp4?_nc_cat=101&_nc_oc=Adq707gLu2HGfOPV4SpCTy279kPY1ptWK-FznrdkPVALk1yQwyhfTzur0SrrLnNM6Nc&_nc_sid=b66105&_nc_ht=video.ftas1-1.fna.fbcdn.net&_nc_ohc=kK35tXPGAvIQ7kNvwFGcvfi&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE5NjMzNDc3NjA5MTU3NDMsImFzc2V0X2FnZV9kYXlzIjozMTcsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoyNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=9e054e149d2831cc&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9ENTRERDQzRkYzOTY3QTYyNERCMzJBNkEzMzk5Q0U5Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzRGNEQ3NUE2NTk5NzM1QkMyQzI5OEQ0NkI4Qjg4QjkzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa-lOHd8On8BhUCKAJDMywXQDhR64UeuFIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=VC7UPUkOmzZ4syHSrB9MSw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9-v56RvJ40-YGhu78rFre0i4PfNR9oy09crKrHNwJw_7OAruDpZ0-gsPd4b8ChcvUyCQmuvSptsa1y11cO2nPmsEUQ707ZjgJkSbcJXIGTh-PLeR9SpUJ3oLq0&oh=00_AQW7p7Yu5okZ1GqxGPFcQtwpOpB8OE5ntRdFvDW2mQDxcw&oe=6B1EC7FF",
- "video_exp": "2026-12-13T16:29",
+ "video_src": "https://video.ftas1-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQPbQCDvtooL85bwxJwkN-uckpFluIfvjqceGfwTDkjEqMIpzIRE-cIH7S5REp3FMLWr_HhJAKKUwjeHvEox6uVq8z1nSPfg7YCNbesRzERXLw.mp4?_nc_cat=101&_nc_oc=AdrnJQlOXtJHr2vaiKWRvor3vXIOrJd-Hl47IPt85AvYRPSaEPMt68Z3I9jzIMeSUDk&_nc_sid=b66105&_nc_ht=video.ftas1-1.fna.fbcdn.net&_nc_ohc=_Pr0KiODQIAQ7kNvwECcWbz&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE5NjMzNDc3NjA5MTU3NDMsImFzc2V0X2FnZV9kYXlzIjozMTksInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoyNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=9e054e149d2831cc&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9ENTRERDQzRkYzOTY3QTYyNERCMzJBNkEzMzk5Q0U5Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzRGNEQ3NUE2NTk5NzM1QkMyQzI5OEQ0NkI4Qjg4QjkzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa-lOHd8On8BhUCKAJDMywXQDhR64UeuFIYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=HFT-ZLuMwifl09102wf9EA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UybB_sulZK6eduW8LlM7Ykw9dDb7QzU7xIEEhKhf4e36agCCcgXvYkkyWw6PvjqW0vU1zLg-dd7-2X1-LqT3hMqrcTpaylzi7j8B7wHtv7SYbuYmxtKRQIgs7ro&oh=00_AQWRkNaEOJksXMokIQd1264HUuKtV07p4ZoG6DlmafZjpA&oe=6B216AFF",
+ "video_exp": "2026-12-15T16:29",
  "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1435612811489823.webp",
  "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1435612811489823.mp4",

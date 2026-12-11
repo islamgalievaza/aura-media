@@ -1,0 +1,32 @@
+{
+ "id": "1539737364660355",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-11",
+ "analysis": null,
+ "ads": [
+  "1474708238064680"
+ ],
+ "versions": 1,
+ "start": "2026-12-10",
+ "last_seen": "2026-12-11",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Покупайте подарки и всё, о чём вы мечтали, с кредитной картой TBC Osmon. Вернуть деньги сможете без процентов в период до 55 дней. Выпустим и доставим карту бесплатно",
+ "title": "Будьте готовы к Новому году",
+ "cta": "Использовать приложение",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1539737364660355.webp"
+}

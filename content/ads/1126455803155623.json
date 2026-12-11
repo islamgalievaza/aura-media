@@ -12,9 +12,10 @@
  ],
  "versions": 2,
  "start": "2026-12-04",
- "last_seen": "2026-12-10",
+ "last_seen": "2026-12-11",
  "active": true,
  "platforms": [
+  "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
   "THREADS"
@@ -23,10 +24,10 @@
  "catalog": false,
  "body": "Билеты уже нашли — осталось купить! Оформляйте их в рассрочку в payme на 3 месяца без первоначального взноса. Забирайте билеты сейчас, а первый платёж — через месяц",
  "title": "Авиабилеты в payme travel",
- "cta": "Узнать больше",
- "video_src": "https://video.ftas1-2.fna.fbcdn.net/o1/v/t2/f2/m366/AQNib1TpDkOIc3tslXNpDJ9871f9cU8drmH-r_wftNXQP7F707vOs7k80tH4G9-s2H4EdIMMA4L1BCugppXwOQvDsqmHxT4CzRPNZks0RG5JFw.mp4?_nc_cat=100&_nc_oc=AdrJdM42eu9kT2CjnRHVOXVgD_X5xgZaPYdWnQIm5VjthVKyiZa_3pqXFPCvAVHrbhQ&_nc_sid=b66105&_nc_ht=video.ftas1-2.fna.fbcdn.net&_nc_ohc=f2B2EJM1UpAQ7kNvwHBsLRP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3OTkwMTcwNjc5MDgxMjQsImFzc2V0X2FnZV9kYXlzIjo2NCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=e52818e69bbe1f88&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80RjI4NjY2QkMxRjE0QTAxQkI3QjQyRDYzNjYzQTY4Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQwOUE2NjM4REZCRjQxNjZCN0U2NEI3OTZCN0JFMjc1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa4sLjUyYyyBhUCKAJDMywXQCPrhR64UewYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=XHmsJNqBoHX3sIdL2EoqaQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3Wr3CFkfFvMtY034KmiJoJ-V2m-B7XpYoGHvGojFIEZXa1Z5z7fgl1Y8vlSQHMiE_HHQIB7C33eYV16Rdfm1NH-8Acftk6Au1PWEfk2J1OHH24VuqNVpRY1tIw&oh=00_AQWf68hOEzCwXa0Bc64VFuylYV0M_YFXXY_j7lEc9txNnw&oe=6B20055C",
- "video_exp": "2026-12-14T15:03",
- "link_domain": "payme.uz",
+ "cta": "Установить",
+ "video_src": "https://video.ftas1-2.fna.fbcdn.net/o1/v/t2/f2/m366/AQNib1TpDkOIc3tslXNpDJ9871f9cU8drmH-r_wftNXQP7F707vOs7k80tH4G9-s2H4EdIMMA4L1BCugppXwOQvDsqmHxT4CzRPNZks0RG5JFw.mp4?_nc_cat=100&_nc_oc=AdqUyVmRJicR-lBMYNgI-h_RkFQm2x84UUHRg9hujYjPF9VfPO2L1_rVCnFSiBDJIJ4&_nc_sid=b66105&_nc_ht=video.ftas1-2.fna.fbcdn.net&_nc_ohc=f2B2EJM1UpAQ7kNvwFyVlSX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE3OTkwMTcwNjc5MDgxMjQsImFzc2V0X2FnZV9kYXlzIjo2NSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=e52818e69bbe1f88&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80RjI4NjY2QkMxRjE0QTAxQkI3QjQyRDYzNjYzQTY4Nl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzQwOUE2NjM4REZCRjQxNjZCN0U2NEI3OTZCN0JFMjc1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa4sLjUyYyyBhUCKAJDMywXQCPrhR64UewYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=9EnxhwOOoxKqPkm9oHNrrQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_UVU_WKpG5ZoRWiku2kQQ38fB_snie_BE3q-eUyQ4GY3gNwp1udmLEJ04u8yrcPzMWwinlkEOdiLVo1H5_UN24O0yWZxw6JiVFaZSP8oIM4rKOza0hk26mKb6E&oh=00_AQWwgM5qrF0akb9-F13nsRRyLoaGhMLTrfYqnFCBxafa8g&oe=6B2156DC",
+ "video_exp": "2026-12-15T15:03",
+ "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1126455803155623.webp",
  "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1126455803155623.mp4",
  "duration": 10
