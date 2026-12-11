@@ -13,3 +13,9 @@ content/social/instagram.json
 social/Instagram/*/journal.mp4
 social/Instagram/*/short.mp4
 social/Instagram/*/journal/
+
+# исходники роликов: в git только spec, кадры и обложка (ролик едет в social/queue/img/<id>/reels.mp4)
+social/Instagram/**/short.mp4
+social/Instagram/**/short/
+social/Instagram/**/short-sheet.jpg
+social/Instagram/**/cover-out/
