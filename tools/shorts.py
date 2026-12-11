@@ -108,11 +108,54 @@ def local(folder, title, desc=""):
     d["shorts"].append({"id": nid, "video": None, "title": title, "desc": desc, "folder": str(folder.relative_to(ROOT)), "status": "local"}); save(d)
     print(nid)
 
+def _norm(t):
+    import re
+    t = re.sub(r"#shorts?|^shorts:\s*", "", t.lower()).replace("ё", "е")
+    return re.sub(r"[^a-zа-я0-9]+", " ", t).strip()
+
+def guard(folder, did, title):
+    """Сторож перед ботом (аудит продвижения 11.12.2026, https://claude.ai/artifact/9t59nFL4r8mJZAXsU5Pj2U).
+    Не пускает: ролик без эфира в id (такие бот выкладывал сразу, пачкой), второй ролик в тот же эфир,
+    повтор темы, которая уже в боте или вышла, ролик без голоса Даяны, ролик, где чужой рекламы со звуком больше половины."""
+    import re, difflib
+    stop = lambda m: sys.exit("⛔ Сторож: " + m + "\nЧерновик в бот НЕ отправлен.")
+    m = re.match(r"short-(\d{4}-\d\d-\d\d)-(12|16|20)-", did)
+    if not m: stop(f"в id «{did}» нет эфира (short-<дата>-<12|16|20>-…). Без эфира бот выкладывает ролик сразу, пачкой с другими. Назови папку «<дата> <12|16|20> <тема>» и повтори local + draft.")
+    out = subprocess.run([sys.executable, "-I", str(ROOT / "review/tools/review.py"), "status"], capture_output=True, text=True, cwd=ROOT).stdout
+    live = []
+    for l in out.splitlines():
+        p = l.split(None, 2)
+        if len(p) == 3 and p[1] == "instagram" and p[2].startswith("short-") and p[0] != "rejected":
+            i, _, t = p[2].partition(": "); live.append((p[0], i, t))
+    for st, i, t in live:
+        if i == did: continue
+        if i.startswith(f"short-{m.group(1)}-{m.group(2)}-"):
+            stop(f"в эфир {m.group(2)}:00 {m.group(1)} уже стоит «{t}» ({st}). Один эфир — один ролик.")
+        a, b = _norm(t), _norm(title)
+        pre = re.match(r"^(угадай бренд|сколько стоит реклама|бренд за 60 секунд|битва реклам|было стало)\s*", a)
+        if pre and b.startswith(pre[1]): a, b = a[len(pre[1]):], b[len(pre[1]):]   # рубрика в начале названия — не повод считать темы одинаковыми
+        if difflib.SequenceMatcher(None, a, b).ratio() > 0.75:
+            stop(f"такая тема уже есть в боте: «{t}» ({st}, {i}). Повтор не выпускаем — возьми другую тему.")
+    spec = next((folder / n for n in ("aura-spec.json", "press-spec.json") if (folder / n).exists()), None)
+    voices = list((folder / "voice").glob("*.mp3")) if (folder / "voice").exists() else []
+    if not voices: stop("нет голоса Даяны (<папка>/voice/*.mp3). Без голоса ролик — чужое видео под музыку, площадки его не продвигают.")
+    if spec:
+        segs = json.loads(spec.read_text(encoding="utf-8")).get("segments", [])
+        clip = sum(max(0, float(c["clip"].get("end", 0)) - float(c["clip"].get("start", 0))) for c in segs if isinstance(c, dict) and isinstance(c.get("clip"), dict))
+        total = dur(folder / "short.mp4") if clip else 0
+        if total and clip / total > 0.5: stop(f"чужой рекламы со своим звуком {clip:.0f} с из {total:.0f} с — больше половины. Сократи вырезку до 5–9 с.")
+
+def dur(p):
+    import re  # ffprobe на Маке нет — длительность берём из вывода ffmpeg
+    m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", subprocess.run([FF, "-i", str(p)], capture_output=True, text=True).stderr)
+    return int(m[1]) * 3600 + int(m[2]) * 60 + float(m[3]) if m else 0
+
 def draft(folder):
     folder = pathlib.Path(folder).resolve()
     s = json.loads((folder / "short.json").read_text())
     rec = next(x for x in reversed(log()["shorts"]) if (x["video"] == s["video"] if s["video"] else x.get("folder") == str(folder.relative_to(ROOT))))
     if rec["status"] == "replaced": sys.exit("этот ролик заменён новой версией")
+    guard(folder, rec["id"][:55], s["title"])
     # Черновик кладём в social/queue/ — после push GitHub Action сам отдаёт его боту (картинки берутся из публичного репозитория)
     did = rec["id"][:55]; q = ROOT / "social/queue"; img = q / "img" / did; img.mkdir(parents=True, exist_ok=True)
     # В бот — само видео (Reels присылаем видео, не картинки). Кадры остаются в <папка>/short/ только для проверки.

@@ -110,5 +110,12 @@
   "description": "11:00, 15:00, 21:00: только ответы на комментарии людей под нашими постами и роликами Instagram и YouTube → одна заявка в бот (§15). Работает на Mac Азамата.",
   "cronExpression": "0 11,15,21 * * *",
   "prompt_file": "mac-tasks/aura-comments.md"
+ },
+ {
+  "taskId": "aura-stats",
+  "title": "Aura Media — Цифры роликов за день",
+  "description": "Каждый день 21:30: охват, досмотр и источники просмотров Reels и Shorts + сравнение с Formada → сводка в бот (tools/stats_daily.py)",
+  "cronExpression": "30 21 * * *",
+  "prompt_file": "mac-tasks/aura-stats.md"
  }
 ]
