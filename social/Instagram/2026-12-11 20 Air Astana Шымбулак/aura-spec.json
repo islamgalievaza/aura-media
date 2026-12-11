@@ -1,0 +1,176 @@
+{
+ "mood": "news",
+ "tempo": 1.05,
+ "cap_fix": {
+  "телеграм-канале": "Телеграм-канале"
+ },
+ "segments": [
+  {
+   "voice": "voice/dayana-1.mp3",
+   "shots": [
+    {
+     "image": "img/9N3brykgDCI_oardefault.jpg",
+     "fit": "frame",
+     "pos": "right",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Бренды на волне · Казахстан"
+      },
+      {
+       "k": "big",
+       "text": "Не самолёт, а *горы*",
+       "size": 72
+      },
+      {
+       "k": "sub",
+       "text": "Air Astana зовёт на выходные на Шымбулак"
+      }
+     ]
+    },
+    {
+     "from": "горнолыжный",
+     "image": "img/9N3brykgDCI_maxres3_v.jpg",
+     "fit": "frame",
+     "pos": "right",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Шымбулак · Алматы"
+      },
+      {
+       "k": "big",
+       "text": "*19* ноября",
+       "size": 72
+      },
+      {
+       "k": "sub",
+       "text": "курорт открыл сезон 2026/27"
+      },
+      {
+       "k": "src",
+       "text": "Kursiv.media, airpress.kz"
+      }
+     ]
+    },
+    {
+     "from": "десятого",
+     "image": "img/9N3brykgDCI_maxres1_v.jpg",
+     "fit": "frame",
+     "pos": "right",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Air Astana · 10.12.2026"
+      },
+      {
+       "k": "big",
+       "text": "*Выходные*",
+       "size": 72
+      },
+      {
+       "k": "sub",
+       "text": "соберите друзей, прилетайте в Алматы — и на склон"
+      },
+      {
+       "k": "src",
+       "text": "Видео: YouTube Air Astana"
+      }
+     ]
+    },
+    {
+     "from": "подпись",
+     "type": "field",
+     "color": "blue",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Подпись к ролику"
+      },
+      {
+       "k": "big",
+       "text": "*English*"
+      },
+      {
+       "k": "sub",
+       "text": "Gather your friends, fly to Almaty… weekend at Shymbulak"
+      },
+      {
+       "k": "src",
+       "text": "YouTube Air Astana, 10.12.2026"
+      }
+     ]
+    },
+    {
+     "from": "в#2",
+     "image": "img/9N3brykgDCI_maxres2_v.jpg",
+     "fit": "frame",
+     "pos": "right",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Что в кадре"
+      },
+      {
+       "k": "big",
+       "text": "*Домбра*",
+       "size": 72
+      },
+      {
+       "k": "sub",
+       "text": "снег, горы, национальный костюм"
+      }
+     ]
+    },
+    {
+     "from": "а#2",
+     "image": "img/3FfTwLt0PF4_maxres1_v.jpg",
+     "fit": "frame",
+     "pos": "right",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Air Astana · 1–8 декабря"
+      },
+      {
+       "k": "big",
+       "text": "до *38%*",
+       "size": 72
+      },
+      {
+       "k": "sub",
+       "text": "скидки в глобальной распродаже на рейсы 2027 года"
+      },
+      {
+       "k": "src",
+       "text": "YouTube Air Astana, bes.media"
+      }
+     ]
+    },
+    {
+     "from": "билет",
+     "type": "field",
+     "color": "shade",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Вывод"
+      },
+      {
+       "k": "big",
+       "text": "Продают *выходные*"
+      },
+      {
+       "k": "sub",
+       "text": "билет — лишь способ попасть на склон"
+      }
+     ]
+    },
+    {
+     "from": "а#3",
+     "type": "pack"
+    }
+   ]
+  }
+ ]
+}
