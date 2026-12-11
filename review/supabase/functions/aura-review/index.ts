@@ -60,6 +60,12 @@ async function reelGate(d: any): Promise<string | null> {
   const b = baseId(d.id);
   const twin = await sql`select id from aura.drafts where id <> ${d.id} and (id = ${b} or id ~ ${"^" + b.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "-v[0-9]+$"}) and status in ('published', 'approved', 'publishing') limit 1`;
   if (twin.length) return "dup:" + twin[0].id;
+  // один эфир — один ролик (11.12.2026: ролики могут собираться и на Mac Азамата, и на Mac Диёры)
+  const slot = String(d.id).match(/^(short-\d{4}-\d{2}-\d{2}-(?:12|16|20))-/)?.[1];
+  if (slot) {
+    const same = await sql`select id from aura.drafts where id <> ${d.id} and id like ${slot + "-%"} and status in ('published', 'approved', 'publishing') limit 1`;
+    if (same.length) return "dup:" + same[0].id;
+  }
   const recent = await sql`select d.id from aura.drafts d join aura.settings s on s.key = 'pub:' || d.id
     where d.status in ('approved', 'publishing', 'published') and d.updated_at > now() - interval '40 minutes' and d.kind = 'instagram' limit 1`;
   return recent.length ? "wait" : null;
