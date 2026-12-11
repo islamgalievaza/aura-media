@@ -22,10 +22,15 @@ case "$1" in
   radar-desk)   python3 -I - <<'PY' || exit 3
 import json, sys, urllib.request
 seen = set(json.load(open("social/auto/radar-seen.json"))["yt"])
+# Без User-Agent сайт отвечает 403 (11.12.2026 из-за этого пропустили 41 видео)
+req = urllib.request.Request("https://auramedia.uz/radar.json",
+                             headers={"User-Agent": "Mozilla/5.0 (compatible; AuraMediaBot/1.0; +https://auramedia.uz)"})
 try:
-    vids = json.load(urllib.request.urlopen("https://auramedia.uz/radar.json", timeout=30))["videos"]
-except Exception:
-    vids = json.load(open("content/radar/latest.json"))["videos"]
+    vids = json.load(urllib.request.urlopen(req, timeout=30))["videos"]
+except Exception as e:
+    # Локальный latest.json может быть устаревшим — не говорим «пусто» вслепую, пусть задача проверит сама
+    print(f"radar.json не скачался ({e}) — запускаю задачу на всякий случай")
+    sys.exit(0)
 new = [v for v in vids if v["yt"] not in seen]
 print(f"новых видео в радаре: {len(new)}")
 sys.exit(0 if new else 1)
