@@ -20,7 +20,8 @@
   "ig-kaspi-kasper",
   "tg-news-tsara-sovet",
   "tg-news-tsara-yandex-ads",
-  "tg-news-dushanbe-marketing-forum"
+  "tg-news-dushanbe-marketing-forum",
+  "ig-pochemu-banki-menyayut-imena"
  ],
  "posts": [
   {
@@ -52,6 +53,12 @@
    "where": "Threads",
    "result": "18151276780605492",
    "at": "2026-12-10 11:43"
+  },
+  {
+   "id": "ig-pochemu-banki-menyayut-imena",
+   "where": "Instagram",
+   "result": "18123310295063969",
+   "at": "2026-12-11 18:24"
   }
  ]
 }
