@@ -63,7 +63,8 @@ async function reelGate(d: any): Promise<string | null> {
   // один эфир — один ролик (11.12.2026: ролики могут собираться и на Mac Азамата, и на Mac Диёры)
   const slot = String(d.id).match(/^(short-\d{4}-\d{2}-\d{2}-(?:12|16|20))-/)?.[1];
   if (slot) {
-    const same = await sql`select id from aura.drafts where id <> ${d.id} and id like ${slot + "-%"} and status in ('published', 'approved', 'publishing') limit 1`;
+    const same = await sql`select id from aura.drafts where id <> ${d.id} and id like ${slot + "-%"} and (status in ('approved', 'publishing')
+      or (status = 'published' and (updated_at at time zone 'Asia/Tashkent')::date = ${slot.slice(6, 16)}::date)) limit 1`;
     if (same.length) return "dup:" + same[0].id;
   }
   const recent = await sql`select d.id from aura.drafts d join aura.settings s on s.key = 'pub:' || d.id

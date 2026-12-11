@@ -1,0 +1,115 @@
+{
+ "mood": "fashion",
+ "tempo": 1.0,
+ "cap_fix": {
+  "Каспи": "Kaspi",
+  "Телеграм-канале": "Телеграм-канале"
+ },
+ "segments": [
+  {
+   "voice": "voice/dayana-1.mp3",
+   "shots": [
+    {
+     "image": "img/jNl3Q_RaYy4_maxres3.jpg",
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Угадай бренд"
+      },
+      {
+       "k": "big",
+       "text": "Чья это *реклама?*"
+      },
+      {
+       "k": "sub",
+       "text": "Подсказка 1: Джеки Чан — таксист"
+      }
+     ]
+    },
+    {
+     "from": "заднем",
+     "image": "img/jNl3Q_RaYy4_maxres2.jpg",
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Угадай бренд"
+      },
+      {
+       "k": "big",
+       "text": "Подсказка *2*"
+      },
+      {
+       "k": "sub",
+       "text": "Пассажир — глава этой компании"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pause": 3,
+   "text": [
+    {
+     "k": "rub",
+     "text": "Угадай бренд"
+    },
+    {
+     "k": "big",
+     "text": "Думайте…"
+    }
+   ]
+  },
+  {
+   "voice": "voice/dayana-2.mp3",
+   "shots": [
+    {
+     "image": "img/XELA0DiSr_Y_maxres2.jpg",
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Ответ"
+      },
+      {
+       "k": "big",
+       "text": "*Kaspi.kz*"
+      },
+      {
+       "k": "src",
+       "text": "Кампания с Джеки Чаном · агентство GForce Grey, Алматы"
+      }
+     ]
+    },
+    {
+     "from": "втором",
+     "image": "img/XELA0DiSr_Y_maxresdefault.jpg",
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Ролик 2"
+      },
+      {
+       "k": "big",
+       "text": "Жакежан — *учитель*"
+      },
+      {
+       "k": "src",
+       "text": "Источник: kapital.kz, YouTube Kaspi.kz"
+      }
+     ]
+    },
+    {
+     "from": "разборы",
+     "type": "pack"
+    }
+   ]
+  }
+ ]
+}
