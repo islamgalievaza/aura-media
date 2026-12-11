@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Объявление Paynet в эфире с 13 августа: «Просто оплачивайте свет, воду и газ через Paynet. Деньги вернутся на карту», кнопка «Установить». Наблюдение: кешбэк на коммунальные платежи превращает обязательную трату в повод открыть приложение каждый месяц — это расчёт на регулярную привычку, а не на разовую покупку.",
+  "uz": "Paynet eʼloni 13-avgustdan beri efirda: «Shunchaki elektr, suv va gaz uchun Paynet orqali toʻlang. Pul kartangizga qaytadi», «Установить» tugmasi. Kuzatuv: kommunal toʻlovlar uchun keshbek majburiy xarajatni har oy ilovani ochish uchun bahonaga aylantiradi — bu bir martalik xarid emas, muntazam odatga moʻljal.",
+  "en": "This Paynet ad has been running since 13 August: “Just pay for electricity, water and gas through Paynet. The money comes back to your card”, with an “Install” button. Observation: cashback on utility bills turns a mandatory expense into a reason to open the app every month — a bet on a regular habit rather than a one-off purchase."
+ },
  "ads": [
   "1788210385692652"
  ],

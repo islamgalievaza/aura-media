@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Объявление Alif в эфире с 5 мая: «Bugunga mahsulotlar kerakmi?» («Нужны продукты на сегодня?») — покупки в Korzinka в рассрочку 0% на 30 дней, оформление по QR «за несколько минут», кнопка «Установить». Наблюдение: рассрочка на ежедневные продукты — нестандартное применение BNPL; долгий срок показа говорит о том, что это для Alif стабильный канал привлечения.",
+  "uz": "Alif eʼloni 5-maydan beri efirda: «Bugunga mahsulotlar kerakmi?» — Korzinka’dan 30 kunlik 0% muddatli toʻlovga xarid, QR orqali «bir necha daqiqada» rasmiylashtirish, «Установить» tugmasi. Kuzatuv: kundalik oziq-ovqatga muddatli toʻlov — BNPL’ning nostandart qoʻllanishi; uzoq koʻrsatish muddati bu Alif uchun barqaror jalb qilish kanali ekanidan dalolat beradi.",
+  "en": "This Alif ad has been running since 5 May: “Need groceries for today?” — purchases at Korzinka on 0% instalments for 30 days, set up via QR “in a few minutes”, with an “Install” button. Observation: instalments for everyday groceries are an unusual use of BNPL; the long run suggests this is a steady acquisition channel for Alif."
+ },
  "ads": [
   "26683507974623140"
  ],

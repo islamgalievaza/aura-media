@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@clickuz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Объявление Click в эфире с 4 июня — всего одна строка на узбекском: «Удобные переводы и платежи без очереди. Скачайте Click SuperApp бесплатно», две версии видео, кнопка «Установить». Наблюдение: платёжный сервис опирается на базовую выгоду — «без очереди» — и на видеоряд; долгий показ говорит о том, что это постоянный канал установок, а не кампания.",
+  "uz": "Click eʼloni 4-iyundan beri efirda — oʻzbek tilida bor-yoʻgʻi bitta satr: «Qulay oʻtkazmalar va navbatsiz toʻlovlar. Click SuperApp’ni bepul yuklab oling», videoning ikki versiyasi, «Установить» tugmasi. Kuzatuv: toʻlov servisi asosiy foydaga — «navbatsiz» — va video qatoriga tayanadi; uzoq koʻrsatish bu kampaniya emas, doimiy oʻrnatish kanali ekanini bildiradi.",
+  "en": "This Click ad has been running since 4 June — just one line in Uzbek: “Convenient transfers and payments without queues. Download Click SuperApp for free”, in two video versions with an “Install” button. Observation: the payment service relies on a basic benefit — “no queues” — and on the video; the long run suggests an ongoing install channel rather than a campaign."
+ },
  "ads": [
   "1674408893706577",
   "984514117766825"

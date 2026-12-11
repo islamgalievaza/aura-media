@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-10",
- "analysis": null,
+ "analysis": {
+  "ru": "Видеообъявление Halyk Bank в эфире с 9 сентября — просветительское: для тех, кто «боится запутаться в налогах» и не знает, как оформлять чеки, банк поговорил с экспертами о том, кто может зарегистрироваться как самозанятый и какие есть ограничения; полный выпуск — на YouTube-канале Halyk. Наблюдение: вместо продукта банк продаёт экспертизу и доверие, рассчитывая на начинающих предпринимателей, которые позже станут клиентами.",
+  "uz": "Halyk Bank’ning 9-sentabrdan beri efirdagi video eʼloni maʼrifiy xarakterga ega: «soliqlarda chalkashib qolishdan qoʻrqadigan» va cheklarni qanday rasmiylashtirishni bilmaydiganlar uchun bank ekspertlar bilan kim oʻzini oʻzi band qilgan sifatida roʻyxatdan oʻtishi mumkinligi va qanday cheklovlar borligi haqida suhbatlashgan; toʻliq soni — Halyk YouTube kanalida. Kuzatuv: mahsulot oʻrniga bank ekspertiza va ishonchni sotadi, keyinchalik mijozga aylanadigan boshlovchi tadbirkorlarga moʻljal qiladi.",
+  "en": "This Halyk Bank video ad, running since 9 September, is educational: for those “afraid of getting tangled up in taxes” and unsure how to issue receipts, the bank talked with experts about who can register as self-employed and what restrictions apply; the full episode is on Halyk’s YouTube channel. Observation: instead of a product, the bank sells expertise and trust, targeting early-stage entrepreneurs who may later become customers."
+ },
  "ads": [
   "28421670720797278"
  ],

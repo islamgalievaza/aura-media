@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Карусель Beeline Kazakhstan в эфире с 26 августа продвигает игровое приложение Janymda: «Скачай приложение, играй и получай награды». Наблюдение: оператор использует игровую механику, чтобы удерживать абонентов в своей экосистеме; долгий показ говорит о том, что это постоянная программа вовлечения, а не разовая акция.",
+  "uz": "Beeline Kazakhstan’ning 26-avgustdan beri efirdagi karuseli Janymda oʻyin ilovasini targʻib qiladi: «Ilovani yuklab ol, oʻyna va mukofotlar ol». Kuzatuv: operator abonentlarni oʻz ekotizimida ushlab turish uchun oʻyin mexanikasidan foydalanadi; uzoq koʻrsatish bu bir martalik aksiya emas, doimiy jalb qilish dasturi ekanini bildiradi.",
+  "en": "This Beeline Kazakhstan carousel, running since 26 August, promotes the Janymda game app: “Download the app, play and earn rewards”. Observation: the operator uses game mechanics to keep subscribers within its ecosystem; the long run suggests an ongoing engagement programme rather than a one-off promotion."
+ },
  "ads": [
   "2296752471075987"
  ],

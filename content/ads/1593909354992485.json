@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@airastana",
  "first_seen": "2026-12-10",
- "analysis": null,
+ "analysis": {
+  "ru": "Это рекрутинговое, а не продуктовое объявление Air Astana: «Стань пилотом с нуля за 18 месяцев за счёт Air Astana» — компания полностью оплачивает обучение и проживание в лётной школе в Европе и обещает трудоустройство после программы. Ссылка ведёт на job.airastana.com. Наблюдение: главный крючок — «без финансовых вложений»; объявление рассчитано на молодых людей, для которых цена обучения пилота была барьером.",
+  "uz": "Bu Air Astana’ning mahsulot emas, ishga yollash eʼloni: «Air Astana hisobidan 18 oyda noldan uchuvchi boʻling» — kompaniya Yevropadagi uchuvchilar maktabida oʻqish va yashash xarajatlarini toʻliq qoplaydi hamda dasturdan soʻng ishga joylashishni vaʼda qiladi. Havola job.airastana.com’ga olib boradi. Kuzatuv: asosiy ilmoq — «moliyaviy sarmoyasiz»; eʼlon uchuvchilik taʼlimi narxi toʻsiq boʻlgan yoshlarga moʻljallangan.",
+  "en": "This is a recruitment ad, not a product ad, from Air Astana: “Become a pilot from scratch in 18 months at Air Astana’s expense” — the company fully covers training and accommodation at a flight school in Europe and promises a job after the programme. The link goes to job.airastana.com. Observation: the main hook is “no financial investment”; the ad targets young people for whom the cost of pilot training was a barrier."
+ },
  "ads": [
   "1534431132079927"
  ],

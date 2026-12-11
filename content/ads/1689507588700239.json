@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Uzum продвигает доставку еды Uzum Tezkor объявлением, которое в эфире с 22 мая: «закажите быструю доставку из любимых кафе и ресторанов», текст на узбекском, кнопка «Установить». Наблюдение: простое функциональное обещание без акций и скидок — похоже, это базовое «вечнозелёное» объявление для установок приложения.",
+  "uz": "Uzum Uzum Tezkor taom yetkazib berish xizmatini 22-maydan beri efirda turgan eʼlon bilan targʻib qiladi: «sevimli kafe va restoranlaringizdan tez yetkazib berishni buyurtma qiling», matn oʻzbek tilida, «Установить» tugmasi. Kuzatuv: aksiya va chegirmalarsiz oddiy funksional vaʼda — bu ilovani oʻrnatish uchun asosiy «doimiy» eʼlonga oʻxshaydi.",
+  "en": "Uzum promotes its Uzum Tezkor food delivery with an ad that has been running since 22 May: “order fast delivery from your favourite cafés and restaurants”, in Uzbek, with an “Install” button. Observation: a simple functional promise with no promotions or discounts — it looks like the basic “evergreen” ad for app installs."
+ },
  "ads": [
   "1366480411969009"
  ],

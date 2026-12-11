@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": "@mbankkgz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Карусель MBANK с 3 сентября предлагает «Билеты на концерт в рассрочку M+»: «18 сентября • Bishkek Arena • Vi Fest». Наблюдение: банк продаёт рассрочку через эмоциональную покупку — концерт; по данным витрины, объявление остаётся активным и после даты события, указанной в тексте.",
+  "uz": "MBANK’ning 3-sentabrdan beri efirdagi karuseli «M+ muddatli toʻlovi bilan konsert chiptalari»ni taklif qiladi: «18-sentabr • Bishkek Arena • Vi Fest». Kuzatuv: bank muddatli toʻlovni emotsional xarid — konsert orqali sotadi; vitrina maʼlumotlariga koʻra, eʼlon matnda koʻrsatilgan tadbir sanasidan keyin ham faol qolmoqda.",
+  "en": "This MBANK carousel, running since 3 September, offers “Concert tickets on M+ instalments”: “18 September • Bishkek Arena • Vi Fest”. Observation: the bank sells instalments through an emotional purchase — a concert; according to the showcase data, the ad is still active after the event date stated in the text."
+ },
  "ads": [
   "1411850047717709"
  ],

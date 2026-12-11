@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Объявление Freedom в эфире с 8 июня зовёт подписаться на рассылку Авиаты: скидки и акции, новости путешествий, подборки выгодных билетов и статьи блога, текст на казахском и русском, кнопка «Подписаться». Наблюдение: вместо продажи билета бренд собирает базу для писем — это ставка на повторные покупки у тех, кто летает регулярно.",
+  "uz": "Freedom’ning 8-iyundan beri efirdagi eʼloni Aviata xabarnomasiga obuna boʻlishga chaqiradi: chegirmalar va aksiyalar, sayohat yangiliklari, foydali chiptalar toʻplamlari va blog maqolalari, matn qozoq va rus tillarida, «Подписаться» tugmasi. Kuzatuv: chipta sotish oʻrniga brend xatlar uchun baza yigʻadi — bu muntazam uchadiganlarning takroriy xaridlariga tikilgan garov.",
+  "en": "This Freedom ad, running since 8 June, invites people to subscribe to Aviata’s newsletter: discounts and promotions, travel news, selections of cheap tickets and blog articles, in Kazakh and Russian, with a “Subscribe” button. Observation: instead of selling a ticket, the brand builds an email list — a bet on repeat purchases from people who fly regularly."
+ },
  "ads": [
   "1312820767103540"
  ],

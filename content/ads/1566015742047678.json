@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-10",
- "analysis": null,
+ "analysis": {
+  "ru": "Sulpak продвигает кофеварки и кофемашины ARG: «Ароматный эспрессо и капучино дома, как в любимой кофейне», с кодами товаров и текстом на русском и казахском; хэштег #АлишерARG. Наблюдение: объявление продаёт привычку — кофейню дома — и сразу даёт коды товаров, чтобы покупатель нашёл их на Sulpak.kz без поиска; зимний сезон делает домашний кофе уместным поводом.",
+  "uz": "Sulpak ARG kofe qaynatgichlari va kofe mashinalarini targʻib qiladi: «Uyda sevimli kofexonadagidek xushboʻy espresso va kapuchino», tovar kodlari bilan, rus va qozoq tillarida matn; #АлишерARG xeshtegi. Kuzatuv: eʼlon odatni — uydagi kofexonani sotadi va xaridor Sulpak.kz’da qidirmasdan topishi uchun darhol tovar kodlarini beradi; qish mavsumi uyda kofe ichishni oʻrinli bahonaga aylantiradi.",
+  "en": "Sulpak promotes ARG coffee makers and machines: “Aromatic espresso and cappuccino at home, just like your favourite café”, with product codes and text in Russian and Kazakh, plus the hashtag #АлишерARG. Observation: the ad sells a habit — a café at home — and gives product codes up front so buyers can find them on Sulpak.kz without searching; winter makes home coffee a fitting occasion."
+ },
  "ads": [
   "1001701282592281"
  ],

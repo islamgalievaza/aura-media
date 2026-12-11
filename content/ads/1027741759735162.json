@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": "@mbankkgz",
  "first_seen": "2026-12-10",
- "analysis": null,
+ "analysis": {
+  "ru": "MBANK использует рекламу для предупреждения о мошенничестве: «Покупайте авиабилеты и туры MTravel только через официальные каналы» — только в приложении MBANK или в двух филиалах с адресами, плюс правила безопасности. Наблюдение: банк тратит рекламный бюджет на доверие, а не на продажу; судя по тексту, проблема поддельных продавцов туров стала заметной, и предупреждение защищает и клиентов, и репутацию сервиса.",
+  "uz": "MBANK reklamadan firibgarlik haqida ogohlantirish uchun foydalanadi: «MTravel aviachiptalari va turlarini faqat rasmiy kanallar orqali xarid qiling» — faqat MBANK ilovasida yoki manzillari koʻrsatilgan ikki filialda, shuningdek xavfsizlik qoidalari. Kuzatuv: bank reklama byudjetini sotuvga emas, ishonchga sarflaydi; matnga qaraganda, soxta tur sotuvchilari muammosi sezilarli boʻlib qolgan va ogohlantirish mijozlarni ham, servis obroʻsini ham himoya qiladi.",
+  "en": "MBANK uses an ad to warn about fraud: “Buy MTravel air tickets and tours only through official channels” — only in the MBANK app or at two branches with addresses given, plus safety rules. Observation: the bank spends ad budget on trust rather than sales; judging by the text, fake tour sellers have become a noticeable problem, and the warning protects both customers and the service’s reputation."
+ },
  "ads": [
   "2618454018640823"
  ],

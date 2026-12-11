@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-10",
- "analysis": null,
+ "analysis": {
+  "ru": "Kcell крутит видеообъявление с минимальным текстом — «Переходи в activ 5G» — в пяти версиях, ссылка ведёт на promo.activ.kz. Наблюдение: весь смысл вынесен в видео и короткий призыв; судя по числу версий, оператор тестирует разные креативы под одним сообщением о переходе в 5G.",
+  "uz": "Kcell minimal matnli video eʼlonni besh versiyada aylantirmoqda — «Переходи в activ 5G» («activ 5G’ga oʻting»), havola promo.activ.kz’ga olib boradi. Kuzatuv: butun maʼno video va qisqa chaqiriqqa chiqarilgan; versiyalar soniga qaraganda, operator 5G’ga oʻtish haqidagi bitta xabar ostida turli kreativlarni sinamoqda.",
+  "en": "Kcell is running a video ad with minimal text — “Switch to activ 5G” — in five versions, linking to promo.activ.kz. Observation: all the meaning sits in the video and a short call to action; judging by the number of versions, the operator is testing different creatives under a single message about moving to 5G."
+ },
  "ads": [
   "1188832640274566",
   "1525497426180973",

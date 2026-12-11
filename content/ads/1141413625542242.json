@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-10",
- "analysis": null,
+ "analysis": {
+  "ru": "Видеообъявление приложения Yandex Go в Instagram построено на инфоповоде: «Pantone объявил Aqua Splash цветом 2027 года, а у купола Чорсу свой цвет ещё с начала 90-х», текст на узбекском и русском, кнопка «Скачать». Наблюдение: сервис цепляет новостью из мира дизайна и связывает её с узнаваемым ташкентским местом — это реклама через городскую идентичность, а не через тарифы.",
+  "uz": "Yandex Go ilovasining Instagram’dagi video eʼloni axborot sababiga qurilgan: «Pantone Aqua Splash rangini 2027-yil rangi deb eʼlon qildi. Chorsu gumbazi esa 90-yillarning boshidan beri oʻz rangiga ega», matn oʻzbek va rus tillarida, «Скачать» tugmasi. Kuzatuv: servis dizayn olamidagi yangilik bilan eʼtiborni tortadi va uni Toshkentning taniqli joyi bilan bogʻlaydi — bu tariflar emas, shahar oʻzligi orqali reklama.",
+  "en": "Yandex Go’s Instagram video ad hangs on a news hook: “Pantone has named Aqua Splash its colour of 2027, while the Chorsu dome has had its own colour since the early ’90s”, in Uzbek and Russian, with a “Download” button. Observation: the service grabs attention with design-world news and ties it to a landmark Tashkent site — advertising through city identity rather than fares."
+ },
  "ads": [
   "1141413625542242"
  ],

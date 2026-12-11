@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": "@optimabank.kg",
  "first_seen": "2026-12-10",
- "analysis": null,
+ "analysis": {
+  "ru": "Оптима Банк зовёт оформить «онлайн-кредит с пониженной ставкой от 16%*» в приложении Optima24: четыре шага списком — скачать, зарегистрироваться, заполнить заявку, «получите решение за 2 минуты». Кнопка «Установить». Наблюдение: объявление снимает страх перед бюрократией — короткий понятный путь и скорость решения важнее самой ставки; сноска «индивидуальные условия» оставляет ставку ориентиром.",
+  "uz": "Optima Bank Optima24 ilovasida «16%* dan pasaytirilgan stavkali onlayn kredit» olishga chaqiradi: roʻyxat koʻrinishida toʻrt qadam — yuklab olish, roʻyxatdan oʻtish, arizani toʻldirish, «2 daqiqada qaror oling». «Установить» tugmasi. Kuzatuv: eʼlon byurokratiyadan qoʻrquvni yoʻqotadi — qisqa tushunarli yoʻl va qaror tezligi stavkaning oʻzidan muhimroq; «individual shartlar» izohi stavkani moʻljal sifatida qoldiradi.",
+  "en": "Optima Bank invites people to take “an online loan at a reduced rate from 16%*” in the Optima24 app: four steps in a list — download, register, fill in the application, “get a decision in 2 minutes”. The button says “Install”. Observation: the ad removes the fear of red tape — a short clear path and fast decision matter more than the rate itself; the “individual terms apply” footnote leaves the rate as a guide."
+ },
  "ads": [
   "985282211042498"
  ],

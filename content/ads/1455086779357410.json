@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Объявление TBC Bank для бизнеса в эфире с 6 апреля — одно из самых долгоживущих в витрине. Оффер узкий и практичный: в приложении TBC Biznes владелец сам настраивает роли сотрудников — «кто видит документы, кто отправляет, кто подтверждает». Наблюдение: банк говорит с предпринимателями о контроле, а не о ставках, и, судя по сроку показа, это сообщение работает.",
+  "uz": "TBC Bank’ning biznes uchun eʼloni 6-apreldan beri efirda — vitrinadagi eng uzoq yashovchilardan biri. Taklif tor va amaliy: TBC Biznes ilovasida egasi xodimlar rollarini oʻzi sozlaydi — «hujjatlarni kim koʻradi, kim yuboradi, kim tasdiqlaydi». Kuzatuv: bank tadbirkorlar bilan stavkalar emas, nazorat haqida gaplashadi va koʻrsatish muddatiga qaraganda, bu xabar ishlamoqda.",
+  "en": "TBC Bank’s business ad has been running since 6 April — one of the longest-lived in the showcase. The offer is narrow and practical: in the TBC Biznes app the owner sets employee roles — “who sees documents, who sends them, who approves”. Observation: the bank talks to entrepreneurs about control rather than rates, and judging by how long it has run, the message works."
+ },
  "ads": [
   "1512695640187723",
   "1651226786018380",

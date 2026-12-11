@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@chocolife.me",
  "first_seen": "2026-12-10",
- "analysis": null,
+ "analysis": {
+  "ru": "Chocolife продаёт зимний отдых со скидками: шале в Aykan Resort «со скидкой 35%» и Aquasia Resort & Spa со скидкой до 40%, текст на казахском и русском, ссылка на chocolife.me. Наблюдение: купонный сервис играет на сезоне — «заснеженные горы» и уют шале — и рассчитан на городских жителей, которые планируют короткий отдых на зимних каникулах.",
+  "uz": "Chocolife qishki dam olishni chegirmalar bilan sotadi: Aykan Resort’dagi shale «35% chegirma bilan» va Aquasia Resort & Spa 40% gacha chegirma bilan, matn qozoq va rus tillarida, havola chocolife.me’ga. Kuzatuv: kupon servisi mavsumdan foydalanadi — «qorli togʻlar» va shale qulayligi — va qishki taʼtilda qisqa dam olishni rejalashtirayotgan shaharliklarga moʻljallangan.",
+  "en": "Chocolife sells winter getaways at a discount: chalets at Aykan Resort “35% off” and Aquasia Resort & Spa at up to 40% off, in Kazakh and Russian, linking to chocolife.me. Observation: the coupon service plays on the season — “snowy mountains” and cosy chalets — and targets city dwellers planning a short winter-holiday break."
+ },
  "ads": [
   "1159007820160348"
  ],

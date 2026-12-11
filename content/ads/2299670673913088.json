@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-10",
- "analysis": null,
+ "analysis": {
+  "ru": "Freedom Travel ведёт из рекламы не в приложение, а в Telegram-канал: «В нашем Telegram-канале публикуем подборки горящих туров… направления, даты вылета и цены», текст на казахском и русском, заголовок «Туры с кешбэком — во Freedom SuperApp». Наблюдение: горящие туры живут считанные дни, поэтому бренд собирает подписчиков в канал, где может мгновенно сообщать о предложениях; расчёт — на гибких путешественников, которые ищут цену, а не направление.",
+  "uz": "Freedom Travel reklamadan ilovaga emas, Telegram-kanalga yoʻnaltiradi: «Telegram-kanalimizda soʻnggi daqiqa turlari toʻplamlarini eʼlon qilamiz… yoʻnalishlar, uchish sanalari va narxlar», matn qozoq va rus tillarida, sarlavha «Туры с кешбэком — во Freedom SuperApp». Kuzatuv: soʻnggi daqiqa turlari bir necha kun yashaydi, shuning uchun brend takliflar haqida darhol xabar bera oladigan kanalga obunachilarni yigʻadi; moʻljal — yoʻnalish emas, narx izlovchi moslashuvchan sayohatchilar.",
+  "en": "Freedom Travel sends people from the ad not to its app but to a Telegram channel: “In our Telegram channel we post selections of last-minute tours… destinations, departure dates and prices”, in Kazakh and Russian, headlined “Tours with cashback — in Freedom SuperApp”. Observation: last-minute tours last only days, so the brand gathers subscribers in a channel where it can announce deals instantly; the target is flexible travellers looking for a price rather than a destination."
+ },
  "ads": [
   "1209724055072006",
   "1476354574701033"

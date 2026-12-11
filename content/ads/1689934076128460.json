@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-10",
- "analysis": null,
+ "analysis": {
+  "ru": "TBC Bank Uzbekistan предлагает заказать карту TBC Salom Visa и получить «кешбэк 100% за первую покупку через Google Pay — до 50 000 сумов». Наблюдение: оффер «первая покупка бесплатно» с понятным потолком снижает порог для пробы карты; упоминание Google Pay показывает, что банк целится в пользователей Android, оплачивающих телефоном.",
+  "uz": "TBC Bank Uzbekistan TBC Salom Visa kartasiga buyurtma berish va «Google Pay orqali birinchi xarid uchun 100% keshbek — 50 000 soʻmgacha» olishni taklif qiladi. Kuzatuv: aniq chegarali «birinchi xarid bepul» taklifi kartani sinab koʻrish toʻsigʻini pasaytiradi; Google Pay’ning tilga olinishi bank telefon orqali toʻlaydigan Android foydalanuvchilarini nishonga olayotganini koʻrsatadi.",
+  "en": "TBC Bank Uzbekistan invites people to order a TBC Salom Visa card and get “100% cashback on your first purchase via Google Pay — up to 50,000 som”. Observation: a “first purchase free” offer with a clear cap lowers the barrier to trying the card; the mention of Google Pay shows the bank is targeting Android users who pay by phone."
+ },
  "ads": [
   "1819947966232982"
  ],

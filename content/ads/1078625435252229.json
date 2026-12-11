@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-10",
- "analysis": null,
+ "analysis": {
+  "ru": "Safia рекламирует не выпечку, а кейтеринг к Новому году: кофе-брейк, банкет, фуршет, сладкий стол — «берём на себя всё: меню, подачу, персонал и инвентарь», бронирование по телефону, текст на русском и узбекском. Наблюдение: в сезон корпоративов бренд кондитерских выходит в B2B и говорит с организаторами мероприятий, которым важно снять с себя хлопоты.",
+  "uz": "Safia pishiriqlarni emas, Yangi yil uchun keyteringni reklama qiladi: kofe-breyk, banket, furshet, shirinliklar stoli — «menyu, taqdimot, xodimlar va jihozlarni oʻz zimmamizga olamiz», telefon orqali bron qilish, matn rus va oʻzbek tillarida. Kuzatuv: korporativlar mavsumida qandolat brendi B2B’ga chiqadi va tashvishdan xalos boʻlishni istagan tadbir tashkilotchilari bilan gaplashadi.",
+  "en": "Safia advertises not pastries but New Year catering: coffee breaks, banquets, buffets, dessert tables — “we take care of everything: menu, serving, staff and equipment”, with phone bookings and text in Russian and Uzbek. Observation: in office-party season the bakery brand moves into B2B and speaks to event organisers who want the hassle taken off their hands."
+ },
  "ads": [
   "1838449304029073"
  ],

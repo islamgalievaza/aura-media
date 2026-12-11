@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@uzum.market",
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Объявление Uzum Market в эфире с 16 июля обращено не к покупателям, а к продавцам: «Uzum Market bilan pul ishlang» («Зарабатывайте с Uzum Market») — «откройте ИП и получите доход уже в первый месяц», ссылка на promo.uzum.uz. Наблюдение: маркетплейс постоянно привлекает новых продавцов, и главный аргумент — быстрый первый доход для тех, кто только думает начать своё дело.",
+  "uz": "Uzum Market’ning 16-iyuldan beri efirdagi eʼloni xaridorlarga emas, sotuvchilarga qaratilgan: «Uzum Market bilan pul ishlang» — «YaTT oching va birinchi oydayoq daromad oling», havola promo.uzum.uz’ga. Kuzatuv: marketpleys doimiy ravishda yangi sotuvchilarni jalb qiladi, asosiy dalil esa — oʻz ishini boshlashni endi oʻylayotganlar uchun tez birinchi daromad.",
+  "en": "This Uzum Market ad, running since 16 July, targets sellers rather than shoppers: “Earn money with Uzum Market” — “register as a sole trader and earn income in your very first month”, linking to promo.uzum.uz. Observation: the marketplace constantly recruits new sellers, and the key argument is quick first income for people only thinking about starting a business."
+ },
  "ads": [
   "25832640636433865"
  ],
