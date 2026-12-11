@@ -1,0 +1,183 @@
+{
+ "mood": "news",
+ "tempo": 1.1,
+ "cap_fix": {
+  "Телеграм-канале": "Телеграм-канале"
+ },
+ "segments": [
+  {
+   "voice": "voice/dayana-1.mp3",
+   "shots": [
+    {
+     "image": "img/A2sbhyWIh6g_maxresdefault.jpg",
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Почему? · Казахстан"
+      },
+      {
+       "k": "big",
+       "text": "Банки *меняют* имена"
+      },
+      {
+       "k": "sub",
+       "text": "Jusan стал Alatau City Bank, Freedom убирает «Bank»",
+       "at": "один"
+      }
+     ]
+    },
+    {
+     "from": "первый",
+     "image": "img/TwZM4j8-s9U_maxres3.jpg",
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Jusan Bank · 2025"
+      },
+      {
+       "k": "big",
+       "text": "Новое *имя*"
+      },
+      {
+       "k": "sub",
+       "text": "теперь Alatau City Bank"
+      },
+      {
+       "k": "src",
+       "text": "Forbes Kazakhstan, 28.05.2025"
+      }
+     ]
+    },
+    {
+     "from": "банк",
+     "type": "field",
+     "color": "blue",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Что говорит банк"
+      },
+      {
+       "k": "big",
+       "text": "*Символ*"
+      },
+      {
+       "k": "sub",
+       "text": "обновления» — так новое имя объясняет банк"
+      },
+      {
+       "k": "src",
+       "text": "Пресс-служба банка · Forbes Kazakhstan"
+      }
+     ]
+    },
+    {
+     "from": "а",
+     "image": "img/TwZM4j8-s9U_maxres1.jpg",
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Что стоит рядом"
+      },
+      {
+       "k": "big",
+       "text": "*97,5%*"
+      },
+      {
+       "k": "sub",
+       "text": "акций Jusan хочет купить Вячеслав Ким",
+       "at": "купить"
+      },
+      {
+       "k": "src",
+       "text": "Forbes Kazakhstan",
+       "at": "купить"
+      }
+     ]
+    },
+    {
+     "from": "второй",
+     "image": "img/1YGpNu3WkHc_maxresdefault.jpg",
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Freedom · 2026"
+      },
+      {
+       "k": "big",
+       "text": "Без слова *Bank*"
+      },
+      {
+       "k": "sub",
+       "text": "Bank и Broker уйдут из логотипов",
+       "at": "слова"
+      },
+      {
+       "k": "src",
+       "text": "Finratings.kz, 01.06.2026"
+      }
+     ]
+    },
+    {
+     "from": "группа",
+     "image": "img/1YGpNu3WkHc_maxres1.jpg",
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Freedom Holding · Тимур Турлов"
+      },
+      {
+       "k": "big",
+       "text": "*21* страна"
+      },
+      {
+       "k": "sub",
+       "text": "одна экосистема — один бренд"
+      },
+      {
+       "k": "src",
+       "text": "Источник: Finratings.kz"
+      }
+     ]
+    },
+    {
+     "from": "их",
+     "type": "field",
+     "color": "shade",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Формула Freedom"
+      },
+      {
+       "k": "big",
+       "text": "Один *бренд*"
+      },
+      {
+       "k": "sub",
+       "text": "для тысячи возможностей"
+      },
+      {
+       "k": "src",
+       "text": "Источник: Finratings.kz"
+      }
+     ]
+    },
+    {
+     "from": "разборы",
+     "type": "pack"
+    }
+   ]
+  }
+ ]
+}
