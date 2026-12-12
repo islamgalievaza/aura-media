@@ -1,0 +1,32 @@
+{
+ "id": "1178477188297186",
+ "brand": "Yandex Go",
+ "page_id": "1758971190863849",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-12",
+ "analysis": null,
+ "ads": [
+  "1163127992752445"
+ ],
+ "versions": 1,
+ "start": "2026-12-11",
+ "last_seen": "2026-12-12",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Комплимент 80 000 сум к вашему первому заказу в Ultima с кодом LA80",
+ "title": "Комплимент 80 000 сум на первый заказ",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "itunes.apple.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1178477188297186.webp"
+}

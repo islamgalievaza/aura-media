@@ -1,0 +1,30 @@
+{
+ "id": "2103274600331375",
+ "brand": "Kaspi.kz",
+ "page_id": "183379858402224",
+ "country": "Казахстан",
+ "instagram": "@kaspi.kz",
+ "first_seen": "2026-12-12",
+ "analysis": null,
+ "ads": [
+  "2103274600331375"
+ ],
+ "versions": 1,
+ "start": "2026-12-11",
+ "last_seen": "2026-12-12",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": true,
+ "body": "Новогодняя акция на Kaspi.kz🎄🎅\nВстречайте праздники с зимней выгодой! Рассрочка до 24 месяцев и другие классные предложения. Дарите близким и себе полезные подарки в преддверии волшебной ночи!",
+ "title": null,
+ "cta": "В магазин",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "l.kaspi.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2103274600331375.webp"
+}

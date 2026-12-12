@@ -8,13 +8,15 @@
  "analysis": null,
  "ads": [
   "1003638995498913",
-  "1177488665242501"
+  "1177488665242501",
+  "1481275527465417"
  ],
- "versions": 2,
+ "versions": 1,
  "start": "2026-11-17",
- "last_seen": "2026-12-11",
+ "last_seen": "2026-12-12",
  "active": true,
  "platforms": [
+  "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
   "THREADS"
@@ -23,7 +25,7 @@
  "catalog": false,
  "body": "CHEVROLET COBALT SOTIB OLISH UCHUN AYNI FURSAT",
  "title": "🔹 Kredit muddati — 11 oydan 60 oygacha",
- "cta": "Подробнее",
+ "cta": "Узнать больше",
  "link_domain": "kapitalbank.uz",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1156701890630590.webp",
  "video_src": null,

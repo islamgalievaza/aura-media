@@ -1,0 +1,32 @@
+{
+ "id": "1180568887753455",
+ "brand": "Asaxiy",
+ "page_id": "110536651632880",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-12",
+ "analysis": null,
+ "ads": [
+  "1180568887753455"
+ ],
+ "versions": 1,
+ "start": "2026-12-11",
+ "last_seen": "2026-12-12",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "carousel",
+ "catalog": true,
+ "body": "Продаём то, чему можно доверять. Отборные качественные товары в нашем интернет-магазине. 12 лет опыта, тщательно подобранные товары и надёжный сервис.\nПокупайте, не выходя из дома!\nНажмите на товар, чтобы узнать цену и подробности",
+ "title": null,
+ "cta": "В магазин",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "asaxiy.uz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1180568887753455.webp"
+}

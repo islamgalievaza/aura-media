@@ -10,12 +10,11 @@
   "1830732872393217",
   "2288363515396554"
  ],
- "versions": 2,
+ "versions": 1,
  "start": "2026-12-04",
- "last_seen": "2026-12-11",
+ "last_seen": "2026-12-12",
  "active": true,
  "platforms": [
-  "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
   "THREADS"
@@ -24,8 +23,8 @@
  "catalog": false,
  "body": "O‘zingizga biroz dam berib, sayohatga chiqishning ayni vaqti! payme travel’da hamyonbop aviabiletlarni xarid qiling — 15% gacha keshbek qaytaramiz",
  "title": "10% keshbekli aviachiptalar",
- "cta": "Установить",
- "link_domain": "play.google.com",
+ "cta": "Узнать больше",
+ "link_domain": "payme.uz",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2038367987121792.webp",
  "video_src": null,
  "video_exp": null

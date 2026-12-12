@@ -12,7 +12,7 @@
  ],
  "versions": 2,
  "start": "2026-12-09",
- "last_seen": "2026-12-11",
+ "last_seen": "2026-12-12",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
@@ -27,6 +27,6 @@
  "cta": "Использовать приложение",
  "video_src": null,
  "video_exp": null,
- "link_domain": "play.google.com",
+ "link_domain": "itunes.apple.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1618231533326274.webp"
 }

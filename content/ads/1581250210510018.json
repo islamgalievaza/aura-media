@@ -13,10 +13,12 @@
  ],
  "versions": 2,
  "start": "2026-12-03",
- "last_seen": "2026-12-11",
+ "last_seen": "2026-12-12",
  "active": true,
  "platforms": [
-  "INSTAGRAM"
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
  ],
  "format": "carousel",
  "catalog": true,

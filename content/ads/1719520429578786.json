@@ -7,17 +7,17 @@
  "first_seen": "2026-12-11",
  "analysis": null,
  "ads": [
-  "1207874304995539"
+  "1207874304995539",
+  "3193423764381972"
  ],
- "versions": 1,
+ "versions": 2,
  "start": "2026-12-10",
- "last_seen": "2026-12-11",
+ "last_seen": "2026-12-12",
  "active": true,
  "platforms": [
   "FACEBOOK",
   "INSTAGRAM",
-  "THREADS",
-  "WHATSAPP"
+  "THREADS"
  ],
  "format": "image",
  "catalog": false,
@@ -26,6 +26,6 @@
  "cta": "Заказать",
  "video_src": null,
  "video_exp": null,
- "link_domain": "play.google.com",
+ "link_domain": "alifshop.uz",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1719520429578786.webp"
 }

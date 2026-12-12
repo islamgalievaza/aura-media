@@ -13,11 +13,13 @@
  ],
  "versions": 3,
  "start": "2026-12-10",
- "last_seen": "2026-12-11",
+ "last_seen": "2026-12-12",
  "active": true,
  "platforms": [
+  "AUDIENCE_NETWORK",
   "FACEBOOK",
-  "INSTAGRAM"
+  "INSTAGRAM",
+  "THREADS"
  ],
  "format": "carousel",
  "catalog": false,
@@ -26,6 +28,6 @@
  "cta": "Установить",
  "video_src": null,
  "video_exp": null,
- "link_domain": "play.google.com",
+ "link_domain": "itunes.apple.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1684651566665796.webp"
 }

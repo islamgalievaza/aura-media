@@ -15,7 +15,7 @@
  ],
  "versions": 5,
  "start": "2026-11-20",
- "last_seen": "2026-12-11",
+ "last_seen": "2026-12-12",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
@@ -27,8 +27,8 @@
  "catalog": false,
  "body": "🍔 Алғашқы тапсырысқа 3 000 ₸ жеңілдік!\n\nFreedom SuperApp-тағы «Тағам» бөлімінен сүйікті тағамдарыңызды таңдап, тапсырысты рәсімдеу кезінде **FOR3M** промокодын енгізіңіз 😋\n\n📲 Қосымшаны ашып, тиімді тапсырыс беріңіз!\n\nПромокод тек алғашқы тапсырысқа жарамды.",
  "title": "Freedom SuperApp",
- "cta": "Заказать",
- "link_domain": "play.google.com",
+ "cta": "Использовать приложение",
+ "link_domain": "itunes.apple.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1018363363913704.webp",
  "video_src": null,
  "video_exp": null

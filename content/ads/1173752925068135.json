@@ -1,0 +1,31 @@
+{
+ "id": "1173752925068135",
+ "brand": "Freedom",
+ "page_id": "245464718844219",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-12",
+ "analysis": null,
+ "ads": [
+  "1173752925068135"
+ ],
+ "versions": 1,
+ "start": "2026-12-11",
+ "last_seen": "2026-12-12",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Каждый день вас будут ждать скидки на авиа- и ж/д билеты, отели и туры!  \n\nА 6 января мы разыграем три тура — по 1 000 000 ₸ каждый! Розыгрыш пройдет среди всех, кто совершит покупку в рамках адвент-календаря",
+ "title": "Freedom Travel",
+ "cta": "Узнать больше",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "special.freedom-travel.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1173752925068135.webp"
+}

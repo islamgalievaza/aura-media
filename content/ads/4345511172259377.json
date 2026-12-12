@@ -10,12 +10,11 @@
   "1005856478770623",
   "1441701014343710"
  ],
- "versions": 2,
+ "versions": 1,
  "start": "2026-12-04",
- "last_seen": "2026-12-11",
+ "last_seen": "2026-12-12",
  "active": true,
  "platforms": [
-  "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
   "THREADS"

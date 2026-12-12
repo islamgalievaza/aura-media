@@ -1,0 +1,31 @@
+{
+ "id": "1538867044766176",
+ "brand": "Kcell",
+ "page_id": "352760321565877",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-12",
+ "analysis": null,
+ "ads": [
+  "1620964420056895",
+  "2775789009504900",
+  "29496983649964103"
+ ],
+ "versions": 3,
+ "start": "2026-12-11",
+ "last_seen": "2026-12-12",
+ "active": true,
+ "platforms": [
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "",
+ "title": "activ.kz",
+ "cta": "Подробнее",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "activ.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1538867044766176.webp"
+}

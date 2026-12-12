@@ -1,0 +1,38 @@
+{
+ "id": "1216756484009660",
+ "brand": "Kcell",
+ "page_id": "352760321565877",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-12",
+ "analysis": null,
+ "ads": [
+  "1013159288510245",
+  "1144376385180480",
+  "1170196039276073",
+  "1422733613268105",
+  "1710453093763484",
+  "2243413912906125",
+  "2427969734698422",
+  "2664215197429555",
+  "2714227795701105"
+ ],
+ "versions": 9,
+ "start": "2026-12-11",
+ "last_seen": "2026-12-12",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Сымсыз үй интернеті",
+ "title": "Отбасылық: бір тарифте бүкіл отбасыға шексіз — activ",
+ "cta": "Подробнее",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "promo.activ.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1216756484009660.webp"
+}

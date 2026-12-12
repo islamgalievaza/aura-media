@@ -10,12 +10,11 @@
   "1171563565352652",
   "1730131482050667"
  ],
- "versions": 2,
+ "versions": 1,
  "start": "2026-12-07",
- "last_seen": "2026-12-11",
+ "last_seen": "2026-12-12",
  "active": true,
  "platforms": [
-  "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
   "THREADS"
@@ -24,10 +23,10 @@
  "catalog": false,
  "body": "Развлекайтесь и возвращайте больше с payme! Получайте повышенный кешбэк 10% за каждую поездку на самокатах JET и YOTO, а также за игровые сессии в компьютерных клубах Beezone, MVP, Neon и Cyberium. А ещё  20% с каждого билета в кино в payme tickets.",
  "title": "Получить кешбэк",
- "cta": "Заказать",
- "video_src": "https://video.ftas1-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQO5BtSp89CU0TE8X3Uj2O1eYFj_p9HSHhUj88UHnsyr7Xs_wcQPT2TYOM45xECEYD0FXRTHK139qgNC1XelNTq2L8WdlHz4LhAAJ0uqlw.mp4?_nc_cat=108&_nc_oc=Ado8PsxYEQq1Zbzn5249jpdU-faP_CO3hy33-IyXTJKzwKIj4CvbZgQ5acqbey7CRyo&_nc_sid=ef5aa3&_nc_ht=video.ftas1-1.fna.fbcdn.net&_nc_ohc=Dfn5WrFkbMsQ7kNvwER18wv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNjQ5OTI0MzQzMDYwMDk1LCJhc3NldF9hZ2VfZGF5cyI6MywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjMyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=9EnxhwOOoxKqPkm9oHNrrQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxXyxECria_3IAmNwUYwZrPPDDrB0IS6y8RUhJhIsOEBTLAmq_icugUwCCIobgbJWiR2YjjLvmczdbUJ17MAW41sGWjDiIbNkPCCd5Q4ZZ3B9uTrnsFCVgCHLu0&oh=00_AQWLkIJ2XHAVrQCk9EyD0tdQn33Zn0njwwZZQQfK9Sbf2w&oe=6B218BEA",
- "video_exp": "2026-12-15T18:50",
- "link_domain": "play.google.com",
+ "cta": "Подписаться",
+ "video_src": "https://video.ftas1-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQO5BtSp89CU0TE8X3Uj2O1eYFj_p9HSHhUj88UHnsyr7Xs_wcQPT2TYOM45xECEYD0FXRTHK139qgNC1XelNTq2L8WdlHz4LhAAJ0uqlw.mp4?_nc_cat=108&_nc_oc=Ado8PsxYEQq1Zbzn5249jpdU-faP_CO3hy33-IyXTJKzwKIj4CvbZgQ5acqbey7CRyo&_nc_sid=ef5aa3&_nc_ht=video.ftas1-1.fna.fbcdn.net&_nc_ohc=Dfn5WrFkbMsQ7kNvwER18wv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNjQ5OTI0MzQzMDYwMDk1LCJhc3NldF9hZ2VfZGF5cyI6NCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjMyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=ZwWkDVg7kFlyudUM6PURmg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2wgtsvDHSL52Nh7u4D74xrAPKcgnnzlDU65-C0Wjm2LfcVahBWNR-0cCzCoEfMAV2LjIcxSa3mR-IFQMXKhAN7Lt1SyLsxgl7XLU9nFsQIepQRT6zmre4tR9MA&oh=00_AQU9OfZa-mSNKw2QkPfLgcJjanfli7l1viHhMxkqxpIkCg&oe=6B22A52A",
+ "video_exp": "2026-12-16T14:50",
+ "link_domain": "paymeuz.onelink.me",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/4663793233898643.webp",
  "preview": "https://islamgalievaza.github.io/aura-ads-media/v/4663793233898643.mp4",
  "duration": 32

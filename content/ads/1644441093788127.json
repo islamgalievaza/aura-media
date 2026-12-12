@@ -7,19 +7,21 @@
  "first_seen": "2026-12-06",
  "analysis": null,
  "ads": [
+  "1116050414762738",
   "1141435531696577",
   "3672529226240674",
   "4245639645572317"
  ],
  "versions": 2,
  "start": "2026-11-02",
- "last_seen": "2026-12-11",
+ "last_seen": "2026-12-12",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
-  "THREADS"
+  "THREADS",
+  "WHATSAPP"
  ],
  "format": "carousel",
  "catalog": false,
