@@ -1,0 +1,55 @@
+{
+ "mood": "cinema",
+ "tempo": 1.0,
+ "cap_fix": {"телеграм-канале": "Телеграм-канале"},
+ "segments": [
+  {
+   "voice": "voice/dayana-1.mp3",
+   "shots": [
+    {"image": "img/2reNPRTdN80_maxres2.jpg", "fit": "frame", "pos": "bottom", "text": [
+      {"k": "rub", "text": "Было — стало · Узбекистан"},
+      {"k": "big", "text": "От оплаты к *жизни*", "size": 72},
+      {"k": "sub", "text": "Uzcard: что обещал в 2019 и что обещает сейчас"}]},
+    {"from": "теперь", "image": "img/9QWhite_lVo_maxresdefault.jpg", "fit": "frame", "pos": "bottom", "text": [
+      {"k": "rub", "text": "Uzcard · 2026"},
+      {"k": "big", "text": "Лёгкая *жизнь*", "size": 72},
+      {"k": "sub", "text": "вместо лёгкой оплаты"}]},
+    {"from": "было", "image": "img/2reNPRTdN80_maxres1.jpg", "fit": "frame", "pos": "bottom", "text": [
+      {"k": "rub", "text": "Было · 2019"},
+      {"k": "big", "text": "*Платить* легко", "size": 72},
+      {"k": "sub", "text": "ролик Uzcard Easy payment · агентство TBWA Tashkent"},
+      {"k": "src", "text": "Видео: YouTube DBLA Video"}]},
+    {"from": "герой", "image": "img/2reNPRTdN80_maxres3.jpg", "fit": "frame", "pos": "bottom", "text": [
+      {"k": "rub", "text": "Было · 2019"},
+      {"k": "big", "text": "*Один* кадр", "size": 72},
+      {"k": "sub", "text": "герой платит картой, переходя с места на место"},
+      {"k": "src", "text": "Режиссёр — Малик Зенгер"}]},
+    {"from": "стало", "image": "img/9QWhite_lVo_maxres3.jpg", "fit": "frame", "pos": "bottom", "text": [
+      {"k": "rub", "text": "Стало · 2026"},
+      {"k": "big", "text": "*Qulay* yashang", "size": 72},
+      {"k": "sub", "text": "«Живите удобно» и обновлённый логотип"},
+      {"k": "src", "text": "uzcard.uz"}]},
+    {"from": "карт", "type": "field", "color": "blue", "text": [
+      {"k": "rub", "text": "Uzcard сегодня"},
+      {"k": "big", "text": "*24* млн"},
+      {"k": "sub", "text": "карт в обороте"},
+      {"k": "src", "text": "uzcard.uz, 2026"}]},
+    {"from": "терминалов", "type": "field", "color": "shade", "text": [
+      {"k": "rub", "text": "Uzcard сегодня"},
+      {"k": "big", "text": "*260* тыс."},
+      {"k": "sub", "text": "POS-терминалов и более 18 тыс. банкоматов"},
+      {"k": "src", "text": "uzcard.uz, 2026"}]},
+    {"from": "а", "image": "img/xY1OxQUi-5A_maxres1_v.jpg", "fit": "frame", "pos": "right", "text": [
+      {"k": "rub", "text": "Uzcard · декабрь 2026"},
+      {"k": "big", "text": "Apple *Pay*", "size": 72},
+      {"k": "sub", "text": "для карт Uzcard Xalq Banki"},
+      {"k": "src", "text": "Видео: YouTube UZCARD"}]},
+    {"from": "раньше", "type": "field", "color": "shade", "text": [
+      {"k": "rub", "text": "Вывод"},
+      {"k": "big", "text": "Продают *удобство*"},
+      {"k": "sub", "text": "раньше продавали оплату"}]},
+    {"from": "а#2", "type": "pack"}
+   ]
+  }
+ ]
+}
