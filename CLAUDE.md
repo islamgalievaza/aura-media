@@ -24,6 +24,7 @@ Aura Media (https://auramedia.uz) — медиа о рекламе, бренда
 | Паспорт стиля (соцсети и монтаж роликов) | `social/brand/Паспорт стиля Aura v1.0.md` + `social/brand/tokens.json` | читать перед любой обложкой, каруселью, превью и монтажом ролика |
 | Посты соцсетей | `social/` | см. `social/Стиль постов v6.0.md` («Синий дуотон», выбор Азамата 10.12.2026: Instagram и YouTube — настоящий кадр в синем Aura + белый заголовок, шаблон `duo`; Telegram — «Классика» без синего, `duo` + `"plain": true`. **Сайт — в прежнем стиле** (синий #004aad, Fraunces, обложки `make_covers.py`), новый стиль на сайт не переносить) |
 | Черновики для соцсетей | `social/queue/<дата-тема>.json`, картинки — `social/queue/img/<тема>/` | после «Опубликуй» сами уходят в бот согласования |
+| Заявки с сайта | форма `src/components/ProjectForm.astro` («Обсудить проект», окно по `data-project` + /proekt/) и /razbor/ | уходят в функцию aura-review `api=lead` → таблица `aura.leads` + бот @auramedia_press_bot (кнопки Беру/Спам/статусы, /leads). Номера клиентов никуда не выгружать |
 | Код бота согласования | `review/` | проект Supabase `aura-media` (`zsdtutbqiyrzwrzhqlql`, организация Aura Media); push правки в `review/supabase/functions/` — GitHub выложит сам, вручную `zsh review/tools/deploy.sh` (ключ `~/.supabase_aura_key`) |
 
 Рубрики новостей: Кампании, Брендинг, Digital, Рынок, Фестивали, Индустрия, Мнение. Страны: Узбекистан, Казахстан, Кыргызстан, Таджикистан, Туркменистан, Центральная Азия.
