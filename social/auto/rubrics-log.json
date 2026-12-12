@@ -125,5 +125,16 @@
   "hook": "контраст",
   "hook_text": "В две тысячи девятнадцатом национальная платёжная система Узбекистана обещала лёгкую оплату. Теперь обещает лёгкую жизнь.",
   "order": ""
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "16",
+  "rubric": "then_now",
+  "short": "short-2026-12-12-16-было-стало-mobiuz-korzinka",
+  "topic": "UMS → Mobiuz (2019) и Korzinka.uz → Korzinka (2021, FEDORIV); голос на узбекском, проверка Whisper medium uz — распознано близко",
+  "planned": "bs",
+  "hook": "контраст",
+  "hook_text": "Ikki mashhur o'zbek brendi nomini o'zgartirdi.",
+  "order": "rebrands-2026"
  }
 ]

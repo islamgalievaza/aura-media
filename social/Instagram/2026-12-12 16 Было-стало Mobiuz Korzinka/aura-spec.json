@@ -1,0 +1,206 @@
+{
+ "mood": "fashion",
+ "tempo": 1.0,
+ "cap_fix": {
+  "«nuqta": "nuqta",
+  "uz»": "uz"
+ },
+ "segments": [
+  {
+   "voice": "voice/dayana-1.mp3",
+   "shots": [
+    {
+     "image": "img/korzinka-logo-old-new.jpg",
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Edi — bo'ldi · O'zbekiston"
+      },
+      {
+       "k": "big",
+       "text": "Yangi *nom*",
+       "size": 80
+      },
+      {
+       "k": "sub",
+       "text": "UMS endi Mobiuz, Korzinka.uz endi Korzinka"
+      }
+     ]
+    },
+    {
+     "from": "yu-em-es",
+     "type": "field",
+     "color": "shade",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Edi · 2019 gacha"
+      },
+      {
+       "k": "big",
+       "text": "*UMS*"
+      },
+      {
+       "k": "sub",
+       "text": "mobil operator"
+      }
+     ]
+    },
+    {
+     "from": "mobiuz",
+     "image": "img/q8MtJibZ0po_maxres1_v.jpg",
+     "fit": "frame",
+     "pos": "right",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Bo'ldi · 2 dekabr 2019"
+      },
+      {
+       "k": "big",
+       "text": "*Mobiuz*"
+      },
+      {
+       "k": "sub",
+       "text": "yangi nom va logotip"
+      },
+      {
+       "k": "src",
+       "text": "Manba: spot.uz, 02.12.2019"
+      }
+     ]
+    },
+    {
+     "from": "eski",
+     "type": "field",
+     "color": "blue",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Kompaniya so'zi"
+      },
+      {
+       "k": "big",
+       "text": "Eski *brend*",
+       "size": 80
+      },
+      {
+       "k": "sub",
+       "text": "«zamonga mos kelmay qoldi»"
+      },
+      {
+       "k": "src",
+       "text": "Manba: spot.uz, 02.12.2019"
+      }
+     ]
+    },
+    {
+     "from": "yangi",
+     "image": "img/V80wmf6V14E_maxres3.jpg",
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Mobiuz · yangi brend"
+      },
+      {
+       "k": "big",
+       "text": "*G'amxo'rlik*",
+       "size": 72
+      },
+      {
+       "k": "sub",
+       "text": "brend konsepsiyasi asosi"
+      },
+      {
+       "k": "src",
+       "text": "Manba: spot.uz · kadr: Mobiuz «Biz bu Siz»"
+      }
+     ]
+    },
+    {
+     "from": "korzinka",
+     "image": "img/korzinka-logo-old-new.jpg",
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Korzinka · 2021, 25 yillik"
+      },
+      {
+       "k": "big",
+       "text": "*.uz* yo'q",
+       "size": 80
+      },
+      {
+       "k": "sub",
+       "text": "agentlik — FEDORIV (Ukraina)"
+      },
+      {
+       "k": "src",
+       "text": "Manba: spot.uz, 09.10.2021"
+      }
+     ]
+    },
+    {
+     "from": "savatcha",
+     "image": "img/90Kz8HgoH9w_maxres3.jpg",
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Korzinka · logotip"
+      },
+      {
+       "k": "big",
+       "text": "Savatcha *o'ngga*",
+       "size": 72
+      },
+      {
+       "k": "sub",
+       "text": "doira yo'q, o'z shriftlari"
+      },
+      {
+       "k": "src",
+       "text": "Manba: spot.uz, 09.10.2021"
+      }
+     ]
+    },
+    {
+     "from": "maqsad",
+     "image": "img/90Kz8HgoH9w_maxres1.jpg",
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Zafar Hashimov, asoschi"
+      },
+      {
+       "k": "big",
+       "text": "*Yoqimli* xarid",
+       "size": 72
+      },
+      {
+       "k": "sub",
+       "text": "xaridni yoqimli va qiziqarli qilish"
+      },
+      {
+       "k": "src",
+       "text": "Manba: spot.uz, 09.10.2021"
+      }
+     ]
+    },
+    {
+     "from": "reklama",
+     "type": "pack"
+    }
+   ]
+  }
+ ]
+}
