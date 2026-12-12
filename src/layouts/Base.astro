@@ -5,7 +5,7 @@ import '@fontsource/inter-tight/600.css';
 import '@fontsource/inter-tight/700.css';
 import '@fontsource/fraunces/500-italic.css';
 import '../styles/global.css';
-import { TG, TG_INBOX } from '../lib/data.js';
+import { TG, TG_INBOX } from '../lib/data.js'; import ProjectForm from '../components/ProjectForm.astro';
 import { LANGS, LANG_NAMES, L, bare } from '../lib/i18n.js'; import { ctx } from '../lib/page.js';
 import Analytics from '../components/Analytics.astro';
 
@@ -81,11 +81,12 @@ const ld = crumbs ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList
       <div style="display:grid;gap:14px;align-content:start"><a class="logo" href={L(lang, '/')}><img src="/img/aura-word-light.png" alt="AURA" width="100" height="25"><span>media</span></a><p style="font-size:14px;max-width:38ch">{t.taglineFull}</p></div>
       <div><h4>{t.rubrics}</h4><a href={L(lang, '/kampanii/')}>{R.kampanii.title}</a><a href={L(lang, '/video/')}>{t.video}</a><a href={L(lang, '/vitrina/')}>{t.vitrina}</a><a href={L(lang, '/socseti/')}>{t.socseti}</a><a href={L(lang, '/brending/')}>{R.brending.title}</a><a href={L(lang, '/rynok/')}>{R.rynok.title}</a><a href={L(lang, '/festivali/')}>{R.festivali.title}</a><a href={L(lang, '/mnenie/')}>{R.mnenie.title}</a></div>
       <div><h4>{t.directory}</h4><a href={L(lang, '/brendy/')}>{t.brands}</a><a href={L(lang, '/lyudi/')}>{t.people}</a><a href={L(lang, '/kto-snimaet/')}>{t.makers}</a><a href={L(lang, lang === 'ru' ? '/ceny/' : '/stati/skolko-stoit-snyat-reklamnyj-rolik/')}>{t.pricesLong}</a><a href={L(lang, '/kalkulyator/')}>{t.calc}</a><a href="/en/production-uzbekistan/">Production in Uzbekistan</a></div>
-      <div><h4>Aura Media</h4><a href={L(lang, '/o-redakcii/')}>{t.about}</a><a href={L(lang, '/razbor/')}>{t.razborTitle}</a><a href={L(lang, '/aura-agency/')}>{t.cases}</a><a href={TG_INBOX} target="_blank" rel="noopener">{t.send}</a></div>
+      <div><h4>Aura Media</h4><a href={L(lang, '/o-redakcii/')}>{t.about}</a><a href={L(lang, '/proekt/')} data-project="footer">{t.pf.link}</a><a href={L(lang, '/razbor/')}>{t.razborTitle}</a><a href={L(lang, '/aura-agency/')}>{t.cases}</a><a href={TG_INBOX} target="_blank" rel="noopener">{t.send}</a></div>
     </div>
     <div class="legal"><span>{t.legal1}</span><span>{t.legal2} · <a href="/privacy/">Privacy</a></span></div>
   </div>
 </footer>
+{!/\/proekt\/$/.test(Astro.url.pathname) && <dialog class="pfd" id="pfd" aria-labelledby="pd-h"><ProjectForm /></dialog>}
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label={t.videoView}><button class="lb-x" id="lb-x" type="button" aria-label={t.close}>×</button><div class="lb-in"><div class="lb-frame" id="lb-frame"></div><div class="lb-bar"><b id="lb-t"></b><a id="lb-a" href="/">{t.whoMade} →</a></div></div></div>
 <script>
   // ролики играют прямо на сайте: клик по карточке ролика открывает плеер поверх страницы (ссылка на страницу ролика остаётся для поиска)

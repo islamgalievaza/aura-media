@@ -386,3 +386,28 @@ p,.dek,.dk{text-wrap:pretty}
 #vi+#vs{margin-left:8px}
 .wall.wk{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media (max-width:560px){.wall.wk{grid-template-columns:repeat(2,minmax(0,1fr))}.wall.wk .wc:nth-child(n+5){display:none}}
+/* Форма «Обсудить проект» (ProjectForm.astro): окно поверх страницы и страница /proekt/ */
+.pfd{border:0;padding:0;background:transparent;width:min(520px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;border-radius:20px}
+.pfd::backdrop{background:rgba(18,21,27,.55);backdrop-filter:blur(3px)}
+.pf{position:relative;box-shadow:0 24px 60px rgba(0,20,60,.18)}
+.pf-h{display:flex;justify-content:space-between;align-items:start;gap:12px}
+.pf-h h2{font-size:clamp(22px,2.4vw,28px);line-height:1.1}
+.pf-x{flex:none;width:40px;height:40px;border-radius:50%;border:0;background:var(--bg);font-size:22px;line-height:1;cursor:pointer;color:var(--ink)}
+.pf-l{font-size:13px;font-weight:600;color:var(--ink2);margin-top:6px}
+.pf-ch{display:flex;flex-wrap:wrap;gap:6px}
+.pf-ch button{font:inherit;font-size:14px;min-height:40px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:#fff;color:var(--ink2);cursor:pointer}
+.pf-ch button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.pf-ch button:focus-visible,.pf-x:focus-visible,.pf-chk input:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.pf-2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.pf-2>div{display:grid;gap:8px}
+.pf-tel{display:grid;grid-template-columns:104px minmax(0,1fr);gap:6px}
+.pf select{font:inherit;font-size:16px;border:1px solid var(--line);border-radius:12px;padding:0 10px;min-height:46px;background:var(--bg);color:var(--ink)}
+.pf-chk{display:flex!important;gap:10px;align-items:center;font-weight:500!important;font-size:14px!important;cursor:pointer}
+.pf-chk input{width:20px!important;height:20px;flex:none;margin:0}
+.pf-err{color:#c62f26;font-size:14px;min-height:0;margin:0}
+.pf-err:empty{display:none}
+.pf-ok{background:#fff;border-radius:20px;padding:40px 22px;text-align:center;display:grid;gap:10px;justify-items:center}
+.pf-big{width:60px;height:60px;border-radius:50%;background:var(--brand);color:#fff;font-size:30px;display:grid;place-items:center}
+.pfd .pf-ok{box-shadow:0 24px 60px rgba(0,20,60,.18)}
+@media (max-width:460px){.pf-2{grid-template-columns:minmax(0,1fr)}.pfd{width:calc(100vw - 16px)}}
+.pf[hidden]{display:none!important}

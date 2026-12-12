@@ -1,0 +1,13 @@
+---
+// «Обсудить проект с Aura Agency» — отдельная страница с формой заявки (для ссылок из Telegram, рекламы и подвала).
+import Base from '../layouts/Base.astro'; import ProjectForm from '../components/ProjectForm.astro'; import { ctx } from '../lib/page.js';
+const { D, t } = ctx(Astro); const p = t.pf;
+---
+<Base title={p.pageTitle} description={p.pageDesc} crumbs={[[t.home, D.L('/')], [p.pageTitle, D.L('/proekt/')]]}>
+  <div class="rz">
+    <div class="rz-tx"><h1>{p.pageTitle}</h1><p class="dek">{p.pageLead}</p>
+      <div class="rz-what">{p.why.map(([h, x]) => <div><b>{h}</b><span>{x}</span></div>)}</div>
+      <p class="meta"><a href={D.L('/aura-agency/')}>{t.cases} →</a></p></div>
+    <ProjectForm inline />
+  </div>
+</Base>

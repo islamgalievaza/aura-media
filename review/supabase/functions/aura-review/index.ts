@@ -470,6 +470,101 @@ async function miniUser(initData: string | null): Promise<string | null> {
   return (await reviewers()).includes(id) ? id : null;
 }
 
+// ── Заявки с сайта (с 12.12.2026). Каждая заявка пишется в aura.leads и приходит всем редакторам бота.
+// Кнопки: ✋ Беру → 📞 Связались / 🤝 Договор / ✖ Отказ; 🚫 Спам. Сообщение обновляется у всех. /leads — открытые заявки.
+const LEAD_ST: Record<string, string> = { new: "🆕 новая", taken: "✋ взяли", contacted: "📞 связались", deal: "🤝 договор", lost: "✖ отказ", spam: "🚫 спам" };
+const LEAD_ACT: Record<string, string> = { lt: "taken", lx: "spam", lc: "contacted", ld: "deal", ll: "lost" };
+function leadChat(l: any): string | null {
+  const u = String(l.tg || "").trim().replace(/^@|^https?:\/\/t\.me\//, "");
+  if (/^[A-Za-z0-9_]{4,32}$/.test(u)) return `https://t.me/${u}`;
+  const c = String(l.contact || "").trim().replace(/^@|^https?:\/\/t\.me\//, "");
+  if (!l.phone && /^[A-Za-z0-9_]{4,32}$/.test(c)) return `https://t.me/${c}`;
+  const p = String(l.phone || l.contact || "").replace(/[^\d+]/g, "");
+  const d = p.replace(/\D/g, "");
+  return d.length >= 9 ? `https://t.me/+${d}` : null;
+}
+function leadText(l: any) {
+  const r = (k: string, v: unknown) => (v ? `\n<b>${k}:</b> ${esc(String(v))}` : "");
+  const head = l.kind === "razbor" ? "🔥 <b>Заявка на разбор рекламы</b>" : "💼 <b>Заявка на проект</b>";
+  const tgv = l.tg || (l.kind === "project" ? "на номере телефона" : "");
+  const from = [l.src, l.page ? "auramedia.uz" + l.page : "", String(l.lang || "").toUpperCase()].filter(Boolean).join(" · ");
+  return `${head} · №${l.id}\n` + r("Что нужно", l.what) + r("Задача", l.task) + r("Бюджет", l.budget) + r("Ролик/аккаунт", l.link) + r("Подробности", l.extra)
+    + "\n" + r("Имя", l.name) + r("Компания", l.company) + r("Телефон", l.phone) + r("Telegram", tgv) + r("Связь", l.contact)
+    + `\n\n<i>${esc(from)}</i>\n<b>Статус:</b> ${LEAD_ST[l.status] || l.status}${l.owner_name ? " — " + esc(l.owner_name) : ""}`;
+}
+function leadKb(l: any) {
+  const w = leadChat(l);
+  const write = w && l.status !== "spam" ? [[{ text: "💬 Написать в Telegram", url: w }]] : [];
+  if (l.status === "new") return { inline_keyboard: [[{ text: "✋ Беру", callback_data: `lt:${l.id}` }, { text: "🚫 Спам", callback_data: `lx:${l.id}` }], ...write] };
+  if (l.status === "taken" || l.status === "contacted")
+    return { inline_keyboard: [[{ text: "📞 Связались", callback_data: `lc:${l.id}` }, { text: "🤝 Договор", callback_data: `ld:${l.id}` }, { text: "✖ Отказ", callback_data: `ll:${l.id}` }], ...write] };
+  return { inline_keyboard: write };
+}
+function leadReply(l: any) {
+  const nm = l.name || "", lg = l.lang;
+  if (l.kind === "razbor") {
+    const what = l.link || l.company || "";
+    return lg === "uz"
+      ? `Assalomu alaykum${nm ? ", " + nm : ""}! Bu Aura Media. Reklamangizni tahlil qilish uchun arizangizni oldik${what ? " (" + what + ")" : ""}. 2 ish kuni ichida qisqa tahlil yuboramiz: nima ishlayapti, nima xalaqit beryapti va birinchi navbatda nimani oʻzgartirish kerak. Bepul va hech narsaga majbur qilmaydi. Tahlilni Telegram’da yuboraylikmi yoki 15 daqiqalik qoʻngʻiroq qulaymi?`
+      : lg === "en"
+      ? `Hi${nm ? " " + nm : ""}! This is Aura Media. We got your request for an ad review${what ? " (" + what + ")" : ""}. Within 2 working days we'll send a short review: what works, what gets in the way and what to change first. It's free and with no strings attached. Would you like it in Telegram, or is a 15-minute call better?`
+      : `Здравствуйте${nm ? ", " + nm : ""}! Это Aura Media. Получили вашу заявку на разбор рекламы${what ? " (" + what + ")" : ""}. В течение 2 рабочих дней пришлём короткий разбор: что работает, что мешает и что поменять в первую очередь. Это бесплатно и ни к чему не обязывает. Удобнее получить разбор в Telegram или созвониться на 15 минут?`;
+  }
+  const what = l.what ? " (" + String(l.what).toLowerCase() + ")" : "";
+  return lg === "uz"
+    ? `Assalomu alaykum${nm ? ", " + nm : ""}! Bu Aura Agency. Aura Media saytidagi arizangizni oldik${what}. Vazifani batafsil muhokama qilish uchun bugun yoki ertaga 15 daqiqaga qoʻngʻiroqlashsak qulaymi? Sizga qaysi vaqt qulay?`
+    : lg === "en"
+    ? `Hi${nm ? " " + nm : ""}! This is Aura Agency. We got your request on Aura Media${what}. Could we have a 15-minute call today or tomorrow to go through the task? What time works for you?`
+    : `Здравствуйте${nm ? ", " + nm : ""}! Это Aura Agency. Получили вашу заявку на сайте Aura Media${what}. Удобно созвониться сегодня или завтра на 15 минут, чтобы обсудить задачу? Подскажите, в какое время вам удобно.`;
+}
+async function takeLead(b: any) {
+  const f = (k: string, n = 300) => String(b?.[k] ?? "").trim().slice(0, n);
+  if (f("hp")) return { ok: true }; // ловушка для ботов
+  const kind = f("kind", 12) === "project" ? "project" : "razbor";
+  let phone = "", tgNick = "";
+  if (kind === "project") {
+    const digits = f("phone", 40).replace(/\D/g, "");
+    tgNick = f("tg", 40).replace(/^https?:\/\/t\.me\//, "").replace(/^@?/, "@");
+    if (tgNick === "@") tgNick = "";
+    if (!f("task", 1000) || digits.length < 7 || (tgNick && !/^@[A-Za-z0-9_]{4,32}$/.test(tgNick)) || (!tgNick && !b?.tg_same)) return { ok: false, error: "fields" };
+    phone = `${f("cc", 6) || "+998"} ${f("phone", 40)}`;
+    const dup = await sql`select 1 from aura.leads where phone = ${phone} and created_at > now() - interval '3 minutes' limit 1`;
+    if (dup.length) return { ok: true }; // двойное нажатие
+  } else if (!f("contact") || !(f("link") || f("task"))) return { ok: true };
+  const [l] = await sql`insert into aura.leads (kind, name, company, phone, tg, contact, what, task, budget, link, page, src, lang, extra)
+    values (${kind}, ${f("name", 80) || null}, ${f("company", 120) || null}, ${phone || null}, ${tgNick || null}, ${kind === "razbor" ? f("contact", 120) : null},
+      ${f("what", 200) || null}, ${f("task", 1000) || null}, ${f("budget", 60) || null}, ${f("link", 300) || null},
+      ${f("page", 160) || null}, ${f("src", 60) || null}, ${f("lang", 4) || null}, ${f("extra", 300) || null}) returning *`;
+  const msgs: { chat: string; id: number }[] = [];
+  const reply = `✍️ <b>Готовый ответ</b> (нажмите на текст — скопируется)\n\n<code>${esc(leadReply(l))}</code>`;
+  for (const c of await reviewers()) {
+    const j = await tg("sendMessage", { chat_id: c, text: leadText(l), parse_mode: "HTML", reply_markup: leadKb(l), link_preview_options: { is_disabled: true } });
+    if (j.ok) msgs.push({ chat: c, id: j.result.message_id });
+    await tg("sendMessage", { chat_id: c, text: reply, parse_mode: "HTML", link_preview_options: { is_disabled: true } });
+  }
+  await sql`update aura.leads set messages = ${sql.json(msgs)} where id = ${l.id}`;
+  return { ok: true, id: l.id };
+}
+async function onLeadButton(cq: any, act: string, id: string) {
+  const [cur] = await sql`select * from aura.leads where id = ${Number(id) || 0}`;
+  if (!cur) return tg("answerCallbackQuery", { callback_query_id: cq.id, text: "Заявка не найдена" });
+  const who = nameOf(cq.from);
+  if (act === "lt" && cur.status !== "new") return tg("answerCallbackQuery", { callback_query_id: cq.id, text: `Уже взял(а): ${cur.owner_name || "кто-то"}`, show_alert: true });
+  const st = LEAD_ACT[act];
+  const mine = act === "lt" || !cur.owner_name;
+  const [l] = await sql`update aura.leads set status = ${st}, updated_at = now(),
+    owner_id = ${mine ? String(cq.from.id) : cur.owner_id}, owner_name = ${mine ? who : cur.owner_name} where id = ${cur.id} returning *`;
+  for (const m of l.messages || [])
+    await tg("editMessageText", { chat_id: m.chat, message_id: m.id, text: leadText(l), parse_mode: "HTML", reply_markup: leadKb(l), link_preview_options: { is_disabled: true } });
+  return tg("answerCallbackQuery", { callback_query_id: cq.id, text: `${LEAD_ST[st]} — заявка №${l.id}` });
+}
+async function leadsList() {
+  const rows = await sql`select * from aura.leads where status in ('new','taken','contacted') order by created_at desc limit 30`;
+  if (!rows.length) return "Открытых заявок нет.";
+  const d = (t: Date) => new Date(t).toLocaleString("ru-RU", { timeZone: "Asia/Tashkent", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
+  return "<b>Открытые заявки</b>\n\n" + rows.map((l: any) => `№${l.id} · ${d(l.created_at)} · ${LEAD_ST[l.status]}${l.owner_name ? " (" + esc(l.owner_name) + ")" : ""}\n${l.kind === "razbor" ? "разбор" : "проект"}: ${esc([l.company || l.name, l.what || l.link].filter(Boolean).join(" — ") || "—")} · ${esc(l.phone || l.tg || l.contact || "")}`).join("\n\n");
+}
+
 async function onUpdate(u: any) {
   const cq = u.callback_query;
   if (cq) {
@@ -477,6 +572,7 @@ async function onUpdate(u: any) {
     if (!(await reviewers()).includes(String(cq.from.id))) return tg("answerCallbackQuery", { callback_query_id: cq.id, text: "Нет доступа" });
     const [act, id] = String(cq.data).split(":");
     if (act === "noop") return tg("answerCallbackQuery", { callback_query_id: cq.id });
+    if (LEAD_ACT[act]) return onLeadButton(cq, act, id);
     const d = await getDraft(id);
     if (!d) return tg("answerCallbackQuery", { callback_query_id: cq.id, text: "Черновик не найден" });
     if (act === "stop") {
@@ -513,8 +609,9 @@ async function onUpdate(u: any) {
     return tg("sendMessage", { chat_id: chat, text: "Это служебный бот редакции Aura Media. Новости — в канале @auramedia_asia." });
   }
   if (m.text.startsWith("/start") || m.text === "/help") {
-    return tg("sendMessage", { chat_id: chat, text: "Сюда приходят материалы Aura Media на согласование.\n\n✅ ОК — публикую (Telegram) или готовлю пакет (Instagram, сайт)\n✏️ На правку — напишите, что поменять\n💬 Комментарий — заметка без остановки\n📖 Открыть полностью — читать в мини-приложении\n\n/status — что ждёт решения" });
+    return tg("sendMessage", { chat_id: chat, text: "Сюда приходят материалы Aura Media на согласование.\n\n✅ ОК — публикую (Telegram) или готовлю пакет (Instagram, сайт)\n✏️ На правку — напишите, что поменять\n💬 Комментарий — заметка без остановки\n📖 Открыть полностью — читать в мини-приложении\n\n/status — что ждёт решения\n/leads — открытые заявки с сайта" });
   }
+  if (m.text === "/leads") return tg("sendMessage", { chat_id: chat, text: await leadsList(), parse_mode: "HTML", link_preview_options: { is_disabled: true } });
   if (m.text === "/status") {
     const rows = await sql`select id, title, kind, status from aura.drafts where status in ('sent','needs_edit') order by created_at desc limit 20`;
     return tg("sendMessage", { chat_id: chat, text: rows.length ? rows.map((r: any) => `• ${STATUS[r.status]} — ${esc(r.title)}`).join("\n") : "Сейчас ничего не ждёт решения.", parse_mode: "HTML" });
@@ -655,29 +752,8 @@ Deno.serve(async (req) => {
     // очередь из репозитория: редакторы кладут черновики в social/queue/*.json и публикуют (push),
     // GitHub дёргает api=sync, функция сама читает публичный репозиторий. Ключей у редакторов не нужно.
     if (api === "sync") return json(await syncQueue());
-    // заявка с сайта «Разберём вашу рекламу бесплатно» → сообщение обоим редакторам (ничего не хранится)
-    if (api === "lead" && req.method === "POST") {
-      const b = await req.json().catch(() => ({}));
-      const f = (k: string, n = 300) => String(b[k] ?? "").trim().slice(0, n);
-      if (f("hp") || !f("contact") || !(f("link") || f("task"))) return json({ ok: true }); // ловушка для ботов / пустая форма
-      const text = `🔥 <b>Заявка на разбор рекламы</b>\n\n<b>Имя:</b> ${esc(f("name", 80))}\n<b>Компания:</b> ${esc(f("company", 120))}\n<b>Связь:</b> ${esc(f("contact", 120))}\n<b>Ролик/аккаунт:</b> ${esc(f("link", 300))}\n<b>Задача:</b> ${esc(f("task", 800))}\n\n<i>auramedia.uz${esc(f("page", 120))} · ${esc(f("lang", 4))}</i>`;
-      // готовый ответ клиенту на языке заявки: нажать на текст — скопируется (шаблон: social/Шаблон ответа на заявку разбора v1.0.md)
-      const nm = f("name", 80), lg = f("lang", 4), what = f("link", 300) || f("company", 120);
-      const reply = lg === "uz"
-        ? `Assalomu alaykum${nm ? ", " + nm : ""}! Bu Aura Media. Reklamangizni tahlil qilish uchun arizangizni oldik${what ? " (" + what + ")" : ""}. 2 ish kuni ichida qisqa tahlil yuboramiz: nima ishlayapti, nima xalaqit beryapti va birinchi navbatda nimani oʻzgartirish kerak. Bepul va hech narsaga majbur qilmaydi. Tahlilni Telegram’da yuboraylikmi yoki 15 daqiqalik qoʻngʻiroq qulaymi?`
-        : lg === "en"
-        ? `Hi${nm ? " " + nm : ""}! This is Aura Media. We got your request for an ad review${what ? " (" + what + ")" : ""}. Within 2 working days we'll send a short review: what works, what gets in the way and what to change first. It's free and with no strings attached. Would you like it in Telegram, or is a 15-minute call better?`
-        : `Здравствуйте${nm ? ", " + nm : ""}! Это Aura Media. Получили вашу заявку на разбор рекламы${what ? " (" + what + ")" : ""}. В течение 2 рабочих дней пришлём короткий разбор: что работает, что мешает и что поменять в первую очередь. Это бесплатно и ни к чему не обязывает. Удобнее получить разбор в Telegram или созвониться на 15 минут?`;
-      const ct = f("contact", 120), tgUser = ct.match(/^(?:@|https?:\/\/t\.me\/)([A-Za-z0-9_]{4,})$/)?.[1];
-      const phone = ct.replace(/[^\d+]/g, "");
-      const how = tgUser ? `Написать: <a href="https://t.me/${tgUser}">@${tgUser}</a>` : phone.length >= 9 ? `Написать в Telegram: <a href="https://t.me/${phone.startsWith("+") ? phone : "+" + phone}">${esc(ct)}</a>` : `Связь: ${esc(ct)}`;
-      const r2 = `✍️ <b>Готовый ответ</b> (нажмите на текст — скопируется)\n\n<code>${esc(reply)}</code>\n\n${how}`;
-      for (const c of await reviewers()) {
-        await tg("sendMessage", { chat_id: c, text, parse_mode: "HTML", link_preview_options: { is_disabled: true } });
-        await tg("sendMessage", { chat_id: c, text: r2, parse_mode: "HTML", link_preview_options: { is_disabled: true } });
-      }
-      return json({ ok: true });
-    }
+    // заявки с сайта: «Обсудить проект» (kind project) и «Бесплатный разбор» (kind razbor) → aura.leads + сообщение всем редакторам
+    if (api === "lead" && req.method === "POST") return json(await takeLead(await req.json().catch(() => ({}))));
     // мини-приложение
     const user = await miniUser(req.headers.get("x-init-data"));
     if (!user) return json({ error: "Откройте из Telegram-бота" }, 401);

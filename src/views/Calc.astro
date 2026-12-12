@@ -5,7 +5,7 @@ const { D, t } = ctx(Astro); const c = t.calc;
 <Base title={t.calcTitle} description={t.calcDesc} crumbs={[[t.home, D.L('/')], [t.calc, D.L('/kalkulyator/')]]}>
   <div class="ph"><h1>{t.calcH}</h1><p>{t.calcLead}</p></div>
   <form class="calc" id="cf" onsubmit="return false" data-t={JSON.stringify({ o: c.o, p: c.p })}><div class="fs"><div class="field"><span class="fl">{c.what}</span><div class="opts" id="o-type"></div></div><div class="field"><label for="days">{c.days}: <b id="dv">1</b></label><input type="range" id="days" min="1" max="6" value="1"></div><div class="field"><span class="fl">{c.cast}</span><div class="opts" id="o-cast"></div></div><div class="field"><span class="fl">{c.loc}</span><div class="opts" id="o-loc"></div></div><div class="field"><span class="fl">{c.gfx}</span><div class="opts" id="o-gfx"></div></div><div class="field"><span class="fl">{c.time}</span><div class="opts" id="o-time"></div></div></div>
-  <div class="res" aria-live="polite"><span class="note">{c.unit}</span><div class="sum" id="sum">—</div><ul id="bd"></ul><a class="btn blue" href={D.L('/stati/brif-dlya-prodakshena/')}>{c.brief}</a><span class="note">{c.note}</span></div></form>
+  <div class="res" aria-live="polite"><span class="note">{c.unit}</span><div class="sum" id="sum">—</div><ul id="bd"></ul><a class="btn blue" href={D.L('/proekt/')} data-project="calc" data-extra={t.pf.calcX} data-extra-from="#sum">{t.pf.calcB}</a><a class="btn sm light" href={D.L('/stati/brif-dlya-prodakshena/')}>{c.brief}</a><span class="note">{c.note}</span></div></form>
   <script>
     const $ = (s) => document.querySelector(s);
     const { o: O, p: P } = JSON.parse($('#cf').dataset.t);

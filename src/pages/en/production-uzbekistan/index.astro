@@ -7,5 +7,5 @@ import { PRODUCTION as P, host, AGENCY } from '../../../lib/data.js';
   {P.sections.map((s) => <section class="blk"><div class="blk-h"><h2>{s.h}</h2></div><div class="feat">{s.items.map(([t, u]) => <div class="f"><p>{t}</p><a href={u} target="_blank" rel="noopener">{host(u)}</a></div>)}</div></section>)}
   <section class="blk"><div class="blk-h"><h2>UNESCO-listed and signature locations</h2></div><div class="feat">{P.locations.map(([n, t, u]) => <div class="f"><h3>{n}</h3><p>{t}</p><a href={u} target="_blank" rel="noopener">{host(u)}</a></div>)}</div></section>
   <section class="blk"><div class="blk-h"><h2>Recently shot in Uzbekistan</h2></div><div class="az">{P.shot_here.map(([n, c, l, u]) => <a href={u} target="_blank" rel="noopener"><span><b style="font-weight:600">{n}</b><br><small>{c} · {l}</small></span></a>)}</div></section>
-  <section class="band"><div><h2>Need a local partner?</h2><p>Strategy, creative direction and production in Uzbekistan, including white label for agencies.</p></div><a class="btn light" href={AGENCY} target="_blank" rel="noopener">Aura Agency</a></section>
+  <section class="band"><div><h2>Need a local partner?</h2><p>Strategy, creative direction and production in Uzbekistan, including white label for agencies.</p></div><a class="btn light" href="/en/proekt/" data-project="production_en">Discuss a project</a></section>
 </Base>

@@ -7,4 +7,5 @@ const IMG = ['/img/buchen-dream.jpg', '/img/medicalka-case.jpg', '/img/pure-afte
 <Base title={t.cases} description={t.casesDesc} crumbs={[[t.home, D.L('/')], [t.cases, D.L('/aura-agency/')]]}>
   <div class="ph"><h1>{t.cases}</h1><p>{t.casesLead}</p></div>
   <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:24px">{t.caseList.map(([n, x], k) => <a class="vc" href={`${AGENCY}/#cases`} target="_blank" rel="noopener"><span class="cov"><img src={IMG[k]} alt={n} loading="lazy"></span><h3>{n}</h3><span class="by">{x}</span><span class="more">theaura-agency.uz</span></a>)}</div>
+  <section class="band"><div><h2>{t.pf.casesH}</h2><p>{t.pf.casesP}</p></div><a class="btn light" href={D.L('/proekt/')} data-project="cases">{t.pf.link}</a></section>
 </Base>

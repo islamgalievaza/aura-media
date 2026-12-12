@@ -20,6 +20,7 @@ const brandUrl = D.L(`/brendy/${slug(i.brand)}/`);
       <div><span class="k">{t.brand}</span><span><a href={brandUrl}>{i.brand}</a></span></div>
       {rows.map(([k, v]) => <div><span class="k">{k}</span><span>{v ? v.map((p, n) => <>{n > 0 && ', '}{p.href ? <a href={p.href}>{p.t}</a> : p.t}</>) : <span class="meta">{t.notStated}</span>}</span></div>)}
       <div><span class="k">{t.year}</span><span>{i.year || '—'}</span></div></div></div>
+      <div class="box c-blue"><h3>{t.pf.vH}</h3><p style="font-size:14px">{t.pf.vP}</p><a class="btn sm light" href={D.L('/proekt/')} data-project="video" data-extra={`${t.pf.vX} ${i.brand} — ${i.title}`}>{t.pf.vB} →</a></div>
       <div class="box cream"><h3>{t.didYou}</h3><p style="font-size:14px">{t.didYouP}</p><a class="btn sm" href={TG} target="_blank" rel="noopener">{t.add}</a></div></aside></div>
   <section class="blk"><div class="blk-h"><h2>{t.moreTopic}</h2></div><div class="row4">{rel.map((r) => <Mini i={r} />)}</div></section>
   <script>
