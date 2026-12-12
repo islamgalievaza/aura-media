@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif: покупайте продукты в Korzinka в рассрочку 0% на 30 дней, оформление по QR за несколько минут; видео на узбекском, кнопка на установку. Идёт с мая. Наблюдение: финтех встраивается в повседневную покупку продуктов через партнёрство с сетью — рассрочка подаётся как удобство на каждый день, а не на крупную покупку.",
+  "uz": "Alif: Korzinka’dan mahsulotlarni 30 kunlik 0% muddatli toʻlovga xarid qiling, QR orqali bir necha daqiqada rasmiylashtirish; oʻzbek tilida video, oʻrnatish tugmasi. Maydan beri efirda. Kuzatuv: fintex tarmoq bilan hamkorlik orqali kundalik oziq-ovqat xaridiga kirib boradi — muddatli toʻlov yirik xarid uchun emas, har kunlik qulaylik sifatida taqdim etiladi.",
+  "en": "Alif: buy groceries at Korzinka on a 30-day 0% instalment plan, set up via QR in minutes; an Uzbek-language video with an install button. Running since May. Observation: the fintech embeds itself in everyday grocery shopping through a retail partnership — instalments are pitched as a daily convenience, not a big-ticket tool."
+ },
  "ads": [
   "1304539038436590"
  ],

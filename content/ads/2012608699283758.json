@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "TBC Biznes: счёт для бизнеса онлайн за несколько минут, платежи 24/7, управление финансами с первого дня и бесплатно первые 3 месяца; видео на русском, ссылка в приложение. Кампания идёт с апреля. Наблюдение: для предпринимателя главные аргументы — скорость и бесплатный старт; долгий срок показа говорит о том, что это постоянный канал привлечения.",
+  "uz": "TBC Biznes: biznes uchun hisob onlayn bir necha daqiqada, toʻlovlar 24/7, birinchi kundan moliyani boshqarish va dastlabki 3 oy bepul; rus tilida video, ilovaga havola. Kampaniya apreldan beri davom etmoqda. Kuzatuv: tadbirkor uchun asosiy dalillar — tezlik va bepul start; uzoq koʻrsatish muddati bu doimiy jalb qilish kanali ekanini koʻrsatadi.",
+  "en": "TBC Biznes: open a business account online in minutes, 24/7 payments, finance management from day one and free for the first 3 months; a Russian-language video linking to the app. The campaign has run since April. Observation: for entrepreneurs the key arguments are speed and a free start; the long run suggests this is a standing acquisition channel."
+ },
  "ads": [
   "1485924356419992",
   "1612776663938326"

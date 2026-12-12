@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-11",
- "analysis": null,
+ "analysis": {
+  "ru": "Payme: «Платите за свет и экономьте» — оплачивайте электричество в payme и получайте кешбэк 3%, только до 31 декабря. Наблюдение: тот же оффер, что и в соседней версии, но заголовок говорит об экономии, а не о проценте — сервис, похоже, тестирует подачу.",
+  "uz": "Payme: «Elektr uchun toʻlang va tejang» — payme’da elektr uchun toʻlang va 3% keshbek oling, faqat 31-dekabrgacha. Kuzatuv: taklif qoʻshni versiyadagi bilan bir xil, lekin sarlavha foiz haqida emas, tejash haqida — servis, ehtimol, taqdimot usulini sinamoqda.",
+  "en": "Payme: “Pay for power and save” — pay for electricity in Payme and get 3% cashback, only until 31 December. Observation: the same offer as the sister version, but the headline talks about saving rather than the percentage — the service appears to be testing its framing."
+ },
  "ads": [
   "1168576349049930",
   "2589087431557281"

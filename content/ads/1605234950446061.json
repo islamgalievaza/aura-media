@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@clickuz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Click на узбекском: «Все коммунальные платежи в телефоне. Скачайте Click SuperApp сейчас», видео, кнопка на установку. Идёт с августа. Наблюдение: одна короткая фраза и один сценарий — коммуналка; постоянный показ говорит о том, что это базовое сообщение бренда для новых пользователей.",
+  "uz": "Oʻzbek tilida Click: «Barcha kommunal toʻlovlar telefonda. Click SuperApp’ni hozir yuklab oling», video, oʻrnatish tugmasi. Avgustdan beri efirda. Kuzatuv: bitta qisqa jumla va bitta ssenariy — kommunal toʻlovlar; doimiy koʻrsatish bu brendning yangi foydalanuvchilar uchun asosiy xabari ekanini koʻrsatadi.",
+  "en": "Click in Uzbek: “All utility payments on your phone. Download Click SuperApp now” — a video with an install button. Running since August. Observation: one short line and one use case — utility bills; the always-on run suggests this is the brand’s core message for new users."
+ },
  "ads": [
   "1084676660911781"
  ],

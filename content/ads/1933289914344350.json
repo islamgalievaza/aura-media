@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@uzum.market",
  "first_seen": "2026-12-11",
- "analysis": null,
+ "analysis": {
+  "ru": "Uzum Market: «Выгодные цены на Uzum Market» и короткий текст на узбекском — заказывайте товары с доставкой в приложении; карусель, кнопка «Установить» ведёт в App Store. Наблюдение: объявление работает на установку приложения, а не на конкретный товар; слоган повторяется во всей серии.",
+  "uz": "Uzum Market: «Uzum Marketda foydali narxlar» va oʻzbekcha qisqa matn — ilovada yetkazib berish bilan tovarlarga buyurtma bering; karusel, «Oʻrnatish» tugmasi App Store’ga olib boradi. Kuzatuv: eʼlon aniq tovar uchun emas, ilovani oʻrnatish uchun ishlaydi; shior butun seriyada takrorlanadi.",
+  "en": "Uzum Market: “Great prices on Uzum Market” with short Uzbek copy — order goods with delivery in the app; a carousel whose Install button leads to the App Store. Observation: the ad drives app installs rather than a specific product; the slogan repeats across the whole series."
+ },
  "ads": [
   "1806347690453349",
   "3136103473399418",

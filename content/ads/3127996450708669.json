@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-11",
- "analysis": null,
+ "analysis": {
+  "ru": "Yandex Go в Узбекистане: «Поездки в другой город без лишних поисков: выберите водителя и узнайте цену заранее в Межгороде», видео с кнопкой «Скачать». Наблюдение: сервис закрывает конкретную боль междугородних поездок — поиск водителя и торг о цене; в преддверии праздников это актуальный сценарий.",
+  "uz": "Oʻzbekistondagi Yandex Go: «Boshqa shaharga ortiqcha qidiruvsiz safar: Shaharlararo’da haydovchini tanlang va narxni oldindan biling», «Yuklab olish» tugmali video. Kuzatuv: servis shaharlararo safarlarning aniq muammosini yopadi — haydovchi qidirish va narx boʻyicha savdolashish; bayramlar arafasida bu dolzarb ssenariy.",
+  "en": "Yandex Go Uzbekistan: “Trips to another city without the hassle: pick a driver and know the price in advance with Intercity” — a video with a Download button. Observation: the service tackles a specific intercity pain — finding a driver and haggling over price; ahead of the holidays it is a timely use case."
+ },
  "ads": [
   "1125164887187880",
   "1670542548181086"

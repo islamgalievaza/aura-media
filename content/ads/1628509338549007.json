@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-11",
- "analysis": null,
+ "analysis": {
+  "ru": "Sulpak: «Найдите свой идеальный MacBook» — процессоры Apple, дисплеи Retina, лёгкость и мобильность, «для работы и творчества», ссылка на sulpak.kz. Наблюдение: та же схема, что и с iPhone: список характеристик и призыв выбрать сегодня; аудитория — те, кто покупает ноутбук для работы или учёбы.",
+  "uz": "Sulpak: «Ideal MacBook’ingizni toping» — Apple protsessorlari, Retina displeylar, yengillik va mobillik, «ish va ijod uchun», sulpak.kz havolasi. Kuzatuv: iPhone’dagi kabi sxema: xususiyatlar roʻyxati va bugun tanlashga chaqiriq; auditoriya — ish yoki oʻqish uchun noutbuk sotib oladiganlar.",
+  "en": "Sulpak: “Find your perfect MacBook” — Apple processors, Retina displays, lightness and portability, “for work and creativity”, linking to sulpak.kz. Observation: the same pattern as the iPhone ad — a spec list and a call to choose today; the audience is people buying a laptop for work or study."
+ },
  "ads": [
   "1038402985322194",
   "2303276527278600"

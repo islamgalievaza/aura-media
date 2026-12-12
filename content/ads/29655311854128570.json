@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-11",
- "analysis": null,
+ "analysis": {
+  "ru": "activ/Kcell: «Samsung Galaxy S26 FE от 6 668 тенге в месяц в магазинах activ/Kcell», карусель с кнопкой «В магазин». Наблюдение: оператор продаёт смартфон через ежемесячный платёж, а не полную цену — так дорогая покупка выглядит как ещё одна строка в счёте за связь.",
+  "uz": "activ/Kcell: «activ/Kcell doʻkonlarida Samsung Galaxy S26 FE oyiga 6 668 tengedan», «Doʻkonga» tugmali karusel. Kuzatuv: operator smartfonni toʻliq narx emas, oylik toʻlov orqali sotmoqda — shunda qimmat xarid aloqa hisobidagi yana bir qatorga oʻxshaydi.",
+  "en": "activ/Kcell: “Samsung Galaxy S26 FE from 6,668 tenge a month in activ/Kcell stores”, a carousel with a Shop button. Observation: the operator sells the phone as a monthly payment rather than a full price — making an expensive purchase look like one more line on the phone bill."
+ },
  "ads": [
   "1706642320908433",
   "1799525191103481",

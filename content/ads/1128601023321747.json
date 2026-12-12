@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-11",
- "analysis": null,
+ "analysis": {
+  "ru": "Payme: «Кешбэк 3% до 31 декабря» — оплатите электричество не выходя из дома и получите повышенный кешбэк, акция до конца 2026 года; карусель, кнопка на установку. Наблюдение: обязательный ежемесячный платёж превращается в повод попробовать приложение, а срок до конца года добавляет срочности.",
+  "uz": "Payme: «31-dekabrgacha 3% keshbek» — elektr uchun uydan chiqmasdan toʻlang va oshirilgan keshbek oling, aksiya 2026-yil oxirigacha; karusel, oʻrnatish tugmasi. Kuzatuv: majburiy oylik toʻlov ilovani sinab koʻrish uchun sababga aylanadi, yil oxirigacha boʻlgan muddat esa shoshilinchlik qoʻshadi.",
+  "en": "Payme: “3% cashback until 31 December” — pay for electricity from home and get boosted cashback, with the offer running to the end of 2026; a carousel with an install button. Observation: a mandatory monthly bill becomes a reason to try the app, and the year-end deadline adds urgency."
+ },
  "ads": [
   "1516944930374124",
   "1839874177044266"

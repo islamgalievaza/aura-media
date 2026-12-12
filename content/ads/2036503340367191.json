@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-11",
- "analysis": null,
+ "analysis": {
+  "ru": "ForteBank: «Покупайте на ForteMarket в рассрочку 0-0-12 с Forte One и выигрывайте iPhone 18 Pro Max. Свободный шоппинг всегда и везде!», видео, ссылка на установку приложения. Наблюдение: банк соединяет рассрочку с розыгрышем смартфона — двойной стимул накануне праздничных покупок.",
+  "uz": "ForteBank: «Forte One bilan ForteMarket’da 0-0-12 muddatli toʻlovga xarid qiling va iPhone 18 Pro Max yutib oling. Erkin shopping har doim va hamma joyda!», video, ilovani oʻrnatish havolasi. Kuzatuv: bank muddatli toʻlovni smartfon oʻyini bilan birlashtiradi — bayram xaridlari arafasida ikki karra ragʻbat.",
+  "en": "ForteBank: “Shop on ForteMarket with 0-0-12 instalments via Forte One and win an iPhone 18 Pro Max. Free shopping anytime, anywhere!” — a video linking to an app install. Observation: the bank pairs instalments with a smartphone prize draw — a double incentive ahead of holiday shopping."
+ },
  "ads": [
   "1475943297314801",
   "1687648892731806"

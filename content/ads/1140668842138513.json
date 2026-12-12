@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-11",
- "analysis": null,
+ "analysis": {
+  "ru": "Freedom SuperApp продвигает ресторан Qasyq: «появились завтраки», заказы с 9:00 до 23:00, «сытные домашние завтраки от 532 ₸ с кешбэком 20%», раздел «Еда». Наблюдение: конкретная цена и кешбэк в одном предложении делают оффер понятным; реклама рассчитана на тех, кто заказывает еду утром.",
+  "uz": "Freedom SuperApp Qasyq restoranini targʻib qilmoqda: «nonushtalar paydo boʻldi», buyurtmalar 9:00 dan 23:00 gacha, «20% keshbek bilan 532 ₸ dan toʻyimli uy nonushtalari», «Taom» boʻlimi. Kuzatuv: bitta gapdagi aniq narx va keshbek taklifni tushunarli qiladi; reklama ertalab ovqat buyurtma qiladiganlarga moʻljallangan.",
+  "en": "Freedom SuperApp promotes the Qasyq restaurant: “breakfasts are here”, orders from 9:00 to 23:00, “hearty home-style breakfasts from 532 ₸ with 20% cashback”, in the Food section. Observation: a specific price and cashback in one sentence make the offer clear; the ad targets people who order food in the morning."
+ },
  "ads": [
   "1165904466169843",
   "1619207096625922",

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "TBC Biznes на узбекском: платежи для бизнеса работают 24/7 — и в выходные, и в праздники; откройте счёт по кнопке и отправляйте деньги в любое время. Идёт с апреля. Наблюдение: узбекская версия делает упор не на бесплатный период, а на работу без выходных — больная тема для малого бизнеса.",
+  "uz": "Oʻzbek tilida TBC Biznes: biznes uchun toʻlovlar 24/7 ishlaydi — dam olish kunlari ham, bayramlarda ham; tugma orqali hisob oching va istalgan vaqtda pul joʻnating. Apreldan beri efirda. Kuzatuv: oʻzbekcha versiya bepul davrga emas, dam olish kunlarisiz ishlashga urgʻu beradi — kichik biznes uchun dolzarb mavzu.",
+  "en": "TBC Biznes in Uzbek: business payments work 24/7 — on weekends and holidays too; open an account via the button and send money anytime. Running since April. Observation: the Uzbek version stresses round-the-clock operation rather than the free period — a sore point for small businesses."
+ },
  "ads": [
   "1463009608753096",
   "881181971633034"

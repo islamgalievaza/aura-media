@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Казахстан продвигает Janymda: «Скачай приложение, играй и получай награды», карусель со ссылкой в Google Play. Идёт с конца августа. Наблюдение: оператор привлекает в приложение через игровую механику и награды, а не через тарифы.",
+  "uz": "Beeline Qozogʻiston Janymda’ni targʻib qilmoqda: «Ilovani yuklab ol, oʻyna va mukofotlar ol», Google Play havolali karusel. Avgust oxiridan beri efirda. Kuzatuv: operator ilovaga tariflar emas, oʻyin mexanikasi va mukofotlar orqali jalb qilmoqda.",
+  "en": "Beeline Kazakhstan promotes Janymda: “Download the app, play and get rewards” — a carousel linking to Google Play. Running since late August. Observation: the operator draws people into the app through game mechanics and rewards rather than tariffs."
+ },
  "ads": [
   "1046967861310860"
  ],

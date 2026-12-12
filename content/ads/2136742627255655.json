@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@clickuz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Click на русском: «Оплачивайте коммуналку без очередей и стресса — скачивайте Click SuperApp», видео, установка из Google Play. Наблюдение: русская версия добавляет эмоцию — «без очередей и стресса», противопоставляя приложение походу в кассу.",
+  "uz": "Rus tilida Click: «Kommunal toʻlovlarni navbatsiz va stresssiz toʻlang — Click SuperApp’ni yuklab oling», video, Google Play’dan oʻrnatish. Kuzatuv: ruscha versiya hissiyot qoʻshadi — «navbatsiz va stresssiz», ilovani kassaga borishga qarama-qarshi qoʻyadi.",
+  "en": "Click in Russian: “Pay your utilities without queues or stress — download Click SuperApp” — a video installing from Google Play. Observation: the Russian version adds emotion — “without queues or stress” — contrasting the app with a trip to the payment desk."
+ },
  "ads": [
   "1420185463298977"
  ],

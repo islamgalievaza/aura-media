@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-11",
- "analysis": null,
+ "analysis": {
+  "ru": "activ (Kcell): «Aulet Unlim −50% на 3 месяца: безлимитный 5G дома», текст «Домашний интернет без проводов», карусель со ссылкой на промо-страницу. Наблюдение: оператор продаёт домашний интернет через мобильную сеть — без проводов и монтажа; скидка на первые месяцы снижает порог перехода.",
+  "uz": "activ (Kcell): «Aulet Unlim 3 oyga −50%: uyda cheksiz 5G», «Simsiz uy interneti» matni, promo-sahifaga havolali karusel. Kuzatuv: operator uy internetini mobil tarmoq orqali sotmoqda — simsiz va oʻrnatishsiz; dastlabki oylarga chegirma oʻtish toʻsigʻini pasaytiradi.",
+  "en": "activ (Kcell): “Aulet Unlim −50% for 3 months: unlimited 5G at home”, with the line “Home internet without wires” and a carousel linking to a promo page. Observation: the operator sells home internet over its mobile network — no cables, no installation; the discount on the first months lowers the switching barrier."
+ },
  "ads": [
   "1551946540171969",
   "1624852015632952",

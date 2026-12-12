@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-11",
- "analysis": null,
+ "analysis": {
+  "ru": "Magnum Club: «Новая неделя — новые скидки», до −60% с 10 по 16 декабря, текст на казахском и русском, карусель товаров, кнопка ведёт в Google Play. Наблюдение: сеть использует еженедельную акцию как повод установить приложение лояльности, а не только прийти в магазин.",
+  "uz": "Magnum Club: «Yangi hafta — yangi chegirmalar», 10–16-dekabr kunlari −60% gacha, matn qozoq va rus tillarida, tovarlar karuseli, tugma Google Play’ga olib boradi. Kuzatuv: tarmoq haftalik aksiyani faqat doʻkonga kelish emas, sodiqlik ilovasini oʻrnatish uchun ham sabab qilmoqda.",
+  "en": "Magnum Club: “New week — new discounts”, up to −60% from 10 to 16 December, copy in Kazakh and Russian, a product carousel, and the button leads to Google Play. Observation: the chain uses its weekly promotion as a reason to install the loyalty app, not just to visit a store."
+ },
  "ads": [
   "1458003619881314",
   "1580715350753060",

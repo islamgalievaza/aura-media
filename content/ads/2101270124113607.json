@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": "@mbankkgz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "MBANK: «Билеты на концерт — в рассрочку с M+» на кыргызском, «18 сентября • Bishkek Arena • Vi Fest», карусель. Объявление остаётся активным с сентября. Наблюдение: банк привязывает рассрочку к конкретному городскому событию — эмоциональная покупка становится поводом попробовать финансовый продукт.",
+  "uz": "MBANK: qirgʻiz tilida «Konsert chiptalarini M+ bilan boʻlib toʻlang», «18-sentyabr • Bishkek Arena • Vi Fest», karusel. Eʼlon sentyabrdan beri faol. Kuzatuv: bank muddatli toʻlovni aniq shahar tadbiriga bogʻlaydi — hissiy xarid moliyaviy mahsulotni sinab koʻrish uchun sababga aylanadi.",
+  "en": "MBANK: “Pay for concert tickets in instalments with M+” in Kyrgyz, “18 September • Bishkek Arena • Vi Fest”, a carousel. The ad has stayed active since September. Observation: the bank ties instalments to a specific city event — an emotional purchase becomes a reason to try a financial product."
+ },
  "ads": [
   "2276022019921681"
  ],

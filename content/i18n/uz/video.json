@@ -734,7 +734,8 @@
  },
  "home-credit-bank-karta-arna-5-keshbek-na-marketple-4qxi": {
   "title": "Arna kartasi: marketpleyslarda 5% keshbek",
-  "dek": "Home Credit Bankning Arna kartasi haqidagi kuzgi roligi: telefon ekranida kuzgi garderob yigʻiladi, asosiy xabar — marketpleyslarda kafolatlangan 5% keshbek."
+  "dek": "Home Credit Bankning Arna kartasi haqidagi kuzgi roligi: telefon ekranida kuzgi garderob yigʻiladi, asosiy xabar — marketpleyslarda kafolatlangan 5% keshbek.",
+  "analysis": "Brendning toʻq sariq-qizil fonidagi animatsiya: telefon ekranidan kuzgi garderob «oʻsib chiqadi» — palto, sviter, sharf, etik, sumka, — yirik «Marketpleyslarda kafolatlangan 5% keshbek», yakunda Arna kartasi paydo boʻladi. Kuzatuv: rolik keshbekni nimaga sarflashni darhol koʻrsatadi — kiyimni onlayn mavsumiy xarid qilish; ortiqcha tafsilotlarsiz bitta xabar va bitta raqam."
  },
  "kaspi-kz-den-rozhdeniya-kaspi-magazina-tggi": {
   "title": "Kaspi Doʻkonining tugʻilgan kuni",
@@ -934,7 +935,8 @@
  },
  "kia-uzbekistan-kia-carnival-kogda-planov-stanovits-tr17": {
   "title": "Kia Carnival — rejalar koʻpayganda",
-  "dek": "Kia Carnival haqida rolik: oilaviy sayohat, shahardagi serqatnov kun yoki uzoq yoʻl — avtomobilda har qanday ssenariy uchun yetarli joy va erkinlik bor."
+  "dek": "Kia Carnival haqida rolik: oilaviy sayohat, shahardagi serqatnov kun yoki uzoq yoʻl — avtomobilda har qanday ssenariy uchun yetarli joy va erkinlik bor.",
+  "analysis": "Shourumdan vertikal rolik: yarim qorongʻilikdagi qora Kia Carnival, panjara, faralar va CARNIVAL yozuvli yonib turgan orqa chiroqlarning yirik planlari, soʻng zaldagi mashinaning umumiy plani. Kuzatuv: salon kengligidan koʻra detallarga koʻproq vaqt ajratilgan, garchi asosiy vaʼda — oila va har qanday rejalar uchun joy boʻlsa ham; rolik koʻproq modelning maqomi va dizayni uchun ishlaydi."
  },
  "eskhata-bank-kak-zastavit-dengi-prinosit-dengi-dep-qslp": {
   "title": "Pul pul keltirishi uchun nima qilish kerak? Eskhataʼda depozit",
@@ -1147,7 +1149,8 @@
  },
  "beeline-uzbekistan-beeline-uzbekistan-menedzher-v-zds6": {
   "title": "Beeline Uzbekistan «Ritmdagi menejer»: gʻoyadan EMBRAS 2026 oltin mukofotigacha",
-  "dek": "Beeline Uzbekistanʼning oʻz AI-trenajyori bilan rahbarlarni rivojlantirish dasturi haqidagi keys-video. Loyiha EMBRAS 2026 oltin mukofotini oldi."
+  "dek": "Beeline Uzbekistanʼning oʻz AI-trenajyori bilan rahbarlarni rivojlantirish dasturi haqidagi keys-video. Loyiha EMBRAS 2026 oltin mukofotini oldi.",
+  "analysis": "Taqdimot formatidagi keys-video: oq fonda raqamlar yozilgan sariq doiralar yonida spikerlar — «Dasturni qamrab olish 96%», «Ishtirokchilarning 91% standartlarni oʻzlashtirdi», inglizcha subtitrlar, hamkorlar logotiplari. Rolik EMBRAS 2026 oltiniga sazovor boʻlgan, AI-trenajyorli rahbarlarni rivojlantirish ichki dasturi haqida. Kuzatuv: bu abonentlar uchun reklama emas, HR-brend va festival hakamlari uchun material — shuning uchun oʻlchanadigan natijalarga urgʻu berilgan."
  },
  "samsung-uzbekistan-samsung-mini-led-m70h-pure-spec-xhv5": {
   "title": "Samsung Mini LED M70H: Pure Spectrum Color",
@@ -1180,7 +1183,8 @@
  },
  "gwm-uzbekistan-haval-jolion-sovremennyy-krossover-6ff-": {
   "title": "HAVAL JOLION — shahar uchun zamonaviy krossover",
-  "dek": "HAVAL JOLION haqida mahsulot roligi: 1.5 Turbo dvigatel, 7DCT uzatmalar qutisi, amaliy salon va komplektatsiyaga qarab orqa koʻrinish kamerasi yoki 360° koʻrish tizimi."
+  "dek": "HAVAL JOLION haqida mahsulot roligi: 1.5 Turbo dvigatel, 7DCT uzatmalar qutisi, amaliy salon va komplektatsiyaga qarab orqa koʻrinish kamerasi yoki 360° koʻrish tizimi.",
+  "analysis": "Shourumdagi maslahatchi burchakda taymer bilan kameraga sharh olib boradi: «asosiysini 30 soniyada koʻrib chiqamiz», 10 gacha sanoq va «yana bir qulay detal», yakunda — avtomobilni oʻzingiz sinab koʻrishga taklif. Kuzatuv: «taymerli sotuvchi sharhi» formati tomoshabinga vaqtni tejashni vaʼda qiladi va oxirigacha ushlab turadi; jonli maslahatchi rolikni reklamaga emas, salonga tashrifga oʻxshatadi."
  },
  "infinbank-prishel-prosto-posmotret-uehal-na-novom-d2hu": {
   "title": "Shunchaki koʻrgani keldi — yangi Volkswagenʼda qaytdi",
@@ -1331,43 +1335,53 @@
  },
  "beeline-kyrgyzstan-onlayn-kredit-ot-eldik-banka-v-ykv-": {
   "title": "«Kolumda Beeline» ilovasida Eldik Bankdan onlayn-kredit",
-  "dek": "Eldik Bank va Beeline Qirg‘iziston hamkorligidagi yangilik haqida qisqa rolik: abonentlar «Kolumda Beeline» ilovasida 5 000 dan 200 000 somgacha, yillik 19% bilan, 36 oygacha muddatga onlayn-kredit olishi mumkin — ofisga bormasdan."
+  "dek": "Eldik Bank va Beeline Qirg‘iziston hamkorligidagi yangilik haqida qisqa rolik: abonentlar «Kolumda Beeline» ilovasida 5 000 dan 200 000 somgacha, yillik 19% bilan, 36 oygacha muddatga onlayn-kredit olishi mumkin — ofisga bormasdan.",
+  "analysis": "Aktyorlarsiz qisqa grafik rolik: qora fonda — «Kolumda Beeline» ilovasi ekrani, katta «200 000 somgacha onlayn kredit» yozuvi va hajmli oltin rangli «19%» raqami. Kuzatuv: diqqat markazida ikki raqam — summa va stavka, operator va Eldik Bank hamkorligi esa qulaylik sifatida berilgan: kredit toʻgʻridan-toʻgʻri aloqa ilovasida, ofisga bormasdan. Format lentada tez koʻrish uchun moʻljallangan."
  },
  "halyk-market-ho-ho-skidki-do-70-v-halyk-market-nj-b": {
   "title": "Halyk Market’da −70% gacha XO-XO-CHEGIRMALAR",
-  "dek": "Halyk Market’ning «XO-XO-CHEGIRMALAR» aksiyasi uchun Yangi yil roligi: 31-dekabrgacha 70% gacha chegirmalar."
+  "dek": "Halyk Market’ning «XO-XO-CHEGIRMALAR» aksiyasi uchun Yangi yil roligi: 31-dekabrgacha 70% gacha chegirmalar.",
+  "analysis": "Sovgʻa topshirish haqidagi sahnacha: «Xushmuomala» yozuvli qahramon krujka oladi va «Oh, krujka! Rahmat, yoqimli» deydi, soʻng «shunchaki Halyk Market’dan 70% gacha chegirmalar bilan xarid qildim» deb tan oladi. Yakun — yorqin binafsha-yashil «XO-XO-CHEGIRMALAR −70%» ekrani. Kuzatuv: rolik tanish «muvaffaqiyatsiz sovgʻa» holatiga oʻynaydi va uni sovgʻalarni qayerdan olish yaxshiroq degan maslahatga aylantiradi; urgʻu — hazil va qisqa vertikal formatda."
  },
  "click-komissiya-yoq-click-koshelyok-adoo": {
   "title": "Komissiya yo‘q! Click Koshelyok",
-  "dek": "Click Koshelyok haqida qisqa rolik: sovg‘aga pul yig‘ish, do‘stga tushlik uchun pul o‘tkazish, oylikkacha qarz berib turish — hammasi komissiyasiz. Istalgan kartadan hamyonni to‘ldirish va do‘stlar hamyoniga o‘tkazmalar — 0%."
+  "dek": "Click Koshelyok haqida qisqa rolik: sovg‘aga pul yig‘ish, do‘stga tushlik uchun pul o‘tkazish, oylikkacha qarz berib turish — hammasi komissiyasiz. Istalgan kartadan hamyonni to‘ldirish va do‘stlar hamyoniga o‘tkazmalar — 0%.",
+  "analysis": "Rolik qahramoni — mushuk: panjasida telefon ushlagan momiq britan mushugi va eski telefon goʻshagiga baqirayotgan yoʻl-yoʻl mushuk kundalik vaziyatlarni oʻynaydi — sovgʻaga pul yigʻish, doʻstga tushlik uchun pul oʻtkazish, maoshgacha qarz olish. Asosiy xabar — «Komissiya yoʻq»: hamyonni toʻldirish va doʻstlarga oʻtkazmalar — 0%. Kuzatuv: mushuklar — lenta uchun eng ishonchli ilmoqlardan biri, personajlarning boʻrttirilgan hissiyotlari esa komissiya kabi zerikarli mavzuni kulgili va esda qolarli qiladi."
  },
  "avangard-style-avangard-style-novogodniy-rolik-jfhe": {
   "title": "Avangard Style — Yangi yil roligi",
-  "dek": "Avangard Style quruvchi kompaniyasining qisqa Yangi yil roligi: qor orasida bayram chiroqlari bilan bezatilgan turar-joy majmuasi."
+  "dek": "Avangard Style quruvchi kompaniyasining qisqa Yangi yil roligi: qor orasida bayram chiroqlari bilan bezatilgan turar-joy majmuasi.",
+  "analysis": "Quruvchi kompaniyaning Yangi yil tabrigi: qorga bosilgan Avangard logotipi, soʻng tungi osmon fonida bayram chiroqlari bilan bezatilgan baland turar-joy majmuasi, qirgʻiz va rus tillarida tabriklar, har bir kadrda telefon raqami. Bu taklifsiz imij rolik: uy ertak qasriday koʻrsatilgan. Kuzatuv: developer uchun bayram — narx va shartlarsiz oʻzini eslatish usuli, ekrandagi doimiy raqam esa sotuvga yoʻl qoldiradi."
  },
  "magnum-novogodniy-uyut-vmeste-s-magnum-rnr3": {
   "title": "Magnum bilan Yangi yil shinamligi",
-  "dek": "Magnum tarmog‘ining Yangi yil roligi: archa o‘yinchoqlari, sharlar, bezaklar va bayram aksessuarlari 16-dekabrgacha qulay narxlarda — uyni Yangi yilga tayyorlash uchun hammasi."
+  "dek": "Magnum tarmog‘ining Yangi yil roligi: archa o‘yinchoqlari, sharlar, bezaklar va bayram aksessuarlari 16-dekabrgacha qulay narxlarda — uyni Yangi yilga tayyorlash uchun hammasi.",
+  "analysis": "Vertikal vitrina-rolik: qoʻl Qor bobo tasvirlangan qor sharini yirik planda ushlab turibdi, archadagi sharlar, sovgʻa paketi — har bir tovarda eski va yangi narx yozilgan sariq narx yorligʻi bor (1 845 ➜ 1 495 ₸, 884 ➜ 719 ₸, 517 ➜ 419 ₸). Muddat — 16-dekabrgacha. Kuzatuv: Magnum kayfiyatni emas, bezaklar uchun aniq narxlarni sotmoqda; format Reels va Shorts lentasi uchun moʻljallangan, u yerda narx bir soniyada oʻqilishi kerak."
  },
  "activ-soberi-svoyu-superkomandu-tarif-semeynyy-mst-jijp": {
   "title": "O‘z superjamoangizni yig‘ing: «Oilaviy» tarifi × «Qasoskorlar: Doktor Dum»",
-  "dek": "activ’ning «Qasoskorlar: Doktor Dum» filmi chiqishiga (kinoteatrlarda 7-yanvardan) bag‘ishlangan roligi: har bir qahramonning o‘z superkuchi bor, birga esa ular jamoa. «Oilaviy» tarifi o‘z superjamoangizni yig‘ish — yaqinlar bilan aloqada bo‘lish usuli sifatida taqdim etiladi."
+  "dek": "activ’ning «Qasoskorlar: Doktor Dum» filmi chiqishiga (kinoteatrlarda 7-yanvardan) bag‘ishlangan roligi: har bir qahramonning o‘z superkuchi bor, birga esa ular jamoa. «Oilaviy» tarifi o‘z superjamoangizni yig‘ish — yaqinlar bilan aloqada bo‘lish usuli sifatida taqdim etiladi.",
+  "analysis": "Rolik kino premyerasi bilan hamkorlikka qurilgan: kinematografik kirish kadri, soʻng komiksdagidek boʻlaklarga boʻlingan ekran — har birida aloqadagi oila aʼzosi, markazda esa «Oilaviy» tarifining «7» belgisi. Yakuniy yozuv: «7 tagacha raqam, cheksiz internet — Super-jamoangizni yigʻing!». Kuzatuv: operator superqahramonlar jamoasi gʻoyasini oilaga koʻchiradi; boʻlingan ekran usuli «bitta tarifda bir nechta raqam»ni yaqqol tushuntiradi."
  },
  "xazna-zakryt-kartu-xalq-banki-v-prilozhenii-xazna-z53d": {
   "title": "Xalq banki kartasini xazna ilovasida yopish",
-  "dek": "xazna’ning qisqa roligi: foydalanilmayotgan Xalq banki kartasini bankka bormasdan, ilovada bir necha qadamda yopish mumkin."
+  "dek": "xazna’ning qisqa roligi: foydalanilmayotgan Xalq banki kartasini bankka bormasdan, ilovada bir necha qadamda yopish mumkin.",
+  "analysis": "Brendning yashil rangidagi animatsion yoʻriqnoma: avval eski yoʻl sifatida «filial, navbat, ariza», soʻng Xalq banki kartalari va ilovadagi «Pulni boshqa kartaga» ekrani, yakunda — «Saqlab qoʻying!» va ilova doʻkonlari belgilari. Kuzatuv: rolik tor, lekin real muammoni hal qiladi — keraksiz kartani bankka bormasdan yopish — va uni filialdagi navbatga qarama-qarshi qoʻyadi; bu saqlab qoʻyishni istagan foydali kontent."
  },
  "altyn-bank-refinansirovanie-v-altyn-i-vse-kredity-x5xm": {
   "title": "Altyn-i’da qayta moliyalash: barcha kreditlar bittada",
-  "dek": "Altyn Bank’ning Altyn-i ilovasidagi qayta moliyalash haqida roligi: 10 tagacha amaldagi kreditni qulayroq shartlarda bitta kreditga birlashtirish va to‘lov sanalarida adashmaslik mumkin."
+  "dek": "Altyn Bank’ning Altyn-i ilovasidagi qayta moliyalash haqida roligi: 10 tagacha amaldagi kreditni qulayroq shartlarda bitta kreditga birlashtirish va to‘lov sanalarida adashmaslik mumkin.",
+  "analysis": "Rolikda kredit tom maʼnoda personajga aylangan: divanda qahramon yonida «KREDIT» yozuvli xudi kiygan yirik erkak oʻtiradi. Qahramon Altyn-i’da ariza beradi, «Qayta moliyalash arizangiz maʼqullandi» degan bildirishnoma oladi — va «kredit» kadrdan chiqib ketadi. Titrlarda «Sunʼiy intellekt yordamida yaratilgan» deb koʻrsatilgan. Kuzatuv: qarzni jonlantirish mavhum mahsulotni koʻrgazmali qiladi va kreditlarni birlashtirishdan yengillikni hazil bilan koʻrsatadi."
  },
  "yandex-go-uzbekistan-advent-kalendar-v-yandex-go-xook": {
   "title": "Yandex Go’da advent-kalendar",
-  "dek": "Yandex Go ilovasida Plus obunachilari uchun Yangi yil advent-kalendari haqida rolik: har kuni Lavka, Taomlar, Ultima, Plus, Shaharlararo, powerbanklar, samokatlar, Taksi, Yandex Musiqa, Kinopoisk, Yandex Kitoblar va Zapravkalar servislaridan syurprizlar."
+  "dek": "Yandex Go ilovasida Plus obunachilari uchun Yangi yil advent-kalendari haqida rolik: har kuni Lavka, Taomlar, Ultima, Plus, Shaharlararo, powerbanklar, samokatlar, Taksi, Yandex Musiqa, Kinopoisk, Yandex Kitoblar va Zapravkalar servislaridan syurprizlar.",
+  "analysis": "Mexanika haqidagi rolik: qorongʻi xonada derazachalari bor ertakdagi advent-kalendar uycha porlaydi, qahramon jilmayib telefonga qaraydi, yakunda — shimoliy yogʻdu ostidagi uycha va «Yandex Go ilovasida advent-kalendar. Har kuni sovgʻalarni qoʻlga kiriting» yozuvi. Kuzatuv: advent-kalendar foydalanuvchini bayramgacha har kuni ilovani ochishga undash usuli, turli servislardan sovgʻalar esa ekotizimning kengligini koʻrsatadi."
  },
  "kaspi-kz-novogodnyaya-aktsiya-na-kaspi-kz-xcvj": {
   "title": "Kaspi.kz’da Yangi yil aksiyasi",
-  "dek": "Kaspi.kz’ning Yangi yil roligi: yaxshi ko‘rgan har bir insonga sovg‘a bor, hatto sovg‘aning o‘zidan ko‘ra qutisini yaxshi ko‘radiganlarga ham. 11–31-dekabr kunlari Kaspi.kz va mamlakatdagi do‘konlarda — 50% gacha chegirma, 15% gacha bonus va 0–0–24 muddatli to‘lov."
+  "dek": "Kaspi.kz’ning Yangi yil roligi: yaxshi ko‘rgan har bir insonga sovg‘a bor, hatto sovg‘aning o‘zidan ko‘ra qutisini yaxshi ko‘radiganlarga ham. 11–31-dekabr kunlari Kaspi.kz va mamlakatdagi do‘konlarda — 50% gacha chegirma, 15% gacha bonus va 0–0–24 muddatli to‘lov.",
+  "analysis": "Iliq uy rolik: Kaspi logotipli qor shari, archa yonidagi qahramon telefondagi ilovani koʻrsatadi, yakunda esa sovgʻa qutisida malla mushuk oʻtiradi — «sovgʻaning oʻzidan koʻra qutisini koʻproq yaxshi koʻradiganlar» haqidagi hazilga ishora. Shartlar yozilgan qizil yorliq: −50% gacha, 15% gacha bonuslar, 0-0-24 muddatli toʻlov, 11–31-dekabr. Kuzatuv: Kaspi oʻzining oddiy sxemasini saqlaydi — hissiyot va taklifning uchta raqami — hamda hammaga tushunarli maishiy hazil sifatida mushukni qoʻshadi."
  },
  "bereke-bank-bereke-business-brend-manifest-igra-v-yixe": {
   "title": "Bereke Business — «To‘rt qo‘lda o‘yin» brend-manifesti",
@@ -1375,6 +1389,7 @@
  },
  "beeline-kyrgyzstan-nurkids-v-ukmush-tv-detskiy-kon-gfsr": {
   "title": "Ukmush TV’da NURKIDS: qirg‘iz tilida bolalar kontenti",
-  "dek": "Beeline’ning Ukmush TV xizmatida NURKIDS onlayn-kinoteatri paydo bo‘lgani haqida rolik: bolalar uchun qirg‘iz tilidagi filmlar, multfilmlar va bilimga oid videolar."
+  "dek": "Beeline’ning Ukmush TV xizmatida NURKIDS onlayn-kinoteatri paydo bo‘lgani haqida rolik: bolalar uchun qirg‘iz tilidagi filmlar, multfilmlar va bilimga oid videolar.",
+  "analysis": "Brend nimchasidagi boshlovchi kameraga Ukmush TV’da NURKIDS ishga tushgani haqida gapiradi va qanday ulanishni tushuntiradi; yakunda uning yonida multfilm tulkisi, mushuk, ayiqcha va jirafa paydo boʻladi. Rolik kontent qirgʻiz tilida ekanini taʼkidlaydi. Kuzatuv: bolalar kontentining ona tilida ekani — ota-onalar uchun asosiy dalil; jonli boshlovchi va personajlar yoʻriqnoma formatini bolalar mavzusi bilan birlashtiradi."
  }
 }
