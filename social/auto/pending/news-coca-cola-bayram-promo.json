@@ -1,0 +1,43 @@
+{
+ "path": "content/novosti/coca-cola-novogodnyaya-kampaniya-uzbekistan-2026.json",
+ "content": {
+  "title": "Coca-Cola запустила в Узбекистане новогоднюю кампанию с розыгрышем 10 автомобилей Jetour",
+  "dek": "«Праздник начинается с Coca-Cola» продлится до 15 марта 2027 года: золотые крышки, Telegram-бот, праздничный караван и концерты в городах страны.",
+  "rubric": "Кампании",
+  "tags": [
+   "Новый год",
+   "промо",
+   "FMCG"
+  ],
+  "brands": [
+   "Coca-Cola",
+   "Fanta",
+   "Sprite",
+   "Jetour"
+  ],
+  "country": "Узбекистан",
+  "date": "2026-12-11",
+  "sources": [
+   "https://uznews.uz/ru/news/114929"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "coca-cola-novogodnyaya-kampaniya-uzbekistan-2026",
+   "content": {
+    "title": "Coca-Cola O‘zbekistonda 10 ta Jetour avtomobili o‘ynaladigan yangi yil kampaniyasini boshladi",
+    "dek": "«Bayram Coca-Cola bilan boshlanadi» kampaniyasi 2027-yil 15-martgacha davom etadi: oltin qopqoqlar, Telegram-bot, bayram karvoni va shaharlarda konsertlar."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "coca-cola-novogodnyaya-kampaniya-uzbekistan-2026",
+   "content": {
+    "title": "Coca-Cola launches New Year campaign in Uzbekistan with 10 Jetour cars as prizes",
+    "dek": "“The Holiday Starts with Coca-Cola” runs until 15 March 2027, with golden caps, a Telegram bot, a holiday caravan and concerts in cities across the country."
+   }
+  }
+ },
+ "note": "Новость рынка. После согласования: положить content и переводы, обложку — tools/make_covers.py, затем tools/images.py."
+}

@@ -1,0 +1,41 @@
+{
+ "path": "content/novosti/humo-partner-uzchess-sindarov.json",
+ "content": {
+  "title": "HUMO как национальный партнёр UzChess поддержала матч Синдарова за шахматную корону",
+  "dek": "Платёжная система обеспечила маркетинговую и информационную поддержку, трансляции матча и офлайн-фан-зону. Жавохир Синдаров выиграл у Гукеша и стал первым чемпионом мира из Узбекистана.",
+  "rubric": "Кампании",
+  "tags": [
+   "спонсорство",
+   "спорт",
+   "шахматы"
+  ],
+  "brands": [
+   "HUMO",
+   "UzChess"
+  ],
+  "country": "Узбекистан",
+  "date": "2026-12-11",
+  "sources": [
+   "https://uznews.uz/ru/news/114937"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "humo-partner-uzchess-sindarov",
+   "content": {
+    "title": "HUMO UzChess milliy hamkori sifatida Sindarovning shaxmat toji uchun o‘yinini qo‘llab-quvvatladi",
+    "dek": "To‘lov tizimi marketing va axborot ko‘magi, o‘yin translyatsiyalari va oflayn muxlislar zonasini ta’minladi. Javohir Sindarov Gukeshni yengib, O‘zbekistondan birinchi jahon chempioni bo‘ldi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "humo-partner-uzchess-sindarov",
+   "content": {
+    "title": "HUMO backs Sindarov’s world title match as UzChess national partner",
+    "dek": "The payment system provided marketing and media support, match broadcasts and an offline fan zone. Javokhir Sindarov beat Gukesh to become Uzbekistan’s first world chess champion."
+   }
+  }
+ },
+ "note": "Новость рынка. После согласования: положить content и переводы, обложку — tools/make_covers.py, затем tools/images.py."
+}

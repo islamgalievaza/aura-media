@@ -1,0 +1,41 @@
+{
+ "path": "content/novosti/bcc-life-eco-network-arka-medeu.json",
+ "content": {
+  "title": "BCC Life и ECO Network уберут арку из переработанного пластика с «Медеу» после критики",
+  "dek": "Арку у начала «Лестницы здоровья» поставили, чтобы напомнить о пластиковых отходах. Люди в соцсетях сказали, что она закрывает вид на горы, — компании решили её демонтировать и пересмотреть дизайн.",
+  "rubric": "Кампании",
+  "tags": [
+   "экология",
+   "наружная реклама",
+   "реакция аудитории"
+  ],
+  "brands": [
+   "BCC Life",
+   "ECO Network"
+  ],
+  "country": "Казахстан",
+  "date": "2026-12-12",
+  "sources": [
+   "https://kz.kursiv.media/2026-12-12/shlc-posle-kritiki-kazahstanczev-na-medeu-demontirovali-plastikovuyu-arku/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "bcc-life-eco-network-arka-medeu",
+   "content": {
+    "title": "BCC Life va ECO Network tanqiddan so‘ng «Medeu»dagi qayta ishlangan plastik arkani olib tashlaydi",
+    "dek": "«Salomatlik zinapoyasi» boshidagi arka plastik chiqindilar muammosini eslatish uchun o‘rnatilgan edi. Ijtimoiy tarmoqlarda u tog‘lar manzarasini to‘sishini aytishgach, kompaniyalar uni demontaj qilib, dizaynni qayta ko‘rib chiqishga qaror qildi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "bcc-life-eco-network-arka-medeu",
+   "content": {
+    "title": "BCC Life and ECO Network to remove recycled-plastic arch at Medeu after criticism",
+    "dek": "The arch at the foot of the “Stairway of Health” was meant to draw attention to plastic waste. After people on social media said it spoiled the mountain view, the companies decided to dismantle it and rethink the design."
+   }
+  }
+ },
+ "note": "Новость рынка. После согласования: положить content и переводы, обложку — tools/make_covers.py, затем tools/images.py."
+}
