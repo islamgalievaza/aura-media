@@ -1,0 +1,35 @@
+{
+ "mood": "cinema",
+ "tempo": 1.0,
+ "cap_fix": {"телеграм-канале": "Телеграм-канале", "мстителей": "Мстителей", "мстители": "Мстители"},
+ "segments": [
+  {
+   "voice": "voice/dayana-1.mp3",
+   "shots": [
+    {"image": "img/JIJpm54hkdY_maxresdefault.jpg", "fit": "frame", "pos": "bottom", "text": [
+      {"k": "rub", "text": "Ролик дня · Казахстан"},
+      {"k": "big", "text": "*Мстители* за тариф", "size": 80},
+      {"k": "sub", "text": "activ × «Мстители: Доктор Дум»"}]},
+    {"from": "ролик", "image": "img/JIJpm54hkdY_maxres1.jpg", "fit": "frame", "pos": "bottom", "text": [
+      {"k": "rub", "text": "activ · ролик 11.12.2026"},
+      {"k": "big", "text": "с *7* января", "size": 80},
+      {"k": "sub", "text": "фильм в кино — так написано в самом ролике"},
+      {"k": "src", "text": "Видео: YouTube activ kz"}]},
+    {"from": "экран", "image": "img/JIJpm54hkdY_maxres2.jpg", "fit": "frame", "pos": "bottom", "text": [
+      {"k": "rub", "text": "Приём"},
+      {"k": "big", "text": "Как в *комиксе*", "size": 80},
+      {"k": "sub", "text": "экран на части: в каждой — член семьи на связи"}]},
+    {"from": "до", "image": "img/JIJpm54hkdY_maxres3.jpg", "fit": "frame", "pos": "bottom", "text": [
+      {"k": "rub", "text": "Тариф «Семейный»"},
+      {"k": "big", "text": "до *7* номеров", "size": 80},
+      {"k": "sub", "text": "и безлимитный интернет"},
+      {"k": "src", "text": "Видео: YouTube activ kz"}]},
+    {"from": "семья", "type": "field", "color": "blue", "text": [
+      {"k": "rub", "text": "Вывод"},
+      {"k": "big", "text": "Семья — *команда*"},
+      {"k": "sub", "text": "супергерои объясняют, зачем один тариф на всех"}]},
+    {"from": "а#2", "type": "pack"}
+   ]
+  }
+ ]
+}
