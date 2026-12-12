@@ -1,0 +1,41 @@
+{
+ "path": "content/novosti/marjon-agency-sharapov-upravlyayushchiy-partner.json",
+ "content": {
+  "title": "Отабек Шарапов, основатель 605 agency, стал управляющим партнёром Marjon Agency",
+  "dek": "Агентство транспортной рекламы, одним из первых в Узбекистане начавшее размещать рекламу на автомобилях, назначило Шарапова отвечать за развитие бизнеса.",
+  "rubric": "Индустрия",
+  "tags": [
+   "назначения",
+   "транспортная реклама",
+   "агентства"
+  ],
+  "brands": [
+   "Marjon Agency",
+   "605 agency"
+  ],
+  "country": "Узбекистан",
+  "date": "2026-12-10",
+  "sources": [
+   "https://www.spot.uz/ru/2026/12/10/marjon-agency/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "marjon-agency-sharapov-upravlyayushchiy-partner",
+   "content": {
+    "title": "605 agency asoschisi Otabek Sharapov Marjon Agencyʼning boshqaruvchi hamkori boʻldi",
+    "dek": "Oʻzbekistonda avtomobillarda reklama joylashtirishni birinchilardan boʻlib boshlagan transport reklamasi agentligi Sharapovga biznesni rivojlantirish vazifasini topshirdi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "marjon-agency-sharapov-upravlyayushchiy-partner",
+   "content": {
+    "title": "605 agency founder Otabek Sharapov named managing partner at Marjon Agency",
+    "dek": "The vehicle-advertising agency, one of the first in Uzbekistan to place ads on cars, has put Sharapov in charge of business development."
+   }
+  }
+ },
+ "note": "Новость рынка (кадровая). После согласования: положить content и переводы, обложку сделать tools/make_covers.py (коллаж кадров Узбекистана), затем tools/images.py. Источник — пресс-релиз на Spot."
+}
