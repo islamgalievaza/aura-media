@@ -1,0 +1,46 @@
+{
+ "mood": "fashion",
+ "tempo": 1.05,
+ "cap_fix": {"Скитлс": "Skittles", "телеграм-канале": "Телеграм-канале"},
+ "segments": [
+  {
+   "voice": "voice/dayana-1.mp3",
+   "shots": [
+    {"image": "img/esPubGUpfYI_maxresdefault.jpg", "fit": "frame", "pos": "bottom", "text": [
+      {"k": "rub", "text": "Странная реклама · Мир"},
+      {"k": "big", "text": "Сумка *кенгуру*", "size": 80},
+      {"k": "sub", "text": "Skittles Gummies: подростки в сумке человека-кенгуру"}]},
+    {"from": "это", "image": "img/esPubGUpfYI_maxres1.jpg", "fit": "frame", "pos": "bottom", "text": [
+      {"k": "rub", "text": "Skittles Gummies · 2026"},
+      {"k": "big", "text": "*Мягкие*", "size": 80},
+      {"k": "sub", "text": "реклама новых мягких мармеладок"},
+      {"k": "src", "text": "Видео: YouTube SKITTLES"}]},
+    {"from": "во", "image": "img/j0YYZIe8Yjw_maxresdefault.jpg", "fit": "frame", "pos": "bottom", "text": [
+      {"k": "rub", "text": "Ролик 2 · Balloon Dog"},
+      {"k": "big", "text": "Собака *ёрзает*", "size": 76},
+      {"k": "sub", "text": "надувная собака на ковре перед хозяйкой"}]},
+    {"from": "третьем", "type": "field", "color": "blue", "text": [
+      {"k": "rub", "text": "Ролик 3 · Jellyfish Massage"},
+      {"k": "big", "text": "Массаж *медуз*", "size": 80},
+      {"k": "sub", "text": "медузы делают мужчине массаж и шлёпают его"},
+      {"k": "src", "text": "Muse by Clios, Marketing Dive"}]},
+    {"from": "зачем", "image": "img/If5lTrK3chc_maxresdefault.jpg", "fit": "frame", "pos": "bottom", "text": [
+      {"k": "rub", "text": "Зачем так странно"},
+      {"k": "big", "text": "*Слишком* мягко", "size": 76},
+      {"k": "sub", "text": "мармеладки мягче обычных — агентство TBWA\\Chiat\\Day довело это до неловкости"},
+      {"k": "src", "text": "Marketing Dive, 22.05.2026"}]},
+    {"from": "графики", "image": "img/j0YYZIe8Yjw_maxres2.jpg", "fit": "frame", "pos": "bottom", "text": [
+      {"k": "rub", "text": "Как снимали"},
+      {"k": "big", "text": "Живые *куклы*", "size": 80},
+      {"k": "sub", "text": "кенгуру — кукла с актёром внутри, кукловодов стёрли на монтаже"},
+      {"k": "src", "text": "Muse by Clios, 01.05.2026"}]},
+    {"from": "цель", "image": "img/j0YYZIe8Yjw_maxres1.jpg", "fit": "frame", "pos": "bottom", "text": [
+      {"k": "rub", "text": "Для кого"},
+      {"k": "big", "text": "*Зумеры*", "size": 80},
+      {"k": "sub", "text": "«Gen Z — не идея, а аудитория» · режиссёр Carl Sundemo"},
+      {"k": "src", "text": "Marketing Dive"}]},
+    {"from": "а#2", "type": "pack"}
+   ]
+  }
+ ]
+}
