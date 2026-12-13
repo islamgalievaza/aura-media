@@ -4,14 +4,50 @@
   "followers": 4,
   "reels": [
    {
-    "date": "2026-12-12T15:00",
-    "title": "activ продаёт семейный тариф с помощью Мстителей",
-    "reach": 1,
-    "views": 2,
+    "date": "2026-12-13T15:01",
+    "title": "Неделя рекламы: арка на Медеу, суд из-за ролика и Мстители",
+    "reach": 2,
+    "views": 10,
     "shares": 0,
     "saved": 0,
-    "watch_s": 1.5,
+    "watch_s": 5.5,
     "likes": 0,
+    "comments": 0,
+    "url": "https://www.instagram.com/reel/Dg5Jthuq6U3/"
+   },
+   {
+    "date": "2026-12-13T11:00",
+    "title": "Странная реклама: Skittles — человек-кенгуру, надувная собака и медузы",
+    "reach": 3,
+    "views": 10,
+    "shares": 0,
+    "saved": 0,
+    "watch_s": 15.7,
+    "likes": 1,
+    "comments": 0,
+    "url": "https://www.instagram.com/reel/Dg4uK1uvyFK/"
+   },
+   {
+    "date": "2026-12-13T07:01",
+    "title": "Битва реклам: Kaspi.kz или Halyk Market — чья новогодняя реклама лучше",
+    "reach": 2,
+    "views": 6,
+    "shares": 0,
+    "saved": 0,
+    "watch_s": 3.9,
+    "likes": 0,
+    "comments": 0,
+    "url": "https://www.instagram.com/reel/Dg4Syt1MxBU/"
+   },
+   {
+    "date": "2026-12-12T15:00",
+    "title": "activ продаёт семейный тариф с помощью Мстителей",
+    "reach": 3,
+    "views": 7,
+    "shares": 1,
+    "saved": 0,
+    "watch_s": 8.7,
+    "likes": 1,
     "comments": 0,
     "url": "https://www.instagram.com/reel/Dg2k1vPB-Tb/"
    },
@@ -30,7 +66,7 @@
    {
     "date": "2026-12-12T07:00",
     "title": "Uzcard: от «Платить легко» к «Живите удобно»",
-    "reach": 4,
+    "reach": 5,
     "views": 10,
     "shares": 0,
     "saved": 0,
@@ -42,7 +78,7 @@
    {
     "date": "2026-12-11T15:00",
     "title": "Air Astana продаёт не билеты, а выходные на Шымбулаке",
-    "reach": 5,
+    "reach": 6,
     "views": 17,
     "shares": 0,
     "saved": 0,
@@ -66,7 +102,7 @@
    {
     "date": "2026-12-11T07:01",
     "title": "Угадай бренд: Джеки Чан — таксист. Чья это реклама?",
-    "reach": 285,
+    "reach": 286,
     "views": 336,
     "shares": 0,
     "saved": 0,
@@ -259,24 +295,42 @@
  },
  "youtube": {
   "subs": 2,
-  "views_total": 417,
+  "views_total": 1987,
   "videos": [
+   {
+    "date": "2026-12-13T15:00",
+    "title": "Неделя рекламы: арка на Медеу, суд из-за ролика и Мстители",
+    "views": 10,
+    "id": "Lm68DM0scOA"
+   },
+   {
+    "date": "2026-12-13T11:00",
+    "title": "Странная реклама: Skittles — человек-кенгуру, надувная собака и медузы",
+    "views": 951,
+    "id": "BNOYgf1ACs4"
+   },
+   {
+    "date": "2026-12-13T07:00",
+    "title": "Битва реклам: Kaspi.kz или Halyk Market — чья новогодняя реклама лучше",
+    "views": 67,
+    "id": "_Ngve7aMHPk"
+   },
    {
     "date": "2026-12-12T15:00",
     "title": "activ продаёт семейный тариф с помощью Мстителей",
-    "views": 64,
+    "views": 431,
     "id": "Kz_p8Pgl4cA"
    },
    {
     "date": "2026-12-12T11:00",
     "title": "Ikki brend, ikki yangi nom: UMS — Mobiuz, Korzinka.uz — Korzinka",
-    "views": 1250,
+    "views": 1809,
     "id": "LVlnDKq6Hvc"
    },
    {
     "date": "2026-12-12T07:00",
     "title": "Uzcard: от «Платить легко» к «Живите удобно»",
-    "views": 50,
+    "views": 53,
     "id": "-M3-KdPOK3s"
    },
    {
@@ -294,7 +348,7 @@
    {
     "date": "2026-12-11T07:00",
     "title": "Угадай бренд: Джеки Чан — таксист. Чья это реклама?",
-    "views": 2,
+    "views": 12,
     "id": "qwyGnR1XuqQ"
    },
    {
@@ -330,7 +384,7 @@
    {
     "date": "2026-12-10T11:40",
     "title": "Alif Juma: скидка не на товар, а на рассрочку",
-    "views": 13,
+    "views": 18,
     "id": "wQmkHSpJHMs"
    },
    {
@@ -342,7 +396,7 @@
    {
     "date": "2026-12-09T15:25",
     "title": "Синдаров уже выиграл $600 000 — и кто за это платит",
-    "views": 263,
+    "views": 267,
     "id": "v9jBhG1ns74"
    },
    {
@@ -360,7 +414,7 @@
    {
     "date": "2026-12-09T15:18",
     "title": "В Харбине ёлку украсили настоящим хлебом",
-    "views": 2,
+    "views": 6,
     "id": "O5GweZx2Clw"
    },
    {
@@ -372,13 +426,13 @@
    {
     "date": "2026-12-09T13:55",
     "title": "Mobiuz запустил первый игровой тариф GG",
-    "views": 67,
+    "views": 89,
     "id": "3guCMCFQ4fw"
    },
    {
     "date": "2026-12-09T13:55",
     "title": "Chery Arrizo 8: 1400 км на одном баке",
-    "views": 29,
+    "views": 31,
     "id": "W4ExmkDOUE0"
    }
   ],
@@ -392,9 +446,9 @@
   }
  },
  "formada": {
-  "yt_views_total": 484920,
-  "yt_subs": 607,
-  "ig_followers": 227,
-  "ig_median_likes": 3.0
+  "yt_views_total": 567572,
+  "yt_subs": 663,
+  "ig_followers": 236,
+  "ig_median_likes": 3
  }
 }
