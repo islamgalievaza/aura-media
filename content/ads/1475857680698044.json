@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@fbroker.kz",
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Freedom Broker продвигает брокерское приложение заголовком «NYSE, NASDAQ, KASE — всё в одном счёте. Откройте за 5 минут»: комиссия 0,05%, месяц на тарифе Start для новых клиентов, в тексте — акции Apple, Tesla, Alibaba и Kaspi. Наблюдение: знакомые названия компаний снижают порог входа для начинающих инвесторов, а «5 минут» снимает страх сложной процедуры.",
+  "uz": "Freedom Broker broker ilovasini «NYSE, NASDAQ, KASE — barchasi bitta hisobda. 5 daqiqada oching» sarlavhasi bilan targʻib qilmoqda: 0,05% komissiya, yangi mijozlar uchun Start tarifida bir oy, matnda — Apple, Tesla, Alibaba va Kaspi aksiyalari. Kuzatuv: tanish kompaniya nomlari boshlovchi investorlar uchun kirish ostonasini pasaytiradi, «5 daqiqa» esa murakkab jarayon qoʻrquvini yoʻqotadi.",
+  "en": "Freedom Broker promotes its brokerage app with “NYSE, NASDAQ, KASE — all in one account. Open in 5 minutes”: a 0.05% commission, a month on the Start plan for new clients, and Apple, Tesla, Alibaba and Kaspi shares named in the copy. Observation: familiar company names lower the barrier for beginner investors, and “5 minutes” removes the fear of a complex process."
+ },
  "ads": [
   "1173794585031627"
  ],

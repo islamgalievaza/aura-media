@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@uzum.market",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Uzum Market с сентября крутит видео на узбекском: «Заказывайте товары по выгодным ценам с доставкой в приложении Uzum Market», кнопка ведёт в Google Play. Наблюдение: это тот же постоянный месседж «выгодные цены + доставка», который маркетплейс держит в эфире месяцами в разных форматах, — ставка на охват и установки, а не на акции.",
+  "uz": "Uzum Market sentyabrdan beri oʻzbek tilidagi videoni aylantirmoqda: «Uzum Market ilovasida foydali narxlarda tovarlarga yetkazib berish bilan buyurtma bering», tugma Google Play’ga olib boradi. Kuzatuv: bu marketpleys turli formatlarda oylab efirda ushlab turgan oʻsha doimiy «foydali narxlar + yetkazib berish» xabari — aksiyalarga emas, qamrov va oʻrnatishlarga tikilgan.",
+  "en": "Since September Uzum Market has been running an Uzbek video: “Order products at great prices with delivery in the Uzum Market app”, with a button to Google Play. Observation: it is the same constant “great prices + delivery” message the marketplace keeps on air for months in different formats — a bet on reach and installs rather than promotions."
+ },
  "ads": [
   "1811156276684180",
   "28098815556435283"

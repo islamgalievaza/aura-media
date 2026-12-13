@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif на узбекском объявляет «Alif Juma» только 11–15 декабря: наценка на рассрочку до 50% ниже, без первого взноса и сроком до 24 месяцев, кнопка — в магазин приложения. Наблюдение: в отличие от партнёрских роликов, здесь продаётся сама рассрочка — с жёсткими датами для срочности.",
+  "uz": "Alif oʻzbek tilida faqat 11–15-dekabr kunlari «Alif Juma» ni eʼlon qiladi: muddatli toʻlov ustamasi 50% gacha arzonroq, boshlangʻich toʻlovsiz va 24 oygacha, tugma — ilovalar doʻkoniga. Kuzatuv: hamkorlik roliklaridan farqli oʻlaroq, bu yerda muddatli toʻlovning oʻzi sotiladi — shoshilinchlik uchun qatʼiy sanalar bilan.",
+  "en": "Alif announces “Alif Juma” in Uzbek, only on 11–15 December: an instalment mark-up up to 50% lower, no down payment and terms up to 24 months, with a button to the app store. Observation: unlike the partner videos, this one sells the instalment itself, with hard dates for urgency."
+ },
  "ads": [
   "1695967485320097"
  ],

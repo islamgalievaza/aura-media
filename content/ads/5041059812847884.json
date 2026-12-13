@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Korzinka на узбекском рекламирует еженедельную подборку товаров по «супер-ценам» с новогодними ёлками в тексте и предлагает либо прийти в магазин, либо заказать в Korzinka Go с доставкой за 59 минут. Наблюдение: карусель товаров совмещает два канала — офлайн-магазин и доставку — и конкретная цифра «59 минут» делает обещание скорости осязаемым.",
+  "uz": "Korzinka oʻzbek tilida matnda yangi yil archalari bilan «super narxlar»dagi haftalik tovarlar toʻplamini reklama qiladi va doʻkonga kelishni yoki Korzinka Go’da 59 daqiqada yetkazib berish bilan buyurtma qilishni taklif etadi. Kuzatuv: tovarlar karuseli ikki kanalni — oflayn doʻkon va yetkazib berishni birlashtiradi, «59 daqiqa» degan aniq raqam esa tezlik vaʼdasini aniq qiladi.",
+  "en": "Korzinka advertises in Uzbek a weekly selection of “super price” products, with Christmas trees in the copy, inviting people either to visit a store or order via Korzinka Go with delivery in 59 minutes. Observation: the product carousel combines two channels — the physical store and delivery — and the specific “59 minutes” makes the speed promise tangible."
+ },
  "ads": [
   "1112735685059506"
  ],

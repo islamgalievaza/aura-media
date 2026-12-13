@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@kaspi.kz",
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Kaspi.kz продаёт декоративную косметику через карусель товаров с текстом «Новогодние хотелки сами себя не исполнят»: скидки до 40%, до 10% бонусов и рассрочка 0-0-24, кнопка ведёт в магазин. Наблюдение: маркетплейс складывает три выгоды в одну фразу и упаковывает покупку как подарок под ёлку — для женской аудитории, которая готовится к праздникам.",
+  "uz": "Kaspi.kz dekorativ kosmetikani tovarlar karuseli orqali «Yangi yil istaklari oʻz-oʻzidan amalga oshmaydi» matni bilan sotmoqda: 40% gacha chegirma, 10% gacha bonus va 0-0-24 boʻlib toʻlash, tugma doʻkonga olib boradi. Kuzatuv: marketpleys uchta foydani bitta jumlaga jamlaydi va xaridni archa ostidagi sovgʻa sifatida taqdim etadi — bayramga tayyorlanayotgan ayollar auditoriyasi uchun.",
+  "en": "Kaspi.kz sells makeup through a product carousel captioned “New Year wishes won’t fulfil themselves”: up to 40% off, up to 10% bonus and 0-0-24 instalments, with a button to the store. Observation: the marketplace stacks three benefits into one line and frames the purchase as a gift under the tree — aimed at women preparing for the holidays."
+ },
  "ads": [
   "1844301540049687"
  ],

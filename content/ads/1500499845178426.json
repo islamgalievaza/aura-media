@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Региональная версия той же кампании Uzum Tezkor — для Бухары: автокурьерам обещают доход до 9 000 000 сумов, без лицензии, опыта и вложений, с бесплатной формой и термосумкой и свободным графиком. Наблюдение: сервис доставки адаптирует объявления под отдельные города и переходит с дневной суммы на месячную — похоже, расширяет сеть курьеров за пределы Ташкента.",
+  "uz": "Oʻsha Uzum Tezkor kampaniyasining mintaqaviy versiyasi — Buxoro uchun: avtokuryerlarga 9 000 000 soʻmgacha daromad vaʼda qilinadi, litsenziya, tajriba va sarmoyasiz, bepul forma va termosumka hamda erkin grafik bilan. Kuzatuv: yetkazib berish servisi eʼlonlarni alohida shaharlarga moslashtiradi va kunlik summadan oylikka oʻtadi — koʻrinishidan, kuryerlar tarmogʻini Toshkentdan tashqariga kengaytirmoqda.",
+  "en": "A regional version of the same Uzum Tezkor campaign, for Bukhara: car couriers are promised up to 9,000,000 sum, with no licence, experience or investment needed, a free uniform and thermal bag, and flexible hours. Observation: the delivery service tailors ads to specific cities and switches from a daily to a monthly figure — it appears to be expanding its courier network beyond Tashkent."
+ },
  "ads": [
   "1108071958545358"
  ],

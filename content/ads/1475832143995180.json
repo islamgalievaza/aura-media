@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@kaspi.kz",
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Kaspi.kz на казахском продвигает верхнюю одежду и зимнюю обувь: «В Новый год возьмите то, что хотели» — до 10% бонусов и рассрочка 0-0-24, карусель товаров с кнопкой «В магазин». Наблюдение: тот же новогодний шаблон, что и в косметике, переложен на сезонную категорию и на казахскоязычную аудиторию.",
+  "uz": "Kaspi.kz qozoq tilida ustki kiyim va qishki poyabzalni targʻib qilmoqda: «Yangi yilda xohlaganingizni oling» — 10% gacha bonus va 0-0-24 boʻlib toʻlash, «Doʻkonga» tugmali tovarlar karuseli. Kuzatuv: kosmetikadagi yangi yil shabloni mavsumiy toifaga va qozoqzabon auditoriyaga koʻchirilgan.",
+  "en": "Kaspi.kz promotes outerwear and winter footwear in Kazakh: “Get what you wanted this New Year” — up to 10% bonus and 0-0-24 instalments, in a product carousel with a “To store” button. Observation: the same New Year template used for cosmetics is applied to a seasonal category and a Kazakh-speaking audience."
+ },
  "ads": [
   "1895421691461502"
  ],

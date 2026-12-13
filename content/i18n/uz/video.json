@@ -706,7 +706,8 @@
  },
  "bank-rbk-tarifnyy-paket-rbk-qadam-8whx": {
   "title": "RBK Qadam tarif paketi",
-  "dek": "Tadbirkorlar uchun yangi RBK Qadam tarifi haqidagi qisqa rolik: «katta imtiyozlarga qadam». Tavsifda — hisobni onlayn ochish, 6 oy abonent toʻlovisiz va sovgʻa sifatida Visa biznes-karta."
+  "dek": "Tadbirkorlar uchun yangi RBK Qadam tarifi haqidagi qisqa rolik: «katta imtiyozlarga qadam». Tavsifda — hisobni onlayn ochish, 6 oy abonent toʻlovisiz va sovgʻa sifatida Visa biznes-karta.",
+  "analysis": "Bank RBK roligi animatsion kartochka sifatida tayyorlangan: qora fon, xizmat ikonkalari tushirilgan yonib turgan boshqotirma kub va qozoq hamda rus tillarida «RBK Qadam — katta imtiyozlarga qadam» sarlavhasi; navbat bilan afzalliklar chiqadi — «6 oylik xizmat» va «sovgʻaga biznes-karta». Tavsifga koʻra, onlayn hisob ochish, dastlabki 6 oy va tengedagi dastlabki 20 ta oʻtkazma — 0 ₸, birinchi 100 mijozga esa Visa Signature Business kartasi. Kuzatuv: rolik tadbirkorlarga qaratilgan va koʻrgazmali narxnoma vazifasini bajaradi — kub obrazi paket bir nechta afzallikdan «yigʻilishiga» ishora qiladi."
  },
  "bereke-bank-droppery-vam-perevedut-dengi-snimete-i-461s": {
   "title": "Dropperlar: «Sizga pul oʻtkazishadi. Men uchun yechib berasizmi?»",
@@ -720,7 +721,8 @@
  },
  "click-perevodi-po-nomeru-telefona-v-click-yraq": {
   "title": "Clickʼda telefon raqami orqali oʻtkazing",
-  "dek": "Click telefon raqami orqali pul oʻtkazishni koʻrsatadi: karta raqamini kiritish shart emas, kontaktni tanlash kifoya. Ilovadagi yoʻl: Click SuperApp → Oʻtkazmalar → Telefon raqami orqali."
+  "dek": "Click telefon raqami orqali pul oʻtkazishni koʻrsatadi: karta raqamini kiritish shart emas, kontaktni tanlash kifoya. Ilovadagi yoʻl: Click SuperApp → Oʻtkazmalar → Telefon raqami orqali.",
+  "analysis": "Click roligi maishiy sahnani koʻrsatadi: xaridlar — non, koʻkat va pomidor koʻtargan yigit koʻchada ketmoqda, ekranda oʻzbekcha xabar-pufakchalar chiqadi: «Senga ham bozorlik qilib qoʻydim…» va «Click’da telefon raqaming orqali oʻtkazib qoʻydim». Usul — funksiyani tanish vaziyat orqali koʻrsatish: «kimgadir xarid qildim — pulni qaytar», interfeys oʻrnida — yozishma. Kuzatuv: keng auditoriyaga moʻljallangan, ular uchun karta raqamini kiritmasdan raqam orqali oʻtkazma ortiqcha qadamni olib tashlaydi; jonli koʻcha syomkasi rolikni reklamadan koʻra oddiy postga oʻxshatadi."
  },
  "exclusive-qurylys-ipoteka-bez-otsenochnogo-pokazat-zfgj": {
   "title": "Baholash koʻrsatkichisiz ipoteka",
@@ -799,7 +801,8 @@
  },
  "safia-turetskoe-solnyshko-uzhe-v-safia-zuei": {
   "title": "Turkiya quyoshi endi Safiaʼda",
-  "dek": "Safia turk oshpazi bilan birga yangi pishiriqlar chiqardi: simitlar hamda klassik, zaytun va kunjut pastali bulochkalar. Sodiqlik dasturi ishtirokchilari uchun — ikki karra keshbek."
+  "dek": "Safia turk oshpazi bilan birga yangi pishiriqlar chiqardi: simitlar hamda klassik, zaytun va kunjut pastali bulochkalar. Sodiqlik dasturi ishtirokchilari uchun — ikki karra keshbek.",
+  "analysis": "Safia roligi ishlab chiqarishni ichkaridan koʻrsatadi: oq kitel kiygan oshpaz xamir qoradi, simit halqalarini patnisga teradi, yakunida — kunjutli tillarang pishiriqlarning yirik planlari. Tavsifga koʻra, yangiliklar turkiyalik oshpaz bilan birga yaratilgan — simitlar hamda klassik, zaytun va kunjut pastali bulochkalar, sodiqlik dasturi ishtirokchilariga esa ular uchun ikki karra keshbek beriladi. Kuzatuv: «haqiqiy oshpaz va pech» usuli haqiqiylikni taʼkidlaydi, ishtahaochar yirik planlar esa impulsiv xaridga ishlaydi; bu oshpaz Riza bilan tizerning davomi."
  },
  "sensata-group-aktsionnaya-ipoteka-ot-0-pervonachal-cmi6": {
   "title": "0% boshlangʻich toʻlovli aksiya ipotekasi",
@@ -838,11 +841,13 @@
  },
  "click-poka-ty-spish-click-oplachivaet-tvoi-scheta-zuxq": {
   "title": "Siz uxlayotganingizda Click hisoblaringizni toʻlaydi",
-  "dek": "Click’dagi avtotoʻlovlar haqida rolik: kommunal xizmatlar va aloqa uchun toʻlov sanalarini eslab yurish shart emas, ilova oʻzi toʻlaydi. «Avtotoʻlovlar» mini-ilovasida bir daqiqada sozlanadi."
+  "dek": "Click’dagi avtotoʻlovlar haqida rolik: kommunal xizmatlar va aloqa uchun toʻlov sanalarini eslab yurish shart emas, ilova oʻzi toʻlaydi. «Avtotoʻlovlar» mini-ilovasida bir daqiqada sozlanadi.",
+  "analysis": "Click roligida koʻk kaska kiygan oʻyinchoq odamcha — brend personaji — kechasi chiroq yorugʻida kassa apparati oldida oʻtirib «hisoblarni toʻlaydi», yakuniy kartochka esa: «Click’da avtotoʻlovni sozlang va xotirjam uxlang» deb chaqiradi. Usul — avtomatik funksiyani jonlantirish: egasi uxlayotganda ilovaning koʻrinmas ishini kichkina mehnatkash bajaradi. Kuzatuv: rolik kommunal va aloqa toʻlov sanalarini unutadiganlarga murojaat qiladi va xavotirni olib tashlaydi — bu yerda asosiy dalil chegirma emas, xotirjamlik."
  },
  "click-dazhe-samym-krutym-parnyam-inogda-nuzhen-lic-rr2b": {
   "title": "Hatto eng zoʻr yigitlarga ham baʼzan shaxsiy haydovchi kerak",
-  "dek": "Click Avto mini-ilovasidagi «Peregon» xizmati haqida rolik: MyTaxi haydovchisi egasini uning oʻz avtomobilida uyiga olib boradi. Gʻoya — yoʻlovchi oʻrindigʻiga oʻtib, rulni professionalga topshirish."
+  "dek": "Click Avto mini-ilovasidagi «Peregon» xizmati haqida rolik: MyTaxi haydovchisi egasini uning oʻz avtomobilida uyiga olib boradi. Gʻoya — yoʻlovchi oʻrindigʻiga oʻtib, rulni professionalga topshirish.",
+  "analysis": "Click roligining qahramoni — qora koʻzoynak va zanjirli charm kurtka kiygan chizilgan hamster: avval u orqani koʻrsatuvchi oynada koʻrinadi, keyin oʻz mashinasining yoʻlovchi oʻrindigʻida haydovchi yonida ketadi. Usul — rulni boshqaga berishdan uyalmaydigan kinoyali «zoʻr yigit» Click Avto mini-ilovasidagi «Peregon» xizmatini tushuntiradi: MyTaxi haydovchisi egasini oʻz mashinasida uyiga olib boradi. Kuzatuv: hazil va personaj vaziyatning noqulayligini olib tashlaydi — masalan, ziyofatdan keyin yoki charchaganda — va rolik bunday xizmatga muhtoj avtomobil egalariga murojaat qiladi."
  },
  "click-novaya-missiya-perevesti-dengi-bez-komissii-imo7": {
   "title": "Yangi missiya: komissiyasiz pul oʻtkazish",
@@ -851,7 +856,8 @@
  },
  "kfc-uzbekistan-dobavte-kombo-yoki-v-plany-na-veche-gnjk": {
   "title": "Kechki rejalaringizga Yoki kombosini qoʻshing",
-  "dek": "KFC Oʻzbekistonning qisqa roligi: kechki rejalarga Yoki kombosini qoʻshish taklifi."
+  "dek": "KFC Oʻzbekistonning qisqa roligi: kechki rejalarga Yoki kombosini qoʻshish taklifi.",
+  "analysis": "KFC’ning deyarli soʻzsiz qisqa roligi: kamera tashqaridan yoritilgan derazaga qaraydi, u yerda yigit kechqurun Yoki kombosini yemoqda, keyin — logotipli qizil zastavka. Ikki tildagi yozuv: «Kechki rejalaringizga Yoki kombosini ham qoʻshing» va oy smayli. Usul — deraza orqali kuzatish va iliq yorugʻlik uydagi shinam oqshom hissini beradi, mahsulot aksiya sifatida emas, balki marosimning bir qismi sifatida koʻrsatilgan. Kuzatuv: rolik nima buyurtma qilishni hal qiladigan kechki vaqtda brendni eslatishga xizmat qiladi."
  },
  "beeline-uzbekistan-razdaem-smartfony-na-tarife-oil-ustd": {
   "title": "OILA tarifida smartfonlar tarqatamiz",
@@ -880,11 +886,13 @@
  },
  "biosfera-biosfera-beret-chast-rashodov-na-dostavku-6zxq": {
   "title": "«Biosfera» yetkazib berish xarajatining bir qismini oʻz zimmasiga oladi",
-  "dek": "«Biosfera» dorixonalar tarmogʻi roligi: sayt yoki ilovada 10 000 tengedan buyurtma qilinganda dorixona yetkazib berish narxining bir qismini oʻz zimmasiga oladi."
+  "dek": "«Biosfera» dorixonalar tarmogʻi roligi: sayt yoki ilovada 10 000 tengedan buyurtma qilinganda dorixona yetkazib berish narxining bir qismini oʻz zimmasiga oladi.",
+  "analysis": "«Biosfera» dorixonalar tarmogʻining vertikal roligi soʻzlashuv formatida suratga olingan: koʻchadagi xudi kiygan qiz telefonda gaplashmoqda, subtitrlar uning gaplarini beradi, kadrda «sovgʻa» yozuvli lenta va buyurtma solingan yashil paket paydo boʻladi. Tavsifdagi taklif — saytda yoki ilovada 10 000 ₸ dan buyurtma qilinganda dorixona yetkazib berish narxining bir qismini oʻz zimmasiga oladi. Kuzatuv: dorixona qisqa videolar tilida gapiradi — tibbiy taqdimot oʻrniga jonli ohang va sleng, bu onlayn buyurtma qilishga oʻrgangan yosh auditoriyaga moʻljallangan."
  },
  "alif-gde-tezqr-tam-2-keshbeka-ycu6": {
   "title": "TezQR qayerda boʻlsa — 2% keshbek ham oʻsha yerda",
-  "dek": "Alif’ning TezQR orqali toʻlovlar haqidagi roligi: QR-kod orqali toʻlaganda 2% keshbek qaytadi."
+  "dek": "Alif’ning TezQR orqali toʻlovlar haqidagi roligi: QR-kod orqali toʻlaganda 2% keshbek qaytadi.",
+  "analysis": "Alif’ning vertikal roligi birinchi shaxs nuqtai nazaridan suratga olingan: xaridor kichkina doʻkonda peshtaxta oldida meva va shirinliklar tanlaydi, keyin koʻchada yashil «Keshbek 2%» stikeri va TezQR orqali toʻlov qilingan telefon paydo boʻladi. Usul — toʻlovni odamlar har kuni xarid qiladigan joyda koʻrsatish va foydani «TezQR qayerda boʻlsa — 2% keshbek ham oʻsha yerda» degan oddiy formula bilan mustahkamlash. Kuzatuv: tavsifda brend tomoshabinlardan oxirgi marta TezQR orqali qayerda toʻlaganlarini izohlarda yozishni soʻraydi — rolik faqat qamrov uchun emas, muhokama uchun ham moʻljallangan."
  },
  "ucell-novogodnyaya-aktsiya-omadli-yil-psob": {
   "title": "«Omadli Yil» yangi yil aksiyasi",
@@ -893,7 +901,8 @@
  },
  "artel-v-uzbekistane-vse-tak-igrayut-v-futbol-artel-jvgf": {
   "title": "«Oʻzbekistonda hamma futbolni shunday oʻynaydimi?!» — Artel va Manchester City",
-  "dek": "Artel City Line televizorlari roligi: Manchester City futbolchilari Oʻzbekistonda futbol qanday oʻynalishidan hayratda. Gʻoya — Artel televizori bilan haqiqiy futbol muhitiga shoʻngʻish."
+  "dek": "Artel City Line televizorlari roligi: Manchester City futbolchilari Oʻzbekistonda futbol qanday oʻynalishidan hayratda. Gʻoya — Artel televizori bilan haqiqiy futbol muhitiga shoʻngʻish.",
+  "analysis": "Artel roligi uyda boshlanadi — doʻstlar City Line televizorini qutidan chiqaradi — va tomoshabinni stadionga olib oʻtadi: u yerda Manchester City formasidagi oʻyinchi yonida maydonda chopon va doʻppi kiygan qahramonlar yuguradi, kadr burchagida esa «Manchester City’ning rasmiy mintaqaviy hamkori» yozuvi turadi. Usul — jahon futbol brendi va taniqli mahalliy koloritning toʻqnashuvi, u «Oʻzbekistonda hamma futbolni shunday oʻynaydimi?!» savol-sarlavhasiga chiqarilgan. Kuzatuv: rolik televizor orqali «stadiondagidek» hissiyotni sotadi va klub homiyligidan mahalliy ishlab chiqaruvchi texnikasiga jahon darajasi maqomini berish uchun foydalanadi."
  },
  "uzcard-apple-pay-teper-v-uzcard-xy1o": {
   "title": "Apple Pay endi UZCARD’da",
@@ -912,11 +921,13 @@
  },
  "safia-shef-riza-v-safia-turetskie-traditsii-u-pech-0cjy": {
   "title": "Safiaʼda shef Riza: pech qarshisida turk anʼanalari",
-  "dek": "Tizer: taklif etilgan shef Riza Safia jamoasini oʻqitmoqda, ular birgalikda brend hozircha oshkor qilmayotgan yangilikni tayyorlashmoqda. Rolik turk anʼanalari va oʻzbekona mehmondoʻstlik uchrashuviga qurilgan."
+  "dek": "Tizer: taklif etilgan shef Riza Safia jamoasini oʻqitmoqda, ular birgalikda brend hozircha oshkor qilmayotgan yangilikni tayyorlashmoqda. Rolik turk anʼanalari va oʻzbekona mehmondoʻstlik uchrashuviga qurilgan.",
+  "analysis": "Safia tizeri novvoyxona oshxonasida suratga olingan: taklif qilingan oshpaz Riza xamirga sepadi, patnisda oʻrilgan zagotovkalar yotibdi, oʻzbekcha subtitrlar jamoa birgalikda simitlar va tahinli choʻreklar tayyorlayotganini aytadi; yakunida — «taʼmini oʻzimiz ham tatib koʻrgan» issiq pishiriqlar. Usul — intriga: yangilik qisman koʻrsatilgan, hikoya esa inson va jamoani oʻqitish atrofida quriladi. Kuzatuv: tizer ishga tushirishni kutish hissini yaratadi va tarmoqni ustalardan oʻrganiladigan joy sifatida koʻrsatadi — doimiy mehmonlar uchun bu yangilik uchun kelishga sabab."
  },
  "kfc-uzbekistan-kfc-ischet-cheloveka-rodivshegosya-idzm": {
   "title": "KFC 2023-yilda tugʻilgan insonni qidirmoqda",
-  "dek": "KFC Oʻzbekistonda 2023-yilda tugʻilgan insonni topib, unga «Basket Duet» sovgʻa qilishga qaror qildi. Bu uddalandimi — rolikda koʻrsatilgan."
+  "dek": "KFC Oʻzbekistonda 2023-yilda tugʻilgan insonni topib, unga «Basket Duet» sovgʻa qilishga qaror qildi. Bu uddalandimi — rolikda koʻrsatilgan.",
+  "analysis": "KFC’ning Oʻzbekistondagi vertikal roligi koʻcha chellenji sifatida qurilgan: tovuqli chelak koʻtargan boshlovchi «Keling, qidiramiz!» deb chiqadi va oʻtkinchilardan soʻraydi, ekranda ularning tugʻilgan yili («2008») chiqadi, oxiri «Nihoyat gʻolibni topdik!» degan soʻz yangraydi. Usul — ataylab absurd shartli koʻcha soʻrovi formati: 2023-yilda tugʻilgan odam ikki-uch yoshli bola, tomoshabin bu qanday hal boʻlishini bilish uchun oxirigacha koʻradi. Kuzatuv: rolik ijtimoiy tarmoqlardagi yosh auditoriyaga moʻljallangan, «Basket Duet» sovgʻasi esa toʻgʻridan-toʻgʻri taklif emas, balki jalb qilish uchun bahona boʻlib xizmat qiladi."
  },
  "kaspi-kz-temnaya-tema-v-prilozhenii-kaspi-kz-ffwx": {
   "title": "Kaspi.kz ilovasida qorongʻi mavzu",
@@ -940,7 +951,8 @@
  },
  "eskhata-bank-kak-zastavit-dengi-prinosit-dengi-dep-qslp": {
   "title": "Pul pul keltirishi uchun nima qilish kerak? Eskhataʼda depozit",
-  "dek": "Eskhata Bank «Eskhata Online» ilovasidagi depozitni reklama qiladi: foydali foizlar, xavfsizlik va bankka bormasdan 24/7 boshqaruv. Asosiy fikr — «pul siz oʻrningizga ishlasin»."
+  "dek": "Eskhata Bank «Eskhata Online» ilovasidagi depozitni reklama qiladi: foydali foizlar, xavfsizlik va bankka bormasdan 24/7 boshqaruv. Asosiy fikr — «pul siz oʻrningizga ishlasin».",
+  "analysis": "Eskhata Bank roligi — gapiruvchi bosh formatida: qoʻlida qahva tutgan boshlovchi qiz «Omonatingiz daromad keltirishini xohlaysizmi?» deb soʻraydi (subtitrlar tojik tilida), soʻng bir tusli koʻk fonda afzalliklarni tushuntiradi. Tavsifga koʻra, omonat «Eskhata Onlayn» ilovasida ochiladi: foydali foizlar, xavfsizlik, navbat va bankka borishsiz, 24/7 boshqaruv. Kuzatuv: «oʻz odamingiz»dan shaxsiy maslahat formati moliyaviy mahsulotni tushunarliroq qiladi; «pul siz oʻrningizga ishlasin» shiori jamgʻarmasini daromadsiz saqlayotganlarga qaratilgan."
  },
  "yandex-go-uzbekistan-ves-noyabr-vygoda-v-yandex-go-2tfb": {
   "title": "Butun noyabr — Yandex Goʼda foyda",
@@ -1154,7 +1166,8 @@
  },
  "samsung-uzbekistan-samsung-mini-led-m70h-pure-spec-xhv5": {
   "title": "Samsung Mini LED M70H: Pure Spectrum Color",
-  "dek": "Samsung Mini LED M70H televizori haqida qisqa rolik: Pure Spectrum Color texnologiyasi ranglarni yorqin, detallarni aniq qiladi — tomoshabin oʻzini voqealar markazida his qiladi."
+  "dek": "Samsung Mini LED M70H televizori haqida qisqa rolik: Pure Spectrum Color texnologiyasi ranglarni yorqin, detallarni aniq qiladi — tomoshabin oʻzini voqealar markazida his qiladi.",
+  "analysis": "Samsung’ning vertikal roligi bitta obrazga qurilgan: yorqin qizil ara toʻtiqushi yashillik orasidan uchib chiqadi, changalzordagi shoxga qoʻnadi, keyin aynan shu tasvir Mini LED M70H televizori ekranida «Yanada jonli ranglar» yozuvi bilan paydo boʻladi. Usul — Pure Spectrum Color texnologiyasini rang oʻzi gapiradigan toʻyingan tabiat kadri orqali koʻrsatish. Kuzatuv: rolik televizorni tasvir sifatiga qarab tanlaydiganlarga moʻljallangan va xususiyatlarsiz — faqat vizual namoyish bilan ish koʻradi."
  },
  "samsung-uzbekistan-samsung-micro-rgb-r85h-tsveta-k-jkw6": {
   "title": "Samsung Micro RGB R85H: hayotdagidek ranglar",
@@ -1188,7 +1201,8 @@
  },
  "infinbank-prishel-prosto-posmotret-uehal-na-novom-d2hu": {
   "title": "Shunchaki koʻrgani keldi — yangi Volkswagenʼda qaytdi",
-  "dek": "InfinBANKʼning syujetli roligi: qahramon shunchaki koʻrgani kiradi va oʻzining yangi Volkswagenʼida qaytadi — avtomobilni yillik 0% bilan muddatli toʻlovga rasmiylashtirish mumkin."
+  "dek": "InfinBANKʼning syujetli roligi: qahramon shunchaki koʻrgani kiradi va oʻzining yangi Volkswagenʼida qaytadi — avtomobilni yillik 0% bilan muddatli toʻlovga rasmiylashtirish mumkin.",
+  "analysis": "InfinBANK’ning syujetli vertikal roligi Volkswagen avtosalonida suratga olingan: kostyum kiygan qahramon «shunchaki tomosha qilgani» shoshilmasdan kiradi, mashina saloniga qaraydi — va mana, kapot ustida hujjatlarni imzolayapti. Usul — hammaga tanish «maqsadsiz kirdim» vaziyati xarid bilan yakunlanadi, chunki tavsifda aytilganidek, yillik 0% stavkali muddatli toʻlov bor va ortiqcha toʻlov yoʻq. Kuzatuv: rolik yirik xariddagi asosiy toʻsiq — ortiqcha toʻlash qoʻrquvini olib tashlaydi va yangi mashinaga anchadan beri qarab yurgan, lekin qarorni keyinga surayotganlarga murojaat qiladi."
  },
  "ipak-yoli-bank-ipak-creators-na-visa-fashion-week-ka11": {
   "title": "Visa Fashion Week Tashkent 2026ʼda Ipak Creators",
@@ -1227,7 +1241,8 @@
  },
  "chortoq-chortoq-coffee-vkus-s-kotorogo-nachinaetsy-eeng": {
   "title": "Chortoq Coffee — ilhom boshlanadigan taʼm",
-  "dek": "Chortoq Coffeeʼning fotograf haqidagi imidj roligi: hammasi oddiy lahzalardan — tonggi quyosh nuri, tasodifiy kadr va sevimli qahvaning ilk qultumidan boshlanadi."
+  "dek": "Chortoq Coffeeʼning fotograf haqidagi imidj roligi: hammasi oddiy lahzalardan — tonggi quyosh nuri, tasodifiy kadr va sevimli qahvaning ilk qultumidan boshlanadi.",
+  "analysis": "Chortoq Coffee’ning imij roligi fotografning kichik hikoyasi sifatida suratga olingan: qahramon kamera bilan syomkada ishlaydi, hamkasbi bilan kuladi, oʻziga qahva quyadi, kadr ortidagi ovoz esa oʻzbekcha subtitrlar bilan yetkazish qiyin boʻlgan lahzalar haqida mulohaza yuritadi. Usul — mahsulot bosh qahramon sifatida emas, balki ilhom uchun tanaffus sifatida ijodiy jarayonga joylashtirilgan; tavsifda — «har bir kadr ortida oʻziga xos hikoya yashiringan». Kuzatuv: rolik yosh shahar kreativ mutaxassislariga qaratilgan va narx hamda takliflarsiz brend bilan hissiy bogʻliqlik quradi."
  },
  "bereke-bank-alga-novogodnie-podarki-v-rassrochku-n-37tv": {
   "title": "Alğa: yangi yil sovgʻalari 6 oyga boʻlib toʻlash bilan",

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Yandex Go в Узбекистане даёт «комплимент» 80 000 сумов на первый заказ в тарифе Ultima по промокоду SYR80, кнопка — установка приложения. Наблюдение: оффер нацелен на новых пользователей премиального тарифа, а слово «комплимент» вместо «скидки» поддерживает статусный тон.",
+  "uz": "Yandex Go Oʻzbekistonda Ultima tarifidagi birinchi buyurtmaga SYR80 promokodi bilan 80 000 soʻmlik «kompliment» beradi, tugma — ilovani oʻrnatish. Kuzatuv: taklif premium tarifning yangi foydalanuvchilariga qaratilgan, «chegirma» oʻrniga «kompliment» soʻzi esa maqomli ohangni qoʻllab-quvvatlaydi.",
+  "en": "Yandex Go in Uzbekistan offers a “compliment” of 80,000 sum on the first order in the Ultima tier with the code SYR80, with an app-install button. Observation: the offer targets new users of the premium tier, and calling it a “compliment” rather than a discount keeps the upscale tone."
+ },
  "ads": [
   "1868878930783105"
  ],

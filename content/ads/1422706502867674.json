@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "TBC Bank Uzbekistan с апреля держит в эфире видео приложения TBC Biznes на русском: документы формируются онлайн, без походов в банк и очередей, их можно сразу отправить партнёрам. Наблюдение: восемь месяцев в эфире — это постоянная кампания для малого бизнеса, где главный аргумент — сэкономленное время.",
+  "uz": "TBC Bank Uzbekistan apreldan beri TBC Biznes ilovasining ruscha videosini efirda ushlab turibdi: hujjatlar onlayn shakllanadi, bankka borish va navbatsiz, ularni darhol hamkorlarga yuborish mumkin. Kuzatuv: sakkiz oy efirda turish — kichik biznes uchun doimiy kampaniya, unda asosiy dalil tejalgan vaqt.",
+  "en": "Since April TBC Bank Uzbekistan has kept a Russian-language video for its TBC Biznes app on air: documents are generated online, with no branch visits or queues, and can be sent to partners right away. Observation: eight months on air make this an always-on campaign for small businesses, where the key argument is time saved."
+ },
  "ads": [
   "1486202633724523",
   "2702314416796192"

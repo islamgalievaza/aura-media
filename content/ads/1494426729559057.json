@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Kazakhstan продаёт планшеты Samsung и Huawei вместе с тарифом: «Для учёбы, работы и отдыха», видео ведёт в интернет-магазин оператора. Наблюдение: устройство подаётся как универсальный семейный гаджет, а тариф — как обязательная часть покупки; это часть новой волны оператора про смартфоны и планшеты.",
+  "uz": "Beeline Kazakhstan Samsung va Huawei planshetlarini tarif bilan birga sotmoqda: «Oʻqish, ish va dam olish uchun», video operatorning internet-doʻkoniga olib boradi. Kuzatuv: qurilma universal oilaviy gadjet, tarif esa xaridning majburiy qismi sifatida taqdim etiladi; bu operatorning smartfon va planshetlar haqidagi yangi toʻlqinining bir qismi.",
+  "en": "Beeline Kazakhstan sells Samsung and Huawei tablets bundled with a plan — “For study, work and leisure” — with the video linking to the operator’s online store. Observation: the device is pitched as an all-purpose family gadget and the plan as a built-in part of the purchase; it belongs to the operator’s new wave about smartphones and tablets."
+ },
  "ads": [
   "1859301628438402"
  ],

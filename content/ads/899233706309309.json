@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Узбекская версия той же кампании TBC Biznes, тоже с апреля: коммунальные платежи, аренду и госуслуги можно оплатить за несколько минут, сохранив шаблоны, а кнопка ведёт открыть счёт на сайте. Наблюдение: банк делит аргументы по языкам — в русской версии упор на документы, в узбекской на регулярные платежи.",
+  "uz": "Oʻsha TBC Biznes kampaniyasining oʻzbekcha versiyasi, u ham apreldan: kommunal toʻlovlar, ijara va davlat xizmatlarini shablonlarni saqlab, bir necha daqiqada toʻlash mumkin, tugma esa saytda hisob ochishga olib boradi. Kuzatuv: bank dalillarni tillar boʻyicha ajratadi — ruscha versiyada urgʻu hujjatlarga, oʻzbekchada esa muntazam toʻlovlarga.",
+  "en": "The Uzbek version of the same TBC Biznes campaign, also running since April: utilities, rent and government services can be paid in minutes using saved templates, and the button leads to opening an account on the website. Observation: the bank splits its arguments by language — the Russian version stresses documents, the Uzbek one regular payments."
+ },
  "ads": [
   "1182182041342385",
   "1267672511604145"

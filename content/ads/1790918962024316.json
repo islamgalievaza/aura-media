@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Это не товарная реклама, а вакансия: Technodom приглашает продавцов-консультантов и промоутеров на «высокий сезон продаж» — обучение, рост до менеджера отдела, оклад плюс бонусы без потолка, ссылка ведёт на сайт подбора. Наблюдение: ретейлер набирает людей под новогодний пик через те же соцсети, где рекламирует технику, и делает ставку на доход, а не на стабильность.",
+  "uz": "Bu tovar reklamasi emas, balki vakansiya: Technodom «sotuvning yuqori mavsumi»ga sotuvchi-maslahatchilar va promouterlarni taklif qilmoqda — oʻqitish, boʻlim menejerigacha oʻsish, maosh va cheksiz bonuslar, havola xodim tanlash saytiga olib boradi. Kuzatuv: riteyler texnikani reklama qiladigan oʻsha ijtimoiy tarmoqlar orqali yangi yil choʻqqisi uchun odam yollamoqda va barqarorlikka emas, daromadga urgʻu bermoqda.",
+  "en": "This is not a product ad but a job listing: Technodom is hiring sales consultants and promoters for the “high sales season” — training, growth to department manager, salary plus uncapped bonuses — with a link to a recruitment site. Observation: the retailer is staffing up for the New Year peak through the same social networks where it advertises appliances, pitching earnings rather than stability."
+ },
  "ads": [
   "29149189274780716"
  ],

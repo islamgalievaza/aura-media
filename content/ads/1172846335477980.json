@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Kapitalbank на узбекском сообщает о бесконтактной оплате в одно касание через Google Pay, объявление ведёт на сайт банка в раздел новостей. Наблюдение: банк использует рекламу как новостную заметку о новой функции — для владельцев Android, которые платят телефоном.",
+  "uz": "Kapitalbank oʻzbek tilida Google Pay orqali kontaktsiz va bir teginishda toʻlov haqida xabar beradi, eʼlon bank saytining yangiliklar boʻlimiga olib boradi. Kuzatuv: bank reklamadan yangi funksiya haqidagi yangilik sifatida foydalanmoqda — telefon bilan toʻlaydigan Android egalari uchun.",
+  "en": "Kapitalbank announces in Uzbek contactless one-tap payments via Google Pay, with the ad linking to the news section of the bank’s website. Observation: the bank uses the ad as a news item about a new feature — for Android owners who pay by phone."
+ },
  "ads": [
   "1896809657984468"
  ],

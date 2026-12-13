@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Страница activ (Kcell) на казахском продвигает «Семейный» тариф через образ супергеройской команды: «у каждого героя своя суперсила, а вместе они — команда», в тексте упомянут фильм «Мстители: Доктор Дум», который выходит в кинотеатрах с 7 января. Наблюдение: оператор привязывает семейный тариф к ожидаемой кинопремьере — похоже на совместную промо-кампанию с прокатом, рассчитанную на семьи с подростками.",
+  "uz": "activ (Kcell) sahifasi qozoq tilida «Oilaviy» tarifni superqahramonlar jamoasi obrazi orqali targʻib qilmoqda: «har bir qahramonning oʻz superkuchi bor, birgalikda esa ular — jamoa», matnda 7-yanvardan kinoteatrlarda chiqadigan «Qasoskorlar: Doktor Dum» filmi tilga olingan. Kuzatuv: operator oilaviy tarifni kutilayotgan kino premyerasiga bogʻlaydi — oʻsmirli oilalarga moʻljallangan prokat bilan qoʻshma promo-kampaniyaga oʻxshaydi.",
+  "en": "The activ (Kcell) page promotes its “Family” plan in Kazakh through a superhero-team image: “every hero has a superpower, but together they’re a team”, mentioning “Avengers: Doomsday”, in cinemas from 7 January. Observation: the operator ties the family plan to an anticipated film release — it looks like a co-promotion with the distributor, aimed at families with teenagers."
+ },
  "ads": [
   "1671356487813037"
  ],

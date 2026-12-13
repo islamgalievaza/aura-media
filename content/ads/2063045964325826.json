@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-10",
- "analysis": null,
+ "analysis": {
+  "ru": "Halyk Bank с сентября объясняет самозанятым на казахском и русском: обязательные соцплатежи считаются от дохода, а расходы на материалы и аренду не учитываются; платить можно в Halyk SuperApp по пути «Платежи → Государственные платежи → Самозанятые». Наблюдение: банк использует рекламу как короткую инструкцию по налоговому вопросу и тем самым приводит новую аудиторию самозанятых в своё приложение.",
+  "uz": "Halyk Bank sentyabrdan beri oʻzini oʻzi band qilganlarga qozoq va rus tillarida tushuntiradi: majburiy ijtimoiy toʻlovlar daromaddan hisoblanadi, materiallar va ijara xarajatlari hisobga olinmaydi; Halyk SuperApp’da «Toʻlovlar → Davlat toʻlovlari → Oʻzini oʻzi band qilganlar» yoʻli orqali toʻlash mumkin. Kuzatuv: bank reklamadan soliq masalasi boʻyicha qisqa yoʻriqnoma sifatida foydalanadi va shu orqali oʻzini oʻzi band qilganlarning yangi auditoriyasini ilovasiga olib keladi.",
+  "en": "Since September Halyk Bank has been explaining to the self-employed, in Kazakh and Russian, that mandatory social payments are calculated on income, with costs for materials and rent not deducted; they can be paid in Halyk SuperApp via “Payments → Government payments → Self-employed”. Observation: the bank uses the ad as a short guide to a tax question, bringing a new self-employed audience into its app."
+ },
  "ads": [
   "28625672513712447"
  ],

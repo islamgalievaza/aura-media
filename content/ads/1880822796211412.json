@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@clickuz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Узбекская версия той же кампании Click, тоже с августа: «Все коммунальные платежи — в телефоне. Скачайте Click SuperApp сейчас», ссылка ведёт в App Store. Наблюдение: приложение разводит версии по языку и платформе — русская на Android, узбекская на iPhone, — сохраняя один и тот же простой аргумент.",
+  "uz": "Oʻsha Click kampaniyasining oʻzbekcha versiyasi, u ham avgustdan: «Barcha kommunal toʻlovlar telefonda. Click SuperApp’ni hozir yuklab oling», havola App Store’ga olib boradi. Kuzatuv: ilova versiyalarni til va platforma boʻyicha ajratadi — ruschasi Android’da, oʻzbekchasi iPhone’da — bir xil oddiy dalilni saqlagan holda.",
+  "en": "The Uzbek version of the same Click campaign, also since August: “All utility payments on your phone. Download Click SuperApp now”, linking to the App Store. Observation: the app splits versions by language and platform — Russian on Android, Uzbek on iPhone — while keeping the same simple argument."
+ },
  "ads": [
   "2076355299939912"
  ],

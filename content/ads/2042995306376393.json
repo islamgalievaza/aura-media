@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": null,
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline KG на кыргызском предлагает тариф «Безлимит Pro Max» за 330 сомов вместо зачёркнутых 500 на 30 дней: безлимитный интернет и раздача Wi-Fi, 50 каналов в «Укмуш ТВ», 150 минут на другие сети. Наблюдение: зачёркнутая цена прямо в тексте и подключение eSIM через приложение рассчитаны на тех, кто готов сменить оператора, не заходя в офис.",
+  "uz": "Beeline KG qirgʻiz tilida 30 kunlik «Bezlimit Pro Max» tarifini chizib tashlangan 500 oʻrniga 330 somga taklif qiladi: cheksiz internet va Wi-Fi tarqatish, «Ukmush TV»da 50 ta kanal, boshqa tarmoqlarga 150 daqiqa. Kuzatuv: matnning oʻzida chizilgan narx va ilova orqali eSIM ulash ofisga bormasdan operatorni almashtirishga tayyorlarga moʻljallangan.",
+  "en": "Beeline KG offers in Kyrgyz the 30-day “Unlimited Pro Max” plan for 330 som instead of a struck-through 500: unlimited data and Wi-Fi sharing, 50 channels in Ukmush TV and 150 minutes to other networks. Observation: the crossed-out price in the copy and eSIM activation via the app target people ready to switch operators without visiting a store."
+ },
  "ads": [
   "1175571255173127"
  ],

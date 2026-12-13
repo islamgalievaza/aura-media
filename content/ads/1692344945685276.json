@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Korzinka зовёт обновить приложение Korzinka Plus: к 30-летию сети в нём собрана история покупок каждого клиента, а за просмотр итогов дают промокод на доставку. Наблюдение: ритейлер использует юбилей и персональные «итоги» в духе годовых подборок стримингов, чтобы вернуть людей в приложение; ссылка ведёт через трекер установок.",
+  "uz": "Korzinka Korzinka Plus ilovasini yangilashga chaqiradi: tarmoqning 30 yilligi munosabati bilan unda har bir mijozning xaridlar tarixi toʻplangan, natijalarni koʻrgani uchun esa yetkazib berishga promokod beriladi. Kuzatuv: riteyler odamlarni ilovaga qaytarish uchun yubiley va striming servislarining yillik toʻplamlari ruhidagi shaxsiy «yakunlar»dan foydalanmoqda; havola oʻrnatishlar trekeri orqali oʻtadi.",
+  "en": "Korzinka invites customers to update the Korzinka Plus app: for the chain’s 30th anniversary it has compiled each customer’s purchase history, and viewing the results earns a delivery promo code. Observation: the retailer uses the anniversary and personal “year in review”-style results, like streaming services do, to bring people back to the app; the link goes through an install tracker."
+ },
  "ads": [
   "2230189721269816"
  ],

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@uzum.market",
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Объявление Uzum Market с июля написано от первого лица, как личный дневник: автор делится примерным расчётом расходов на открытие пункта выдачи заказов и зовёт подписаться, чтобы следить за его опытом. Наблюдение: маркетплейс набирает партнёров для ПВЗ через формат «история обычного человека», который выглядит как пользовательский контент, а не как вакансия.",
+  "uz": "Uzum Market’ning iyuldan beri efirdagi eʼloni shaxsiy kundalik kabi birinchi shaxsdan yozilgan: muallif buyurtmalarni berish punktini ochish xarajatlarining taxminiy hisobini baham koʻradi va tajribasini kuzatish uchun obuna boʻlishga chaqiradi. Kuzatuv: marketpleys BTP uchun hamkorlarni vakansiya emas, foydalanuvchi kontentiga oʻxshagan «oddiy odam hikoyasi» formati orqali yigʻmoqda.",
+  "en": "Running since July, this Uzum Market ad is written in the first person like a personal diary: the author shares a rough estimate of the costs of opening an order pick-up point and invites people to follow along. Observation: the marketplace recruits pick-up point partners through an “ordinary person’s story” format that looks like user content rather than a job ad."
+ },
  "ads": [
   "2070489537200493"
  ],
