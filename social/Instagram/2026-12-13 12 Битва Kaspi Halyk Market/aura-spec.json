@@ -1,0 +1,149 @@
+{
+ "mood": "fashion",
+ "tempo": 1.08,
+ "cap_fix": {
+  "телеграм-канале": "Телеграм-канале"
+ },
+ "segments": [
+  {
+   "voice": "voice/dayana-1.mp3",
+   "shots": [
+    {
+     "image": "img/battle-vs2.jpg",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Битва реклам · Казахстан"
+      },
+      {
+       "k": "big",
+       "text": "Кот *или* кружка",
+       "size": 80
+      },
+      {
+       "k": "sub",
+       "text": "Kaspi.kz против Halyk Market"
+      }
+     ],
+     "duo": false
+    },
+    {
+     "from": "в",
+     "image": "img/xCVjkectUCw_maxres1.jpg",
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Kaspi.kz · новогодний ролик"
+      },
+      {
+       "k": "big",
+       "text": "Ставка на *уют*",
+       "size": 80
+      },
+      {
+       "k": "sub",
+       "text": "снежный шар, ёлка и рыжий кот"
+      }
+     ]
+    },
+    {
+     "from": "скидки",
+     "image": "img/xCVjkectUCw_maxres3.jpg",
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Kaspi.kz · 11–31 декабря"
+      },
+      {
+       "k": "big",
+       "text": "до *50%*",
+       "size": 80
+      },
+      {
+       "k": "sub",
+       "text": "бонусы до 15% · рассрочка 0·0·24"
+      },
+      {
+       "k": "src",
+       "text": "Видео: YouTube Kaspi.kz"
+      }
+     ]
+    },
+    {
+     "from": "во",
+     "image": "img/halyk_maxres1_v.jpg",
+     "fit": "frame",
+     "pos": "right",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Halyk Market"
+      },
+      {
+       "k": "big",
+       "text": "Ставка на *юмор*",
+       "size": 72
+      },
+      {
+       "k": "sub",
+       "text": "«О, кружка! Спасибо, мило»"
+      }
+     ]
+    },
+    {
+     "from": "подарки",
+     "image": "img/halyk_maxres3_v.jpg",
+     "fit": "frame",
+     "pos": "right",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Halyk Market · до 31.12"
+      },
+      {
+       "k": "big",
+       "text": "до *70%*",
+       "size": 80
+      },
+      {
+       "k": "sub",
+       "text": "и до 30 000 бонусов с картой Halyk"
+      },
+      {
+       "k": "src",
+       "text": "Видео: YouTube Halyk Market"
+      }
+     ]
+    },
+    {
+     "from": "чей",
+     "type": "field",
+     "color": "blue",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Битва реклам · Kaspi.kz или Halyk Market"
+      },
+      {
+       "k": "big",
+       "text": "Чей *лучше*?",
+       "size": 80
+      },
+      {
+       "k": "sub",
+       "text": "Пишите в комментариях"
+      }
+     ]
+    },
+    {
+     "from": "а#2",
+     "type": "pack"
+    }
+   ]
+  }
+ ]
+}
