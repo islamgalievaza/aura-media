@@ -1,0 +1,38 @@
+{
+ "mood": "news",
+ "tempo": 1.0,
+ "cap_fix": {"телеграм-канале": "Телеграм-канале"},
+ "segments": [
+  {"voice": "voice/dayana-1.mp3", "voice_delay": 0.2, "shots": [
+   {"image": "img/XyZ2jdAej2A_oar1.jpg", "fit": "frame", "pos": "right", "text": [
+     {"k": "rub", "text": "Бренды на волне · Таджикистан"},
+     {"k": "big", "text": "Возьмите *жвачку*", "size": 80},
+     {"k": "sub", "text": "банк ответил на эту фразу копилкой"}]},
+   {"from": "один", "image": "img/XyZ2jdAej2A_oardefault.jpg", "fit": "frame", "pos": "right", "text": [
+     {"k": "rub", "text": "Банк Эсхата · новый ролик"},
+     {"k": "big", "text": "Сдача в *копилку*", "size": 80},
+     {"k": "src", "text": "Видео: YouTube Эсхата, 14.12.2026"}]},
+   {"from": "главная", "type": "field", "color": "shade", "text": [
+     {"k": "rub", "text": "Бренды на волне"},
+     {"k": "big", "text": "Главное — *в конце*"}]},
+   {"from": "покупка", "image": "img/XyZ2jdAej2A_oardefault.jpg", "fit": "frame", "pos": "right", "text": [
+     {"k": "rub", "text": "Покупка в магазине"},
+     {"k": "big", "text": "*20* сомони", "size": 80},
+     {"k": "sub", "text": "вместо 18,60 — сумма округляется"},
+     {"k": "src", "text": "Видео: YouTube Эсхата"}]},
+   {"from": "поэтому", "image": "img/XyZ2jdAej2A_oardefault.jpg", "fit": "frame", "pos": "right", "text": [
+     {"k": "rub", "text": "Вместо жвачки"},
+     {"k": "big", "text": "*+1,40* сомони", "size": 80},
+     {"k": "sub", "text": "сами уходят в накопления"},
+     {"k": "src", "text": "Видео: YouTube Эсхата"}]},
+   {"from": "функция", "image": "img/XyZ2jdAej2A_oar3.jpg", "fit": "frame", "pos": "right", "text": [
+     {"k": "rub", "text": "Функция"},
+     {"k": "big", "text": "*Накопилка*", "size": 80},
+     {"k": "sub", "text": "включается в приложении «Эсхата Онлайн»"}]},
+   {"from": "и", "image": "img/XyZ2jdAej2A_oar1.jpg", "duo": true, "text": [
+     {"k": "rub", "text": "Главная мысль ролика"},
+     {"k": "big", "text": "Капля за каплей — *река*"}]},
+   {"from": "а", "type": "pack"}
+  ]}
+ ]
+}
