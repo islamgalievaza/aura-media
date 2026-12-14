@@ -1,0 +1,40 @@
+{
+ "path": "content/novosti/byyd-multichoice-kazahstan.json",
+ "content": {
+  "title": "BYYD запустила в Казахстане формат Multichoice: в одном объявлении — кнопки нескольких магазинов",
+  "dek": "Пользователь сам выбирает, где купить: в магазине бренда, на маркетплейсе или в сервисе доставки. Формат работает в интерактивном баннере и в видео, а статистика показывает клики по каждой площадке.",
+  "rubric": "Digital",
+  "tags": [
+   "мобильная реклама",
+   "форматы",
+   "ритейл"
+  ],
+  "brands": [
+   "BYYD"
+  ],
+  "country": "Казахстан",
+  "date": "2026-12-14",
+  "sources": [
+   "https://tribune.kz/odin-kreativ-neskolko-ploshhadok-byyd-zapuskaet-novyj-format-multichoice-v-kazahstane/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "byyd-multichoice-kazahstan",
+   "content": {
+    "title": "BYYD Qozog‘istonda Multichoice formatini ishga tushirdi: bitta reklamada bir nechta do‘kon tugmasi",
+    "dek": "Foydalanuvchi qayerdan xarid qilishni o‘zi tanlaydi: brend do‘koni, marketpleys yoki yetkazib berish xizmati. Format interaktiv banner va videoda ishlaydi, statistika esa har bir maydoncha bo‘yicha kliklarni ko‘rsatadi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "byyd-multichoice-kazahstan",
+   "content": {
+    "title": "BYYD launches Multichoice ad format in Kazakhstan: one ad, buttons for several stores",
+    "dek": "Users choose where to buy: the brand’s own store, a marketplace or a delivery service. The format runs as an interactive banner or video, and reporting shows clicks for each destination."
+   }
+  }
+ },
+ "note": "Новость рынка. После согласования: положить content и переводы, обложку — tools/make_covers.py, затем tools/images.py."
+}
