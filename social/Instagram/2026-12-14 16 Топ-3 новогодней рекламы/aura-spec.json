@@ -1,0 +1,377 @@
+{
+ "mood": "news",
+ "tempo": 1.08,
+ "cap_fix": {
+  "Ютюбе": "YouTube",
+  "Каспи": "Kaspi",
+  "Форте": "Forte",
+  "Банк": "Bank",
+  "Магнум": "Magnum",
+  "телеграм-канале": "Телеграм-канале"
+ },
+ "segments": [
+  {
+   "voice": "voice/dayana-1.mp3",
+   "shots": [
+    {
+     "video": "~/Documents/aura-media-video-cache/xCVjkectUCw.mp4",
+     "start": 21.55,
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Топ новогодней рекламы · Центральная Азия"
+      },
+      {
+       "k": "big",
+       "text": "*1,2 млн* за 3 дня",
+       "size": 80
+      },
+      {
+       "k": "sub",
+       "text": "новогодняя реклама Kaspi.kz"
+      },
+      {
+       "k": "src",
+       "text": "YouTube Kaspi.kz · просмотры на 14.12.2026"
+      }
+     ]
+    },
+    {
+     "from": "за",
+     "video": "~/Documents/aura-media-video-cache/xCVjkectUCw.mp4",
+     "start": 7.6,
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Топ новогодней рекламы · Центральная Азия"
+      },
+      {
+       "k": "big",
+       "text": "*1,2 млн* за 3 дня",
+       "size": 80
+      },
+      {
+       "k": "sub",
+       "text": "новогодняя реклама Kaspi.kz"
+      },
+      {
+       "k": "src",
+       "text": "YouTube Kaspi.kz · просмотры на 14.12.2026"
+      }
+     ]
+    },
+    {
+     "from": "и",
+     "video": "~/Documents/aura-media-video-cache/xCVjkectUCw.mp4",
+     "start": 27.3,
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Топ новогодней рекламы · Центральная Азия"
+      },
+      {
+       "k": "big",
+       "text": "*1,2 млн* за 3 дня",
+       "size": 80
+      },
+      {
+       "k": "sub",
+       "text": "и это только 2-е место"
+      },
+      {
+       "k": "src",
+       "text": "YouTube Kaspi.kz · просмотры на 14.12.2026"
+      }
+     ]
+    },
+    {
+     "from": "первое",
+     "video": "~/Documents/aura-media-video-cache/xCVjkectUCw.mp4",
+     "start": 18.2,
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Топ-3 · Центральная Азия"
+      },
+      {
+       "k": "big",
+       "text": "Первое — *не банк*",
+       "size": 80
+      },
+      {
+       "k": "sub",
+       "text": "кто обошёл Kaspi — в конце"
+      }
+     ]
+    },
+    {
+     "from": "топ-3",
+     "type": "field",
+     "color": "blue",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Как считали"
+      },
+      {
+       "k": "big",
+       "text": "*Топ-3*",
+       "size": 84
+      },
+      {
+       "k": "sub",
+       "text": "новогодняя реклама брендов Центральной Азии на YouTube"
+      },
+      {
+       "k": "sub",
+       "text": "один бренд — один самый просматриваемый ролик",
+       "at": "центральной"
+      },
+      {
+       "k": "src",
+       "text": "YouTube-каналы брендов · просмотры на 14.12.2026"
+      }
+     ]
+    },
+    {
+     "from": "третье",
+     "video": "~/Documents/aura-media-video-cache/e_KUjOnBALc.mp4",
+     "start": 3.0,
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "3 место · Казахстан"
+      },
+      {
+       "k": "big",
+       "text": "*679* тыс.",
+       "size": 84
+      },
+      {
+       "k": "sub",
+       "text": "ForteBank · просмотров на YouTube"
+      },
+      {
+       "k": "src",
+       "text": "YouTube Forte Bank · на 14.12.2026"
+      }
+     ]
+    },
+    {
+     "from": "13",
+     "video": "~/Documents/aura-media-video-cache/e_KUjOnBALc.mp4",
+     "start": 6.3,
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "3 место · Казахстан"
+      },
+      {
+       "k": "big",
+       "text": "*679* тыс.",
+       "size": 84
+      },
+      {
+       "k": "sub",
+       "text": "13 секунд: подарки и бонусы до 20%"
+      },
+      {
+       "k": "src",
+       "text": "YouTube Forte Bank · на 14.12.2026"
+      }
+     ]
+    },
+    {
+     "from": "второе#2",
+     "video": "~/Documents/aura-media-video-cache/xCVjkectUCw.mp4",
+     "start": 12.0,
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "2 место · Казахстан"
+      },
+      {
+       "k": "big",
+       "text": "*1,23* млн",
+       "size": 84
+      },
+      {
+       "k": "sub",
+       "text": "Kaspi.kz · «Новогодняя акция»"
+      },
+      {
+       "k": "src",
+       "text": "YouTube Kaspi.kz · просмотры на 14.12.2026"
+      }
+     ]
+    },
+    {
+     "from": "кот",
+     "video": "~/Documents/aura-media-video-cache/xCVjkectUCw.mp4",
+     "start": 21.9,
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "2 место · Казахстан"
+      },
+      {
+       "k": "big",
+       "text": "*1,23* млн",
+       "size": 84
+      },
+      {
+       "k": "sub",
+       "text": "кот в красной коробке"
+      },
+      {
+       "k": "src",
+       "text": "YouTube Kaspi.kz · просмотры на 14.12.2026"
+      }
+     ]
+    },
+    {
+     "from": "скидки",
+     "video": "~/Documents/aura-media-video-cache/xCVjkectUCw.mp4",
+     "start": 27.6,
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "2 место · Казахстан"
+      },
+      {
+       "k": "big",
+       "text": "*1,23* млн",
+       "size": 84
+      },
+      {
+       "k": "sub",
+       "text": "скидки до 31 декабря"
+      },
+      {
+       "k": "src",
+       "text": "YouTube Kaspi.kz · просмотры на 14.12.2026"
+      }
+     ]
+    },
+    {
+     "from": "первое#2",
+     "video": "~/Documents/aura-media-video-cache/grbe79-cyl8-canvas.mp4",
+     "start": 0.0,
+     "text": [
+      {
+       "k": "rub",
+       "text": "1 место · Казахстан"
+      },
+      {
+       "k": "big",
+       "text": "*Magnum*",
+       "size": 84
+      },
+      {
+       "k": "sub",
+       "text": "супермаркеты · акция «Колесо подарков»"
+      }
+     ],
+     "grad": false
+    },
+    {
+     "from": "миллион#2",
+     "video": "~/Documents/aura-media-video-cache/grbe79-cyl8-canvas.mp4",
+     "start": 6.8,
+     "text": [
+      {
+       "k": "rub",
+       "text": "1 место · Казахстан"
+      },
+      {
+       "k": "big",
+       "text": "*1,66* млн",
+       "size": 84
+      },
+      {
+       "k": "sub",
+       "text": "просмотров у ролика Magnum"
+      },
+      {
+       "k": "src",
+       "text": "YouTube Magnum · на 14.12.2026"
+      }
+     ],
+     "grad": false
+    },
+    {
+     "from": "в#2",
+     "video": "~/Documents/aura-media-video-cache/grbe79-cyl8-canvas.mp4",
+     "start": 2.6,
+     "text": [
+      {
+       "k": "rub",
+       "text": "1 место · Казахстан"
+      },
+      {
+       "k": "big",
+       "text": "*0* людей",
+       "size": 84
+      },
+      {
+       "k": "sub",
+       "text": "только чек и колесо подарков"
+      }
+     ],
+     "grad": false
+    },
+    {
+     "from": "вся",
+     "type": "field",
+     "color": "blue",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Итог"
+      },
+      {
+       "k": "big",
+       "text": "Вся *тройка*",
+       "size": 84
+      },
+      {
+       "k": "sub",
+       "text": "из Казахстана"
+      },
+      {
+       "k": "sub",
+       "text": "с 4-го места — меньше 2 тысяч просмотров"
+      },
+      {
+       "k": "src",
+       "text": "YouTube · просмотры на 14.12.2026 · один бренд — один ролик"
+      }
+     ]
+    },
+    {
+     "from": "а",
+     "type": "pack"
+    }
+   ]
+  }
+ ],
+ "cap_top": 1330
+}
