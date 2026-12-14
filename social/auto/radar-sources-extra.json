@@ -866,5 +866,33 @@
   "kind": "brand",
   "brand": "Coca-Cola",
   "country": "Таджикистан"
+ },
+ {
+  "name": "Ishonchuz",
+  "id": "UC3pU-Mb8rUvqQ-qLAI2ZDlQ",
+  "kind": "brand",
+  "brand": "Ishonch",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Trastbank",
+  "id": "UCUuj66Kzmu28q6LrMAKqq2g",
+  "kind": "brand",
+  "brand": "Trastbank",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "MARWIN Family Shop",
+  "id": "UCVztF6nuSqJellLO7Ilnx9w",
+  "kind": "brand",
+  "brand": "Marwin",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Allur",
+  "id": "UCujJIhGp3An8F6S2j70TLxg",
+  "kind": "brand",
+  "brand": "Allur",
+  "country": "Казахстан"
  }
 ]
