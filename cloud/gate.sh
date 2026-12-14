@@ -5,7 +5,8 @@
 cd "$(dirname "$0")/.."
 T=$(TZ=Asia/Tashkent date +%F)
 # 14.12.2026 Азамат: ролики Aura (Reels и Shorts) остановлены — не делать, пока он не скажет включить. Telegram, Threads и статьи идут как раньше.
-case "$1" in aura-shorts-*) echo "ролики Aura остановлены 14.12 по решению Азамата"; exit 3 ;; esac
+# 14.12.2026 позже: Threads и ответы на комментарии тоже остановлены.
+case "$1" in aura-shorts-*|aura-threads|aura-comments) echo "$1 остановлено 14.12 по решению Азамата"; exit 3 ;; esac
 case "$1" in
   rolik-dnya)   [ -f "social/auto/video-day/$T/post.json" ] && { echo "Ролик дня $T уже сделан"; exit 3; } ;;
   karusel)      grep -q "\"date\": *\"$T\"" social/auto/ig-done.json && { echo "Карусель $T уже есть"; exit 3; } ;;
