@@ -116,7 +116,7 @@ function screen(s, k) {
     h('div', { position: 'absolute', left: P, right: P, top: Math.round(H * 0.125), flexDirection: 'column' },
       h('div', { fontSize: z(76), fontWeight: 600, letterSpacing: -2, lineHeight: 1, marginBottom: z(40) }, s.title),
       ...s.items.map((it, i) => h('div', { alignItems: 'center', gap: z(28), borderTop: '2px solid rgba(255,255,255,0.85)', padding: `${z(28)}px 0` },
-        h('div', { fontSize: z(40), fontWeight: 600, width: z(64), color: 'rgba(255,255,255,0.6)' }, String(i + 1).padStart(2, '0')),
+        h('div', { fontSize: z(40), fontWeight: 600, width: z(64), color: 'rgba(255,255,255,0.6)' }, String(i + (s.start || 1)).padStart(2, '0')),
         { type: 'img', props: { src: img64(path.resolve(base, it.image)), width: z(240), height: z(160), style: { width: z(240), height: z(160), objectFit: 'cover', borderRadius: 4 } } },
         h('div', { flexDirection: 'column', flex: 1 }, h('div', { fontSize: z(40), fontWeight: 600, letterSpacing: -0.5, lineHeight: 1.1 }, it.title),
           h('div', { fontSize: z(25), color: 'rgba(255,255,255,0.7)', marginTop: z(6) }, it.sub || ''))))),

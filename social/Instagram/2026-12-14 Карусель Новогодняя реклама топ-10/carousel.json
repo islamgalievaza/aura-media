@@ -1,0 +1,111 @@
+{
+ "out": "slides",
+ "slides": [
+  {
+   "type": "duo",
+   "image": "xCVjkectUCw_maxres1.jpg",
+   "pos": "58% 50%",
+   "rubric": "Рейтинг · Центральная Азия",
+   "title": "Новогодняя реклама: *топ-10* по просмотрам",
+   "sub": "YouTube-каналы брендов · данные на 14 декабря 2026"
+  },
+  {
+   "type": "duo",
+   "image": "Bs8wMYwyFb4_maxres3.jpg",
+   "pos": "50% 40%",
+   "rubric": "1 место · Казахстан",
+   "title": "Magnum: *1,66 млн* просмотров",
+   "sub": "«Колесо подарков»: код из чека от 3 000 тенге"
+  },
+  {
+   "type": "duo",
+   "image": "xCVjkectUCw_maxres3.jpg",
+   "pos": "85% 50%",
+   "rubric": "2 место · Казахстан",
+   "title": "Kaspi.kz: *1,23 млн* просмотров",
+   "sub": "«Новогодняя акция» · кот в подарочной коробке"
+  },
+  {
+   "type": "duo",
+   "image": "forte_crop.png",
+   "pos": "50% 50%",
+   "rubric": "3 место · Казахстан",
+   "title": "ForteBank: *679 тыс.* просмотров",
+   "sub": "покупки от 100 тенге, бонусы до 20%"
+  },
+  {
+   "type": "list",
+   "label": "Места 4–7",
+   "title": "Дальше — тысячи",
+   "start": 4,
+   "note": "просмотры YouTube на 14.12.2026 · самый просматриваемый ролик бренда",
+   "items": [
+    {
+     "image": "PsobxWICu_4_maxresdefault.jpg",
+     "title": "Ucell — 1 937",
+     "sub": "Узбекистан · акция «Omadli Yil»"
+    },
+    {
+     "image": "9y9LmudR4K0_maxresdefault.jpg",
+     "title": "Биосфера — 1 338",
+     "sub": "Казахстан · новогодние подарки «Мини Вини»"
+    },
+    {
+     "image": "4ox-hgUk4Ek_maxres1.jpg",
+     "title": "Эсхата Банк — 1 332",
+     "sub": "Таджикистан · кредит к празднику"
+    },
+    {
+     "image": "M7ycV1UJWYQ_maxres1.jpg",
+     "title": "EVOS — 750",
+     "sub": "Узбекистан · «В новый год с новыми вкусами»"
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "label": "Места 8–11",
+   "title": "Места 8–11",
+   "start": 8,
+   "note": "просмотры YouTube на 14.12.2026 · самый просматриваемый ролик бренда",
+   "items": [
+    {
+     "image": "XOoKYnGCI5U_maxres1.jpg",
+     "title": "Yandex Go — 748",
+     "sub": "Узбекистан · адвент-календарь"
+    },
+    {
+     "image": "r0gUH34Br7M_maxresdefault.jpg",
+     "title": "Bereke Bank — 554",
+     "sub": "Казахстан · подарки в рассрочку"
+    },
+    {
+     "image": "nJ-bkUev764_maxresdefault.jpg",
+     "title": "Halyk Market — 195",
+     "sub": "Казахстан · «ХО-ХО-СКИДКИ»"
+    },
+    {
+     "image": "lSR0F6b4D8k_maxresdefault.jpg",
+     "title": "Avangard Style — 173",
+     "sub": "Кыргызстан · новогодняя открытка застройщика"
+    }
+   ]
+  },
+  {
+   "type": "duo",
+   "image": "XOoKYnGCI5U_maxres1.jpg",
+   "pos": "50% 40%",
+   "rubric": "Как считали",
+   "title": "Берём *один* ролик бренда — самый просматриваемый",
+   "sub": "ролики с 1 ноября · YouTube · цифры на 14.12.2026"
+  },
+  {
+   "type": "duo",
+   "image": "xCVjkectUCw_maxres2.jpg",
+   "pos": "62% 30%",
+   "rubric": "Полный список",
+   "title": "Пиши *РЕЙТИНГ* — пришлём полный список",
+   "sub": "в комментариях · сохрани, чтобы не потерять"
+  }
+ ]
+}
