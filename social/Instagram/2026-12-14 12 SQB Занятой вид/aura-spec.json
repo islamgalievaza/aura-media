@@ -1,0 +1,35 @@
+{
+ "mood": "cinema",
+ "tempo": 1.0,
+ "cap_fix": {"телеграм-канале": "Телеграм-канале", "Эс-кью-би": "SQB", "эйч-ар": "HR"},
+ "segments": [
+  {
+   "voice": "voice/dayana-1.mp3",
+   "shots": [
+    {"image": "img/Gw9Cz0eZiug_maxresdefault_v.jpg", "fit": "frame", "pos": "right", "text": [
+      {"k": "rub", "text": "Ролик дня · Узбекистан"},
+      {"k": "big", "text": "Как выглядеть *занятым*", "size": 80},
+      {"k": "sub", "text": "банк SQB · новый шортс"}]},
+    {"from": "просто", "image": "img/Gw9Cz0eZiug_maxres1_v.jpg", "fit": "frame", "pos": "right", "text": [
+      {"k": "rub", "text": "Ответ банка"},
+      {"k": "big", "text": "Ходи *быстрее*", "size": 80},
+      {"k": "sub", "text": "«Shunchaki tez-tez yur» — так в самом ролике"},
+      {"k": "src", "text": "Видео: YouTube SQBUZ"}]},
+    {"from": "сотрудница", "image": "img/Gw9Cz0eZiug_maxres2_v.jpg", "fit": "frame", "pos": "right", "text": [
+      {"k": "rub", "text": "Приём"},
+      {"k": "big", "text": "*Темп* вместо дел", "size": 80},
+      {"k": "sub", "text": "папка в руках, ресепшн, коридор"}]},
+    {"from": "дальше", "image": "img/Gw9Cz0eZiug_maxres3_v.jpg", "fit": "frame", "pos": "right", "text": [
+      {"k": "rub", "text": "SQB · HR"},
+      {"k": "big", "text": "Свой *офис*", "size": 80},
+      {"k": "sub", "text": "снято в офисе с логотипом SQB"},
+      {"k": "src", "text": "Видео: YouTube SQBUZ"}]},
+    {"from": "шутит", "type": "field", "color": "blue", "text": [
+      {"k": "rub", "text": "Вывод"},
+      {"k": "big", "text": "Шутка о *себе*"},
+      {"k": "sub", "text": "банк смеётся над офисной привычкой — и показывает себя работодателем"}]},
+    {"from": "а", "type": "pack"}
+   ]
+  }
+ ]
+}
