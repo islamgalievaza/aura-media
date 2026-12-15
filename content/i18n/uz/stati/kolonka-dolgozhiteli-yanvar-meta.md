@@ -1,0 +1,17 @@
+---
+title: "1-yanvarda yangi yil reklamasi yoʻqoladi. Brendlar yozdan beri oʻchirmagani qoladi"
+dek: "Meta reklama kutubxonasini kuzatishning ikkinchi haftasi: dekabr aksiyalari har uch kunda bir-birini almashtiradi, eng uzoq kampaniyalar esa bayram haqida umuman gapirmaydi."
+word: "Aksiya tugaydi,<br><i>ilova qoladi</i>"
+query: "yangi yildan keyin instagram reklamasi markaziy osiyo"
+---
+<p>Bir hafta oldin dekabrda Markaziy Osiyo brendlari Instagramda chegirmani emas, toʻlash usulini sotayotgani haqida yozgandim. Kuzatishning ikkinchi haftasida manzara toʻliqroq boʻldi va menimcha, undagi asosiy narsa — brendlar nimani ishga tushirayotgani emas, balki nimani oʻchirmayotgani.</p>
+<h2>Dekabr — qisqa aksiyalar estafetasi</h2>
+<p>Ritmga qarang. Alif «Alif Juma»ni «Faqat 15-dekabrgacha» muddati bilan boshladi. Korzinka 11-dekabrdan beri toʻrtinchi kun ketma-ket bitta goʻsht aksiyasini aylantirmoqda va endi «chegirmalar davom etmoqda» deb yozmoqda. Freedom har kuni bir xil «−3 500 ₸» sarlavhasida restoran nomini almashtiradi, Freedom Travel esa aviachiptalarga «−10 000 ₸» ga oʻtdi. Kaspi.kz uch kunda tovar toʻplamlarini kurtkalar va uggilardan sirgʻa, kosmetika va servizlarga — yaʼni «qish uchun oʻzimga»dan «archa tagiga sovgʻa»ga siljitdi. MBANK texnikaga chegirmadan soʻng «16% li Yangi yil depoziti»ni chiqardi.</p>
+<p>Bu mavsum bilan normal va toʻgʻri ishlash. Ammo bu eʼlonlarning barchasida bitta umumiy jihat bor: ularning tugash sanasi bor.</p>
+<h2>Parallel ravishda boshqa reklama ham bor</h2>
+<p>Bugun biz <a href="/uz/stati/dolgozhiteli-reklama-meta-instagram-2026/">uzoq yashovchi reklama tahlilini</a> eʼlon qildik: 12-dekabr holatiga 220 ta faol kampaniya 90 kundan ortiq, 107 tasi yarim yildan ortiq ishlamoqda. Ularning birortasi ham Yangi yilni tilga olmaydi. Matni borlarning 60% i ilova haqida gapiradi, 56% ida «Oʻrnatish» tugmasi bor. Click fevraldan beri barcha kommunal toʻlovlar telefonda ekanini aytib kelmoqda. TBC Bank Uzbekistan apreldan beri tadbirkorlarga ularning banki ular qayerda boʻlsa, oʻsha yerda ekanini tushuntirmoqda. Kaspi.kz depozit eʼlonini 2025-yil iyuldan beri koʻrsatmoqda.</p>
+<p>Menimcha, mintaqamizda Meta reklamasining haqiqiy poydevori aynan shu. Yangi yil aksiyasi keskin oʻsish beradi, bitta kundalik vazifa — kommunal, maoshgacha oziq-ovqat, tarif qoldigʻi — haqidagi «zerikarli» reklama esa har kuni odamlarni ilovaga olib keladi va u yerda ularni aksiya kutib oladi.</p>
+<h2>Yanvar uchun prognozim</h2>
+<p>Bu tadqiqot emas, fikr. Yanvarning birinchi kunlarida bayram eʼlonlarining katta qismi toʻxtaydi va brendlarning Meta’dagi lentasi sezilarli darajada tinchlanadi. Shu fonda ilovalar haqidagi uzoq kampaniyalar uzluksiz ishlashda davom etadigan deyarli yagona narsa boʻlib qoladi. Bunday qatlami yoʻq brendlar yanvarni noldan boshlaydi va dekabrda choʻqqida boʻlgan eʼtiborni qaytadan sotib olishga majbur boʻladi.</p>
+<p>Shuning uchun hozir dekabr rejalarini yopayotgan marketologlarga maslahatim: qaysi aksiya ishlaganiga emas, balki yarim yil aylantirishdan uyalmaydigan reklamangiz bormi — shunga qarang. Bitta vazifa, bitta tushunarli foyda, ikki til — oʻzbek yoki qozoq va rus. Meta kutubxonasiga qaraganda, bozorning eng yirik oʻyinchilari bu tikishni allaqachon qilgan.</p>
+<p>Biz maʼlumotlarni har kuni kuzatishda davom etamiz va bu prognozni yanvarda tekshiramiz — men yozayotgan barcha eʼlonlarni <a href="/uz/vitrina/">Reklama vitrinasi</a>da ochish mumkin.</p>
