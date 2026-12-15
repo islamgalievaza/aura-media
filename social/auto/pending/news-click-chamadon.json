@@ -1,0 +1,40 @@
+{
+ "path": "content/novosti/click-chamadon-novogodnyaya-aktsiya.json",
+ "content": {
+  "title": "Click разыгрывает пять путешествий на двоих за переводы",
+  "dek": "Новогодняя акция Click Chamadon идёт в Click SuperApp с 14 декабря 2026 года по 31 января 2027 года: каждые полные 10 тысяч сумов в одном переводе дают один шанс. Победителей определят 4 февраля в прямом эфире на YouTube.",
+  "rubric": "Кампании",
+  "tags": [
+   "финтех",
+   "акции",
+   "Новый год"
+  ],
+  "brands": [
+   "Click"
+  ],
+  "country": "Узбекистан",
+  "date": "2026-12-15",
+  "sources": [
+   "https://www.spot.uz/ru/2026/12/15/click/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "click-chamadon-novogodnyaya-aktsiya",
+   "content": {
+    "title": "Click o‘tkazmalar uchun ikki kishilik beshta sayohatni o‘ynamoqda",
+    "dek": "Click Chamadon yangi yil aksiyasi Click SuperApp’da 2026-yil 14-dekabrdan 2027-yil 31-yanvargacha davom etadi: bitta o‘tkazmadagi har to‘liq 10 ming so‘m bitta imkoniyat beradi. G‘oliblar 4-fevral kuni YouTube’da jonli efirda aniqlanadi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "click-chamadon-novogodnyaya-aktsiya",
+   "content": {
+    "title": "Click is giving away five trips for two for money transfers",
+    "dek": "The Click Chamadon New Year promotion runs in Click SuperApp from 14 December 2026 to 31 January 2027: every full 10,000 sum in a single transfer gives one chance to win. Winners will be drawn on 4 February in a YouTube live stream."
+   }
+  }
+ },
+ "note": "Новость рынка. После согласования: положить content и переводы, обложку — tools/make_covers.py, затем tools/images.py."
+}

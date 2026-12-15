@@ -1,0 +1,48 @@
+{
+ "path": "content/novosti/epica-awards-2026-kazahstan-uzbekistan.json",
+ "content": {
+  "title": "Epica Awards 2026: у агентств Казахстана и Узбекистана 21 награда",
+  "dek": "Казахстан получил 17 наград, в том числе четыре золота, Узбекистан — четыре: серебро и три бронзы. Среди отмеченных работ — Humanity Chain для ForteBank, StarLinked Billboards для Beeline Kazakhstan, Watch Me If You Can для Texnomart и The Support Patyr для Korzinka.",
+  "rubric": "Фестивали",
+  "tags": [
+   "Epica Awards",
+   "награды",
+   "фестивали"
+  ],
+  "brands": [
+   "ForteBank",
+   "Beeline Kazakhstan",
+   "Yandex Kazakhstan",
+   "Texnomart",
+   "Korzinka",
+   "Kusto Home",
+   "Whiskas",
+   "Kotex",
+   "Phlebodia 600"
+  ],
+  "country": "Центральная Азия",
+  "date": "2026-12-15",
+  "sources": [
+   "https://tribune.kz/epica-awards-2026-kazahstan-i-uzbekistan-zavoevali-21-nagradu/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "epica-awards-2026-kazahstan-uzbekistan",
+   "content": {
+    "title": "Epica Awards 2026: Qozog‘iston va O‘zbekiston agentliklari 21 ta mukofot oldi",
+    "dek": "Qozog‘iston 17 ta mukofot, jumladan to‘rtta oltin, O‘zbekiston esa to‘rtta — bitta kumush va uchta bronza oldi. Taqdirlangan ishlar orasida ForteBank uchun Humanity Chain, Beeline Kazakhstan uchun StarLinked Billboards, Texnomart uchun Watch Me If You Can va Korzinka uchun The Support Patyr bor."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "epica-awards-2026-kazahstan-uzbekistan",
+   "content": {
+    "title": "Epica Awards 2026: agencies from Kazakhstan and Uzbekistan win 21 awards",
+    "dek": "Kazakhstan took 17 awards, including four golds, and Uzbekistan four: one silver and three bronzes. Winning work includes Humanity Chain for ForteBank, StarLinked Billboards for Beeline Kazakhstan, Watch Me If You Can for Texnomart and The Support Patyr for Korzinka."
+   }
+  }
+ },
+ "note": "Новость рынка. После согласования: положить content и переводы, обложку — tools/make_covers.py, затем tools/images.py."
+}
