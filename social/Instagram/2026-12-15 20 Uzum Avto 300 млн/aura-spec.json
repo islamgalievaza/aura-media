@@ -1,0 +1,194 @@
+{
+ "mood": "cinema",
+ "tempo": 1.0,
+ "cap_fix": {
+  "прием": "приём",
+  "Прием": "Приём",
+  "телеграм-канале": "Телеграм-канале"
+ },
+ "segments": [
+  {
+   "voice": "voice/dayana-1.mp3",
+   "shots": [
+    {
+     "video": "~/Documents/aura-media-video-cache/F9xsXWqHPYk.mp4",
+     "start": 22.6,
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Ролик дня · УЗБЕКИСТАН"
+      },
+      {
+       "k": "big",
+       "text": "*300* млн"
+      },
+      {
+       "k": "sub",
+       "text": "сумов за подержанную машину"
+      },
+      {
+       "k": "src",
+       "text": "Uzum Avto · акция «300 mln so‘mga avto»"
+      }
+     ]
+    },
+    {
+     "from": "Хозяин",
+     "video": "~/Documents/aura-media-video-cache/F9xsXWqHPYk.mp4",
+     "start": 0.5,
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Цена в объявлении"
+      },
+      {
+       "k": "big",
+       "text": "*98* млн"
+      },
+      {
+       "k": "sub",
+       "text": "Chevrolet Lacetti 2015 — сделка 4-й недели"
+      },
+      {
+       "k": "src",
+       "text": "Источник: orzu.uzumavto.uz/avto300"
+      }
+     ]
+    },
+    {
+     "from": "Это",
+     "video": "~/Documents/aura-media-video-cache/F9xsXWqHPYk.mp4",
+     "start": 5.0,
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Uzum Avto"
+      },
+      {
+       "k": "big",
+       "text": "Не *ошибка*"
+      },
+      {
+       "k": "sub",
+       "text": "а акция сервиса объявлений"
+      }
+     ]
+    },
+    {
+     "from": "Каждую",
+     "video": "~/Documents/aura-media-video-cache/F9xsXWqHPYk.mp4",
+     "start": 15.5,
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Как выбирают"
+      },
+      {
+       "k": "big",
+       "text": "*10* машин"
+      },
+      {
+       "k": "sub",
+       "text": "победитель — по последней цифре курса доллара ЦБ"
+      },
+      {
+       "k": "src",
+       "text": "Курс 12 147,71 → объявление №7 · orzu.uzumavto.uz"
+      }
+     ]
+    },
+    {
+     "from": "вот",
+     "video": "~/Documents/aura-media-video-cache/F9xsXWqHPYk.mp4",
+     "start": 8.0,
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Реклама"
+      },
+      {
+       "k": "big",
+       "text": "Как *сняли*"
+      },
+      {
+       "k": "sub",
+       "text": "агентство Buro Notfrom"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "clip": {
+    "video": "~/Documents/aura-media-video-cache/F9xsXWqHPYk.mp4",
+    "start": 17.5,
+    "end": 24.0,
+    "rub": "Uzum Avto · Узбекистан",
+    "title": "Махалля празднует сделку",
+    "credit": "Видео: Uzum Avto · Buro Notfrom"
+   }
+  },
+  {
+   "voice": "voice/dayana-2.mp3",
+   "shots": [
+    {
+     "video": "~/Documents/aura-media-video-cache/F9xsXWqHPYk.mp4",
+     "start": 33.0,
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Всего"
+      },
+      {
+       "k": "big",
+       "text": "*4* сделки"
+      },
+      {
+       "k": "sub",
+       "text": "по одной в неделю · заявки — до 6 декабря"
+      },
+      {
+       "k": "src",
+       "text": "Источник: правила акции, orzu.uzumavto.uz/avto300"
+      }
+     ]
+    },
+    {
+     "from": "Не",
+     "type": "field",
+     "color": "blue",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Приём"
+      },
+      {
+       "k": "big",
+       "text": "*Шанс*"
+      },
+      {
+       "k": "sub",
+       "text": "не скидка, а шанс продать машину намного дороже"
+      }
+     ]
+    },
+    {
+     "from": "разборы",
+     "type": "pack"
+    }
+   ]
+  }
+ ]
+}

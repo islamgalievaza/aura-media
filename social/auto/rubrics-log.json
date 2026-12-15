@@ -235,5 +235,16 @@
   "hook": "цифра",
   "hook_text": "To'rt yil oldin Uzum yo'q edi. Bugun u ikki milliard dollardan qimmat.",
   "order": ""
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "20",
+  "rubric": "day",
+  "short": "short-2026-12-15-20-uzum-avto-300-млн",
+  "topic": "Uzum Avto (Узбекистан): акция «300 млн сумов за авто» — Lacetti 2015 за 98 млн покупают за 300 млн, победителя выбирает цифра курса ЦБ; ролик Buro Notfrom, живая вырезка танца махалли",
+  "planned": "day",
+  "hook": "контраст",
+  "hook_text": "Узбекский сервис объявлений покупает подержанную машину за триста миллионов.",
+  "order": ""
  }
 ]
