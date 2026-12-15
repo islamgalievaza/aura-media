@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Uzum Tezkor через рекламу набирает автокурьеров: до 600 000 сум в день на своём автомобиле — Matiz, Spark, Nexia, Damas или любом другом. Приём — снятие барьеров списком: лицензия не нужна, форма и сумка бесплатно, бонусы, быстрое подключение; текст на узбекском и русском. Это не продажа товара, а найм — похоже, рассчитано на владельцев недорогих машин, ищущих подработку.",
+  "uz": "Uzum Tezkor reklama orqali avtokuryerlarni yollaydi: oʻz avtomobilingizda — Matiz, Spark, Nexia, Damas yoki boshqasida — kuniga 600 000 soʻmgacha. Usul — toʻsiqlarni roʻyxat bilan olib tashlash: litsenziya kerak emas, forma va sumka bepul, bonuslar, tez ulanish; matn oʻzbek va rus tillarida. Bu tovar sotuvi emas, balki ishga olish — koʻrinishidan, qoʻshimcha daromad izlayotgan arzon mashina egalariga moʻljallangan.",
+  "en": "Uzum Tezkor uses ads to recruit car couriers: up to 600,000 sum a day in your own car — Matiz, Spark, Nexia, Damas or any other. The device is removing barriers in a list: no licence needed, free uniform and bag, bonuses, quick onboarding; copy in Uzbek and Russian. This is hiring, not selling — it seems aimed at owners of inexpensive cars looking for side income."
+ },
  "ads": [
   "4060810750882992"
  ],

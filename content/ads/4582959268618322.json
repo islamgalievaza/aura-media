@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Kazakhstan рекламирует смартфоны и планшеты с доставкой из своего интернет-магазина. Приём — экономия при покупке устройства вместе с тарифом Beeline, кнопка «В магазин» ведёт на shop.beeline.kz. Похоже, рассчитано на тех, кто перед праздниками меняет телефон и может заодно сменить оператора.",
+  "uz": "Beeline Kazakhstan oʻz internet-doʻkonidan yetkazib beriladigan smartfon va planshetlarni reklama qiladi. Usul — qurilmani Beeline tarifi bilan birga sotib olganda tejash, «Doʻkonga» tugmasi shop.beeline.kz ga olib boradi. Koʻrinishidan, bayram oldidan telefon almashtirayotgan va shu bilan birga operatorni ham almashtirishi mumkin boʻlganlarga moʻljallangan.",
+  "en": "Beeline Kazakhstan advertises smartphones and tablets with delivery from its online store. The device is savings when buying a device together with a Beeline plan; the “Shop now” button leads to shop.beeline.kz. It seems aimed at people upgrading phones before the holidays who might switch operator at the same time."
+ },
  "ads": [
   "1392372146177120"
  ],

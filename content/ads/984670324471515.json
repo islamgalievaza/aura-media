@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@kaspi.kz",
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Kaspi.kz запускает видео на казахском о новогодней кампании Kaspi Магазина: скидки до 50%, до 10% Бонусов и рассрочка 0-0-24. Приём — три цифры в одной строке и призыв «покупать с зимней выгодой». Наблюдение: казахскоязычная версия идёт параллельно русским объявлениям, то есть бренд говорит с аудиторией на двух языках.",
+  "uz": "Kaspi.kz Kaspi Magazinning yangi yil kampaniyasi haqida qozoq tilida video ishga tushirdi: 50% gacha chegirma, 10% gacha Bonus va 0-0-24 boʻlib toʻlash. Usul — bitta satrda uchta raqam va «qishki foyda bilan xarid qiling» chaqiruvi. Kuzatuv: qozoqcha versiya ruscha eʼlonlar bilan parallel bormoqda, yaʼni brend auditoriya bilan ikki tilda gaplashadi.",
+  "en": "Kaspi.kz runs a Kazakh-language video for Kaspi Magazin’s New Year campaign: up to 50% off, up to 10% Bonus and 0-0-24 instalments. The device is three numbers in one line plus a call to “buy with winter savings”. Observation: the Kazakh version runs alongside the Russian ads, so the brand speaks to its audience in two languages."
+ },
  "ads": [
   "1648733223941717"
  ],

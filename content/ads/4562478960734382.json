@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif рекламирует шины в рассрочку в магазинах Asko в рамках Alif Juma: только 5 дней, с 11 по 15 декабря, предложение 0–0–6. Приём — оффер разложен на три строки (0% взнос, 0% наценка, 6 месяцев), текст дан на узбекском и русском. Похоже, рассчитано на автовладельцев, которым нужна зимняя резина прямо сейчас.",
+  "uz": "Alif Alif Juma doirasida Asko doʻkonlarida shinalarni muddatli toʻlovga reklama qiladi: faqat 5 kun, 11–15-dekabr, 0–0–6 taklifi. Usul — taklif uch satrga ajratilgan (0% boshlangʻich toʻlov, 0% ustama, 6 oy), matn oʻzbek va rus tillarida. Koʻrinishidan, qishki shina hozir kerak boʻlgan avtomobil egalariga moʻljallangan.",
+  "en": "Alif advertises tyres on instalments in Asko stores as part of Alif Juma: only 5 days, 11–15 December, a 0–0–6 offer. The device is the offer split into three lines (0% down payment, 0% mark-up, 6 months), with copy in both Uzbek and Russian. It seems aimed at drivers who need winter tyres right now."
+ },
  "ads": [
   "2068195607224227"
  ],

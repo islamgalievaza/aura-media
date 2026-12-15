@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Freedom SuperApp рекламирует покупку ж/д билетов с кешбэком до 10% за каждую покупку. Приём — пошаговая инструкция прямо в тексте: скачать приложение, «Сервисы» → «Путешествия», выбрать билет. Похоже, рассчитано на тех, кто регулярно ездит поездом по Казахстану; объявление идёт с августа 2026 года.",
+  "uz": "Freedom SuperApp har bir xariddan 10% gacha keshbek bilan poyezd chiptalarini sotib olishni reklama qiladi. Usul — matnning oʻzida bosqichma-bosqich yoʻriqnoma: ilovani yuklab olish, «Xizmatlar» → «Sayohatlar», chiptani tanlash. Koʻrinishidan, Qozogʻiston boʻylab muntazam poyezdda yuradiganlarga moʻljallangan; eʼlon 2026-yil avgustdan beri ishlamoqda.",
+  "en": "Freedom SuperApp advertises buying train tickets with up to 10% cashback on every purchase. The device is a step-by-step guide in the copy itself: download the app, go to “Services” → “Travel”, pick a ticket. It seems aimed at people who regularly travel by train across Kazakhstan; the ad has run since August 2026."
+ },
  "ads": [
   "2062649277674681"
  ],

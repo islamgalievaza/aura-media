@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@clickuz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Click на узбекском предлагает пополнить мобильный счёт в приложении даже офлайн: «Интернет закончился?». Приём — заголовок-вопрос про ситуацию, когда приложение, казалось бы, бесполезно, и ответ на неё. Похоже, рассчитано на абонентов, у которых регулярно заканчивается трафик; объявление идёт с августа 2026 года.",
+  "uz": "Click oʻzbek tilida ilovada mobil aloqa hisobini hatto oflayn toʻldirishni taklif qiladi: «Internet tugadimi?». Usul — ilova goʻyo foydasiz boʻlib qoladigan vaziyat haqidagi savol-sarlavha va unga javob. Koʻrinishidan, trafigi muntazam tugaydigan abonentlarga moʻljallangan; eʼlon 2026-yil avgustdan beri ishlamoqda.",
+  "en": "Click offers, in Uzbek, to top up your mobile balance in the app even offline: “Run out of internet?” The device is a question headline about the very moment an app would seem useless, and the answer to it. It seems aimed at subscribers who regularly run out of data; the ad has run since August 2026."
+ },
  "ads": [
   "964380536675486"
  ],

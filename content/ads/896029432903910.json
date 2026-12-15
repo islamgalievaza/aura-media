@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Казахскоязычная версия объявления Freedom SuperApp о ж/д билетах: до 10% кешбэка с каждого заказа и та же пошаговая инструкция. Приём — одинаковый оффер и структура на двух языках. Наблюдение: Freedom запускает пары «казахский + русский» для одной механики, обе идут с августа 2026 года.",
+  "uz": "Freedom SuperApp’ning poyezd chiptalari haqidagi eʼlonining qozoqcha versiyasi: har bir buyurtmadan 10% gacha keshbek va xuddi shu bosqichma-bosqich yoʻriqnoma. Usul — ikki tilda bir xil taklif va tuzilma. Kuzatuv: Freedom bitta mexanika uchun «qozoqcha + ruscha» juftliklarini ishga tushiradi, ikkalasi ham 2026-yil avgustdan beri ishlamoqda.",
+  "en": "The Kazakh-language version of Freedom SuperApp’s train-ticket ad: up to 10% cashback on every order and the same step-by-step guide. The device is an identical offer and structure in two languages. Observation: Freedom runs Kazakh + Russian pairs for the same mechanic; both have run since August 2026."
+ },
  "ads": [
   "1773748370324945"
  ],

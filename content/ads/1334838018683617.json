@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@clickuz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Click продвигает оплату коммунальных услуг в Click SuperApp: «без очередей и стресса». Приём — одна бытовая боль в одной фразе и кнопка «Установить». Похоже, рассчитано на тех, кто ещё платит за коммуналку офлайн; объявление идёт с августа 2026 года.",
+  "uz": "Click Click SuperApp’da kommunal xizmatlar uchun toʻlovni targʻib qiladi: «navbatsiz va stresssiz». Usul — bitta jumlada bitta kundalik ogʻriq va «Oʻrnatish» tugmasi. Koʻrinishidan, kommunal toʻlovlarni hali oflayn toʻlayotganlarga moʻljallangan; eʼlon 2026-yil avgustdan beri ishlamoqda.",
+  "en": "Click promotes paying utility bills in Click SuperApp: “without queues or stress”. The device is one everyday pain point in one sentence and an “Install” button. It seems aimed at people still paying utilities offline; the ad has run since August 2026."
+ },
  "ads": [
   "1779793509870333"
  ],

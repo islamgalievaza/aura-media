@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif предлагает покупать продукты в Korzinka в рассрочку 0% на 30 дней с оформлением по QR за несколько минут. Приём — бытовой вопрос-заголовок «Продукты нужны на сегодня?» и ссылка на установку приложения. Похоже, рассчитано на семьи, которым удобно растянуть расходы на продукты до зарплаты; объявление идёт с мая 2026 года.",
+  "uz": "Alif Korzinka’dan mahsulotlarni 30 kunlik 0% muddatli toʻlovga, QR orqali bir necha daqiqada rasmiylashtirib xarid qilishni taklif qiladi. Usul — kundalik savol-sarlavha «Bugunga mahsulotlar kerakmi?» va ilovani oʻrnatish havolasi. Koʻrinishidan, oziq-ovqat xarajatlarini maoshgacha choʻzish qulay boʻlgan oilalarga moʻljallangan; eʼlon 2026-yil maydan beri ishlamoqda.",
+  "en": "Alif offers to buy groceries at Korzinka on 0% instalments for 30 days, set up via QR in a few minutes. The device is an everyday question headline, “Need groceries for today?”, and an app-install link. It seems aimed at families who find it handy to stretch grocery spending until payday; the ad has run since May 2026."
+ },
  "ads": [
   "1484490113407357"
  ],

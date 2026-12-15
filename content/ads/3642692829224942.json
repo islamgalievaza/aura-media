@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@kaspi.kz",
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Kaspi.kz на казахском рекламирует парфюмерию в Kaspi Магазине: «Получите желаемое в Новый год». Приём — образ подарка «под ёлку» и привычный набор офферов: скидки до 30%, до 10% Бонусов и рассрочка 0-0-24. Похоже, рассчитано на покупателей новогодних подарков.",
+  "uz": "Kaspi.kz qozoq tilida Kaspi Magazindagi parfyumeriyani reklama qiladi: «Yangi yilda xohlaganingizni oling». Usul — «archa tagiga» sovgʻa obrazi va odatiy takliflar toʻplami: 30% gacha chegirma, 10% gacha Bonus va 0-0-24 boʻlib toʻlash. Koʻrinishidan, yangi yil sovgʻalari xaridorlariga moʻljallangan.",
+  "en": "Kaspi.kz advertises perfume in Kaspi Magazin in Kazakh: “Get what you want this New Year.” The device is the “under the tree” gift image plus the familiar offer set: up to 30% off, up to 10% Bonus and 0-0-24 instalments. It seems aimed at New Year gift shoppers."
+ },
  "ads": [
   "2777616612652994"
  ],

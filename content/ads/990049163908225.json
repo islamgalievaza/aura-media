@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@kaspi.kz",
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Kaspi.kz продвигает верхнюю одежду и зимнюю обувь в Kaspi Магазине под новогодний повод: «Новогодние хотелки сами себя не исполнят». Приём — сразу два оффера, до 10% Бонусов и рассрочка 0-0-24, в формате карусели. Похоже, рассчитано на тех, кто откладывал покупку зимних вещей до праздничных скидок.",
+  "uz": "Kaspi.kz Kaspi Magazindagi ustki kiyim va qishki poyabzalni yangi yil bahonasida targʻib qiladi: «Yangi yil istaklari oʻz-oʻzidan amalga oshmaydi». Usul — karusel formatida birdaniga ikki taklif: 10% gacha Bonus va 0-0-24 boʻlib toʻlash. Koʻrinishidan, qishki kiyim xaridini bayram chegirmalarigacha qoldirganlarga moʻljallangan.",
+  "en": "Kaspi.kz promotes outerwear and winter shoes in Kaspi Magazin with a New Year hook: “New Year wishes won’t come true on their own.” The device is two offers at once — up to 10% Bonus and 0-0-24 instalments — in a carousel. It seems aimed at people who put off buying winter clothes until the holiday deals."
+ },
  "ads": [
   "1199607396076176"
  ],

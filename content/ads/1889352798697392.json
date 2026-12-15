@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@clickuz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Click продвигает переводы родным без комиссии через раздел «Моя семья» в Click SuperApp. Приём — эмоциональный повод (семья) плюс рациональный оффер (без комиссии) в двух коротких строках. Похоже, рассчитано на тех, кто регулярно отправляет деньги родственникам; объявление идёт с августа 2026 года.",
+  "uz": "Click Click SuperApp’dagi «Mening oilam» boʻlimi orqali yaqinlarga komissiyasiz pul oʻtkazishni targʻib qiladi. Usul — ikki qisqa satrda hissiy sabab (oila) va oqilona taklif (komissiyasiz). Koʻrinishidan, qarindoshlariga muntazam pul joʻnatadiganlarga moʻljallangan; eʼlon 2026-yil avgustdan beri ishlamoqda.",
+  "en": "Click promotes commission-free transfers to family via the “My family” section in Click SuperApp. The device is an emotional reason (family) plus a rational offer (no fee) in two short lines. It seems aimed at people who regularly send money to relatives; the ad has run since August 2026."
+ },
  "ads": [
   "915714754467097"
  ],

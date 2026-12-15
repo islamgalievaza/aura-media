@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Mediapark продаёт iPhone 18 Pro как «всегда желанный подарок» в рамках акции Alif Juma с 11 по 15 декабря. Приём — цена в месяц вместо полной стоимости: от 1 150 000 сум, рассрочка до 24 месяцев через Alif. Похоже, рассчитано на покупку подарка к Новому году с коротким дедлайном акции.",
+  "uz": "Mediapark iPhone 18 Pro’ni 11–15-dekabr kunlari Alif Juma aksiyasi doirasida «doim orzu qilingan sovgʻa» sifatida sotadi. Usul — toʻliq narx oʻrniga oylik toʻlov: 1 150 000 soʻmdan, Alif orqali 24 oygacha muddatli toʻlov. Koʻrinishidan, qisqa aksiya muddati bilan yangi yil sovgʻasi xaridiga moʻljallangan.",
+  "en": "Mediapark sells the iPhone 18 Pro as “an always-wanted gift” under the Alif Juma promotion running 11–15 December. The device is a monthly price instead of the full one: from 1,150,000 sum, instalments of up to 24 months via Alif. It seems aimed at New Year gift buying with a short promo deadline."
+ },
  "ads": [
   "1023536653527003"
  ],

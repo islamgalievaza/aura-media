@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Freedom SuperApp продвигает доставку еды: скидка 3 500 ₸ на первый заказ от 6 000 ₸ в San Seven по промокоду SSV35M. Приём — конкретный ресторан и промокод в разделе «Еда» вместо общего обещания. Похоже, цель — приучить пользователей суперприложения заказывать еду именно там.",
+  "uz": "Freedom SuperApp ovqat yetkazib berishni targʻib qiladi: San Seven’da 6 000 ₸ dan boshlangan birinchi buyurtmaga SSV35M promokodi bilan 3 500 ₸ chegirma. Usul — umumiy vaʼda oʻrniga «Ovqat» boʻlimidagi aniq restoran va promokod. Koʻrinishidan, maqsad — superilova foydalanuvchilarini ovqatni aynan shu yerda buyurtma qilishga oʻrgatish.",
+  "en": "Freedom SuperApp promotes food delivery: 3,500 ₸ off a first order of 6,000 ₸ or more at San Seven with promo code SSV35M. The device is a specific restaurant and a promo code in the “Food” section rather than a generic promise. The aim seems to be getting super-app users into the habit of ordering food there."
+ },
  "ads": [
   "1711639140675059",
   "1819314892687907"
