@@ -1,0 +1,81 @@
+{
+ "mood": "cinema",
+ "tempo": 1.0,
+ "cap_fix": {},
+ "segments": [
+  {
+   "voice": "voice/dayana-1.mp3",
+   "shots": [
+    {"video": "~/Documents/aura-media-video-cache/EUnIjGTWM4o.mp4", "start": 0, "fit": "frame", "pos": "bottom",
+     "text": [
+      {"k": "rub", "text": "Brend 60 soniyada · O'zbekiston"},
+      {"k": "big", "text": "*$2,3 mlrd*", "size": 96},
+      {"k": "sub", "text": "4 yil oldin Uzum yo'q edi"},
+      {"k": "src", "text": "Manba: TechCrunch, 10.03.2026"}
+     ]},
+    {"from": "Bu", "type": "field", "color": "blue",
+     "text": [
+      {"k": "rub", "text": "Brend 60 soniyada"},
+      {"k": "big", "text": "*Uzum*", "size": 110},
+      {"k": "sub", "text": "4 burilish: start, inqiroz, yunikorn, Tencent"}
+     ]},
+    {"from": "2022", "video": "~/Documents/aura-media-video-cache/EUnIjGTWM4o.mp4", "start": 2, "fit": "frame", "pos": "bottom",
+     "text": [
+      {"k": "rub", "text": "2022 · Toshkent"},
+      {"k": "big", "text": "*15* kishi", "size": 96},
+      {"k": "sub", "text": "Qozondan kelgan jamoa Uzum Marketni ochadi"},
+      {"k": "src", "text": "Manba: Kursiv, 24.04.2026 · kadr: Uzum Market"}
+     ]},
+    {"from": "Birinchi", "type": "field", "color": "shade",
+     "text": [
+      {"k": "rub", "text": "2022 · birinchi ombor"},
+      {"k": "big", "text": "*7000* m²", "size": 110},
+      {"k": "src", "text": "Manba: Kursiv, 24.04.2026"}
+     ]},
+    {"from": "Shu", "type": "field", "color": "blue",
+     "text": [
+      {"k": "rub", "text": "Noyabr 2022"},
+      {"k": "big", "text": "*Uzum* Bank", "size": 90},
+      {"k": "sub", "text": "Apelsin raqamli banki yangi nom oldi"},
+      {"k": "src", "text": "Manba: spot.uz, 29.11.2022"}
+     ]},
+    {"from": "2023", "type": "field", "color": "shade",
+     "text": [
+      {"k": "rub", "text": "2023 · keskin burilish"},
+      {"k": "big", "text": "*Click* bilan", "size": 90},
+      {"k": "sub", "text": "birlashish haqida kelishuv imzolandi"},
+      {"k": "src", "text": "Manba: spot.uz, 12.06.2023"}
+     ]},
+    {"from": "Antimonopol", "type": "field", "color": "blue",
+     "text": [
+      {"k": "rub", "text": "Antimonopol qo'mita"},
+      {"k": "big", "text": "*Ruxsatsiz*", "size": 90},
+      {"k": "sub", "text": "birlashsa — jazo, dedi qo'mita raisi"},
+      {"k": "src", "text": "Manba: kun.uz, 11.07.2023"}
+     ]},
+    {"from": "2024", "video": "~/Documents/aura-media-video-cache/Yhr5QCo17sw.mp4", "start": 1.5, "fit": "frame", "pos": "bottom",
+     "text": [
+      {"k": "rub", "text": "Mart 2024 · birinchi yunikorn"},
+      {"k": "big", "text": "*$114 mln*", "size": 96},
+      {"k": "sub", "text": "investitsiya, baho ~$1,16 mlrd"},
+      {"k": "src", "text": "Manba: TechCrunch, spot.uz, 25–26.03.2024 · kadr: Uzum Market"}
+     ]},
+    {"from": "Keyin", "video": "~/Documents/aura-media-video-cache/6KwXq_Tv58g.mp4", "start": 17.5, "fit": "frame", "pos": "bottom",
+     "text": [
+      {"k": "rub", "text": "Avgust 2025"},
+      {"k": "big", "text": "*$1,5 mlrd*", "size": 96},
+      {"k": "sub", "text": "Tencent va VR Capital raundi"},
+      {"k": "src", "text": "Manba: TechCrunch, intellinews, 05.08.2025 · kadr: Uzum Avto"}
+     ]},
+    {"from": "mart", "video": "~/Documents/aura-media-video-cache/RhYyiL8JLwE.mp4", "start": 6, "fit": "frame", "pos": "right",
+     "text": [
+      {"k": "rub", "text": "Mart 2026"},
+      {"k": "big", "text": "*$2,3 mlrd*", "size": 80},
+      {"k": "sub", "text": "7 oyda baho 1,5 barobar oshdi"},
+      {"k": "src", "text": "Manba: TechCrunch, 10.03.2026 · kadr: Uzum Market"}
+     ]},
+    {"from": "Reklama", "type": "pack"}
+   ]
+  }
+ ]
+}

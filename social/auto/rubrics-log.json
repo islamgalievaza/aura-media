@@ -224,5 +224,16 @@
   "hook": "контраст",
   "hook_text": "Пустую бутылку превратили в школьный рюкзак.",
   "order": ""
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "16",
+  "rubric": "brand60",
+  "short": "short-2026-12-15-16-бренд-за-60-секунд-uzum",
+  "topic": "Uzum (Узбекистан): 2022 старт (15 человек из Казани, склад 7000 м², Apelsin→Uzum Bank), 2023 сделка с Click и предупреждение антимонопольщиков, 2024 первый единорог  млн, 2025 Tencent ,5 млрд, 03.2026 ,3 млрд; голос на узбекском, Whisper large-v3-turbo uz — все фразы на месте",
+  "planned": "brand60",
+  "hook": "цифра",
+  "hook_text": "To'rt yil oldin Uzum yo'q edi. Bugun u ikki milliard dollardan qimmat.",
+  "order": ""
  }
 ]
