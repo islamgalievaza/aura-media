@@ -1,0 +1,165 @@
+{
+ "mood": "fashion",
+ "tempo": 1.0,
+ "cap_fix": {
+  "клик": "Click",
+  "сумм": "сум",
+  "кошелек": "кошелёк",
+  "еще": "ещё",
+  "нее": "неё",
+  "зеленый": "зелёный"
+ },
+ "segments": [
+  {
+   "voice": "voice/dayana-1.mp3",
+   "shots": [
+    {
+     "video": "~/Documents/aura-media-video-cache/qjvLs1gNsak.mp4",
+     "start": 13.0,
+     "text": [
+      {
+       "k": "rub",
+       "text": "Угадай бренд · УЗБЕКИСТАН"
+      },
+      {
+       "k": "big",
+       "text": "Бутылка в *рюкзак*"
+      },
+      {
+       "k": "sub",
+       "text": "Чья это реклама?"
+      }
+     ]
+    },
+    {
+     "from": "рюкзак",
+     "video": "~/Documents/aura-media-video-cache/qjvLs1gNsak.mp4",
+     "start": 28.0,
+     "text": [
+      {
+       "k": "rub",
+       "text": "Угадай бренд"
+      },
+      {
+       "k": "big",
+       "text": "И ещё *заплатили*"
+      }
+     ]
+    },
+    {
+     "from": "Подсказка",
+     "video": "~/Documents/aura-media-video-cache/qjvLs1gNsak.mp4",
+     "start": 4.0,
+     "text": [
+      {
+       "k": "rub",
+       "text": "Подсказка"
+      },
+      {
+       "k": "big",
+       "text": "Зелёный *автомат*"
+      }
+     ]
+    },
+    {
+     "from": "деньги",
+     "image": "img/phone.jpg",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Подсказка"
+      },
+      {
+       "k": "big",
+       "text": "Деньги — в *телефон*"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "pause": 3,
+   "text": [
+    {
+     "k": "rub",
+     "text": "Угадай бренд"
+    },
+    {
+     "k": "big",
+     "text": "Думайте…"
+    }
+   ]
+  },
+  {
+   "voice": "voice/dayana-2.mp3",
+   "shots": [
+    {
+     "fit": "frame",
+     "pos": "right",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Ответ"
+      },
+      {
+       "k": "big",
+       "text": "*Click*"
+      },
+      {
+       "k": "src",
+       "text": "Мини-приложение «Фандомат» · YouTube CLICK UZ"
+      }
+     ],
+     "video": "~/Documents/aura-media-video-cache/qjvLs1gNsak.mp4",
+     "start": 40.5
+    },
+    {
+     "from": "За",
+     "video": "~/Documents/aura-media-video-cache/qjvLs1gNsak.mp4",
+     "start": 8.0,
+     "text": [
+      {
+       "k": "rub",
+       "text": "За бутылку или банку"
+      },
+      {
+       "k": "big",
+       "text": "до *150* сум"
+      },
+      {
+       "k": "src",
+       "text": "Источник: описание ролика, YouTube CLICK UZ"
+      }
+     ]
+    },
+    {
+     "from": "От",
+     "video": "~/Documents/aura-media-video-cache/qjvLs1gNsak.mp4",
+     "start": 32.0,
+     "text": [
+      {
+       "k": "rub",
+       "text": "Вывод денег"
+      },
+      {
+       "k": "big",
+       "text": "от *500* сум"
+      },
+      {
+       "k": "sub",
+       "text": "в кошелёк без комиссии или на благотворительность"
+      },
+      {
+       "k": "src",
+       "text": "Источник: YouTube CLICK UZ"
+      }
+     ]
+    },
+    {
+     "from": "разборы",
+     "type": "pack"
+    }
+   ]
+  }
+ ]
+}
