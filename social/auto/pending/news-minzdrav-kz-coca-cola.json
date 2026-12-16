@@ -1,0 +1,39 @@
+{
+ "path": "content/novosti/minzdrav-kazahstana-coca-cola-sahar-prodvizhenie.json",
+ "content": {
+  "title": "Минздрав Казахстана предложил Coca-Cola меньше сахара и ответственное продвижение напитков среди детей",
+  "dek": "Министр здравоохранения Акмарал Альназарова обсудила с руководством «Кока-Кола Казахстан» снижение сахара, меньшие упаковки и понятную маркировку. Отдельно говорили о том, как напитки продвигают среди детей и подростков.",
+  "rubric": "Рынок",
+  "tags": [
+   "регулирование",
+   "FMCG",
+   "маркировка"
+  ],
+  "brands": [
+   "Coca-Cola"
+  ],
+  "country": "Казахстан",
+  "date": "2026-12-15",
+  "sources": [
+   "https://kz.kursiv.media/2026-12-15/svvo-minzdrav-kazahstana-predlozhil-coca-cola-snizit-soderzhanie-sahara-v-napitkah/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "minzdrav-kazahstana-coca-cola-sahar-prodvizhenie",
+   "content": {
+    "title": "Qozogʻiston Sogʻliqni saqlash vazirligi Coca-Cola’ga shakarni kamaytirish va ichimliklarni bolalar orasida masʼuliyat bilan targʻib qilishni taklif qildi",
+    "dek": "Sogʻliqni saqlash vaziri Akmaral Alnazarova «Koka-Kola Qozogʻiston» rahbariyati bilan shakar miqdorini kamaytirish, kichikroq qadoqlar va tushunarli markirovkani muhokama qildi. Ichimliklarning bolalar va oʻsmirlar orasida targʻib qilinishi alohida koʻrib chiqildi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "minzdrav-kazahstana-coca-cola-sahar-prodvizhenie",
+   "content": {
+    "title": "Kazakhstan’s health ministry asks Coca-Cola for less sugar and responsible marketing to children",
+    "dek": "Health Minister Akmaral Alnazarova discussed lower sugar content, smaller packs and clearer labelling with the management of Coca-Cola Kazakhstan. Promotion of the drinks among children and teenagers was discussed separately."
+   }
+  }
+ }
+}
