@@ -1,0 +1,242 @@
+{
+ "mood": "news",
+ "tempo": 1.0,
+ "cap_fix": {
+  "Амаров": "Омаров",
+  "Бориса": "Барыса",
+  "Ситибанк": "Сити Банк",
+  "офсайда": "Offside",
+  "телеграм": "Телеграм",
+  "партнерами": "партнёрами",
+  "партнер": "партнёр",
+  "партнерам": "партнёрам",
+  "еще": "ещё",
+  "подсчету": "подсчёту",
+  "Федерации": "федерации"
+ },
+ "segments": [
+  {
+   "voice": "voice/dayana-1.mp3",
+   "shots": [
+    {
+     "video": "~/Documents/aura-media-video-cache/0nb8r1ZEv3o.mp4",
+     "start": 88.0,
+     "x": 0.5,
+     "text": [
+      {
+       "k": "rub",
+       "text": "Кто платит · КАЗАХСТАН"
+      },
+      {
+       "k": "big",
+       "text": "*7,7* млрд"
+      },
+      {
+       "k": "sub",
+       "text": "тенге — спонсоры футбола Казахстана"
+      },
+      {
+       "k": "src",
+       "text": "Источник: КФФ, kff.kz, 21.09.2026"
+      }
+     ]
+    },
+    {
+     "from": "Это",
+     "type": "field",
+     "color": "shade",
+     "text": [
+      {
+       "k": "rub",
+       "text": "А местные бюджеты клубам"
+      },
+      {
+       "k": "big",
+       "text": "в *4* раза"
+      },
+      {
+       "k": "sub",
+       "text": "больше, чем дали спонсоры"
+      },
+      {
+       "k": "src",
+       "text": "Подсчёт Offside.kz, 02.12.2026"
+      }
+     ]
+    },
+    {
+     "from": "Рубрика",
+     "video": "~/Documents/aura-media-video-cache/0nb8r1ZEv3o.mp4",
+     "start": 58.5,
+     "x": 0.5,
+     "duo": true,
+     "text": [
+      {
+       "k": "rub",
+       "text": "Рубрика"
+      },
+      {
+       "k": "big",
+       "text": "Кто *платит*"
+      }
+     ]
+    },
+    {
+     "from": "Сумму",
+     "video": "~/Documents/aura-media-video-cache/0nb8r1ZEv3o.mp4",
+     "start": 113.0,
+     "x": 0.5,
+     "text": [
+      {
+       "k": "rub",
+       "text": "Президент КФФ Марат Омаров"
+      },
+      {
+       "k": "big",
+       "text": "*7,742*"
+      },
+      {
+       "k": "sub",
+       "text": "млрд тенге — договоры с партнёрами федерации"
+      },
+      {
+       "k": "src",
+       "text": "Источник: kff.kz, 21.09.2026"
+      }
+     ]
+    },
+    {
+     "from": "Главный",
+     "video": "~/Documents/aura-media-video-cache/0nb8r1ZEv3o.mp4",
+     "start": 48.5,
+     "x": 0.5,
+     "text": [
+      {
+       "k": "rub",
+       "text": "Главный спонсор"
+      },
+      {
+       "k": "big",
+       "text": "*Alatau*"
+      },
+      {
+       "k": "sub",
+       "text": "City Bank — бывший Jusan Bank"
+      },
+      {
+       "k": "src",
+       "text": "Источник: kff.kz, 19.06.2025"
+      }
+     ]
+    },
+    {
+     "from": "Он",
+     "video": "~/Documents/aura-media-video-cache/92QgXKRXejU.mp4",
+     "start": 1.0,
+     "fit": "frame",
+     "pos": "bottom",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Alatau City Bank платит"
+      },
+      {
+       "k": "row",
+       "l": "Федерация футбола",
+       "v": "генспонсор"
+      },
+      {
+       "k": "row",
+       "l": "Премьер-лига",
+       "v": "титул",
+       "at": "титульный"
+      },
+      {
+       "k": "row",
+       "l": "«Барыс», КХЛ",
+       "v": "с 2026/27",
+       "at": "хоккейного"
+      },
+      {
+       "k": "src",
+       "text": "kff.kz · prosports.kz"
+      }
+     ]
+    },
+    {
+     "from": "Летом",
+     "type": "field",
+     "color": "blue",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Июнь 2026 · новый партнёр КФФ"
+      },
+      {
+       "k": "big",
+       "text": "*Carlsberg*"
+      },
+      {
+       "k": "sub",
+       "text": "Carlsberg Central Asia"
+      },
+      {
+       "k": "src",
+       "text": "Источник: Offside.kz, 02.12.2026"
+      }
+     ]
+    },
+    {
+     "from": "Сколько",
+     "video": "~/Documents/aura-media-video-cache/0nb8r1ZEv3o.mp4",
+     "start": 36.0,
+     "x": 0.5,
+     "duo": true,
+     "text": [
+      {
+       "k": "rub",
+       "text": "Сумма каждого контракта"
+      },
+      {
+       "k": "big",
+       "text": "*Секрет*"
+      },
+      {
+       "k": "sub",
+       "text": "стороны её не раскрывают"
+      }
+     ]
+    },
+    {
+     "from": "Зато",
+     "video": "~/Documents/aura-media-video-cache/0nb8r1ZEv3o.mp4",
+     "start": 137.0,
+     "x": 0.5,
+     "duo": true,
+     "text": [
+      {
+       "k": "rub",
+       "text": "Местные бюджеты клубам · 2026"
+      },
+      {
+       "k": "big",
+       "text": "*31,2*"
+      },
+      {
+       "k": "sub",
+       "text": "млрд тенге — вчетверо больше спонсоров"
+      },
+      {
+       "k": "src",
+       "text": "Подсчёт Offside.kz по госзакупкам"
+      }
+     ]
+    },
+    {
+     "from": "разборы",
+     "type": "pack"
+    }
+   ]
+  }
+ ]
+}
