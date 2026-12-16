@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@fbroker.kz",
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Третья версия видео Freedom Broker (с 17 февраля) добавляет заголовок «Инвестируйте вместе с Freedom Broker!» к тому же тексту: лицензия AFSA, счёт онлайн за 10 минут, 40 000+ инструментов, идеи для инвестиций. Наблюдение: призыв «вместе» смягчает тему инвестиций и обращается к тем, кто не хочет разбираться в одиночку.",
+  "uz": "Freedom Broker videosining uchinchi versiyasi (17-fevraldan) xuddi shu matnga «Freedom Broker bilan birga investitsiya qiling!» sarlavhasini qoʻshadi: AFSA litsenziyasi, 10 daqiqada onlayn hisob, 40 000+ instrument, investitsiya gʻoyalari. Kuzatuv: «birga» chaqirigʻi investitsiya mavzusini yumshatadi va yolgʻiz oʻzi tushunishni istamaganlarga murojaat qiladi.",
+  "en": "A third version of the Freedom Broker video (since 17 February) adds the headline “Invest together with Freedom Broker!” to the same copy: AFSA licence, a 10-minute online account, 40,000+ instruments and investment ideas. Observation: the call to invest “together” softens the topic and speaks to people who don’t want to figure it out alone."
+ },
  "ads": [
   "3045264498977396"
  ],

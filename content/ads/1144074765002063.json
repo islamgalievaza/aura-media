@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Technodom нанимает продавцов-консультантов и промоутеров к «высокому сезону продаж»: обучение и рост до менеджера отдела, оклад плюс бонусы от продаж без потолка, выплаты дважды в месяц. Кнопка ведёт на страницу вакансий. Наблюдение: ритейлер использует ту же рекламную площадку для найма, что и для продаж, — перед праздниками ему нужны люди в магазинах.",
+  "uz": "Technodom «yuqori savdo mavsumi»ga sotuvchi-maslahatchilar va promouterlarni yollamoqda: oʻqitish va boʻlim menejerigacha oʻsish, maosh va cheklanmagan savdo bonuslari, oyiga ikki marta toʻlov. Tugma vakansiyalar sahifasiga olib boradi. Kuzatuv: riteyler yollash uchun ham sotuvdagi reklama maydonchasidan foydalanadi — bayram oldidan unga doʻkonlarda odamlar kerak.",
+  "en": "Technodom is hiring sales consultants and promoters for the “high sales season”: training and growth to department manager, a salary plus uncapped sales bonuses, and pay twice a month. The button leads to a jobs page. Observation: the retailer uses the same ad platform for hiring as for sales — before the holidays it needs people in its stores."
+ },
  "ads": [
   "1523463302962777"
  ],

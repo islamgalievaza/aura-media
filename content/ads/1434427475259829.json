@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@clickuz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Долгожитель Click (с августа) на узбекском: «Интернет закончился? Пополняйте мобильную связь в Click даже офлайн». Кнопка — установить приложение. Наблюдение: ролик закрывает очень конкретную бытовую ситуацию — нет трафика, а платить нужно, — и показывает функцию, которая решает именно её.",
+  "uz": "Click’ning uzoq yashayotgan eʼloni (avgustdan) oʻzbek tilida: «Internet tugadimi? Mobil aloqa hisobini Click’da oflayn ham toʻldiring». Tugma — ilovani oʻrnatish. Kuzatuv: rolik juda aniq maishiy vaziyatni yopadi — trafik yoʻq, toʻlash esa kerak — va aynan uni hal qiladigan funksiyani koʻrsatadi.",
+  "en": "A long-running Click ad (since August) in Uzbek: “Out of data? Top up your mobile balance in Click, even offline.” The button installs the app. Observation: the video addresses a very specific everyday situation — no data left but you need to pay — and shows the feature that solves exactly that."
+ },
  "ads": [
   "1344144377709438"
  ],

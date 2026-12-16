@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif продвигает рассрочку в приложении: наценка «до 50% дешевле», без первого взноса и на срок до 24 месяцев. Заголовок «Xaridlarni keyingi yilga qoldirmang» («Не откладывайте покупки на следующий год») привязывает оффер к концу года, кнопка ведёт в Google Play. Наблюдение: ролик продаёт не товар, а условия покупки — для тех, кого останавливает полная цена.",
+  "uz": "Alif ilovadagi muddatli toʻlovni reklama qilmoqda: ustama «50% gacha arzonroq», boshlangʻich toʻlovsiz va 24 oygacha. «Xaridlarni keyingi yilga qoldirmang» sarlavhasi taklifni yil oxiriga bogʻlaydi, tugma Google Play’ga olib boradi. Kuzatuv: rolik tovarni emas, xarid shartlarini sotadi — toʻliq narx toʻxtatib qoʻyadiganlar uchun.",
+  "en": "Alif is promoting instalments in its app: a mark-up “up to 50% cheaper”, no down payment and terms of up to 24 months. The headline “Don’t put your purchases off until next year” ties the offer to year-end, and the button leads to Google Play. Observation: the video sells purchase terms rather than a product — for people put off by the full price."
+ },
  "ads": [
   "1759518865588688"
  ],

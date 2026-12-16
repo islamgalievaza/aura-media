@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Uzum Tezkor с конца августа ищет курьеров в Андижане: на машине, мопеде или велосипеде, без лицензии, форма и сумка бесплатно, бонусы и быстрое подключение; текст на узбекском и русском. Кнопка ведёт на анкету, затем нужно прийти в офис. Наблюдение: региональный набор с выбором транспорта показывает, что сервис расширяет доставку за пределы Ташкента.",
+  "uz": "Uzum Tezkor avgust oxiridan beri Andijonda kuryerlar izlamoqda: avtomobil, moped yoki velosipedda, litsenziyasiz, forma va sumka bepul, bonuslar va tezkor ulanish; matn oʻzbek va rus tillarida. Tugma anketaga olib boradi, keyin ofisga kelish kerak. Kuzatuv: transport tanlovi bilan hududiy yollash servis yetkazib berishni Toshkentdan tashqariga kengaytirayotganini koʻrsatadi.",
+  "en": "Since late August Uzum Tezkor has been recruiting couriers in Andijan: by car, moped or bicycle, no licence needed, free uniform and bag, bonuses and quick onboarding; the copy is in Uzbek and Russian. The button leads to a form, followed by a visit to the office. Observation: regional hiring with a choice of transport shows the service expanding delivery beyond Tashkent."
+ },
  "ads": [
   "1766798771089709"
  ],

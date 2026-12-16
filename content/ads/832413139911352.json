@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Долгожитель Alif (с мая 2026): «Bugunga mahsulotlar kerakmi?» («Нужны продукты на сегодня?») — покупки в Korzinka в рассрочку 0% на 30 дней с оформлением по QR за несколько минут. Кнопка ведёт в Google Play. Наблюдение: рассрочка на повседневные продукты, а не на технику, — редкий оффер, который делает приложение полезным каждую неделю.",
+  "uz": "Alif’ning uzoq yashayotgan eʼloni (2026-yil maydan): «Bugunga mahsulotlar kerakmi?» — Korzinka’dan mahsulotlarni 30 kunlik 0% muddatli toʻlovga, QR orqali bir necha daqiqada rasmiylashtirish. Tugma Google Play’ga olib boradi. Kuzatuv: texnikaga emas, kundalik mahsulotlarga muddatli toʻlov — ilovani har hafta foydali qiladigan kamyob taklif.",
+  "en": "A long-running Alif ad (since May 2026): “Bugunga mahsulotlar kerakmi?” (“Need groceries for today?”) — shopping at Korzinka on 0% instalments over 30 days, set up by QR in a few minutes. The button leads to Google Play. Observation: instalments on everyday groceries rather than electronics are a rare offer that makes the app useful every week."
+ },
  "ads": [
   "2484882005274403"
  ],

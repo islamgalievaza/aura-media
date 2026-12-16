@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Aviata (экосистема Freedom) с июня зовёт подписаться на рассылку на казахском и русском: скидки и акции, новости путешествий, подборки выгодных билетов и статьи из блога. Кнопка «Подписаться». Наблюдение: реклама работает на собственный канал связи — рассылка позволяет потом напоминать о скидках без оплаты показов.",
+  "uz": "Aviata (Freedom ekotizimi) iyundan beri qozoq va rus tillarida xabarnomaga obuna boʻlishga chaqiradi: chegirma va aksiyalar, sayohat yangiliklari, foydali chiptalar toʻplamlari va blog maqolalari. «Obuna boʻlish» tugmasi. Kuzatuv: reklama oʻz aloqa kanali uchun ishlaydi — xabarnoma keyinchalik koʻrsatuvlar uchun pul toʻlamasdan chegirmalarni eslatish imkonini beradi.",
+  "en": "Aviata (part of the Freedom ecosystem) has since June been inviting people to subscribe to its newsletter in Kazakh and Russian: discounts and promotions, travel news, round-ups of cheap fares and blog articles. The button reads “Subscribe”. Observation: the ad builds an owned channel — a newsletter lets the brand remind people of deals later without paying for impressions."
+ },
  "ads": [
   "1712980686393410"
  ],

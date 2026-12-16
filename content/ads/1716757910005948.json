@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Вторая версия оффера Yandex Go: «комплимент» 80 000 сумов к первому заказу в тарифе Ultima, теперь с промокодом PROM. Кнопка «Заказать» ведёт в Google Play. Наблюдение: разные промокоды при одном тексте похожи на способ разделить трафик по каналам и сравнить, откуда приходят новые клиенты.",
+  "uz": "Yandex Go taklifining ikkinchi versiyasi: Ultima tarifidagi birinchi buyurtmaga 80 000 soʻm «kompliment», endi PROM promokodi bilan. «Buyurtma berish» tugmasi Google Play’ga olib boradi. Kuzatuv: bitta matnda turli promokodlar trafikni kanallar boʻyicha ajratish va yangi mijozlar qayerdan kelayotganini solishtirish usuliga oʻxshaydi.",
+  "en": "A second version of the Yandex Go offer: an 80,000 sum “compliment” on the first order in the Ultima tier, this time with the code PROM. The “Order” button leads to Google Play. Observation: different promo codes on the same copy look like a way to split traffic by channel and compare where new customers come from."
+ },
  "ads": [
   "1684810473370663",
   "2073414500043466"

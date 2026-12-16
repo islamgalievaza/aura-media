@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Safia Catering зовёт заказать новогодний банкет: праздничный стол, подача, меню, персонал и инвентарь «берём на себя», а «свободные даты уже разбирают». Текст на русском и узбекском, кнопка открывает чат в Instagram. Наблюдение: дефицит дат и «вам останется только праздновать» рассчитаны на организаторов корпоративов в Ташкенте.",
+  "uz": "Safia Catering yangi yil banketiga buyurtma berishga chaqiradi: bayram dasturxoni, taqdimot, menyu, xodimlar va inventarni «oʻz zimmamizga olamiz», «boʻsh sanalar allaqachon band boʻlmoqda». Matn rus va oʻzbek tillarida, tugma Instagram’da chatni ochadi. Kuzatuv: sanalar tanqisligi va «sizga faqat bayram qilish qoladi» Toshkentdagi korporativ tashkilotchilariga moʻljallangan.",
+  "en": "Safia Catering invites people to book a New Year banquet: the festive spread, presentation, menu, staff and equipment are all “on us”, and “free dates are already going”. The copy is in Russian and Uzbek, and the button opens an Instagram chat. Observation: date scarcity and “all you have to do is celebrate” are aimed at people organising office parties in Tashkent."
+ },
  "ads": [
   "1552310490064615"
  ],

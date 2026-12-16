@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@fbroker.kz",
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Ещё одна версия того же видео Freedom Broker, запущенная 16 февраля: тот же текст о лицензии AFSA, счёте за 10 минут и 40 000+ инструментах, кнопка «Установить». Наблюдение: брокер почти год держит несколько одинаковых по тексту видео — похоже, сообщение работает, и меняются только ролики.",
+  "uz": "Freedom Broker’ning 16-fevralda ishga tushirilgan oʻsha videosining yana bir versiyasi: AFSA litsenziyasi, 10 daqiqada hisob va 40 000+ instrument haqidagi xuddi shu matn, «Oʻrnatish» tugmasi. Kuzatuv: broker deyarli bir yil davomida matni bir xil bir nechta videoni ushlab turibdi — xabar ishlayotganga oʻxshaydi, faqat roliklar almashadi.",
+  "en": "Another version of the same Freedom Broker video, launched on 16 February: the same copy about the AFSA licence, a 10-minute account and 40,000+ instruments, with an “Install” button. Observation: the broker has kept several videos with identical copy running for almost a year — the message seems to work, and only the footage changes."
+ },
  "ads": [
   "889247290641907"
  ],

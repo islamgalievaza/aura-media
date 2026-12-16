@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@clickuz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Вторая версия того же видео Click с августа: «Internet tugadimi? Mobil aloqa hisobini Click'da oflayn ham toʻldiring» и кнопка «Установить». Наблюдение: две параллельные версии с одним текстом почти четыре месяца — похоже, платёжный сервис тестирует разные ролики под один понятный оффер.",
+  "uz": "Click’ning avgustdan beri oʻsha videosining ikkinchi versiyasi: «Internet tugadimi? Mobil aloqa hisobini Click'da oflayn ham toʻldiring» va «Oʻrnatish» tugmasi. Kuzatuv: deyarli toʻrt oy davomida bir xil matnli ikkita parallel versiya — toʻlov servisi bitta tushunarli taklif uchun turli roliklarni sinab koʻrayotganga oʻxshaydi.",
+  "en": "A second version of the same Click video, running since August: “Out of data? Top up your mobile balance in Click, even offline”, with an “Install” button. Observation: two parallel versions with the same copy for almost four months suggest the payments service is testing different videos against one clear offer."
+ },
  "ads": [
   "1805761077084959"
  ],
