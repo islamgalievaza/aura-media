@@ -1,0 +1,201 @@
+{
+ "mood": "news",
+ "tempo": 1.0,
+ "cap_fix": {
+  "Прием": "Приём",
+  "прием": "приём",
+  "Платежный": "Платёжный",
+  "свое": "своё",
+  "Мудати": "муддати",
+  "телеграм-канале": "Телеграм-канале"
+ },
+ "segments": [
+  {
+   "voice": "voice/dayana-1.mp3",
+   "shots": [
+    {
+     "video": "~/Documents/aura-media-video-cache/WD2He67a7oo.mp4",
+     "start": 70.0,
+     "fit": "frame",
+     "pos": "right",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Приём для бизнеса · УЗБЕКИСТАН"
+      },
+      {
+       "k": "big",
+       "text": "*Вопрос*"
+      },
+      {
+       "k": "sub",
+       "text": "собрал в 25 раз больше ссоры"
+      },
+      {
+       "k": "sub",
+       "text": "Ссора — 1 167 просмотров"
+      },
+      {
+       "k": "sub",
+       "text": "Вопрос про паука — 29 384",
+       "at": "Вопрос"
+      },
+      {
+       "k": "src",
+       "text": "YouTube Paynet, 16.12.2026"
+      }
+     ]
+    },
+    {
+     "from": "Это",
+     "video": "~/Documents/aura-media-video-cache/kErizrW64vs.mp4",
+     "start": 18.0,
+     "fit": "frame",
+     "pos": "right",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Рубрика"
+      },
+      {
+       "k": "big",
+       "text": "*Приём*"
+      },
+      {
+       "k": "sub",
+       "text": "для бизнеса: повторить можно завтра"
+      }
+     ]
+    },
+    {
+     "from": "Платежный",
+     "video": "~/Documents/aura-media-video-cache/gp_DYQqTK5o.mp4",
+     "start": 2.0,
+     "fit": "frame",
+     "pos": "right",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Paynet · реалити «Sinov muddati»"
+      },
+      {
+       "k": "big",
+       "text": "*Нарезка*"
+      },
+      {
+       "k": "sub",
+       "text": "из выпуска шоу — короткие ролики"
+      },
+      {
+       "k": "src",
+       "text": "Выпуск 10 сезона 3: 51 мин, 100 815 просмотров"
+      }
+     ]
+    },
+    {
+     "from": "Четыре",
+     "video": "~/Documents/aura-media-video-cache/0562Lf4QT7c.mp4",
+     "start": 6.0,
+     "fit": "frame",
+     "pos": "right",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Ролики с вопросами"
+      },
+      {
+       "k": "big",
+       "text": "до *52* тыс."
+      },
+      {
+       "k": "sub",
+       "text": "4 ролика-вопроса: от 22 833 до 52 171 просмотра"
+      },
+      {
+       "k": "src",
+       "text": "YouTube Paynet · на 16.12.2026"
+      }
+     ]
+    },
+    {
+     "from": "Ролики#2",
+     "video": "~/Documents/aura-media-video-cache/WD2He67a7oo.mp4",
+     "start": 2.0,
+     "fit": "frame",
+     "pos": "right",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Ролики про ссоры и шок"
+      },
+      {
+       "k": "big",
+       "text": "*~1* тыс."
+      },
+      {
+       "k": "sub",
+       "text": "Шок — 1 296"
+      },
+      {
+       "k": "sub",
+       "text": "Скандал — 1 167"
+      },
+      {
+       "k": "src",
+       "text": "YouTube Paynet · на 16.12.2026"
+      }
+     ]
+    },
+    {
+     "from": "Зритель",
+     "video": "~/Documents/aura-media-video-cache/0562Lf4QT7c.mp4",
+     "start": 28.0,
+     "fit": "frame",
+     "pos": "right",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Почему работает"
+      },
+      {
+       "k": "big",
+       "text": "*Проверь* себя"
+      },
+      {
+       "k": "sub",
+       "text": "зритель отвечает сам и ждёт ответа до конца"
+      }
+     ]
+    },
+    {
+     "from": "Прием#2",
+     "type": "field",
+     "color": "blue",
+     "text": [
+      {
+       "k": "rub",
+       "text": "Приём для вашего бизнеса"
+      },
+      {
+       "k": "big",
+       "text": "*Вопрос*"
+      },
+      {
+       "k": "sub",
+       "text": "про ваш товар, ответ — в конце ролика"
+      },
+      {
+       "k": "note",
+       "text": "Снять можно на телефон",
+       "at": "Снять"
+      }
+     ]
+    },
+    {
+     "from": "разборы",
+     "type": "pack"
+    }
+   ]
+  }
+ ]
+}
