@@ -1,0 +1,38 @@
+{
+ "path": "content/novosti/sms-reklama-tolko-s-soglasiya-abonenta-uzbekistan.json",
+ "content": {
+  "title": "Рекламные SMS и звонки в Узбекистане — только с согласия абонента и с 9 до 18 часов",
+  "dek": "Минцифры изменило правила телекоммуникационных услуг. С 17 марта 2027 года реклама в мобильных сетях допускается только с письменного или электронного согласия абонента, а такие сообщения можно будет заблокировать.",
+  "rubric": "Рынок",
+  "tags": [
+   "SMS-реклама",
+   "регулирование",
+   "мобильные операторы",
+   "телеком"
+  ],
+  "brands": [],
+  "country": "Узбекистан",
+  "date": "2026-12-17",
+  "sources": [
+   "https://www.spot.uz/ru/2026/12/17/telecom-rules"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "sms-reklama-tolko-s-soglasiya-abonenta-uzbekistan",
+   "content": {
+    "title": "Oʻzbekistonda reklama SMS va qoʻngʻiroqlari — faqat abonent roziligi bilan va soat 9 dan 18 gacha",
+    "dek": "Raqamli texnologiyalar vazirligi telekommunikatsiya xizmatlari qoidalarini oʻzgartirdi. 2027-yil 17-martdan mobil tarmoqlarda reklama faqat abonentning yozma yoki elektron roziligi bilan ruxsat etiladi, bunday xabarlarni esa bloklash mumkin boʻladi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "sms-reklama-tolko-s-soglasiya-abonenta-uzbekistan",
+   "content": {
+    "title": "Advertising texts and calls in Uzbekistan: only with subscriber consent and between 9am and 6pm",
+    "dek": "The Ministry of Digital Technologies has amended the rules for telecom services. From 17 March 2027, advertising on mobile networks is allowed only with a subscriber’s written or electronic consent, and subscribers will be able to block such messages."
+   }
+  }
+ }
+}
