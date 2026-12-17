@@ -39,3 +39,5 @@
 
 ## 10.12.2026 — план контента v1.1 (Telegram и Threads)
 Добавлены 4 задачи: aura-tg-brief, aura-tg-number, aura-tg-evening, aura-threads. Claude Диёры создаёт их так же, как остальные (шаг 2 выше), по строкам tasks.json. Старые задачи пересоздавать не нужно — их поведение меняют разделы §1, §3, §4, §12, §14 в АВТОЗАДАЧИ.md, которые они читают при каждом запуске.
+
+17.12.2026: на Mac Диёры по её просьбе на паузе все соцсети Aura (aura-ig, aura-shorts-12/16/20, aura-threads, aura-tg-brief/number/evening, aura-stats); витрина без загрузок на YouTube (--upload 0), новости без shorts/meta sync; в боте only_articles = on. Работает только сайт. Включить обратно — только по слову Азамата/Диёры.
