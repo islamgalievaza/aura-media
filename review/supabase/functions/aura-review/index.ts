@@ -171,8 +171,17 @@ async function notifyOthers(except: string, text: string) {
   for (const c of await reviewers()) if (c !== except) await tg("sendMessage", { chat_id: c, text, parse_mode: "HTML" });
 }
 
+// 16–17.12.2026 Азамат: «только статьи, никаких рилсов и шортс, больше не делай ролики вообще».
+// Настройка only_articles = "on": бот выкладывает только kind "article" (сайт). Ролики, Telegram, Instagram, Threads —
+// отклоняются здесь, кто бы их ни прислал (облако, Mac Диёры, «Ролик дня»). Вернуть: only_articles = "off".
+const onlyArticles = async () => (await setting("only_articles")) === "on";
 async function approve(d: any, chat: string | number): Promise<string> {
   if (d.status === "published") return "Уже опубликовано";
+  if (d.kind !== "article" && await onlyArticles()) {
+    await sql`update aura.drafts set status = 'rejected', updated_at = now() where id = ${d.id}`;
+    await sql`update aura.settings set value = '' where key = ${"due:" + d.id}`;
+    return "Не выложено: у Aura сейчас только статьи на сайт (решение Азамата 17.12)";
+  }
   if (d.kind === "threads") {
     try {
       const url = await thPublish(d);
@@ -431,7 +440,8 @@ async function pubTick() {
     try { const dg = await digest(); if (dg !== null) report.push({ digest: dg }); } catch (e) { console.error("digest", e); }
     const t0 = Date.now();
     for (let round = 0; round < 8; round++) {
-      const list = await sql`select d.* from aura.drafts d join aura.settings s on s.key = 'pub:' || d.id where d.status = 'approved' order by d.updated_at`;
+      const oa = await onlyArticles();
+      const list = (await sql`select d.* from aura.drafts d join aura.settings s on s.key = 'pub:' || d.id where d.status = 'approved' order by d.updated_at`).filter((d: any) => !oa || d.kind === "article");
       if (!list.length) break;
       let waiting = false;
       for (const d of list) {
