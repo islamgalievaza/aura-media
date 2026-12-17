@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-10",
- "analysis": null,
+ "analysis": {
+  "ru": "Halyk Bank выпускает объясняющее видео о самозанятости: «развеиваем мифы по режиму самозанятости и объясняем, как вычисляются обязательные платежи». Текст продублирован на казахском и русском и заканчивается готовым путём в HalykSuperApp: Платежи → Госплатежи → Самозанятые. Наблюдение: банк приходит с полезным контентом вместо прямой продажи, а оплата в приложении подаётся как логичный следующий шаг — для тех, кто только оформляет самозанятость.",
+  "uz": "Halyk Bank oʻzini oʻzi band qilish haqida tushuntiruvchi video chiqaradi: «oʻzini oʻzi band qilish rejimi haqidagi afsonalarni rad etamiz va majburiy toʻlovlar qanday hisoblanishini tushuntiramiz». Matn qozoq va rus tillarida takrorlangan va HalykSuperAppʼdagi tayyor yoʻl bilan tugaydi: Toʻlovlar → Davlat toʻlovlari → Oʻzini oʻzi band qilganlar. Kuzatuv: bank toʻgʻridan-toʻgʻri sotuv oʻrniga foydali kontent bilan keladi, ilovada toʻlash esa mantiqiy keyingi qadam sifatida taqdim etiladi — oʻzini oʻzi band qilishni endigina rasmiylashtirayotganlar uchun.",
+  "en": "Halyk Bank has released an explainer video on self-employment: “we debunk myths about the self-employment regime and explain how mandatory payments are calculated”. The copy is duplicated in Kazakh and Russian and ends with a ready path in HalykSuperApp: Payments → Government payments → Self-employed. Observation: the bank leads with useful content rather than a direct sale, and paying in the app is presented as the logical next step for people just registering as self-employed."
+ },
  "ads": [
   "1083464254195738"
  ],

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Узбекоязычная версия того же ролика Paynet: «просто оплачивайте электричество, воду и газ через Paynet — деньги вернутся на карту, забирайте выгоду в Paynet», заголовок — «бонус для новых пользователей». Та же обложка с растением-хищником, 34 секунды, ведёт в Google Play. Наблюдение: бренд запускает один креатив параллельно на русском и узбекском, меняя только язык текста и формулировку заголовка.",
+  "uz": "Paynet ning oʻsha roligining oʻzbek tilidagi versiyasi: «shunchaki elektr, suv va gaz uchun toʻlovni Paynet orqali amalga oshiring — pul kartangizga qaytariladi, Paynetʼda foydani oling», sarlavha — «yangi foydalanuvchilar uchun bonus». Yirtqich oʻsimlikli oʻsha muqova, 34 soniya, Google Playʼga olib boradi. Kuzatuv: brend bitta kreativni rus va oʻzbek tillarida parallel ishga tushiradi, faqat matn tili va sarlavha soʻzlarini oʻzgartiradi.",
+  "en": "The Uzbek-language version of the same Paynet video: “just pay for electricity, water and gas through Paynet — the money comes back to your card, grab the benefit in Paynet”, with the headline “bonus for new users”. Same carnivorous-plant cover, 34 seconds, linking to Google Play. Observation: the brand runs one creative in Russian and Uzbek in parallel, changing only the language of the copy and the headline wording."
+ },
  "ads": [
   "1560840718617908"
  ],

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Второй вариант той же акции Alif: тот же текст на узбекском — «с 11 по 15 декабря одежда и обувь, срок 0% насии до 2 раз длиннее», та же ссылка в Google Play и заголовок «скачайте приложение Alif и получите лимит». Отличается видео: эта версия короче (около минуты против двух в соседнем объявлении). Наблюдение: похоже, бренд проверяет, какая длина ролика лучше ведёт к установке приложения.",
+  "uz": "Alif ning oʻsha aksiyasining ikkinchi varianti: oʻzbek tilidagi oʻsha matn — «11-dekabrdan 15-dekabrgacha kiyim-kechak va poyabzallar, 0% nasiya muddati 2 baravargacha koʻproq», Google Playʼga oʻsha havola va «Alif ilovasini yuklab oling va limitga ega boʻling» sarlavhasi. Farqi videoda: bu versiya qisqaroq (qoʻshni eʼlondagi ikki daqiqaga nisbatan bir daqiqacha). Kuzatuv: brend ilovani oʻrnatishga qaysi rolik uzunligi yaxshiroq olib borishini sinab koʻrayotganga oʻxshaydi.",
+  "en": "A second variant of the same Alif promo: the same Uzbek copy (“from 11 to 15 December, clothes and footwear get a 0% nasiya term up to 2 times longer”), the same Google Play link and the headline “download the Alif app and get a limit”. The difference is the video: this one is shorter (about a minute versus two in the sibling ad). Observation: the brand seems to be testing which video length drives more app installs."
+ },
  "ads": [
   "1148021841414013"
  ],

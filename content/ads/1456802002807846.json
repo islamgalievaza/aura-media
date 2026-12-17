@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Вторая версия той же кампании Payme: тот же текст на узбекском про отдых и авиабилеты в payme travel с кешбэком до 10%, но на обложке — улыбающаяся девушка с бирюзовым чемоданом у трапа самолёта. Ведёт в Google Play, формат карусели. Наблюдение: бренд тестирует два визуальных хода — абстрактную цифру в облаках и героиню-путешественницу.",
+  "uz": "Payme ning oʻsha kampaniyasining ikkinchi versiyasi: payme travelʼda dam olish va 10% gacha keshbekli aviachiptalar haqidagi oʻzbek tilidagi oʻsha matn, lekin muqovada samolyot trapi yonida feruza rang chamadonli jilmayib turgan qiz. Google Playʼga olib boradi, karusel formati. Kuzatuv: brend ikki vizual yechimni sinab koʻrmoqda — bulutlardagi mavhum raqam va sayohatchi qahramon.",
+  "en": "A second version of the same Payme campaign: the same Uzbek copy about taking a break and buying air tickets in payme travel with up to 10% cashback, but the cover shows a smiling young woman with a turquoise suitcase by the aircraft steps. It links to Google Play, carousel format. Observation: the brand is testing two visual approaches — an abstract figure in the clouds versus a traveller heroine."
+ },
  "ads": [
   "1177588664919597"
  ],

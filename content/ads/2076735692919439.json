@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Вторая карточка Beeline Kazakhstan для Janymda — про обмен минут на гигабайты: «Минуты превращаются в ГБ. Меняйте лишнее на интернет Janymda», в тексте та же строка про награды за игры. Стиль тот же: жёлтый фон, 3D-секундомер, из которого «перетекают» минуты в кубики ГБ. Наблюдение: каждая карточка серии объясняет одну функцию приложения одной картинкой — похоже, для абонентов, у которых остаются неиспользованные минуты.",
+  "uz": "Beeline Kazakhstanʼning Janymda uchun ikkinchi kartochkasi — daqiqalarni gigabaytlarga almashtirish haqida: «Daqiqalar GB ga aylanadi. Ortiqchasini Janymda internetiga almashtiring», matnda oʻyinlar uchun mukofotlar haqidagi oʻsha qator. Uslub bir xil: sariq fon, daqiqalar GB kubiklariga «oqib oʻtadigan» 3D-sekundomer. Kuzatuv: seriyaning har bir kartochkasi ilovaning bitta funksiyasini bitta rasm bilan tushuntiradi — ishlatilmagan daqiqalari qoladigan abonentlar uchun oʻxshaydi.",
+  "en": "A second Beeline Kazakhstan card for Janymda, about swapping minutes for gigabytes: “Minutes turn into GB. Swap what you don’t need for internet in Janymda”, with the same line about game rewards in the copy. Same style: a yellow background and a 3D stopwatch whose minutes “flow” into GB cubes. Observation: each card in the series explains one app feature with one picture, apparently for subscribers who end up with unused minutes."
+ },
  "ads": [
   "1786138025742276"
  ],

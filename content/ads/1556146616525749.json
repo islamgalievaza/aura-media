@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@clickuz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Click продвигает оплату интернета в Click SuperApp: «все провайдеры в одном приложении» — одна строка на узбекском, кнопка «Установить» ведёт в Google Play. Видео на 30 секунд в бытовой обстановке: на обложке девушка с телефоном в комнате у кровати. Наблюдение: вместо перечня функций бренд показывает одну повседневную ситуацию — похоже, рассчитано на тех, кто платит за домашний интернет вручную.",
+  "uz": "Click Click SuperAppʼda internet uchun toʻlovni targʻib qiladi: «barcha provayderlar bitta ilovada» — oʻzbek tilidagi bitta qator, «Oʻrnatish» tugmasi Google Playʼga olib boradi. Maishiy muhitdagi 30 soniyalik video: muqovada xonada karavot yonida telefon ushlab turgan qiz. Kuzatuv: brend funksiyalar roʻyxati oʻrniga bitta kundalik vaziyatni koʻrsatadi — uy internetiga qoʻlda toʻlaydiganlarga moʻljallanganga oʻxshaydi.",
+  "en": "Click is promoting internet bill payments in Click SuperApp: “all providers in one app” — a single line in Uzbek, with the “Install” button leading to Google Play. A 30-second video in a home setting: the cover shows a young woman with a phone in a room by the bed. Observation: instead of a list of features the brand shows one everyday situation — it seems aimed at people who still pay for home internet manually."
+ },
  "ads": [
   "843305412109534"
  ],

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif зовёт за одеждой и обувью в рассрочку: «с 11 по 15 декабря на одежду и обувь — срок 0% насии до 2 раз длиннее», подробности на juma.alif.uz. Заголовок — «скачайте приложение Alif и получите лимит», кнопка «Установить» ведёт в Google Play; текст на узбекском латиницей. Наблюдение: короткая пятидневная акция по одной категории — повод скачать приложение и сразу получить лимит.",
+  "uz": "Alif kiyim va poyabzalni muddatli toʻlovga olishga chaqiradi: «11-dekabrdan 15-dekabrgacha kiyim-kechak va poyabzallar — 0% nasiya muddati 2 baravargacha koʻproq», batafsil juma.alif.uz da. Sarlavha — «Alif ilovasini yuklab oling va limitga ega boʻling», «Oʻrnatish» tugmasi Google Playʼga olib boradi; matn oʻzbek tilida, lotinda. Kuzatuv: bitta toifa boʻyicha qisqa besh kunlik aksiya — ilovani yuklab olish va darhol limit olish uchun sabab.",
+  "en": "Alif invites people to buy clothes and shoes on instalments: “from 11 to 15 December, clothes and footwear get a 0% nasiya term up to 2 times longer”, with details at juma.alif.uz. The headline reads “download the Alif app and get a limit”, and the “Install” button goes to Google Play; the copy is in Uzbek (Latin script). Observation: a short five-day promo on one category serves as a reason to download the app and get a limit straight away."
+ },
  "ads": [
   "29870947649261729"
  ],

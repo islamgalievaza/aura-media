@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Paynet обещает кешбэк за коммуналку: «просто оплачивайте свет, воду и газ через Paynet — деньги вернутся на карту», заголовок — «дарим до 10% за первую оплату». Текст на русском, видео 34 секунды, кнопка «Установить» в Google Play. На обложке — неожиданный образ: колючее растение-хищник с зубастой «пастью». Наблюдение: необычный кадр работает как стоп-фактор в ленте, а оффер на первую оплату рассчитан на новых пользователей.",
+  "uz": "Paynet kommunal toʻlovlar uchun keshbek vaʼda qiladi: «shunchaki elektr, suv va gaz uchun Paynet orqali toʻlang — pul kartangizga qaytadi», sarlavha — «birinchi toʻlov uchun 10% gacha sovgʻa qilamiz». Matn rus tilida, 34 soniyalik video, Google Playʼdagi «Oʻrnatish» tugmasi. Muqovada kutilmagan obraz: tishli «ogʻzi» bor tikanli yirtqich oʻsimlik. Kuzatuv: gʻayrioddiy kadr lentada toʻxtatuvchi omil vazifasini bajaradi, birinchi toʻlov uchun taklif esa yangi foydalanuvchilarga moʻljallangan.",
+  "en": "Paynet promises cashback on utility bills: “just pay for electricity, water and gas through Paynet — the money comes back to your card”, with the headline “up to 10% back on your first payment”. Russian copy, a 34-second video, and an “Install” button to Google Play. The cover uses an unexpected image: a spiky carnivorous plant with a toothy “mouth”. Observation: the unusual frame works as a scroll-stopper, and the first-payment offer targets new users."
+ },
  "ads": [
   "948429691026143"
  ],

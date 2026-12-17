@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@uzum.market",
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Uzum Market зовёт установить приложение: «заказывайте товары по выгодным ценам с доставкой» — одна строка на узбекском, кнопка «Установить», только Instagram. Видео 20 секунд в формате распаковки: на обложке полотенца в подарочной коробке с золотыми лентами и субтитр «Sochiqlar,» («Полотенца,»). Наблюдение: маркетплейс продаёт через показ конкретного товара в руках, как в пользовательском обзоре.",
+  "uz": "Uzum Market ilovani oʻrnatishga chaqiradi: «foydali narxlarda tovarlarga yetkazib berish bilan buyurtma bering» — oʻzbek tilidagi bitta qator, «Oʻrnatish» tugmasi, faqat Instagram. Unboxing formatidagi 20 soniyalik video: muqovada oltin lentali sovgʻa qutisidagi sochiqlar va «Sochiqlar,» subtitri. Kuzatuv: marketpleys mahsulotni foydalanuvchi sharhidagi kabi qoʻlda koʻrsatish orqali sotadi.",
+  "en": "Uzum Market asks people to install its app: “order goods at good prices with delivery” — a single line in Uzbek, an “Install” button, Instagram only. A 20-second unboxing-style video: the cover shows towels in a gift box with gold ribbons and the subtitle “Sochiqlar,” (“Towels,”). Observation: the marketplace sells by showing a specific product in hand, as in a user review."
+ },
  "ads": [
   "1087446640888971",
   "1607975294065116"
