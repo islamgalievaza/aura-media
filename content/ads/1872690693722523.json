@@ -7,23 +7,24 @@
  "first_seen": "2026-12-08",
  "analysis": null,
  "ads": [
-  "1900743291090552"
+  "1197703682937073",
+  "1900743291090552",
+  "2237512953527922"
  ],
- "versions": 1,
+ "versions": 2,
  "start": "2026-10-29",
- "last_seen": "2026-12-12",
+ "last_seen": "2026-12-17",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",
-  "INSTAGRAM",
-  "THREADS"
+  "INSTAGRAM"
  ],
  "format": "carousel",
  "catalog": false,
  "body": "Katta oila, doʻstlar bilan sayohatlar, yangi rejalarga eltuvchi yoʻllar — bularning barchasi uchun mashina kerak. Biz esa uni tezroq xarid qilishingizga yordam beramiz.",
  "title": "Mashinani TBC Avto bilan xarid qiling",
- "cta": "Подробнее",
+ "cta": "Сделать заказ",
  "video_src": null,
  "video_exp": null,
  "link_domain": "play.google.com",

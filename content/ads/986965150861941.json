@@ -11,12 +11,13 @@
   "en": "Beeline Kazakhstan promotes home internet for 3,750 ₸ a month and asks people to apply for a connection. The device is the price in the first line and a “right now” call to action; the button leads to beeline.kz. It seems aimed at households choosing or switching a home provider."
  },
  "ads": [
+  "1179203671523165",
   "1879438780137320"
  ],
  "versions": 1,
  "start": "2026-12-08",
- "last_seen": "2026-12-11",
- "active": false,
+ "last_seen": "2026-12-17",
+ "active": true,
  "platforms": [
   "FACEBOOK",
   "INSTAGRAM"

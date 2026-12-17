@@ -7,23 +7,24 @@
  "first_seen": "2026-12-08",
  "analysis": null,
  "ads": [
+  "1179489748452038",
+  "1477861630480989",
   "1643236367303249"
  ],
- "versions": 1,
+ "versions": 2,
  "start": "2026-10-29",
- "last_seen": "2026-12-12",
+ "last_seen": "2026-12-17",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",
-  "INSTAGRAM",
-  "THREADS"
+  "INSTAGRAM"
  ],
  "format": "carousel",
  "catalog": false,
  "body": "Большая семья, поездки с друзьями, дорога навстречу новым планам — для всего этого нужна машина. А мы поможем купить её быстрее\n\nПереходите по кнопке, чтобы узнать больше",
  "title": "TBC Avto — покупайте авто тут",
- "cta": "Подробнее",
+ "cta": "Сделать заказ",
  "video_src": null,
  "video_exp": null,
  "link_domain": "play.google.com",

@@ -1,0 +1,30 @@
+{
+ "id": "1675785227267919",
+ "brand": "Halyk Bank",
+ "page_id": "138841656150203",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-17",
+ "analysis": null,
+ "ads": [
+  "1876375630481530"
+ ],
+ "versions": 1,
+ "start": "2026-11-17",
+ "last_seen": "2026-12-17",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "С сервисом «Аванс онлайн» от Halyk получите часть зарплаты до дня выплаты",
+ "title": "Деньги до зарплаты",
+ "cta": "Подробнее",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "halykbank.kz"
+}

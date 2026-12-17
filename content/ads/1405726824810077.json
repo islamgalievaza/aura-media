@@ -11,14 +11,14 @@
   "en": "Beeline KG is selling its “Bezlimit Pro Max” plan in Kyrgyz: 330 som instead of a crossed-out 500 for 30 days, unlimited data and Wi-Fi sharing, 50 TV channels in Ukmush TV, and minutes to Mega and O!. You can connect via eSIM in the app or in a store, and new subscribers get the first month at a discount. Observation: a long emoji list of benefits is aimed at people comparing operators on the numbers."
  },
  "ads": [
-  "1147322011549624"
+  "1147322011549624",
+  "1885374615816083"
  ],
- "versions": 1,
+ "versions": 2,
  "start": "2026-12-11",
- "last_seen": "2026-12-12",
+ "last_seen": "2026-12-17",
  "active": true,
  "platforms": [
-  "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
   "THREADS"

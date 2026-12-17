@@ -1,0 +1,30 @@
+{
+ "id": "1533186002013935",
+ "brand": "Tele2 Kazakhstan",
+ "page_id": "188516827854930",
+ "country": "Казахстан",
+ "instagram": "@tele2kazakhstan",
+ "first_seen": "2026-12-17",
+ "analysis": null,
+ "ads": [
+  "1028518273663072",
+  "1657141451982947",
+  "28514893121520487"
+ ],
+ "versions": 3,
+ "start": "2026-12-14",
+ "last_seen": "2026-12-17",
+ "active": true,
+ "platforms": [
+  "INSTAGRAM"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "",
+ "title": null,
+ "cta": "Узнать больше",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "tele2.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1533186002013935.webp"
+}

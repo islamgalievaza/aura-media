@@ -1,0 +1,31 @@
+{
+ "id": "1848671146182388",
+ "brand": "Click",
+ "page_id": "108860231971002",
+ "country": "Узбекистан",
+ "instagram": "@clickuz",
+ "first_seen": "2026-12-17",
+ "analysis": null,
+ "ads": [
+  "1727642492412298",
+  "2383024099131807"
+ ],
+ "versions": 2,
+ "start": "2026-12-14",
+ "last_seen": "2026-12-17",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Yangi yilda sayohatga chiqishni xohlaysizmi? Click orqali 10 000 so‘mdan boshlab o‘tkazmalar qiling va ikki kishilik beshta yo‘llanmadan birini yutish imkoniyatini oling. Aksiya 14-dekabrdan 31-yanvargacha.",
+ "title": "Click Chamadon: beshta sayohat",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "itunes.apple.com"
+}

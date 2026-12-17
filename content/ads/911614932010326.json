@@ -1,0 +1,30 @@
+{
+ "id": "911614932010326",
+ "brand": "Tele2 Kazakhstan",
+ "page_id": "188516827854930",
+ "country": "Казахстан",
+ "instagram": "@tele2kazakhstan",
+ "first_seen": "2026-12-17",
+ "analysis": null,
+ "ads": [
+  "1707663707573925",
+  "1709871874101185",
+  "1783159732776946",
+  "3704485483037883"
+ ],
+ "versions": 4,
+ "start": "2026-12-14",
+ "last_seen": "2026-12-17",
+ "active": true,
+ "platforms": [
+  "INSTAGRAM"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "",
+ "title": null,
+ "cta": "Узнать больше",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "tele2.kz"
+}

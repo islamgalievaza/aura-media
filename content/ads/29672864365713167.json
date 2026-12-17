@@ -1,0 +1,31 @@
+{
+ "id": "29672864365713167",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-17",
+ "analysis": null,
+ "ads": [
+  "1716057070161447",
+  "1725437238920045"
+ ],
+ "versions": 2,
+ "start": "2026-12-15",
+ "last_seen": "2026-12-17",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Katta oila, doʻstlar bilan sayohatlar, yangi rejalarga eltuvchi yoʻllar — bularning barchasi uchun mashina kerak. Biz esa uni tezroq xarid qilishingizga yordam beramiz.\n\nBatafsil maʼlumot olish uchun knopka orqali o'ting",
+ "title": "Mashinani TBC Avto bilan xarid qiling",
+ "cta": "Сделать заказ",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/29672864365713167.webp"
+}

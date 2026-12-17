@@ -1,0 +1,31 @@
+{
+ "id": "1037523489398138",
+ "brand": "Halyk Bank",
+ "page_id": "138841656150203",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-17",
+ "analysis": null,
+ "ads": [
+  "1607398037891819"
+ ],
+ "versions": 1,
+ "start": "2026-12-14",
+ "last_seen": "2026-12-17",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "7 күнге комиссия — соманың 0,54%, 14 күнге — 0,9%, 21 күнге — 1,61%, 30 күнге — 2,3%.",
+ "title": "OnlineDuken-де комиссия азайды",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1037523489398138.webp"
+}

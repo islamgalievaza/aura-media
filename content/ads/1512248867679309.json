@@ -1,0 +1,30 @@
+{
+ "id": "1512248867679309",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-17",
+ "analysis": null,
+ "ads": [
+  "1030417562831368"
+ ],
+ "versions": 1,
+ "start": "2026-12-16",
+ "last_seen": "2026-12-17",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Выберите BYD Yuan- Up DMi и оформите автокредит под 0% годовых с TBC Avto. Покупайте новый автомобиль без переплаты по процентам",
+ "title": "Пора пересесть на новый BYD",
+ "cta": "Сделать заказ",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1512248867679309.webp"
+}

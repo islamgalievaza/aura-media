@@ -7,11 +7,13 @@
  "first_seen": "2026-12-08",
  "analysis": null,
  "ads": [
-  "1641853014085995"
+  "1558039266132317",
+  "1641853014085995",
+  "2359657328191338"
  ],
- "versions": 1,
+ "versions": 2,
  "start": "2026-12-04",
- "last_seen": "2026-12-12",
+ "last_seen": "2026-12-17",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
@@ -22,7 +24,7 @@
  "format": "carousel",
  "catalog": false,
  "body": "Закажите карту TBC Salom Visa и получите кешбэк 100% за первую покупку через Google Pay — до 50 000 сумов",
- "title": "Получайте кешбэк за покупки",
+ "title": "Платите TBC Salom с выгодой",
  "cta": "Заказать",
  "video_src": null,
  "video_exp": null,

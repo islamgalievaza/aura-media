@@ -1,0 +1,31 @@
+{
+ "id": "1152561094246816",
+ "brand": "Click",
+ "page_id": "108860231971002",
+ "country": "Узбекистан",
+ "instagram": "@clickuz",
+ "first_seen": "2026-12-17",
+ "analysis": null,
+ "ads": [
+  "2210342846361861"
+ ],
+ "versions": 1,
+ "start": "2026-12-15",
+ "last_seen": "2026-12-17",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Покажем расходы по всем вашим картам, привязанным в Click SuperApp",
+ "title": "Мониторинг всего за 1 сум!",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1152561094246816.webp"
+}

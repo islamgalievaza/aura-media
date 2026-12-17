@@ -7,11 +7,12 @@
  "first_seen": "2026-12-06",
  "analysis": null,
  "ads": [
-  "1136818035885206"
+  "1136818035885206",
+  "988796180715202"
  ],
  "versions": 1,
  "start": "2026-11-18",
- "last_seen": "2026-12-12",
+ "last_seen": "2026-12-17",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",

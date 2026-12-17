@@ -1,0 +1,31 @@
+{
+ "id": "1153656297449000",
+ "brand": "Click",
+ "page_id": "108860231971002",
+ "country": "Узбекистан",
+ "instagram": "@clickuz",
+ "first_seen": "2026-12-17",
+ "analysis": null,
+ "ads": [
+  "1734354008331422"
+ ],
+ "versions": 1,
+ "start": "2026-12-15",
+ "last_seen": "2026-12-17",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Ulang va xarajatlarni Click SuperApp'da bitta hisobotda kuzatib boring",
+ "title": "Monitoring 1 soʻmga!",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1153656297449000.webp"
+}

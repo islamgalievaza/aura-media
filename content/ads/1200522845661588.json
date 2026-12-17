@@ -1,0 +1,31 @@
+{
+ "id": "1200522845661588",
+ "brand": "Click",
+ "page_id": "108860231971002",
+ "country": "Узбекистан",
+ "instagram": "@clickuz",
+ "first_seen": "2026-12-17",
+ "analysis": null,
+ "ads": [
+  "1173658331725011"
+ ],
+ "versions": 1,
+ "start": "2026-12-15",
+ "last_seen": "2026-12-17",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Monitoring atigi 1 soʻmga!\nClick SuperApp'ga ulangan barcha kartalaringiz xarajatlarini koʻrsatamiz",
+ "title": "Подключите мониторинг за 1 сум",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1200522845661588.webp"
+}

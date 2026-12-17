@@ -7,12 +7,13 @@
  "first_seen": "2026-12-06",
  "analysis": null,
  "ads": [
-  "1133983349413552"
+  "1133983349413552",
+  "1195269539660671"
  ],
  "versions": 1,
  "start": "2026-11-19",
- "last_seen": "2026-12-11",
- "active": false,
+ "last_seen": "2026-12-17",
+ "active": true,
  "platforms": [
   "FACEBOOK",
   "INSTAGRAM"

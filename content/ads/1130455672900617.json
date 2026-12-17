@@ -13,11 +13,13 @@
  ],
  "versions": 3,
  "start": "2026-11-02",
- "last_seen": "2026-12-12",
+ "last_seen": "2026-12-17",
  "active": true,
  "platforms": [
+  "AUDIENCE_NETWORK",
   "FACEBOOK",
-  "INSTAGRAM"
+  "INSTAGRAM",
+  "THREADS"
  ],
  "format": "image",
  "catalog": false,

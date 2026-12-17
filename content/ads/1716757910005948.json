@@ -16,7 +16,7 @@
  ],
  "versions": 2,
  "start": "2026-12-11",
- "last_seen": "2026-12-12",
+ "last_seen": "2026-12-17",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
@@ -29,9 +29,9 @@
  "catalog": false,
  "body": "Комплимент 80 000 сум к вашему первому заказу в Ultima с кодом PROM",
  "title": "Комплимент 80 000 сум на первый заказ",
- "cta": "Заказать",
+ "cta": "Установить",
  "video_src": null,
  "video_exp": null,
- "link_domain": "play.google.com",
+ "link_domain": "itunes.apple.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1716757910005948.webp"
 }

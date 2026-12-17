@@ -8,11 +8,13 @@
  "analysis": null,
  "ads": [
   "1195859369740084",
-  "2141879113112108"
+  "2141879113112108",
+  "3275695349304279",
+  "4536967143186839"
  ],
  "versions": 2,
  "start": "2026-12-11",
- "last_seen": "2026-12-12",
+ "last_seen": "2026-12-17",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
@@ -27,6 +29,6 @@
  "cta": "Сделать заказ",
  "video_src": null,
  "video_exp": null,
- "link_domain": "play.google.com",
+ "link_domain": "itunes.apple.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/3524766917913522.webp"
 }
