@@ -1,0 +1,38 @@
+{
+ "path": "content/novosti/novyy-alfavit-uzbekistan-brendy-tovarnye-znaki.json",
+ "content": {
+  "title": "Новый узбекский алфавит: товарные знаки можно не менять, а рекламу, сайты и этикетки — придётся",
+  "dek": "Закон о новом алфавите вступит в силу 22 апреля 2027 года. По проекту постановления, бренды и фирменные наименования можно писать в исходной форме, а старую упаковку использовать до апреля 2029 года.",
+  "rubric": "Брендинг",
+  "tags": [
+   "алфавит",
+   "товарные знаки",
+   "регулирование",
+   "упаковка"
+  ],
+  "brands": [],
+  "country": "Узбекистан",
+  "date": "2026-12-16",
+  "sources": [
+   "https://www.spot.uz/ru/2026/12/16/new-uzb/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "novyy-alfavit-uzbekistan-brendy-tovarnye-znaki",
+   "content": {
+    "title": "Yangi oʻzbek alifbosi: tovar belgilarini oʻzgartirmasa ham boʻladi, reklama, saytlar va yorliqlarni esa oʻzgartirishga toʻgʻri keladi",
+    "dek": "Yangi alifbo toʻgʻrisidagi qonun 2027-yil 22-apreldan kuchga kiradi. Qaror loyihasiga koʻra, brendlar va firma nomlarini asl shaklida yozish mumkin, eski qadoqlardan esa 2029-yil apreligacha foydalanish mumkin."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "novyy-alfavit-uzbekistan-brendy-tovarnye-znaki",
+   "content": {
+    "title": "Uzbekistan’s new alphabet: trademarks can stay as they are, but ads, websites and labels will have to change",
+    "dek": "The law on the new alphabet takes effect on 22 April 2027. Under the draft regulation, brands and company names may keep their original spelling, and old packaging can be used until April 2029."
+   }
+  }
+ }
+}

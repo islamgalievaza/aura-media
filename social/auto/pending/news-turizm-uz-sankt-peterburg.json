@@ -1,0 +1,38 @@
+{
+ "path": "content/novosti/turizm-uzbekistana-rolik-ekrany-sankt-peterburga.json",
+ "content": {
+  "title": "Ролик о туризме Узбекистана показывают на цифровых экранах Санкт-Петербурга",
+  "dek": "С 10 по 23 декабря на экранах центральных улиц города идёт ролик «Добро пожаловать в Узбекистан!» — Ташкент, Самарканд и курорт «Амирсой». Кампания нацелена на туристов из России.",
+  "rubric": "Кампании",
+  "tags": [
+   "туризм",
+   "наружная реклама",
+   "DOOH",
+   "страновой бренд"
+  ],
+  "brands": [],
+  "country": "Узбекистан",
+  "date": "2026-12-16",
+  "sources": [
+   "https://centralasia.media/art:81662/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "turizm-uzbekistana-rolik-ekrany-sankt-peterburga",
+   "content": {
+    "title": "Oʻzbekiston turizmi haqidagi rolik Sankt-Peterburgning raqamli ekranlarida namoyish etilmoqda",
+    "dek": "10–23-dekabr kunlari shahar markaziy koʻchalaridagi ekranlarda «Oʻzbekistonga xush kelibsiz!» roligi koʻrsatilmoqda — Toshkent, Samarqand va «Amirsoy» kurorti. Kampaniya Rossiyadan keladigan sayyohlarga qaratilgan."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "turizm-uzbekistana-rolik-ekrany-sankt-peterburga",
+   "content": {
+    "title": "Uzbekistan tourism video runs on digital screens in St Petersburg",
+    "dek": "From 10 to 23 December, a “Welcome to Uzbekistan!” video featuring Tashkent, Samarkand and the Amirsoy resort is playing on screens in the city centre. The campaign targets travellers from Russia."
+   }
+  }
+ }
+}
