@@ -1,0 +1,32 @@
+{
+ "out": "tg",
+ "size": [
+  1280,
+  720
+ ],
+ "slides": [
+  {
+   "type": "duo",
+   "plain": true,
+   "image": "cover.jpg",
+   "rubric": "Ролик дня",
+   "title": "RUH Fighting",
+   "sub": "Агентство GForce Grey · Spikes Asia 2025 — Гран-при Creative Strategy",
+   "bottom": "Бой «мужчины против женщин» — против домашнего насилия",
+   "pass": [
+    [
+     "Бренд",
+     "RUH Fighting"
+    ],
+    [
+     "Агентство",
+     "GForce Grey"
+    ],
+    [
+     "Награда",
+     "Spikes Asia 2025 — Гран-при Cr"
+    ]
+   ]
+  }
+ ]
+}
