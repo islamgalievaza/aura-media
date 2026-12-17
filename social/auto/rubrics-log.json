@@ -290,5 +290,16 @@
   "hook": "цифра",
   "hook_text": "Рекламный рынок Узбекистана за четыре года вырос почти в четыре раза.",
   "order": "uz-market-5"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "16",
+  "rubric": "memory",
+  "short": "short-2026-12-17-16-запомнили-uzum-11.11",
+  "topic": "Uzum Market «11.11»: дата как сигнал памяти (retrieval cue); 1 млн+ товаров в первый день (Kursiv+Spot 13.11.2026), 1 млн просмотров ролика (YouTube 17.12), Alibaba 2009; голос на узбекском — Whisper uz зацикливался, автоопределение (kk) дало полный текст без пропусков, тайминги перенесены на латиницу",
+  "planned": "memory",
+  "hook": "цифра",
+  "hook_text": "Bir kunda bir milliondan ortiq tovar. Uzum buni to'rtta bir raqami bilan qildi.",
+  "order": ""
  }
 ]

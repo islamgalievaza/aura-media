@@ -1,0 +1,56 @@
+{
+ "mood": "cinema",
+ "tempo": 1.0,
+ "segments": [
+  {
+   "voice": "voice/dayana-1.mp3",
+   "shots": [
+    {"video": "~/Documents/aura-media-video-cache/Yhr5QCo17sw.mp4", "start": 1.6, "fit": "frame", "pos": "bottom", "text": [
+      {"k": "rub", "text": "Nega eslab qoldingiz · O'zbekiston"},
+      {"k": "big", "text": "*1 mln* tovar", "size": 96},
+      {"k": "sub", "text": "bir kunda — Uzum «11.11» savdosida"},
+      {"k": "src", "text": "Manba: Kursiv, Spot · 13.11.2026"}]},
+    {"from": "Uzum", "video": "~/Documents/aura-media-video-cache/Yhr5QCo17sw.mp4", "start": 10.2, "fit": "frame", "pos": "bottom", "text": [
+      {"k": "rub", "text": "Uzum Market · «Yilning katta aksiyasi»"},
+      {"k": "big", "text": "To'rtta *bir*", "size": 96},
+      {"k": "sub", "text": "butun reklama bitta sanaga qurilgan"}]},
+    {"from": "o'n", "type": "field", "color": "blue", "text": [
+      {"k": "rub", "text": "11-noyabr"},
+      {"k": "big", "text": "*11.11*", "size": 150},
+      {"k": "sub", "text": "sananing o'zi — reklama"}]},
+    {"from": "bunday", "video": "~/Documents/aura-media-video-cache/Yhr5QCo17sw.mp4", "start": 0.3, "fit": "frame", "pos": "bottom", "text": [
+      {"k": "rub", "text": "Nega esda qoladi"},
+      {"k": "big", "text": "Unutish *qiyin*", "size": 88},
+      {"k": "sub", "text": "bir marta ko'rish yetadi"}]},
+    {"from": "psixologlar", "type": "field", "color": "shade", "text": [
+      {"k": "rub", "text": "Psixologiya oddiy tilda"},
+      {"k": "big", "text": "*Signal**", "size": 110},
+      {"k": "sub", "text": "taqvim har yili brendni o'zi eslatadi"},
+      {"k": "note", "text": "* Eslatuvchi signal (retrieval cue) — xotirani uyg'otadigan belgi: sana, ohang, rang"}]},
+    {"from": "bu", "type": "field", "color": "blue", "text": [
+      {"k": "rub", "text": "Xitoy · 2009"},
+      {"k": "big", "text": "*Alibaba*", "size": 110},
+      {"k": "sub", "text": "11-noyabrni savdo kuniga aylantirgan"},
+      {"k": "src", "text": "Manba: Wikipedia, «Singles' Day»"}]},
+    {"from": "uzum#2", "video": "~/Documents/aura-media-video-cache/Yhr5QCo17sw.mp4", "start": 10.6, "fit": "frame", "pos": "bottom", "text": [
+      {"k": "rub", "text": "Uzum reklamasi"},
+      {"k": "big", "text": "Bosh — *ekran*", "size": 88},
+      {"k": "sub", "text": "boshi o'rniga «11.11» yozilgan ekran"},
+      {"k": "src", "text": "Kadr: Uzum Market, YouTube"}]},
+    {"from": "rolik", "video": "~/Documents/aura-media-video-cache/Yhr5QCo17sw.mp4", "start": 14.0, "fit": "frame", "pos": "bottom", "text": [
+      {"k": "rub", "text": "YouTube · Uzum Market"},
+      {"k": "big", "text": "*1 mln*", "size": 120},
+      {"k": "sub", "text": "ko'rish"},
+      {"k": "src", "text": "YouTube, 17.12.2026"}]},
+    {"from": "natija", "type": "field", "color": "blue", "text": [
+      {"k": "rub", "text": "Natija · 11-noyabr, 1-kun"},
+      {"k": "big", "text": "*1 mln+*", "size": 120},
+      {"k": "row", "l": "buyurtma qilingan tovar", "v": "1 mln+"},
+      {"k": "row", "l": "aholi punktlari", "v": "847"},
+      {"k": "row", "l": "chegirmadagi assortiment", "v": "70%+"},
+      {"k": "src", "text": "Manba: Kursiv, Spot · 13.11.2026"}]},
+    {"from": "reklama", "type": "pack"}
+   ]
+  }
+ ]
+}
