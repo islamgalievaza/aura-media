@@ -382,5 +382,9 @@
  "sms-reklama-tolko-s-soglasiya-abonenta-uzbekistan": {
   "title": "Advertising SMS and calls in Uzbekistan: only with the subscriber's consent and between 9:00 and 18:00",
   "dek": "The Ministry of Digital Technologies has changed the rules for telecom services. From 17 March 2027, advertising over mobile networks is allowed only with the subscriber's written or electronic consent, and such messages can be blocked."
+ },
+ "reklama-s-sindarovym-bez-soglasiya-delo-komiteta-po-konkurencii": {
+  "title": "Samarkand car dealer used Javokhir Sindarov's image in ads without consent; case sent to court",
+  "dek": "The Competition Committee found videos featuring the name and portraits of the world chess champion on the page of a Samarkand Chevrolet dealer. The videos were removed, and an administrative offence report was sent to court."
  }
 }
