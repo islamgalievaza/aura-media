@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "Kapitalbank представляет долларовый вклад «Kapital 6,5%»: 6,5% годовых, от 1 000 долларов, срок 25 месяцев, проценты каждый месяц, пополнение в первые 6 месяцев, открытие онлайн в приложении. Приём — список условий с иконками-эмодзи вместо слогана. Наблюдение: объявление для тех, кто держит сбережения в долларах; довод «без визита в отделение» сдвигает продажи вкладов в приложение.",
+  "uz": "Kapitalbank «Kapital 6,5%» dollar omonatini taqdim etadi: yillik 6,5%, 1 000 dollardan, muddat 25 oy, foizlar har oy, dastlabki 6 oyda toʻldirish, ilovada onlayn ochish. Usul — shior oʻrniga emoji-ikonkali shartlar roʻyxati. Kuzatuv: eʼlon jamgʻarmalarini dollarda saqlaydiganlar uchun; «boʻlimga bormasdan» dalili omonatlar sotuvini ilovaga siljitadi.",
+  "en": "Kapitalbank presents a dollar deposit, “Kapital 6.5%”: 6.5% a year, from $1,000, a 25-month term, monthly interest, top-ups in the first 6 months, opened online in the app. The device is a list of terms with emoji icons instead of a slogan. Observation: the ad targets people who keep savings in dollars; the “no branch visit” point pushes deposit sales into the app."
+ },
  "ads": [
   "2125945005033554"
  ],

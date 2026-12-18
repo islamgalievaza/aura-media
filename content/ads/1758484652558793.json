@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "Ещё одно казахскоязычное объявление адвент-календаря Freedom Travel с теми же условиями: ежедневные скидки до 30 декабря и три тура по 1 000 000 ₸ в розыгрыше 6 января. Приём — повтор одной механики в нескольких креативах. Наблюдение: несколько версий одного текста похожи на тест видеокреативов внутри кампании.",
+  "uz": "Freedom Travel advent-kalendarining xuddi shu shartlardagi yana bir qozoqcha eʼloni: 30-dekabrgacha har kungi chegirmalar va 6-yanvardagi oʻyinda har biri 1 000 000 ₸ boʻlgan uchta tur. Usul — bitta mexanikani bir nechta kreativda takrorlash. Kuzatuv: bitta matnning bir nechta versiyasi kampaniya ichidagi videokreativlar testiga oʻxshaydi.",
+  "en": "Another Kazakh-language Freedom Travel advent-calendar ad with the same terms: daily discounts until 30 December and three tours worth ₸1,000,000 each in a draw on 6 January. The device repeats one mechanic across several creatives. Observation: several versions of the same copy look like a test of video creatives within the campaign."
+ },
  "ads": [
   "1758484652558793"
  ],

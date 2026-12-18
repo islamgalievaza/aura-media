@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@fbroker.kz",
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Freedom Broker с марта 2026 года рекламирует в App Store предложение для новых клиентов: месяц комиссии 0,05% по тарифу Start или бесплатный курс по тарифу «Академик» и 90 дней сниженных комиссий; доступ к NYSE, NASDAQ, LSE, HKEX, KASE, AIX. Приём — выбор между скидкой и обучением. Наблюдение: курс — способ привлечь новичков, которые боятся начинать инвестировать.",
+  "uz": "Freedom Broker 2026-yil martidan beri App Store’da yangi mijozlar uchun taklifni reklama qiladi: Start tarifida bir oylik 0,05% komissiya yoki «Akademik» tarifida bepul kurs va 90 kunlik pasaytirilgan komissiyalar; NYSE, NASDAQ, LSE, HKEX, KASE, AIX ga kirish. Usul — chegirma va taʼlim oʻrtasida tanlov. Kuzatuv: kurs investitsiyani boshlashdan qoʻrqadigan yangi boshlovchilarni jalb qilish usuli.",
+  "en": "Since March 2026 Freedom Broker has advertised a new-client offer in the App Store: a month of 0.05% commission on the Start plan, or a free course on the “Academic” plan with 90 days of reduced fees; access to NYSE, NASDAQ, LSE, HKEX, KASE and AIX. The device is a choice between a discount and education. Observation: the course is a way to attract beginners who are wary of starting to invest."
+ },
  "ads": [
   "1489829372772949"
  ],

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif анонсирует распродажу «Alif Juma»: техника и электроника с наценкой по рассрочке до 50% ниже. Приём — собственное событие-бренд вместо обезличенной скидки и отдельная страница juma.alif.uz. Наблюдение: оффер говорит не о цене товара, а о стоимости рассрочки — расчёт на тех, кто покупает технику в рассрочку.",
+  "uz": "Alif «Alif Juma» chegirmalarini eʼlon qiladi: texnika va elektronika — nasiya ustamasi 50% gacha arzonroq. Usul — shaxssiz chegirma oʻrniga oʻz brend-tadbiri va alohida juma.alif.uz sahifasi. Kuzatuv: taklif tovar narxi haqida emas, nasiya qiymati haqida — texnikani muddatli toʻlovga oladiganlarga hisob qilingan.",
+  "en": "Alif announces its “Alif Juma” sale: electronics and appliances with an instalment mark-up up to 50% lower. The device is a branded event of its own rather than a generic discount, with a dedicated page, juma.alif.uz. Observation: the offer is about the cost of instalments rather than the product price — aimed at people who buy tech in instalments."
+ },
  "ads": [
   "1454096753141566"
  ],

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "Ещё одна версия объявления новогодней акции Korzinka с тем же предложением: 7 автомобилей, более 100 000 призов, участие через приложение, дополнительные шансы за товары Colgate, Coca-Cola, Schwarzkopf и оплату Visa, Apple Pay, Google Pay. Приём — тот же оффер с немного изменённой формулировкой. Наблюдение: похоже на тест текстов внутри одной кампании; ссылка ведёт через трекинг AppMetrica в приложение.",
+  "uz": "Xuddi shu taklifli Korzinka yangi yil aksiyasi eʼlonining yana bir versiyasi: 7 ta avtomobil, 100 000 dan ortiq sovrin, ilova orqali ishtirok, Colgate, Coca-Cola, Schwarzkopf mahsulotlari va Visa, Apple Pay, Google Pay orqali toʻlov uchun qoʻshimcha imkoniyatlar. Usul — biroz oʻzgartirilgan ifodadagi oʻsha taklif. Kuzatuv: bitta kampaniya ichidagi matnlar testiga oʻxshaydi; havola AppMetrica trekingi orqali ilovaga olib boradi.",
+  "en": "Another version of the Korzinka New Year promotion ad with the same offer: 7 cars, over 100,000 prizes, entry via the app, extra chances for Colgate, Coca-Cola and Schwarzkopf products and for paying with Visa, Apple Pay or Google Pay. The device is the same offer with slightly reworded copy. Observation: it looks like a copy test within one campaign; the link goes into the app via AppMetrica tracking."
+ },
  "ads": [
   "1812844006640913"
  ],

@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@airastana",
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "Русская версия объявления Air Astana о наборе в программу Apprentice для будущих авиаинженеров с теми же требованиями: 18–21 год, гражданство Казахстана, английский, математика и физика. Приём — призыв «Начните карьеру в авиации с Air Astana!» и ссылка на сайт вакансий. Наблюдение: найм ведут на двух языках, чтобы охватить выпускников по всей стране.",
+  "uz": "Air Astana’ning boʻlajak aviamuhandislar uchun Apprentice dasturiga qabul haqidagi eʼlonining ruscha versiyasi, talablar oʻsha: 18–21 yosh, Qozogʻiston fuqaroligi, ingliz tili, matematika va fizika. Usul — «Air Astana bilan aviatsiyada karyerani boshlang!» chaqirigʻi va vakansiyalar saytiga havola. Kuzatuv: butun mamlakat boʻylab bitiruvchilarni qamrab olish uchun qabul ikki tilda olib boriladi.",
+  "en": "The Russian version of Air Astana’s ad recruiting for the Apprentice programme for future aircraft engineers, with the same requirements: age 18–21, Kazakh citizenship, English, maths and physics. The device is the call “Start your career in aviation with Air Astana!” and a link to the jobs site. Observation: recruitment runs in two languages to reach school leavers nationwide."
+ },
  "ads": [
   "2661658997621210"
  ],

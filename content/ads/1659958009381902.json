@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@uzum.market",
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "Ещё одна карусель Uzum Market с тем же текстом: выгодные цены и доставка в приложении, кнопка «Установить» в Google Play. Приём — множество одинаковых объявлений с разными подборками товаров. Наблюдение: судя по повторам, маркетплейс тестирует, какие товары в карусели лучше приводят к установке.",
+  "uz": "Xuddi shu matnli yana bir Uzum Market karuseli: ilovada foydali narxlar va yetkazib berish, Google Playʼda «Oʻrnatish» tugmasi. Usul — turli mahsulot toʻplamlari bilan koʻplab bir xil eʼlonlar. Kuzatuv: takrorlarga qaraganda, marketpleys karuseldagi qaysi mahsulotlar oʻrnatishga yaxshiroq olib kelishini sinab koʻrmoqda.",
+  "en": "Another Uzum Market carousel with the same copy: great prices and delivery in the app, with an “Install” button for Google Play. The device is many identical ads with different product selections. Observation: judging by the repeats, the marketplace is testing which products in the carousel drive installs best."
+ },
  "ads": [
   "1677547713865209"
  ],

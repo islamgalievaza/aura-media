@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "Kapitalbank рекламирует оплату через Apple Pay через образ плова, который «объединяет поколения». Приём — семейная традиция как метафора: «Плов объединяет поколения. Kapitalbank объединяет покупки». Наблюдение: имиджевый видеоролик на русском без кнопки и оффера, рассчитан на владельцев iPhone, которых приучают платить касанием.",
+  "uz": "Kapitalbank Apple Pay orqali toʻlovni «avlodlarni birlashtiradigan» palov obrazi orqali reklama qiladi. Usul — oilaviy anʼana metafora sifatida: «Palov avlodlarni birlashtiradi. Kapitalbank esa xaridlarni». Kuzatuv: tugma va takliflarsiz rus tilidagi imij videorolik, bir teginish bilan toʻlashga oʻrgatilayotgan iPhone egalariga moʻljallangan.",
+  "en": "Kapitalbank promotes paying with Apple Pay through the image of plov, which “unites generations”. The device is family tradition as metaphor: “Plov unites generations. Kapitalbank unites purchases.” Observation: a Russian-language brand video with no button or offer, aimed at iPhone owners being nudged to pay with a tap."
+ },
  "ads": [
   "1720273019618131"
  ],

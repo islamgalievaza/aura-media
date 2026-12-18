@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "Yandex Go разыгрывает 10 адвент-календарей с подарками — брелоком, ёлочной игрушкой и другим. Условия — подписаться на страницу и отметить в комментарии тех, с кем хочешь встретить Новый год. Наблюдение: это не продажа поездок, а механика роста аккаунта: отметки друзей расширяют охват, а приз совпадает с праздничным настроением.",
+  "uz": "Yandex Go sovgʻalar bilan 10 ta advent-kalendar oʻynaydi — brelok, archa oʻyinchogʻi va boshqalar. Shartlar — sahifaga obuna boʻlish va izohda Yangi yilni kim bilan kutib olishni istasangiz, oʻshalarni belgilash. Kuzatuv: bu safar sotuvi emas, akkauntni oʻstirish mexanikasi: doʻstlarni belgilash qamrovni kengaytiradi, sovrin esa bayram kayfiyatiga mos.",
+  "en": "Yandex Go is giving away 10 advent calendars filled with gifts — a keychain, a tree ornament and more. To enter, follow the page and tag the people you want to see in the New Year with in the comments. Observation: this is not about selling rides but growing the account: tagging friends widens reach, and the prize fits the holiday mood."
+ },
  "ads": [
   "1887474275615782"
  ],

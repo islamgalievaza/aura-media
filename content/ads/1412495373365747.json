@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@fbroker.kz",
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Второй вариант того же объявления Freedom Broker с февраля 2026 года: открытие счёта за 10 минут, 40 000+ инструментов, торговля в удобное время, лицензия AFSA. Приём — список выгод по пунктам и призыв регистрироваться в приложении. Наблюдение: брокер почти год держит один и тот же текст в нескольких креативах — похоже, формула стабильно приводит установки.",
+  "uz": "Freedom Broker’ning 2026-yil fevralidan beri ishlayotgan oʻsha eʼlonining ikkinchi varianti: 10 daqiqada hisob ochish, 40 000+ vosita, qulay vaqtda savdo, AFSA litsenziyasi. Usul — bandma-band foydalar roʻyxati va ilovada roʻyxatdan oʻtishga chaqiriq. Kuzatuv: broker deyarli bir yildan beri bitta matnni bir nechta kreativda ushlab turibdi — formula barqaror oʻrnatishlar keltirayotganga oʻxshaydi.",
+  "en": "A second variant of the same Freedom Broker ad, running since February 2026: open an account in 10 minutes, 40,000+ instruments, trade when convenient, AFSA licence. The device is a bullet list of benefits and a call to register in the app. Observation: the broker has kept the same copy in several creatives for almost a year — the formula appears to deliver installs consistently."
+ },
  "ads": [
   "2147920609375675"
  ],

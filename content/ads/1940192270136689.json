@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@fbroker.kz",
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Freedom Broker зовёт инвестировать: счёт онлайн за 10 минут, более 40 000 инструментов на мировых биржах, готовые инвестиционные идеи; в тексте указана лицензия AFSA. Приём — «источник дополнительного дохода» как главный мотив и номер лицензии как довод доверия. Наблюдение: объявление работает с февраля 2026 года — это долгоиграющая кампания на установки приложения.",
+  "uz": "Freedom Broker investitsiya qilishga chaqiradi: 10 daqiqada onlayn hisob, jahon birjalarida 40 000 dan ortiq vosita, tayyor investitsiya gʻoyalari; matnda AFSA litsenziyasi koʻrsatilgan. Usul — asosiy motiv sifatida «qoʻshimcha daromad manbai» va ishonch dalili sifatida litsenziya raqami. Kuzatuv: eʼlon 2026-yil fevralidan beri ishlaydi — bu ilovani oʻrnatishga qaratilgan uzoq muddatli kampaniya.",
+  "en": "Freedom Broker invites people to invest: an account opened online in 10 minutes, over 40,000 instruments on global exchanges and ready-made investment ideas; the copy cites an AFSA licence. The device is “a source of extra income” as the main motive and the licence number as a trust signal. Observation: the ad has run since February 2026 — a long-running app-install campaign."
+ },
  "ads": [
   "797141636040905"
  ],

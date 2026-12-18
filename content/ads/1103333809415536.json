@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "TBC Avto предлагает BYD Yuan Up DM-i в автокредит под 0% годовых — «без переплаты». Приём — конкретная модель в заголовке и ноль в ставке как главный довод. Наблюдение: банк продаёт кредит через автомобиль, а не наоборот; кнопка ведёт в Google Play — оформление, похоже, идёт через приложение.",
+  "uz": "TBC Avto BYD Yuan Up DM-i ni yillik 0% avtokreditga taklif qiladi — «ortiqcha toʻlovsiz». Usul — sarlavhada aniq model va asosiy dalil sifatida stavkadagi nol. Kuzatuv: bank kreditni avtomobil orqali sotadi, aksincha emas; tugma Google Playʼga olib boradi — rasmiylashtirish ilova orqali boʻlsa kerak.",
+  "en": "TBC Avto offers the BYD Yuan Up DM-i on a 0% car loan — “no overpayment”. The device is a specific model in the headline and zero interest as the main argument. Observation: the bank sells credit through the car rather than the other way round; the button leads to Google Play, so the application appears to go through the app."
+ },
  "ads": [
   "1136339062565544"
  ],

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@uzum.market",
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "Карусель Uzum Market с тем же текстом, но ссылкой в App Store. Приём — одинаковое сообщение «выгодные цены и доставка» для обеих платформ. Наблюдение: раздельные объявления для iOS и Android говорят о кампании на установки, где маркетплейс отдельно считает каждую платформу.",
+  "uz": "Xuddi shu matnli, lekin App Store havolasi bilan Uzum Market karuseli. Usul — ikkala platforma uchun bir xil «foydali narxlar va yetkazib berish» xabari. Kuzatuv: iOS va Android uchun alohida eʼlonlar marketpleys har bir platformani alohida hisoblaydigan oʻrnatish kampaniyasidan dalolat beradi.",
+  "en": "A Uzum Market carousel with the same copy but an App Store link. The device is the same “great prices and delivery” message for both platforms. Observation: separate ads for iOS and Android point to an install campaign in which the marketplace measures each platform separately."
+ },
  "ads": [
   "1475114031445614"
  ],

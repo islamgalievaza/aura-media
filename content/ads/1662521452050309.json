@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Kazakhstan предлагает домашний интернет и смартфон бесплатно при подключении к тарифу Starlink Семья. Приём — подарок-устройство как довод сменить или подключить домашний интернет. Наблюдение: оффер нацелен на семьи и связывает мобильный и домашний сервис в один пакет.",
+  "uz": "Beeline Kazakhstan Starlink Oila tarifiga ulanganda uy interneti va bepul smartfon taklif qiladi. Usul — uy internetini almashtirish yoki ulash uchun dalil sifatida qurilma-sovgʻa. Kuzatuv: taklif oilalarga qaratilgan va mobil hamda uy xizmatini bitta paketga bogʻlaydi.",
+  "en": "Beeline Kazakhstan offers home internet and a free smartphone when you connect to the Starlink Family plan. The device is a gadget as a gift to tip people into switching or adding home internet. Observation: the offer targets families and bundles mobile and home service into one package."
+ },
  "ads": [
   "1740421301064137"
  ],

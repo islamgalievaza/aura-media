@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "Русская версия «адвент-календаря с путешествиями» Freedom Travel: с 1 по 30 декабря ежедневные скидки на авиа- и ж/д билеты, отели и туры, 6 января — розыгрыш трёх туров по 1 000 000 ₸. Приём — геймификация покупки и крупный приз за участие. Наблюдение: одну механику ведут параллельно на казахском и русском, чтобы охватить всю аудиторию Казахстана.",
+  "uz": "Freedom Travel «sayohatlar advent-kalendari»ning ruscha versiyasi: 1–30-dekabr kunlari avia va temir yoʻl chiptalari, mehmonxonalar va turlarga har kungi chegirmalar, 6-yanvarda — har biri 1 000 000 ₸ boʻlgan uchta tur oʻyini. Usul — xaridni oʻyinlashtirish va ishtirok uchun yirik sovrin. Kuzatuv: bitta mexanika Qozogʻistonning butun auditoriyasini qamrab olish uchun qozoq va rus tillarida parallel olib boriladi.",
+  "en": "The Russian version of Freedom Travel’s “travel advent calendar”: daily discounts on flights, rail tickets, hotels and tours from 1 to 30 December, and a draw for three tours worth ₸1,000,000 each on 6 January. The device gamifies purchases with a big prize for taking part. Observation: the same mechanic runs in parallel in Kazakh and Russian to reach Kazakhstan’s whole audience."
+ },
  "ads": [
   "2486013632137126"
  ],

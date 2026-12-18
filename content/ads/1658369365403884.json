@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Тот же оффер Alif с другим заголовком — «Скачайте Alif»: продукты в Korzinka в рассрочку на 30 дней под 0%, оформление по QR. Приём — короткий призыв к установке приложения, кнопка ведёт в Google Play. Наблюдение: два заголовка к одному тексту похожи на тест — что сильнее приводит установки, бытовой вопрос или прямой призыв.",
+  "uz": "Boshqa sarlavhali oʻsha Alif taklifi — «Alif’ni yuklab oling»: Korzinka’dan mahsulotlar 30 kunlik 0% muddatli toʻlovga, QR orqali rasmiylashtirish. Usul — ilovani oʻrnatishga qisqa chaqiriq, tugma Google Playʼga olib boradi. Kuzatuv: bitta matnga ikki sarlavha testga oʻxshaydi — qaysi biri oʻrnatishga kuchliroq olib keladi, maishiy savolmi yoki toʻgʻridan-toʻgʻri chaqiriqmi.",
+  "en": "The same Alif offer with a different headline — “Download Alif”: Korzinka groceries on a 30-day 0% instalment plan, set up by QR. The device is a short call to install the app, with the button leading to Google Play. Observation: two headlines for one body copy look like a test of what drives more installs — an everyday question or a direct call to action."
+ },
  "ads": [
   "1514614523368443"
  ],

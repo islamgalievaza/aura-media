@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "Узбекская версия ролика Kapitalbank про Apple Pay: плов как то, что объединяет все поколения, и оплата «одним касанием». Приём — перенос семейной ценности на бытовой платёж, слоган построен как зеркальная пара. Наблюдение: банк запускает одну идею параллельно на двух языках, без оффера — задача, похоже, в узнаваемости способа оплаты.",
+  "uz": "Kapitalbankning Apple Pay haqidagi rolikining oʻzbekcha versiyasi: palov barcha avlodlarni birlashtiradigan narsa sifatida va «birgina teginish» bilan toʻlov. Usul — oilaviy qadriyatni kundalik toʻlovga koʻchirish, shior oynaviy juftlik sifatida qurilgan. Kuzatuv: bank bitta gʻoyani ikki tilda parallel, takliflarsiz ishga tushiradi — vazifa toʻlov usulining taniqliligida boʻlsa kerak.",
+  "en": "The Uzbek version of Kapitalbank’s Apple Pay video: plov as something that unites every generation, and paying “with a single tap”. The device transfers a family value onto an everyday payment, with the slogan built as a mirrored pair. Observation: the bank runs one idea in two languages at once, with no offer — the aim appears to be awareness of the payment method."
+ },
  "ads": [
   "1189900356803407"
  ],

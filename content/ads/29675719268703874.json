@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@uzum.market",
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "Uzum Market зовёт установить приложение: «выгодные цены» и доставка, кнопка ведёт в Google Play. Приём — короткий универсальный текст на узбекском и формат карусели с товарами. Наблюдение: кампания на установку приложения, а не на конкретную акцию — похоже, задача в привлечении новых покупателей на Android.",
+  "uz": "Uzum Market ilovani oʻrnatishga chaqiradi: «foydali narxlar» va yetkazib berish, tugma Google Playʼga olib boradi. Usul — oʻzbek tilidagi qisqa universal matn va mahsulotlar karuseli formati. Kuzatuv: aniq aksiyaga emas, ilovani oʻrnatishga qaratilgan kampaniya — Android’dagi yangi xaridorlarni jalb qilish vazifasi boʻlsa kerak.",
+  "en": "Uzum Market invites people to install its app: “great prices” and delivery, with the button leading to Google Play. The device is a short, generic Uzbek-language line and a product carousel. Observation: an app-install campaign rather than a specific promotion — it appears aimed at bringing in new Android shoppers."
+ },
  "ads": [
   "1937291627704071"
  ],

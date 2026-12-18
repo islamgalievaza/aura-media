@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "Русская версия объявления TBC Avto: BYD Chazor 55km luxe под 0% годовых, «без переплаты по процентам». Приём — один и тот же оффер параллельно на двух языках, кнопка «Сделать заказ» ведёт в Google Play. Наблюдение: банк делает автокредит цифровым продуктом — оформление предлагается начинать в приложении.",
+  "uz": "TBC Avto eʼlonining ruscha versiyasi: BYD Chazor 55km luxe yillik 0% bilan, «foizlar boʻyicha ortiqcha toʻlovsiz». Usul — bitta taklif ikki tilda parallel, «Buyurtma berish» tugmasi Google Playʼga olib boradi. Kuzatuv: bank avtokreditni raqamli mahsulotga aylantiradi — rasmiylashtirishni ilovada boshlash taklif etiladi.",
+  "en": "The Russian version of the TBC Avto ad: the BYD Chazor 55km luxe at 0% per year, “no interest overpayment”. The device is the same offer in two languages at once, with an “Order” button leading to Google Play. Observation: the bank turns a car loan into a digital product — applications are meant to start in the app."
+ },
  "ads": [
   "3177602599253973"
  ],

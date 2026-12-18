@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "TBC Avto на узбекском: BYD Chazor 55km Luxe в автокредит под 0% годовых, «без переплаты по процентам». Приём — нулевая ставка и конкретная комплектация в заголовке. Наблюдение: вместе с объявлением о BYD Yuan Up видно, что банк ведёт серию автокредитов на китайские гибриды — ставка на растущий спрос на BYD в Узбекистане.",
+  "uz": "TBC Avto oʻzbek tilida: BYD Chazor 55km Luxe yillik 0% avtokreditga, «foizlar boʻyicha ortiqcha toʻlovsiz». Usul — sarlavhada nol stavka va aniq komplektatsiya. Kuzatuv: BYD Yuan Up haqidagi eʼlon bilan birga qaraganda, bank Xitoy gibridlariga avtokreditlar turkumini olib borayotgani koʻrinadi — Oʻzbekistonda BYDga oʻsib borayotgan talabga urgʻu.",
+  "en": "TBC Avto in Uzbek: the BYD Chazor 55km Luxe on a 0% car loan, “no interest overpayment”. The device is zero interest and a specific trim in the headline. Observation: together with the BYD Yuan Up ad, it shows the bank running a series of car loans on Chinese hybrids — a bet on growing demand for BYD in Uzbekistan."
+ },
  "ads": [
   "1643643314226656",
   "2633071797159169"
