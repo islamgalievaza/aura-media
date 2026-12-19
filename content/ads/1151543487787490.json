@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "Yandex Go в паре с Uzbekistan Airways продвигает перелёты к родным перед праздниками с оплатой части стоимости через Yandex SPLIT. Приём — эмоциональный повод («родные в другом городе, праздники близко») и сплит-оплата вместо скидки. Текст на узбекском и русском, ссылка ведёт на сайт авиакомпании.",
+  "uz": "Yandex Go Uzbekistan Airways bilan birga bayram oldidan yaqinlar bagʻriga parvozlarni chipta narxining bir qismini Yandex SPLIT orqali toʻlash bilan targʻib qiladi. Usul — hissiy sabab («yaqinlar boshqa shaharda, bayram yaqin») va chegirma oʻrniga boʻlib toʻlash. Matn oʻzbek va rus tillarida, havola aviakompaniya saytiga olib boradi.",
+  "en": "Yandex Go, together with Uzbekistan Airways, promotes flights home for the holidays with part of the fare paid via Yandex SPLIT. The device is an emotional reason (“family in another city, the holidays are near”) and split payment instead of a discount. The text is in Uzbek and Russian, and the link leads to the airline’s website."
+ },
  "ads": [
   "1173993738880907"
  ],

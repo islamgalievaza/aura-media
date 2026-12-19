@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "Freedom продвигает адвент-календарь путешествий с 1 по 30 декабря: каждый день скидки на авиа- и ж/д билеты, отели и туры. Крючок — розыгрыш трёх туров по 1 000 000 ₸ 6 января среди покупателей. Судя по ссылке на special.freedom-travel.kz, это отдельная праздничная механика для пользователей тревел-сервиса.",
+  "uz": "Freedom 1–30-dekabr kunlari sayohatlar advent-kalendarini targʻib qiladi: har kuni aviachiptalar, temir yoʻl chiptalari, mehmonxona va turlarga chegirmalar. Ilmoq — 6-yanvarda xaridorlar orasida har biri 1 000 000 ₸ lik uchta tur oʻyini. special.freedom-travel.kz havolasiga qaraganda, bu sayohat servisi foydalanuvchilari uchun alohida bayram mexanikasi.",
+  "en": "Freedom promotes a travel advent calendar running 1–30 December, with daily discounts on air and rail tickets, hotels and tours. The hook is a 6 January prize draw of three tours worth 1,000,000 ₸ each among buyers. Judging by the special.freedom-travel.kz link, it is a separate holiday mechanic for users of its travel service."
+ },
  "ads": [
   "1919884285705914"
  ],

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "Safia Catering продвигает новогоднее обслуживание: кофе-брейк, фуршет, банкет, сладкий стол и выездной бар. Приём — дефицит («свободных дат остаётся всё меньше»), кнопка открывает переписку. Рассчитано на компании и семьи, которые планируют праздничное мероприятие.",
+  "uz": "Safia Catering Yangi yil xizmatlarini targʻib qiladi: kofe-breyk, furshet, banket, shirinliklar stoli va sayyor bar. Usul — taqchillik («boʻsh sanalar tobora kamaymoqda»), tugma yozishmani ochadi. Bayram tadbirini rejalashtirayotgan kompaniya va oilalarga moʻljallangan.",
+  "en": "Safia Catering promotes New Year catering: coffee breaks, buffets, banquets, dessert tables and a mobile bar. The device is scarcity (“fewer and fewer dates are left”), and the button opens a chat. It targets companies and families planning a holiday event."
+ },
  "ads": [
   "1731962788534552"
  ],

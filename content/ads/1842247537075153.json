@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "Oqtepa Lavash продвигает акцию «Две шаурмы всего за 49 000 сум» на русском и узбекском. Приём — аппетитное описание и игривая фраза «делитесь с близкими или оставляйте обе себе — мы никому не расскажем». Кнопка ведёт на установку приложения, хотя текст зовёт и в филиалы, и на доставку.",
+  "uz": "Oqtepa Lavash rus va oʻzbek tillarida «2 ta shaurma atigi 49 000 soʻmga» aksiyasini targʻib qiladi. Usul — ishtahani ochadigan tavsif va «yaqinlaringiz bilan boʻlishing yoki ikkalasini oʻzingizga qoldiring — hech kimga aytmaymiz» degan oʻynoqi ibora. Tugma ilovani oʻrnatishga olib boradi, garchi matn filiallarga ham, yetkazib berishga ham chaqirsa.",
+  "en": "Oqtepa Lavash promotes a “Two shawarmas for just 49,000 sum” offer in Russian and Uzbek. The device is an appetising description and a playful line: “share with loved ones or keep both for yourself, we won’t tell anyone”. The button leads to the app install, although the text also invites people to branches and delivery."
+ },
  "ads": [
   "1977178929919009",
   "2220437565525467",

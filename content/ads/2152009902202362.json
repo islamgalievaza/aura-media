@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@fbroker.kz",
  "first_seen": "2026-12-12",
- "analysis": null,
+ "analysis": {
+  "ru": "Freedom Broker продвигает открытие брокерского счёта за 10 минут: месяц комиссии 0,05% по тарифу Start или 90 дней сниженных комиссий после бесплатного курса, доступ к NYSE, NASDAQ, LSE, HKEX, KASE и AIX. Дополнительный крючок — 5 000 баллов Nomad Club от Air Astana при пополнении на 5 000 долларов. Объявление идёт с марта — один из долгожителей витрины; рассчитано на начинающих инвесторов.",
+  "uz": "Freedom Broker 10 daqiqada broker hisobini ochishni targʻib qiladi: Start tarifida bir oy 0,05% komissiya yoki bepul kursdan keyin 90 kun pasaytirilgan komissiyalar, NYSE, NASDAQ, LSE, HKEX, KASE va AIX’ga kirish. Qoʻshimcha ilmoq — 5 000 dollar toʻldirilganda Air Astana’dan 5 000 Nomad Club bali. Eʼlon martdan beri ishlaydi — vitrinaning uzoq yashovchilaridan biri; boshlovchi investorlarga moʻljallangan.",
+  "en": "Freedom Broker promotes opening a brokerage account in 10 minutes: a month at 0.05% commission on the Start plan, or 90 days of reduced fees after a free course, with access to NYSE, NASDAQ, LSE, HKEX, KASE and AIX. An extra hook is 5,000 Air Astana Nomad Club points for a 5,000-dollar top-up. The ad has run since March, one of the showcase’s longest-running; it targets novice investors."
+ },
  "ads": [
   "1921419202075316"
  ],

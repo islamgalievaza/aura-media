@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@clickuz",
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "Click продвигает установку Click SuperApp: «удобные переводы и платежи без очередей», приложение бесплатно. Карусель на узбекском с кнопкой «Установить» в Google Play. Простое сообщение о базовой пользе, рассчитано на новых пользователей.",
+  "uz": "Click Click SuperApp’ni oʻrnatishni targʻib qiladi: «qulay oʻtkazmalar va navbatsiz toʻlovlar», ilova bepul. Karusel oʻzbek tilida, Google Play’ga «Oʻrnatish» tugmasi bilan. Asosiy foyda haqida oddiy xabar, yangi foydalanuvchilarga moʻljallangan.",
+  "en": "Click promotes installing Click SuperApp: “convenient transfers and queue-free payments”, and the app is free. It is a carousel in Uzbek with an “Install” button to Google Play. A simple message about basic benefits, aimed at new users."
+ },
  "ads": [
   "1409404967747017"
  ],

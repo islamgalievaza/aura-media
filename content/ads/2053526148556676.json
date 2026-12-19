@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif продвигает покупку продуктов в Korzinka в рассрочку на 30 дней под 0% с оформлением по QR за несколько минут. Приём — привязка рассрочки к повседневным покупкам в знакомой сети. Объявление работает с мая — долгожитель витрины; рассчитано на покупателей супермаркета.",
+  "uz": "Alif Korzinka’dan mahsulotlarni 30 kunlik 0% muddatli toʻlovga QR orqali bir necha daqiqada rasmiylashtirib xarid qilishni targʻib qiladi. Usul — muddatli toʻlovni tanish tarmoqdagi kundalik xaridlarga bogʻlash. Eʼlon maydan beri ishlaydi — vitrinaning uzoq yashovchisi; supermarket xaridorlariga moʻljallangan.",
+  "en": "Alif promotes buying groceries at Korzinka on a 30-day 0% instalment plan, arranged by QR code in a few minutes. The device ties instalments to everyday shopping at a familiar chain. The ad has run since May, a long-runner in the showcase; it targets supermarket shoppers."
+ },
  "ads": [
   "2547431712340186"
  ],

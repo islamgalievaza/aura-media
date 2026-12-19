@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Kazakhstan продвигает iPhone 18 Pro вместе с тарифом в одном платеже: доплата за смартфон от 41 500 ₸ в месяц на 24 месяца. Приём — цена в месяц вместо полной стоимости. Рассчитано на абонентов, которые хотят обновить телефон к праздникам; кнопка ведёт в интернет-магазин оператора.",
+  "uz": "Beeline Kazakhstan iPhone 18 Pro’ni tarif bilan bitta toʻlovda targʻib qiladi: smartfon uchun qoʻshimcha toʻlov 24 oy davomida oyiga 41 500 ₸ dan. Usul — toʻliq narx oʻrniga oylik narx. Bayramga telefonini yangilamoqchi boʻlgan abonentlarga moʻljallangan; tugma operator internet-doʻkoniga olib boradi.",
+  "en": "Beeline Kazakhstan promotes the iPhone 18 Pro bundled with a tariff in a single payment: a smartphone surcharge from 41,500 ₸ a month for 24 months. The device is a monthly price instead of the full cost. It targets subscribers who want to upgrade their phone for the holidays; the button leads to the operator’s online shop."
+ },
  "ads": [
   "1497601619147933"
  ],

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "TBC Bank продвигает автокредит TBC Avto на BYD Chazor под 0% годовых. Главный аргумент — «без переплаты по процентам», в заголовке конкретная модель и ставка. Рассчитано на покупателей нового автомобиля; кнопка ведёт в приложение банка.",
+  "uz": "TBC Bank TBC Avto avtokreditini BYD Chazor uchun yillik 0% bilan targʻib qiladi. Asosiy dalil — «foizlar boʻyicha ortiqcha toʻlovsiz», sarlavhada aniq model va stavka. Yangi avtomobil xaridorlariga moʻljallangan; tugma bank ilovasiga olib boradi.",
+  "en": "TBC Bank promotes its TBC Avto car loan for a BYD Chazor at 0% a year. The main argument is “no interest overpayment”, with a specific model and rate in the headline. It targets new-car buyers, and the button leads to the bank’s app."
+ },
  "ads": [
   "1558995152728977"
  ],

@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@chocolife.me",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Chocolife.me продвигает скидку 30% в батутный парк KANGO — в будни и выходные. Приём — эмоциональное описание («дети прыгают от счастья, а взрослые не спешат уходить»), текст на казахском и русском. Рассчитано на семьи с детьми; объявление работает с конца сентября.",
+  "uz": "Chocolife.me KANGO batut bogʻiga 30% chegirmani targʻib qiladi — ish kunlari ham, dam olish kunlari ham. Usul — hissiy tavsif («bolalar baxtdan sakraydi, kattalar esa ketishga shoshilmaydi»), matn qozoq va rus tillarida. Bolali oilalarga moʻljallangan; eʼlon sentyabr oxiridan beri ishlaydi.",
+  "en": "Chocolife.me promotes a 30% discount at the KANGO trampoline park, on weekdays and weekends. The device is an emotional description (“children jump for joy, and adults are in no hurry to leave”), with text in Kazakh and Russian. It targets families with children; the ad has run since late September."
+ },
  "ads": [
   "1705481353874050"
  ],

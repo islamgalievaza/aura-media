@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif продвигает «Alif Juma» в магазинах ковров SAG: рассрочка до 24 месяцев с уменьшенной наценкой с 11 по 18 декабря. Текст написан на каракалпакском языке. Наблюдение: редкий для рекламы в нашей базе выбор языка говорит о прицельном показе в Каракалпакстане.",
+  "uz": "Alif SAG gilam doʻkonlarida «Alif Juma» aksiyasini targʻib qiladi: 11–18-dekabr kunlari kamaytirilgan ustama bilan 24 oygacha boʻlib toʻlash. Matn qoraqalpoq tilida yozilgan. Kuzatuv: bizning bazadagi reklama uchun kam uchraydigan til tanlovi Qoraqalpogʻistonda aniq yoʻnaltirilgan koʻrsatuvdan dalolat beradi.",
+  "en": "Alif promotes “Alif Juma” at SAG carpet stores: instalments of up to 24 months with a reduced mark-up from 11 to 18 December. The text is written in Karakalpak. Observation: a language rarely seen in ads in our database suggests targeted delivery in Karakalpakstan."
+ },
  "ads": [
   "2209617682994633"
  ],

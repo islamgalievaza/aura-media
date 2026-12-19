@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "ForteBank продвигает снятие наличных с карты Forte One в рассрочку на 3 месяца с единоразовой комиссией 7%. Приём — короткий вопрос «Нужны наличные?» и прямо названная цена услуги. Рассчитано на держателей карты, которым перед праздниками нужны деньги.",
+  "uz": "ForteBank Forte One kartasidan naqd pulni 3 oyga boʻlib toʻlash bilan yechishni targʻib qiladi, bir martalik komissiya 7%. Usul — qisqa «Naqd pul kerakmi?» savoli va xizmat narxini ochiq aytish. Bayram oldidan pulga ehtiyoji bor karta egalariga moʻljallangan.",
+  "en": "ForteBank promotes cash withdrawals from a Forte One card in instalments over 3 months with a one-off 7% fee. The device is a short question, “Need cash?”, and an openly stated price. It targets cardholders who need money before the holidays."
+ },
  "ads": [
   "1457272416489040"
  ],

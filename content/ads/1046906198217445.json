@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Uzum Tezkor ищет курьеров в Бухаре: на своём авто, мопеде или велосипеде, быстрое подключение, форма и сумка бесплатно, бонусы. Это рекрутинговое объявление на узбекском и русском с кнопкой «Подать заявку». Работает с конца августа — сервис, похоже, постоянно набирает курьеров в регионах.",
+  "uz": "Uzum Tezkor Buxoroda kuryer qidirmoqda: oʻz avtomobili, mopedi yoki velosipedida, tez ulanish, forma va sumka bepul, bonuslar. Bu oʻzbek va rus tillaridagi «Ariza topshirish» tugmali ishga yollash eʼloni. Avgust oxiridan beri ishlaydi — servis hududlarda doimiy ravishda kuryer yollayotganga oʻxshaydi.",
+  "en": "Uzum Tezkor is recruiting couriers in Bukhara: by car, moped or bicycle, with quick onboarding, a free uniform and bag, and bonuses. It is a recruitment ad in Uzbek and Russian with an “Apply” button. It has run since late August, so the service seems to be hiring couriers in the regions on an ongoing basis."
+ },
  "ads": [
   "903302606188623"
  ],

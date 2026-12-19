@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@uzum.market",
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Uzum Market продвигает установку приложения с той же формулой «Uzum Marketda foydali narxlar» — выгодные цены и доставка. Видео на узбекском, кнопка «Установить». Объявление работает с сентября: маркетплейс месяцами держит одно и то же короткое сообщение.",
+  "uz": "Uzum Market ilovani oʻrnatishni oʻsha «Uzum Marketda foydali narxlar» formulasi bilan targʻib qiladi — foydali narxlar va yetkazib berish. Video oʻzbek tilida, «Oʻrnatish» tugmasi bilan. Eʼlon sentyabrdan beri ishlaydi: marketpleys oylab bir xil qisqa xabarni ushlab turibdi.",
+  "en": "Uzum Market promotes installing its app with the same “Good prices on Uzum Market” formula: good prices and delivery. The video is in Uzbek with an “Install” button. The ad has run since September; the marketplace has kept the same short message for months."
+ },
  "ads": [
   "1643198847393473"
  ],

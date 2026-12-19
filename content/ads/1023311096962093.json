@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": null,
  "first_seen": "2026-12-17",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline в Кыргызстане представляет кота Били — «нового коллегу Beeline». Это имиджевое сообщение на кыргызском и русском без оффера и кнопки. Наблюдение: похоже, оператор вводит маскота, а вопрос «принимаем в команду?» приглашает аудиторию к реакции.",
+  "uz": "Beeline Qirgʻizistonda Bili mushugini — «Beeline’ning yangi hamkasbi»ni tanishtiradi. Bu qirgʻiz va rus tillaridagi takliflarsiz va tugmasiz imij xabari. Kuzatuv: operator maskot kiritayotganga oʻxshaydi, «jamoaga olamizmi?» savoli esa auditoriyani munosabat bildirishga chorlaydi.",
+  "en": "Beeline in Kyrgyzstan introduces Bili the cat, “Beeline’s new colleague”. It is an image message in Kyrgyz and Russian with no offer or button. Observation: the operator seems to be launching a mascot, and the question “shall we take him on the team?” invites the audience to respond."
+ },
  "ads": [
   "2961362707615956"
  ],
