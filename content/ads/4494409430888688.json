@@ -1,0 +1,32 @@
+{
+ "id": "4494409430888688",
+ "brand": "Yandex Go",
+ "page_id": "1758971190863849",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-19",
+ "analysis": null,
+ "ads": [
+  "1207474598450174",
+  "2227094174554870"
+ ],
+ "versions": 2,
+ "start": "2026-12-18",
+ "last_seen": "2026-12-19",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Для первого заказа дарим 40 000 сумов — используйте промокод GO40",
+ "title": "Скидки в приложении",
+ "cta": "Заказать",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/4494409430888688.webp"
+}

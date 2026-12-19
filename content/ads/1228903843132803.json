@@ -1,0 +1,29 @@
+{
+ "id": "1228903843132803",
+ "brand": "MBANK",
+ "page_id": "188715951176891",
+ "country": "Кыргызстан",
+ "instagram": "@mbankkgz",
+ "first_seen": "2026-12-19",
+ "analysis": null,
+ "ads": [
+  "1729988981820268"
+ ],
+ "versions": 1,
+ "start": "2026-12-15",
+ "last_seen": "2026-12-19",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "В отпуске хочется тратить деньги на впечатления, а не на визит к врачу 🏖️ Но если за границей понадобится медицинская помощь, счёт может стать незапланированной тратой.\n\nОформите медицинскую страховку до вылета. В MTravel внутри приложения MBANK можно посмотреть, какие расходы покрывает полис, и оформить его онлайн.",
+ "title": "Медицинская страховка в поездку",
+ "cta": "Подробнее",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "mbank.go.link",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1228903843132803.webp"
+}

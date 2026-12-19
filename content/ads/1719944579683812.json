@@ -8,24 +8,26 @@
  "analysis": null,
  "ads": [
   "1473185040943237",
-  "1711549853694907"
+  "1711549853694907",
+  "943784135394153"
  ],
- "versions": 2,
+ "versions": 3,
  "start": "2026-12-09",
- "last_seen": "2026-12-17",
+ "last_seen": "2026-12-19",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
-  "THREADS"
+  "THREADS",
+  "WHATSAPP"
  ],
  "format": "video",
  "catalog": false,
  "body": "Закажите карту TBC Salom Visa и получите кешбэк 100% за первую покупку через Google Pay — до 50 000 сумов",
  "title": "Платите TBC Salom с выгодой",
  "cta": "Заказать",
- "video_src": "https://video.ftas2-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQMBNnwQojDLUed2FrlI03iBK-6OKCioOv2NIRNOOkyu37AQgHscH_JQEf7ghVetRjv_5u8IiklI2bKBVGjqUYQVxHueKhJekedI04BuMw.mp4?_nc_cat=108&_nc_oc=AdpaP5JlhRXGnpqcaPyjiy6wpEZN-I_tZZqyr3ZgvOHSz6yLYPO_DvGBCKzIOTI5a24&_nc_sid=ef5aa3&_nc_ht=video.ftas2-1.fna.fbcdn.net&_nc_ohc=POjhK8ZkY8sQ7kNvwH5AkOK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNzQ4ODczMjg2ODU3ODgwLCJhc3NldF9hZ2VfZGF5cyI6NywidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjI0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=aaG5e2Nois-Dnd-4Yf8D5Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=U6942sjdhMxuqqATXjmVtMPST7uvzrTbW8x-lrssfOJuMDQYNHjVyvxn_-lZgScWnKK4ZcRGmlcJB0B0quQTCwF2BqjV_mtoREDS2jYEPeh0tGzLvcYp1VqnaqM&oh=00_AQWhfB4oQxg9k4GO2hfo9qYWrcZveG9wcUMv8O7ztU4qgg&oe=6B294BCA",
- "video_exp": "2026-12-21T15:54",
+ "video_src": "https://video.ftas2-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQMBNnwQojDLUed2FrlI03iBK-6OKCioOv2NIRNOOkyu37AQgHscH_JQEf7ghVetRjv_5u8IiklI2bKBVGjqUYQVxHueKhJekedI04BuMw.mp4?_nc_cat=108&_nc_oc=Adrzc6gk_E_i_2XBrYMp_ie-0xCJYdMuY0OJKEld9C4TfQQjHIc6SVUwAlRu-bmGopo&_nc_sid=ef5aa3&_nc_ht=video.ftas2-1.fna.fbcdn.net&_nc_ohc=HY6a_9ylYhwQ7kNvwEtqg4_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxNzQ4ODczMjg2ODU3ODgwLCJhc3NldF9hZ2VfZGF5cyI6OSwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjI0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=g-TUxT9XXyKVKm5OJsSqeA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=U09LrXb3RrbT3eKz3gf2DyOLBdIrjWHzPXifC1isDSLZKI0B2sAoCkNvsUXt-8U_W9h_j_DbD7V8TTOOZpxgFiOFkljRVxuIIj-4CoS4v2m4h4hKisfUtNEBXkk&oh=00_AQWJBBTxxOQ24PURoc91BZqYgZwzNnqX0LSPG3a2LCPUcA&oe=6B2BEECA",
+ "video_exp": "2026-12-23T15:54",
  "link_domain": "play.google.com"
 }

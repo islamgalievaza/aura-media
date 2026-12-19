@@ -1,0 +1,29 @@
+{
+ "id": "1220322980573039",
+ "brand": "MBANK",
+ "page_id": "188715951176891",
+ "country": "Кыргызстан",
+ "instagram": "@mbankkgz",
+ "first_seen": "2026-12-19",
+ "analysis": null,
+ "ads": [
+  "1509283481109567"
+ ],
+ "versions": 1,
+ "start": "2026-12-18",
+ "last_seen": "2026-12-19",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Куда полетим? 🌍 На выходные в другой город, к близким или в долгожданный отпуск — начните с поиска билета. Откройте MTravel в приложении MBANK, выберите маршрут и купите билет онлайн.",
+ "title": "Авиабилеты онлайн в MTravel",
+ "cta": "Узнать больше",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "mbank.go.link",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1220322980573039.webp"
+}

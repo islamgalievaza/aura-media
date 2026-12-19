@@ -11,14 +11,13 @@
   "2775593992898412",
   "29495491520084558"
  ],
- "versions": 3,
+ "versions": 2,
  "start": "2026-12-04",
- "last_seen": "2026-12-17",
+ "last_seen": "2026-12-19",
  "active": true,
  "platforms": [
   "FACEBOOK",
   "INSTAGRAM",
-  "MESSENGER",
   "THREADS"
  ],
  "format": "carousel",

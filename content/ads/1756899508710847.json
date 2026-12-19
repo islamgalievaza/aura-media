@@ -13,18 +13,19 @@
  ],
  "versions": 2,
  "start": "2026-10-29",
- "last_seen": "2026-12-17",
+ "last_seen": "2026-12-19",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",
-  "INSTAGRAM"
+  "INSTAGRAM",
+  "THREADS"
  ],
  "format": "carousel",
  "catalog": false,
  "body": "Для поездок, праздников и любых планов — нужна машина. А мы поможем её купить.\nВыбирайте и оформляйте в TBC Avto\n\nПрейдите по кнопке, чтобы узнать больше",
  "title": "TBC Avto — покупайте авто тут",
- "cta": "Сделать заказ",
+ "cta": "Подробнее",
  "video_src": null,
  "video_exp": null,
  "link_domain": "play.google.com",

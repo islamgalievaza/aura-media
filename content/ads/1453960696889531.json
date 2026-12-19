@@ -8,21 +8,24 @@
  "analysis": null,
  "ads": [
   "1653809846786537",
-  "1886157192572040"
+  "1886157192572040",
+  "2133461017327041"
  ],
- "versions": 2,
+ "versions": 3,
  "start": "2026-12-04",
- "last_seen": "2026-12-17",
+ "last_seen": "2026-12-19",
  "active": true,
  "platforms": [
+  "AUDIENCE_NETWORK",
   "FACEBOOK",
-  "INSTAGRAM"
+  "INSTAGRAM",
+  "THREADS"
  ],
  "format": "carousel",
  "catalog": false,
  "body": "payme'da \"Keyinroq to‘lash\" xizmati orqali birinchi marta nasiya orqali xarid qiling — bir so‘m ham ortiqcha to‘lamaysiz. Aksiya faqat noyabr va dekabrda amal qiladi. Undan foydalanishga ulgurib qoling",
  "title": "Nasiyaga 0% ortiqcha to‘lov",
- "cta": "Установить",
+ "cta": "Показать больше",
  "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1453960696889531.webp",
  "video_src": null,

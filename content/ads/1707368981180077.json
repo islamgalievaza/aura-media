@@ -1,0 +1,29 @@
+{
+ "id": "1707368981180077",
+ "brand": "MBANK",
+ "page_id": "188715951176891",
+ "country": "Кыргызстан",
+ "instagram": "@mbankkgz",
+ "first_seen": "2026-12-19",
+ "analysis": null,
+ "ads": [
+  "3526061520921790"
+ ],
+ "versions": 1,
+ "start": "2026-12-18",
+ "last_seen": "2026-12-19",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Лыжи готовы? Пора планировать выходные в Караколе 🎿 Билеты из Бишкека — от 4 300 сом, из Оша — от 5 300 сом. Подберите в MTravel даты для поездки на склон.",
+ "title": "На лыжи в Каракол от 4 300 сом",
+ "cta": "Узнать больше",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "mbank.go.link",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1707368981180077.webp"
+}

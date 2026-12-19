@@ -1,0 +1,29 @@
+{
+ "id": "1924458271891605",
+ "brand": "MBANK",
+ "page_id": "188715951176891",
+ "country": "Кыргызстан",
+ "instagram": "@mbankkgz",
+ "first_seen": "2026-12-19",
+ "analysis": null,
+ "ads": [
+  "1435569125318499"
+ ],
+ "versions": 1,
+ "start": "2026-12-18",
+ "last_seen": "2026-12-19",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "К родным, по делам или на выходные? 🇰🇬 Из Бишкека в Нарын и Казарман — от 1 799 сом, в Талас — от 2 400 сом, в Ош — от 4 800 сом. Ищите свой рейс в MTravel.",
+ "title": "По Кыргызстану от 1 799 сом",
+ "cta": "Узнать больше",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "mbank.go.link",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1924458271891605.webp"
+}

@@ -7,25 +7,27 @@
  "first_seen": "2026-12-08",
  "analysis": null,
  "ads": [
-  "1815549896350202"
+  "1815549896350202",
+  "2128597754457821"
  ],
- "versions": 1,
+ "versions": 2,
  "start": "2026-11-26",
- "last_seen": "2026-12-17",
+ "last_seen": "2026-12-19",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
-  "THREADS"
+  "THREADS",
+  "WHATSAPP"
  ],
  "format": "video",
  "catalog": false,
  "body": "Откройте TBC Osmon и получите бонус 100 000 наватов на счёт Novvot. Выпуск карты бесплатный и мгновенный",
  "title": "Получите 100 000 за TBC Osmon",
- "cta": "Узнать больше",
- "video_src": "https://video.ftas2-1.fna.fbcdn.net/o1/v/t2/f2/m412/AQNBGjrcWUv26nnz6B1qKMmpN00TsrF75uju6F3tm4yJp7mmzrE6IkZ_XA4DzQEftxFE8nE-soFHwmZUmG-P7kFig9LzUxJvE0ANK_pTig.mp4?_nc_cat=104&_nc_oc=AdoCt1fME9ixxAKqUSIdqHYfUDBtuWZXyxE4QGS3_iKbvb3PFUomH1PSX415jr5ixXo&_nc_sid=ef5aa3&_nc_ht=video.ftas2-1.fna.fbcdn.net&_nc_ohc=cf1VH17OkZcQ7kNvwF5rFt7&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxMTQ4MzAzOTcwOTQ0NTk5LCJhc3NldF9hZ2VfZGF5cyI6MzAsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoyNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=wdYcO7yFj_2vMfrr2ta4Cw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=UzG_uhra3zEfG7kZdguGh3RWe07RKmpXjDvhaH4o9HB0yukrXk_LeXpm1okU54ZywOnbA9_YoG3Vp9_VuivvcWIZthpyRx6bXYsny4ZfrAAO0_fCKdQeZFOYx1E&oh=00_AQW47_6MBkYQKRvGtjMJuoOwZ8vFHTMrNI6YRv4JjcJxDA&oe=6B29373A",
- "video_exp": "2026-12-21T14:27",
+ "cta": "Установить",
+ "video_src": "https://video.ftas2-1.fna.fbcdn.net/o1/v/t2/f2/m412/AQNBGjrcWUv26nnz6B1qKMmpN00TsrF75uju6F3tm4yJp7mmzrE6IkZ_XA4DzQEftxFE8nE-soFHwmZUmG-P7kFig9LzUxJvE0ANK_pTig.mp4?_nc_cat=104&_nc_oc=AdpU8B-5XgT4VUNMAUIXSvZB9IA4Tc-MlfKX9Eoknt2IpYMztEjmdpyCxqO5fzkpnHk&_nc_sid=ef5aa3&_nc_ht=video.ftas2-1.fna.fbcdn.net&_nc_ohc=FjBcolh9zr0Q7kNvwEjQGqZ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxMTQ4MzAzOTcwOTQ0NTk5LCJhc3NldF9hZ2VfZGF5cyI6MzIsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoyNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=g-TUxT9XXyKVKm5OJsSqeA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQI1CiwcFQYAAAA&_nc_enc=U3xGcmEb4arQnMnYdtiBcYjCTFAyb-OpLTFNwvy89OXKzk4tfnG3trznNUetIGIGaA7uHp8f2oAOEJcIenz7U_xDF9M1xKK4JDpenEiR9c5Iw4fPTRUNwYDs-d0&oh=00_AQXtwbQgXNDsckrbkJtXfjugplHW-0GtIH8BpRBesFHMrA&oe=6B2C127A",
+ "video_exp": "2026-12-23T18:27",
  "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2349359555919528.webp",
  "preview": "https://islamgalievaza.github.io/aura-ads-media/v/2349359555919528.mp4",

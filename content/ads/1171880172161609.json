@@ -8,23 +8,25 @@
  "analysis": null,
  "ads": [
   "1891061549012670",
+  "2310574342826270",
   "29174117782247215"
  ],
- "versions": 2,
+ "versions": 3,
  "start": "2026-11-26",
- "last_seen": "2026-12-17",
+ "last_seen": "2026-12-19",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
-  "THREADS"
+  "THREADS",
+  "WHATSAPP"
  ],
  "format": "carousel",
  "catalog": false,
  "body": "Откройте кредитную карту TBC Osmon и получите бонус 100 000 на ваш счёт Novvot. Закажите карту бесплатно — выпустим мнгновенно",
  "title": "100 000 наватов за TBC Osmon",
- "cta": "Узнать больше",
+ "cta": "Установить",
  "video_src": null,
  "video_exp": null,
  "link_domain": "play.google.com",

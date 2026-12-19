@@ -8,15 +8,18 @@
  "analysis": null,
  "ads": [
   "1486028493451830",
+  "2108764629802999",
   "30339034629048447"
  ],
- "versions": 2,
+ "versions": 3,
  "start": "2026-12-09",
- "last_seen": "2026-12-17",
+ "last_seen": "2026-12-19",
  "active": true,
  "platforms": [
+  "AUDIENCE_NETWORK",
   "FACEBOOK",
-  "INSTAGRAM"
+  "INSTAGRAM",
+  "THREADS"
  ],
  "format": "carousel",
  "catalog": false,

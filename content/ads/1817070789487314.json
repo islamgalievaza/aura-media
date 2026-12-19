@@ -10,26 +10,26 @@
   "1093861160380871",
   "1514975807151081",
   "1837380960941050",
+  "2777118646024007",
   "29360869693541932",
   "2985878745098782"
  ],
- "versions": 3,
+ "versions": 4,
  "start": "2026-10-29",
- "last_seen": "2026-12-17",
+ "last_seen": "2026-12-19",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
-  "THREADS",
-  "WHATSAPP"
+  "THREADS"
  ],
  "format": "carousel",
  "catalog": false,
  "body": "Успейте взять кредит со скидкой до 50% до конца года. Без залога, поручителей и лишних документов. Подайте заявку — ответим за минуту",
  "title": "Кредит со скидкой до −50%",
  "cta": "Установить",
- "link_domain": "itunes.apple.com",
+ "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1817070789487314.webp",
  "video_src": null,
  "video_exp": null

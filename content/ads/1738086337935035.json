@@ -1,0 +1,29 @@
+{
+ "id": "1738086337935035",
+ "brand": "MBANK",
+ "page_id": "188715951176891",
+ "country": "Кыргызстан",
+ "instagram": "@mbankkgz",
+ "first_seen": "2026-12-19",
+ "analysis": null,
+ "ads": [
+  "1494692998660421"
+ ],
+ "versions": 1,
+ "start": "2026-12-18",
+ "last_seen": "2026-12-19",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Прогулки по Стамбулу или выходные у моря в Анталье? 🇹🇷 Из Бишкека в Стамбул — от 11 228 сом, в Анталью — от 14 683 сом. В MTravel есть и билеты из Оша в Стамбул — от 13 246 сом.",
+ "title": "В Турцию от 11 228 сом",
+ "cta": "Узнать больше",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "mbank.go.link",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1738086337935035.webp"
+}

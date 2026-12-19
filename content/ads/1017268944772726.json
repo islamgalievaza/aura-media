@@ -1,0 +1,29 @@
+{
+ "id": "1017268944772726",
+ "brand": "MBANK",
+ "page_id": "188715951176891",
+ "country": "Кыргызстан",
+ "instagram": "@mbankkgz",
+ "first_seen": "2026-12-19",
+ "analysis": null,
+ "ads": [
+  "1206057105428364"
+ ],
+ "versions": 1,
+ "start": "2026-12-14",
+ "last_seen": "2026-12-19",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Билеты куплены, чемодан почти собран? 🧳 Вычеркните ещё один пункт из списка перед вылетом — оформите страховку для путешествия.\n\n📱 Зайдите в MTravel внутри приложения MBANK и оформите полис онлайн за несколько минут. В офис ехать не нужно",
+ "title": "Страховка за несколько минут",
+ "cta": "Подробнее",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "mbank.go.link",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1017268944772726.webp"
+}

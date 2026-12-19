@@ -1,0 +1,30 @@
+{
+ "id": "3204277343108557",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-19",
+ "analysis": null,
+ "ads": [
+  "1663272688436770"
+ ],
+ "versions": 1,
+ "start": "2026-12-18",
+ "last_seen": "2026-12-19",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Оплачивайте любые покупки через payme go и получайте кешбэк 1% с каждой оплаты. Платите где угодно: в кафе, магазинах, аптеках, на заправках и в других местах",
+ "title": "Кешбэк 1% с payme go",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com"
+}

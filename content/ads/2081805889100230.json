@@ -7,23 +7,26 @@
  "first_seen": "2026-12-08",
  "analysis": null,
  "ads": [
-  "1610426320768160"
+  "1610426320768160",
+  "1752625912892174"
  ],
- "versions": 1,
+ "versions": 2,
  "start": "2026-12-04",
- "last_seen": "2026-12-17",
+ "last_seen": "2026-12-19",
  "active": true,
  "platforms": [
+  "AUDIENCE_NETWORK",
   "FACEBOOK",
-  "INSTAGRAM"
+  "INSTAGRAM",
+  "THREADS"
  ],
  "format": "video",
  "catalog": false,
  "body": "Оплачивайте счета за электричество в payme, а мы вернём 1% кешбэком.",
  "title": "Оплачивайте газ через payme\n\nкаждый раз возвращаем 1% кешбэка",
  "cta": "Установить",
- "video_src": "https://video.ftas2-2.fna.fbcdn.net/o1/v/t2/f2/m366/AQM0A_eebEC8MmAYMuSSEMdepK8zbJp8uSnmhnGIObmiwXSFrw93EFUskpBvNW0KldNE3XgAIbybCI-PyS0KGL96naK4JB3b1zrp5EjfunHbiQ.mp4?_nc_cat=110&_nc_oc=AdpERr6V0y_K6_DWvf15z9TBxEwjQtOU0H1KJfEMyVdVu0hXHV40fKJTHgKVrcwHOYQ&_nc_sid=b66105&_nc_ht=video.ftas2-2.fna.fbcdn.net&_nc_ohc=7U8ePbIh-MUQ7kNvwHIKzDz&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI1NTM1Nzc5OTgzOTM3NTksImFzc2V0X2FnZV9kYXlzIjoyMDQsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=7deb612d3575a8a&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80QTREQTEyMjAwNzA5QjZGQzUxRTdCRTExMzlEMTlBQV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0I1NEQwQzQ0Q0RFQ0RCQTJBNTRBNUNBREIwMEU5NDgwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa-hoHY5p2JCRUCKAJDMywXQDG4UeuFHrgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=PjpeGy7Xd12xAp-YV9NG8w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwSW0EePcuEv3bAiJuaZUmnA0Pi78v1G13X4s1OwlMNr61jU5ahZCypRGfJ3CFOTC0YyGAkVDpQaXFNOgSr-0jXcdG9GEFOZwzOqy3Sv8R0hw9HYEb0tEICY8X8&oh=00_AQVJJ97joGIjn6CB0X94rWAva8OIpkff1NxakqC7JTioTg&oe=6B292836",
- "video_exp": "2026-12-21T13:23",
+ "video_src": "https://video.ftas2-2.fna.fbcdn.net/o1/v/t2/f2/m366/AQM0A_eebEC8MmAYMuSSEMdepK8zbJp8uSnmhnGIObmiwXSFrw93EFUskpBvNW0KldNE3XgAIbybCI-PyS0KGL96naK4JB3b1zrp5EjfunHbiQ.mp4?_nc_cat=110&_nc_oc=AdozFaPciseYm4dl_xVfjPjRKKL8-D4cBe191EUt8DyeAng-UO20Ksc-ycekC8eaSq8&_nc_sid=b66105&_nc_ht=video.ftas2-2.fna.fbcdn.net&_nc_ohc=7U8ePbIh-MUQ7kNvwEwPwKm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI1NTM1Nzc5OTgzOTM3NTksImFzc2V0X2FnZV9kYXlzIjoyMDYsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=7deb612d3575a8a&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC80QTREQTEyMjAwNzA5QjZGQzUxRTdCRTExMzlEMTlBQV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0I1NEQwQzQ0Q0RFQ0RCQTJBNTRBNUNBREIwMEU5NDgwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa-hoHY5p2JCRUCKAJDMywXQDG4UeuFHrgYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=_DX2kvWL0aPQJt8VOlAWAQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2hRG8wQCpob73E67qS91oykIoXLOoe4I_UtE2EjloqtPh5FT91LWbdcMlM0vJWCVdIDCx23v-dB2BhlhVtuscs_SKYYnhJJheBnuW8rL45EGbNF3CiVBHo09lE&oh=00_AQV8Bvn1-uNXbWET8LoKF5UE797Cyb3iIpPj3FIuugJgqA&oe=6B2C0376",
+ "video_exp": "2026-12-23T17:23",
  "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2081805889100230.webp",
  "preview": "https://islamgalievaza.github.io/aura-ads-media/v/2081805889100230.mp4",

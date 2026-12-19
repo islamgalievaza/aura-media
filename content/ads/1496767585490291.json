@@ -1,0 +1,30 @@
+{
+ "id": "1496767585490291",
+ "brand": "Yandex Go",
+ "page_id": "1758971190863849",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-19",
+ "analysis": null,
+ "ads": [
+  "1160080390341152"
+ ],
+ "versions": 1,
+ "start": "2026-12-17",
+ "last_seen": "2026-12-19",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "WHATSAPP"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "",
+ "title": " ",
+ "cta": "Регистрация",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "fb.me"
+}

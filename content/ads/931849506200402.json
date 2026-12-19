@@ -8,23 +8,26 @@
  "analysis": null,
  "ads": [
   "1033629279795928",
+  "2091283671587278",
   "40832951243019732"
  ],
- "versions": 2,
+ "versions": 3,
  "start": "2026-12-04",
- "last_seen": "2026-12-17",
+ "last_seen": "2026-12-19",
  "active": true,
  "platforms": [
+  "AUDIENCE_NETWORK",
   "FACEBOOK",
-  "INSTAGRAM"
+  "INSTAGRAM",
+  "THREADS"
  ],
  "format": "video",
  "catalog": false,
  "body": "payme plus obunasini tanlang va quyidagilarni qo‘lga kiriting:\n- to‘lovlardan 1% gacha keshbek\n- komissiyasiz pul o'tkazmalari\n- Yandex Plus va Setanta Sports obunalari\n- kirim-chiqimlar nazorati\n\npayme plus obunasini hoziroq ulang",
  "title": "Maksimal foyda minimal narxda",
  "cta": "Установить",
- "video_src": "https://video.ftas1-2.fna.fbcdn.net/o1/v/t2/f2/m366/AQMvcRcPSDimx8BZLq9tojIyG3w3hVFx4WUCKBbeRIMGz1rPc55pjg-HH7PJDfSYTni5SFhpPN2E7GMN0pGfNYi3Xiq4kkQLAnrMLHmkf4FYZA.mp4?_nc_cat=105&_nc_oc=AdohyCWopDWO1tz6KpwVNZxm80RyAJaqBLGemUI6gzV_O4_jOXAlxkBShb6lkAP3DAw&_nc_sid=b66105&_nc_ht=video.ftas1-2.fna.fbcdn.net&_nc_ohc=NWBt6Zwb5vkQ7kNvwFLA9Bg&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI1NDczNzgxMjc4OTEyODM3LCJhc3NldF9hZ2VfZGF5cyI6Mzk3LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4f77a7286e582be&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82NTQ4QjY5MjUzN0Y3OEQyM0VGRjg0NDM1ODdBQkNBMV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzg2NDZCMUJERUI2OTgzNTBGODk4RDI1NkZGNUZFM0FGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKxbnDnJHAWhUCKAJDMywXQC4AAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=Zy029d2wYntk2pJ4yATOpw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7AlNnc1xWBxvl5o0ykKhrQcQDEl_tgbMeWTlgpm_jw7Ye7vi3zUfX9alkU3pb0WBkJf3IeDw5beoHyGvrKar7HrpEXriXKigG6SSb484hcxN1dEobLAtFWta9k&oh=00_AQVlRido1yu7W4n2KTJ05vuJu0Imog-rjW5t9hcEqtTNYg&oe=6B2940BB",
- "video_exp": "2026-12-21T15:07",
+ "video_src": "https://video.ftas1-2.fna.fbcdn.net/o1/v/t2/f2/m366/AQMvcRcPSDimx8BZLq9tojIyG3w3hVFx4WUCKBbeRIMGz1rPc55pjg-HH7PJDfSYTni5SFhpPN2E7GMN0pGfNYi3Xiq4kkQLAnrMLHmkf4FYZA.mp4?_nc_cat=105&_nc_oc=AdrVMnCUcmtV-YtAnnC_nP9okvQtsFA9rtbtSgmlDrbTvjmEP4YPM-QABjW_OkguKJs&_nc_sid=b66105&_nc_ht=video.ftas1-2.fna.fbcdn.net&_nc_ohc=Wj2MjDC0eCAQ7kNvwEHZp4n&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjI1NDczNzgxMjc4OTEyODM3LCJhc3NldF9hZ2VfZGF5cyI6Mzk5LCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4f77a7286e582be&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC82NTQ4QjY5MjUzN0Y3OEQyM0VGRjg0NDM1ODdBQkNBMV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50Lzg2NDZCMUJERUI2OTgzNTBGODk4RDI1NkZGNUZFM0FGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKxbnDnJHAWhUCKAJDMywXQC4AAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=BSi5cU9JP_fRZJB6J4U1dg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6o9QOzRAEp_OGX7Dn8pUCMFnm068OrhS58NmQV5zrESzCKvPQ6zEfPgwEAOD6gwm3hf5sPwW7uqRaWYVETe4UYjlWROB2FaPWBFCL03CVaDneUNSv7ISVntg7o&oh=00_AQU-7jc-g4rsztrM28J867B3PSkFs8kB8xvgsF_G_RXplQ&oe=6B2BE3BB",
+ "video_exp": "2026-12-23T15:07",
  "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/931849506200402.webp",
  "preview": "https://islamgalievaza.github.io/aura-ads-media/v/931849506200402.mp4",

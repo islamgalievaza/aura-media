@@ -12,15 +12,18 @@
  },
  "ads": [
   "1516944930374124",
-  "1839874177044266"
+  "1839874177044266",
+  "1852762919177800"
  ],
- "versions": 2,
+ "versions": 3,
  "start": "2026-12-09",
- "last_seen": "2026-12-17",
+ "last_seen": "2026-12-19",
  "active": true,
  "platforms": [
+  "AUDIENCE_NETWORK",
   "FACEBOOK",
-  "INSTAGRAM"
+  "INSTAGRAM",
+  "THREADS"
  ],
  "format": "carousel",
  "catalog": false,

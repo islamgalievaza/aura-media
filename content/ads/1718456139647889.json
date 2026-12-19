@@ -1,0 +1,33 @@
+{
+ "id": "1718456139647889",
+ "brand": "Payme",
+ "page_id": "959845077428348",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-19",
+ "analysis": null,
+ "ads": [
+  "1038789049270724",
+  "1187166023802689",
+  "1482168666742574"
+ ],
+ "versions": 3,
+ "start": "2026-12-17",
+ "last_seen": "2026-12-19",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "payme bilan elektr energiyasi uchun to‘lovlar ham quvonch keltiradi! Ilova orqali to‘lang va 3% oshirilgan keshbek oling. Faqat 31-dekabrgacha!",
+ "title": "Elektrga foyda bilan to‘lang",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1718456139647889.webp"
+}

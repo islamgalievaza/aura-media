@@ -1,0 +1,28 @@
+{
+ "id": "2693567564418624",
+ "brand": "MBANK",
+ "page_id": "188715951176891",
+ "country": "Кыргызстан",
+ "instagram": "@mbankkgz",
+ "first_seen": "2026-12-19",
+ "analysis": null,
+ "ads": [
+  "1162419122858127"
+ ],
+ "versions": 1,
+ "start": "2026-12-18",
+ "last_seen": "2026-12-19",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Летите из Оша в Россию? ✈️ Билеты в Новосибирск — от 9 377 сом, в Иркутск — от 9 690 сом, в Москву — от 10 104 сом. Сравните варианты на свои даты в MTravel.",
+ "title": "Из Оша в Россию от 9 377 сом",
+ "cta": "Узнать больше",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "mbank.go.link"
+}

@@ -7,11 +7,12 @@
  "first_seen": "2026-12-08",
  "analysis": null,
  "ads": [
-  "1125365907157475"
+  "1125365907157475",
+  "3370498496453795"
  ],
- "versions": 1,
+ "versions": 2,
  "start": "2026-12-04",
- "last_seen": "2026-12-17",
+ "last_seen": "2026-12-19",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
@@ -24,8 +25,8 @@
  "body": "Заправляйте авто, закупайтесь в супермаркете или оплачивайте в кафе. С сервисом «Оплатить позже» у вас есть личный лимит — и 10 дней на возврат потраченного без комиссий. Переходите в payme, чтобы узнать свой лимит",
  "title": "Узнать свой лимит в payme",
  "cta": "Установить",
- "video_src": "https://video.ftas1-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQPUlARZGbRAdKBeIx28fbUvO_RkT81_5nruqeQPNptyEGnOTC1cKb3AFNvWk3_3L2P1OpSzwZgNnBxHr84Jzbb4ltzvT4fW9Q_RKI-ANTzSdg.mp4?_nc_cat=107&_nc_oc=AdrEMOlUBhM4CY4OGXqjttPCnIkx8It06ZjUI92Ams2zwzRZUQZBbT3EQCUc-40IX1g&_nc_sid=b66105&_nc_ht=video.ftas1-1.fna.fbcdn.net&_nc_ohc=SV6lqo_lA9AQ7kNvwFhYwR_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIzNjQwMDE0Nzc3NDE1NDEsImFzc2V0X2FnZV9kYXlzIjoxNDUsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxOSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=34932952e2285e29&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FODRBQkY4NUUzNTE1OUUwMzUyNDcxMkJGMEFDNkQ5NF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzZCNDRDMTMxQTBCQ0Q1RkZFMEJGOTdDRDEwQTQ0MkFEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbKr6LF_4KzCBUCKAJDMywXQDPCj1wo9cMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=LBJpVcHs0BA28VolFnfF-Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwfzSlNQW9PmSiqbQrG90Dknwh628WriDNbPXwJb_F15F4j6nFos3m3WIwOgv2fPkB2ZmfAoEtZeyW4hwHHl2sLfapd_ZE9AAW0LfLLMksNHPisBqy2LS98908Q&oh=00_AQXWX51OHLDWnPMIEaWX2Lp9v987ZUNxiscPdU2YEv07WQ&oe=6B294B65",
- "video_exp": "2026-12-21T15:53",
+ "video_src": "https://video.ftas1-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQPUlARZGbRAdKBeIx28fbUvO_RkT81_5nruqeQPNptyEGnOTC1cKb3AFNvWk3_3L2P1OpSzwZgNnBxHr84Jzbb4ltzvT4fW9Q_RKI-ANTzSdg.mp4?_nc_cat=107&_nc_oc=Adrtgkl4H9BT2RYdk_ebrrthkSDtCkfP7CIrf9_c2sxkUGR2bTY6rkvQ33hprb_NxSk&_nc_sid=b66105&_nc_ht=video.ftas1-1.fna.fbcdn.net&_nc_ohc=lAyIw0lez8wQ7kNvwHQ_cQA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjIzNjQwMDE0Nzc3NDE1NDEsImFzc2V0X2FnZV9kYXlzIjoxNDcsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxOSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=34932952e2285e29&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9FODRBQkY4NUUzNTE1OUUwMzUyNDcxMkJGMEFDNkQ5NF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzZCNDRDMTMxQTBCQ0Q1RkZFMEJGOTdDRDEwQTQ0MkFEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbKr6LF_4KzCBUCKAJDMywXQDPCj1wo9cMYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=GUrxoOdyaa49Icn7WWiBXQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3FN3m21MLHwP72WXeXr-w8q2-ZkXoIHJK2GW0L5Yzgie_GMVwlgS0C0Je1aMw1dDj_CKLqu1zE6G8gUrGFC8md0rb6x72t1aGLYUKSCLrVJUcr_fbF7nBt8MTI&oh=00_AQXEeWWP9Swk5egfhjyevnx_inj3xyvPDRhIRTp2mZaJ-Q&oe=6B2BEE65",
+ "video_exp": "2026-12-23T15:53",
  "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2075712149719816.webp",
  "preview": "https://islamgalievaza.github.io/aura-ads-media/v/2075712149719816.mp4",

@@ -1,0 +1,29 @@
+{
+ "id": "1898794071558419",
+ "brand": "MBANK",
+ "page_id": "188715951176891",
+ "country": "Кыргызстан",
+ "instagram": "@mbankkgz",
+ "first_seen": "2026-12-19",
+ "analysis": null,
+ "ads": [
+  "1553104723348881"
+ ],
+ "versions": 1,
+ "start": "2026-12-18",
+ "last_seen": "2026-12-19",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Скоро в дорогу? 🧳 Из Бишкека в Новосибирск — от 10 797 сом, в Красноярск — от 11 236 сом, в Москву — от 12 372 сом. Посмотрите, какие рейсы есть на ваши даты в MTravel.",
+ "title": "Из Бишкека в Россию от 10 797 сом",
+ "cta": "Узнать больше",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "mbank.go.link",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1898794071558419.webp"
+}

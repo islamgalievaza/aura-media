@@ -7,27 +7,30 @@
  "first_seen": "2026-12-06",
  "analysis": null,
  "ads": [
-  "1255850230040417"
+  "1255850230040417",
+  "1330255815855088"
  ],
- "versions": 1,
+ "versions": 2,
  "start": "2026-10-05",
- "last_seen": "2026-12-17",
+ "last_seen": "2026-12-19",
  "active": true,
  "platforms": [
+  "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
   "MESSENGER",
-  "THREADS"
+  "THREADS",
+  "WHATSAPP"
  ],
  "format": "video",
  "catalog": false,
  "body": "Bugun Uzum Tezkor kuryeriga aylaning va oyiga 15 million so‘mgacha daromad topishni boshlang. Barqaror daromad. Erkin grafik.",
- "title": "Uzum Tezkorda kuryer bo'lish",
+ "title": null,
  "cta": "Подать заявку",
  "link_domain": "tezkorcourier.paperform.co",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1249026183944090.webp",
  "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1249026183944090.mp4",
  "duration": 18,
- "video_src": "https://video.ftas2-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQOfIc_1NwrGiQ18n11UnhYo8ggB0eTVUynQUAhoo7v9ZQ19OxlLRMvVGX3rxZNlz6gL8RBFva1NJYQYOso3lwNphC3yHltVKHEDuniyE3A59g.mp4?_nc_cat=102&_nc_oc=Adov7SL8L0lmYrHPCBOL50ts2fX1GHNSClU9rD0iaNrGVWdhRtrzUrd6Vw2IFXtaYhs&_nc_sid=b66105&_nc_ht=video.ftas2-1.fna.fbcdn.net&_nc_ohc=fAbYMn-LTsUQ7kNvwFlLWJO&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEzNjgzNTU1MTQ1MTQwMjgsImFzc2V0X2FnZV9kYXlzIjozMzYsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=ffccbe8a344cb01&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRTRGRUFEMkUwRDMxQzVCNzAwMzM1NDA1MjYzQ0M4RV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzUwNDU1MDExRTg5NkM5QzkwRTk3QTg0OUU4NkUwMzg0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbY6fOF46DuBBUCKAJDMywXQDIIcrAgxJwYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=fxzX29euo3fm3ry9cr-uOA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1h6ssqiHC-yVs96rdV7wQak7GfMbGh8b7lt3Hxx-q18uiXdkEnDjTmb3OHA3K6aEo6c8qvlXrMYcApCmJ-d5BbL-Z_EG1ncN94F-NIs3UKwcn3EDpTWQTmH03A&oh=00_AQVXtvWc1fDxal0NJ6Nn9c1WYGIRyvA5c4CQe7zX_zXXdA&oe=6B293812",
- "video_exp": "2026-12-21T14:30"
+ "video_src": "https://video.ftas2-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQOfIc_1NwrGiQ18n11UnhYo8ggB0eTVUynQUAhoo7v9ZQ19OxlLRMvVGX3rxZNlz6gL8RBFva1NJYQYOso3lwNphC3yHltVKHEDuniyE3A59g.mp4?_nc_cat=102&_nc_oc=AdoIos3rgXuwfr7ImC7in33JC21IN-vuqG5qjSOFVX5DLAHwJZtwETgeIP8NJ-QzOcM&_nc_sid=b66105&_nc_ht=video.ftas2-1.fna.fbcdn.net&_nc_ohc=fAbYMn-LTsUQ7kNvwFQCqJm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjEzNjgzNTU1MTQ1MTQwMjgsImFzc2V0X2FnZV9kYXlzIjozMzgsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=ffccbe8a344cb01&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8zRTRGRUFEMkUwRDMxQzVCNzAwMzM1NDA1MjYzQ0M4RV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzUwNDU1MDExRTg5NkM5QzkwRTk3QTg0OUU4NkUwMzg0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbY6fOF46DuBBUCKAJDMywXQDIIcrAgxJwYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=4O-gApKumMwAoPaiLS4jSQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7KGt7JjPY0blgk2ejphIGhdNdACwkAkk0ZaXdAKZqYBlzKbT8kd6zt-cXcs9hwkZbNuG1o3fqArAbKQG2wpRQJJ-A9ggvkSFjhqtzd2SDYdK0U8z3mk0HGNN4E&oh=00_AQVmtxOho-eOjNG37iqhPBj4GdT03AvaJrwtrDhMLkw1lA&oe=6B2C1352",
+ "video_exp": "2026-12-23T18:30"
 }

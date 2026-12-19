@@ -11,11 +11,12 @@
   "en": "Another Uzum Market carousel with the same copy: great prices and delivery in the app, with an “Install” button for Google Play. The device is many identical ads with different product selections. Observation: judging by the repeats, the marketplace is testing which products in the carousel drive installs best."
  },
  "ads": [
-  "1677547713865209"
+  "1677547713865209",
+  "4653531938246938"
  ],
- "versions": 1,
+ "versions": 2,
  "start": "2026-12-16",
- "last_seen": "2026-12-17",
+ "last_seen": "2026-12-19",
  "active": true,
  "platforms": [
   "FACEBOOK",

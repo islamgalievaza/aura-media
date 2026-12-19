@@ -1,0 +1,30 @@
+{
+ "id": "1696675825516800",
+ "brand": "Tele2 Kazakhstan",
+ "page_id": "188516827854930",
+ "country": "Казахстан",
+ "instagram": "@tele2kazakhstan",
+ "first_seen": "2026-12-19",
+ "analysis": null,
+ "ads": [
+  "1696675825516800"
+ ],
+ "versions": 1,
+ "start": "2026-12-17",
+ "last_seen": "2026-12-19",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Новогодние бонусы уже ждут вас в Asyq!\nУстановите приложение Tele2, играйте в Asyq, набирайте очки и получите шанс выиграть денежные призы и приятные бонусы!",
+ "title": "Tele2 Казахстан",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1696675825516800.webp"
+}
