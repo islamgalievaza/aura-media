@@ -1,0 +1,40 @@
+{
+ "path": "content/novosti/vkusno-tochka-kyrgyzstan.json",
+ "content": {
+  "title": "«Вкусно — и точка» открыла первый ресторан за пределами России — в Бишкеке",
+  "dek": "Сеть вышла на рынок Кыргызстана через местного франчайзи и планирует более 15 ресторанов и около 750 рабочих мест. Блюд из свинины в меню нет, мясо — от халяль-поставщиков.",
+  "rubric": "Рынок",
+  "tags": [
+   "экспансия бренда",
+   "HoReCa",
+   "франшиза",
+   "Кыргызстан"
+  ],
+  "brands": [
+   "Вкусно — и точка"
+  ],
+  "country": "Кыргызстан",
+  "date": "2026-12-19",
+  "sources": [
+   "https://www.spot.uz/ru/2026/12/17/vkusno-tochka-bishkek"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "vkusno-tochka-kyrgyzstan",
+   "content": {
+    "title": "«Vkusno — i tochka» Rossiyadan tashqaridagi birinchi restoranini Bishkekda ochdi",
+    "dek": "Tarmoq Qirgʻiz bozoriga mahalliy franchayzi orqali kirdi va 15 dan ortiq restoran hamda taxminan 750 ish oʻrnini rejalashtirmoqda. Menyuda choʻchqa goʻshtidan taomlar yoʻq, goʻsht halol sertifikatli yetkazib beruvchilardan olinadi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "vkusno-tochka-kyrgyzstan",
+   "content": {
+    "title": "Vkusno — i tochka opens its first restaurant outside Russia, in Bishkek",
+    "dek": "The chain entered Kyrgyzstan through a local franchisee and plans more than 15 restaurants and about 750 jobs. There is no pork on the menu, and the meat comes from halal-certified suppliers."
+   }
+  }
+ }
+}
