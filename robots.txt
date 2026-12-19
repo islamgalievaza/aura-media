@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /poisk/
+Disallow: /f/
+Disallow: /uz/f/
+Disallow: /en/f/
+Disallow: /uz/poisk/
+Disallow: /en/poisk/
+
+Sitemap: https://auramedia.uz/sitemap-index.xml
