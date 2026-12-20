@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": "@mbankkgz",
  "first_seen": "2026-12-19",
- "analysis": null,
+ "analysis": {
+  "ru": "MBANK продвигает покупку авиабилетов в своём сервисе MTravel на конкретном направлении: Урумчи из Бишкека от 12 244 сомов, из Оша от 26 653 сомов. Приём — цена «от» в заголовке и бытовой повод «по делам или в гости». Похоже, рассчитано на предпринимателей и тех, у кого родня или бизнес в Синьцзяне.",
+  "uz": "MBANK oʻzining MTravel servisida aniq yoʻnalish boʻyicha aviachipta xaridini targʻib qiladi: Bishkekdan Urumchiga 12 244 somdan, Oshdan 26 653 somdan. Usul — sarlavhadagi «...dan» narx va «ish bilan yoki mehmonga» degan kundalik sabab. Koʻrinishidan, tadbirkorlar va Shinjonda qarindoshi yoki biznesi borlarga moʻljallangan.",
+  "en": "MBANK promotes buying air tickets in its MTravel service for a specific route: Urumqi from Bishkek from 12,244 som and from Osh from 26,653 som. The device is a “from” price in the headline and an everyday reason — “on business or visiting”. It seems aimed at entrepreneurs and people with family or business in Xinjiang."
+ },
  "ads": [
   "2649679988833796"
  ],

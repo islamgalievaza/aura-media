@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-19",
- "analysis": null,
+ "analysis": {
+  "ru": "FlyArystan в этом видео ищет не пассажиров, а сотрудников: текст на казахском зовёт «строить карьеру в авиации», кнопка «Узнать больше» ведёт на job.airastana.com. Приём — карьерный вопрос «хочешь открыть путь к новым возможностям?» вместо описания вакансии. Похоже, рассчитано на молодых казахоязычных кандидатов.",
+  "uz": "FlyArystan bu videoda yoʻlovchilarni emas, xodimlarni izlaydi: qozoq tilidagi matn «aviatsiyada martaba qurish»ga chaqiradi, «Batafsil» tugmasi job.airastana.com saytiga olib boradi. Usul — vakansiya tavsifi oʻrniga «yangi imkoniyatlarga yoʻl ochmoqchimisan?» degan savol. Koʻrinishidan, qozoq tilida soʻzlashuvchi yosh nomzodlarga moʻljallangan.",
+  "en": "In this video FlyArystan is looking for staff, not passengers: the Kazakh copy invites people to “build a career in aviation”, and the “Learn more” button leads to job.airastana.com. The device is a career question — “want to open the way to new opportunities?” — instead of a job description. It seems aimed at young Kazakh-speaking candidates."
+ },
  "ads": [
   "1873918927083108"
  ],

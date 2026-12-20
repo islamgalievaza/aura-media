@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Вторая версия того же оффера Alif и Korzinka (0% рассрочка на продукты на 30 дней через QR) идёт с заголовком-вопросом «Нужны продукты на сегодня?». Приём — вопрос о бытовой потребности «здесь и сейчас» вместо названия сервиса. Наблюдение: бренд с мая держит несколько заголовков к одному тексту — похоже, тестирует, какой лучше отзывается.",
+  "uz": "Alif va Korzinka ning xuddi shu taklifining ikkinchi versiyasi (QR orqali mahsulotlarga 30 kunlik 0% muddatli toʻlov) «Bugunga mahsulotlar kerakmi?» savol-sarlavhasi bilan berilgan. Usul — servis nomi oʻrniga «shu yerda va hozir» kundalik ehtiyoj haqidagi savol. Kuzatuv: brend maydan beri bitta matnga bir nechta sarlavha ushlab turibdi — koʻrinishidan, qaysi biri yaxshiroq ishlashini sinab koʻrmoqda.",
+  "en": "A second version of the same Alif and Korzinka offer (0% instalments on groceries for 30 days via QR) runs with the question headline “Need groceries for today?”. The device is a question about an immediate everyday need instead of the service name. Observation: since May the brand has kept several headlines on one text — it appears to be testing which performs better."
+ },
  "ads": [
   "1509150687381604"
  ],

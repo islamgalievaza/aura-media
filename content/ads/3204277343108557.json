@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-19",
- "analysis": null,
+ "analysis": {
+  "ru": "Payme продвигает payme go с кешбэком 1% «с каждой оплаты» и перечисляет, где платить: кафе, магазины, аптеки, заправки. Приём — повседневные точки вместо абстрактного «везде», кнопка «Установить» ведёт в Google Play. Похоже, рассчитано на тех, кто ещё не платит телефоном в офлайне.",
+  "uz": "Payme payme go ni «har bir toʻlovdan» 1% keshbek bilan targʻib qiladi va qayerda toʻlash mumkinligini sanab oʻtadi: kafe, doʻkonlar, dorixonalar, yoqilgʻi quyish shoxobchalari. Usul — mavhum «hamma joyda» oʻrniga kundalik joylar, «Oʻrnatish» tugmasi Google Playʼga olib boradi. Koʻrinishidan, oflaynda hali telefon bilan toʻlamaydiganlarga moʻljallangan.",
+  "en": "Payme promotes payme go with 1% cashback “on every payment” and lists where to pay: cafés, shops, pharmacies, petrol stations. The device names everyday places instead of an abstract “everywhere”; the “Install” button leads to Google Play. It seems aimed at people who don’t yet pay by phone offline."
+ },
  "ads": [
   "1663272688436770"
  ],

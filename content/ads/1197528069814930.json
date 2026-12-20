@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@hamkorbank.uz",
  "first_seen": "2026-12-19",
- "analysis": null,
+ "analysis": {
+  "ru": "Hamkorbank продвигает цифровую карту Visa Leo Card, которая оформляется в приложении бесплатно: выпуск и обслуживание 0 сумов, без минимального остатка, 2% кешбэка за оплату через Apple Pay и Google Pay и шанс выиграть путешествие на двоих. Приём — список «нулей» плюс розыгрыш, текст на узбекском. Похоже, рассчитано на молодых клиентов, которые платят телефоном.",
+  "uz": "Hamkorbank ilovada bepul rasmiylashtiriladigan Visa Leo Card raqamli kartasini targʻib qiladi: chiqarish va xizmat koʻrsatish 0 soʻm, minimal qoldiqsiz, Apple Pay va Google Pay orqali toʻlov uchun 2% keshbek va ikki kishilik sayohat yutish imkoni. Usul — «nollar» roʻyxati va oʻyin, matn oʻzbek tilida. Koʻrinishidan, telefon bilan toʻlaydigan yosh mijozlarga moʻljallangan.",
+  "en": "Hamkorbank promotes the Visa Leo Card digital card, issued free in its app: 0 sum to issue and maintain, no minimum balance, 2% cashback on Apple Pay and Google Pay payments, and a chance to win a trip for two. The device is a list of “zeros” plus a prize draw, with copy in Uzbek. It seems aimed at young customers who pay by phone."
+ },
  "ads": [
   "1887335779082962"
  ],

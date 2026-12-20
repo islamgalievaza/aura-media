@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-19",
- "analysis": null,
+ "analysis": {
+  "ru": "Arbuz.kz использует рекламу для найма: «Ищем курьеров — оставляй контакты, мы свяжемся!», кнопка открывает переписку в WhatsApp. Приём — минимум текста и самый короткий путь к отклику через мессенджер. Похоже, рассчитано на соискателей, которым удобнее написать, чем заполнять анкету, — особенно в предпраздничный пик доставки.",
+  "uz": "Arbuz.kz reklamadan ishga yollash uchun foydalanadi: «Kuryerlarni qidiramiz — kontaktlaringizni qoldiring, biz bogʻlanamiz!», tugma WhatsAppʼda yozishmani ochadi. Usul — minimal matn va messenjer orqali javob berishning eng qisqa yoʻli. Koʻrinishidan, anketa toʻldirishdan koʻra yozish qulayroq boʻlgan nomzodlarga, ayniqsa bayram oldidan yetkazib berish choʻqqisida moʻljallangan.",
+  "en": "Arbuz.kz uses ads to hire: “We’re looking for couriers — leave your contacts and we’ll get in touch!”, with a button that opens a WhatsApp chat. The device is minimal copy and the shortest route to a reply via messenger. It seems aimed at applicants who would rather text than fill in a form — especially during the pre-holiday delivery peak."
+ },
  "ads": [
   "4152174368412407"
  ],

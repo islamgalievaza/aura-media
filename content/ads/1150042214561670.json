@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@airastana",
  "first_seen": "2026-12-19",
- "analysis": null,
+ "analysis": {
+  "ru": "Air Astana мотивирует проходить онлайн-регистрацию розыгрышем до 50 000 баллов Nomad; условия — на airastana.com. Приём — приз за полезное для авиакомпании действие, текст сразу на казахском, английском и русском. Похоже, рассчитано на действующих пассажиров и участников программы лояльности.",
+  "uz": "Air Astana onlayn roʻyxatdan oʻtishni 50 000 gacha Nomad ballari oʻyini bilan ragʻbatlantiradi; shartlar airastana.com saytida. Usul — aviakompaniya uchun foydali harakat uchun sovrin, matn birdaniga qozoq, ingliz va rus tillarida. Koʻrinishidan, amaldagi yoʻlovchilar va sodiqlik dasturi aʼzolariga moʻljallangan.",
+  "en": "Air Astana encourages online check-in with a draw for up to 50,000 Nomad points; terms are on airastana.com. The device rewards an action that helps the airline, with copy in Kazakh, English and Russian at once. It seems aimed at existing passengers and loyalty-programme members."
+ },
  "ads": [
   "1150042214561670"
  ],

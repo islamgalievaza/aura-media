@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Ещё одно объявление Beeline Kazakhstan про Janymda — «следите за использованием трафика» с заголовком «Детализация трафика». Приём — каждая функция приложения получает отдельное объявление, все ведут на установку. Наблюдение: судя по набору объявлений с сентября, оператор переводит абонентов в приложение через серию мелких сервисных поводов.",
+  "uz": "Beeline Kazakhstan ning Janymda haqidagi yana bir eʼloni — «trafikdan foydalanishni kuzating», sarlavhasi «Trafik tafsilotlari». Usul — ilovaning har bir funksiyasi alohida eʼlon oladi, barchasi oʻrnatishga olib boradi. Kuzatuv: sentyabrdan beri eʼlonlar toʻplamiga qaraganda, operator abonentlarni bir qator kichik servis sabablari orqali ilovaga oʻtkazmoqda.",
+  "en": "Another Beeline Kazakhstan ad for Janymda — “keep track of your data usage”, headlined “Traffic details”. The device gives each app feature its own ad, all leading to install. Observation: judging by the set of ads running since September, the operator is moving subscribers into the app through a series of small service reasons."
+ },
  "ads": [
   "2371581276708152"
  ],

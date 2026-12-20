@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@kaspi.kz",
  "first_seen": "2026-12-19",
- "analysis": null,
+ "analysis": {
+  "ru": "Kaspi.kz продвигает оплату Kaspi Alaqan через лестницу призов: каждый 1000-й платёж получает 1000 бонусов, каждый 10-миллионный — 10 000 000 бонусов, акция до 18 января 2027 года. Приём — «круглые» номера платежей превращают каждую оплату в лотерейный билет, текст на казахском. Похоже, рассчитано на массовую аудиторию, которую приучают платить ладонью.",
+  "uz": "Kaspi.kz Kaspi Alaqan orqali toʻlovni sovrinlar zinapoyasi bilan targʻib qiladi: har 1000-toʻlov 1000 bonus, har 10 millioninchi toʻlov 10 000 000 bonus oladi, aksiya 2027-yil 18-yanvargacha. Usul — «yumaloq» toʻlov raqamlari har bir toʻlovni lotereya chiptasiga aylantiradi, matn qozoq tilida. Koʻrinishidan, kaft bilan toʻlashga oʻrgatilayotgan keng auditoriyaga moʻljallangan.",
+  "en": "Kaspi.kz promotes paying with Kaspi Alaqan through a prize ladder: every 1,000th payment earns 1,000 bonus points and every 10,000,000th earns 10,000,000, with the promo running until 18 January 2027. The device turns each payment into a lottery ticket via “round” payment numbers; the copy is in Kazakh. It seems aimed at a mass audience being taught to pay with their palm."
+ },
  "ads": [
   "1003544775809435"
  ],

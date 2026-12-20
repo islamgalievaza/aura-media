@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": null,
  "first_seen": "2026-12-19",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline KG продвигает новый тариф «АЛГА» за 600 сомов на 30 дней и перечисляет пакет: 250 ГБ, 120 минут на другие сети, 1 ГБ в роуминге, ТВ и кино, безлимит на ИИ-сервисы Gemini, ChatGPT и DeepSeek. Приём — длинный список выгод с эмодзи и бонус для новых абонентов: серебряный номер с кодом 0600. Похоже, рассчитано на молодёжь, которой важны интернет и нейросети.",
+  "uz": "Beeline KG 30 kunga 600 somlik yangi «ALGA» tarifini targʻib qiladi va paketni sanab oʻtadi: 250 GB, boshqa tarmoqlarga 120 daqiqa, rouminqda 1 GB, TV va kino, Gemini, ChatGPT va DeepSeek sunʼiy intellekt xizmatlariga cheksiz internet. Usul — emojili uzun foydalar roʻyxati va yangi abonentlar uchun bonus: 0600 kodli kumush raqam. Koʻrinishidan, internet va neyrotarmoqlar muhim boʻlgan yoshlarga moʻljallangan.",
+  "en": "Beeline KG promotes its new “ALGA” plan at 600 som for 30 days and lists the bundle: 250 GB, 120 minutes to other networks, 1 GB of roaming, TV and films, and unlimited data for AI services Gemini, ChatGPT and DeepSeek. The device is a long emoji list of benefits plus a bonus for new subscribers: a silver number with the 0600 code. It seems aimed at young people who care about data and AI tools."
+ },
  "ads": [
   "2436241743579208"
  ],

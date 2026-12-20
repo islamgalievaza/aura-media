@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Uzum нанимает курьеров Uzum Tezkor в Намангане: доставлять можно на своём авто, мопеде или велосипеде, обещаны быстрое подключение, бесплатные форма и сумка и бонусы. Приём — локальный таргет на один город и двуязычный текст, кнопка «Подать заявку» ведёт на анкету. Похоже, рассчитано на молодых жителей региона, ищущих гибкий заработок.",
+  "uz": "Uzum Namanganda Uzum Tezkor kuryerlarini yollaydi: oʻz avtomobili, mopedi yoki velosipedida yetkazib berish mumkin, tez ulanish, bepul forma va sumka hamda bonuslar vaʼda qilingan. Usul — bitta shaharga mahalliy target va ikki tilli matn, «Ariza berish» tugmasi anketaga olib boradi. Koʻrinishidan, moslashuvchan daromad izlayotgan viloyat yoshlariga moʻljallangan.",
+  "en": "Uzum is hiring Uzum Tezkor couriers in Namangan: deliver by your own car, moped or bicycle, with quick onboarding, a free uniform and bag, and bonuses. The device is local targeting on one city and bilingual copy; the “Apply” button leads to a form. It seems aimed at young people in the region looking for flexible income."
+ },
  "ads": [
   "1075848208177170"
  ],

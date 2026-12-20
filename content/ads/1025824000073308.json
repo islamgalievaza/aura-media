@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@uzum.market",
  "first_seen": "2026-12-19",
- "analysis": null,
+ "analysis": {
+  "ru": "Uzum Market продвигает пункты выдачи: «За покупками не нужно далеко ходить» — заказывайте и выбирайте удобный ПВЗ рядом с домом, заголовок «Ваш ПВЗ может быть совсем рядом». Приём — снять барьер доставки, а не говорить о товарах или скидках, текст на узбекском. Похоже, рассчитано на жителей районов, где люди сомневаются, удобно ли забирать заказ.",
+  "uz": "Uzum Market topshirish punktlarini targʻib qiladi: «Xarid uchun uzoqqa borish shart emas» — buyurtma bering va uyingiz yaqinidagi qulay punktni tanlang, sarlavha «PVZingiz juda yaqin boʻlishi mumkin». Usul — tovarlar yoki chegirmalar haqida emas, yetkazib berish toʻsigʻini olib tashlash haqida gapirish, matn oʻzbek tilida. Koʻrinishidan, buyurtmani olib ketish qulayligiga shubha qiladigan hududlar aholisiga moʻljallangan.",
+  "en": "Uzum Market promotes its pick-up points: “No need to go far to shop” — order and choose a convenient pick-up point near home, under the headline “Your pick-up point may be very close”. The device removes the delivery barrier rather than talking about products or discounts; the copy is in Uzbek. It seems aimed at residents who doubt that collecting an order is convenient."
+ },
  "ads": [
   "1165922569678738"
  ],

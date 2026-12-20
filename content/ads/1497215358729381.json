@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif с мая 2026 года крутит партнёрский оффер с Korzinka: продукты в рассрочку 0% на 30 дней, оформление через QR за несколько минут, заголовок «Скачайте Alif». Приём — рассрочка на повседневные покупки, а не на технику, кнопка ведёт в Google Play. Похоже, рассчитано на семьи, которым нужно растянуть бюджет до зарплаты.",
+  "uz": "Alif 2026-yil mayidan beri Korzinka bilan hamkorlik taklifini koʻrsatib kelmoqda: mahsulotlarni 30 kunlik 0% muddatli toʻlovga olish, QR orqali bir necha daqiqada rasmiylashtirish, sarlavha «Alif’ni yuklab oling». Usul — texnikaga emas, kundalik xaridlarga muddatli toʻlov, tugma Google Playʼga olib boradi. Koʻrinishidan, byudjetni maoshgacha choʻzishi kerak boʻlgan oilalarga moʻljallangan.",
+  "en": "Since May 2026 Alif has been running a partner offer with Korzinka: groceries on 0% instalments for 30 days, set up via QR in a few minutes, under the headline “Download Alif”. The device is instalments for everyday shopping rather than electronics; the button leads to Google Play. It seems aimed at families stretching their budget until payday."
+ },
  "ads": [
   "1621814252233254"
  ],

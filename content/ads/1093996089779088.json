@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Payme обращается к бизнесу: подключить payme business бесплатно и принимать оплату онлайн по QR-коду или счёту «без затрат на оборудование». Приём — снять главный барьер для небольшого магазина (покупку терминала), кнопка «Регистрация» ведёт на b2b-partner.payme.uz. Похоже, рассчитано на малый бизнес и частных продавцов; объявление работает с сентября.",
+  "uz": "Payme biznesga murojaat qiladi: payme business’ni bepul ulash va «asbob-uskunaga pul sarflamasdan» QR-kod yoki hisob raqami orqali onlayn toʻlov qabul qilish. Usul — kichik doʻkon uchun asosiy toʻsiqni (terminal xaridini) olib tashlash, «Roʻyxatdan oʻtish» tugmasi b2b-partner.payme.uz ga olib boradi. Koʻrinishidan, kichik biznes va xususiy sotuvchilarga moʻljallangan; eʼlon sentyabrdan beri ishlaydi.",
+  "en": "Payme targets businesses: connect payme business for free and accept payments online by QR code or invoice “without spending on equipment”. The device removes a small shop’s main barrier (buying a terminal); the “Register” button leads to b2b-partner.payme.uz. It seems aimed at small businesses and individual sellers; the ad has run since September."
+ },
  "ads": [
   "2001187733929265"
  ],

@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Kazakhstan с сентября продвигает в приложении Janymda обмен лишних минут на гигабайты. Приём — короткая польза в одну строку и кнопка «Установить» в Google Play. Похоже, рассчитано на абонентов, которые мало звонят и много сидят в интернете.",
+  "uz": "Beeline Kazakhstan sentyabrdan beri Janymda ilovasida ortiqcha daqiqalarni gigabaytlarga almashtirishni targʻib qiladi. Usul — bir qatorli qisqa foyda va Google Playʼdagi «Oʻrnatish» tugmasi. Koʻrinishidan, kam qoʻngʻiroq qilib, internetda koʻp vaqt oʻtkazadigan abonentlarga moʻljallangan.",
+  "en": "Since September Beeline Kazakhstan has been promoting the Janymda app feature for swapping unused minutes for gigabytes. The device is a one-line benefit and an “Install” button to Google Play. It seems aimed at subscribers who call little and spend a lot of time online."
+ },
  "ads": [
   "3943873649082725"
  ],

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-19",
- "analysis": null,
+ "analysis": {
+  "ru": "Kapitalbank продвигает оплату через Apple Pay с семейной интонацией: «в каждой семье есть человек, которому доверяют самое важное», а когда дело доходит до оплаты — «правильный выбор — Kapitalbank Apple Pay». Приём — перенести доверие к близкому человеку на банк, оффер сведён к «одному касанию». Похоже, рассчитано на владельцев iPhone, которые ещё не привязали карту.",
+  "uz": "Kapitalbank Apple Pay orqali toʻlovni oilaviy ohangda targʻib qiladi: «har bir oilada eng muhim narsa ishoniladigan odam bor», toʻlovga kelganda esa — «toʻgʻri tanlov — Kapitalbank Apple Pay». Usul — yaqin insonga boʻlgan ishonchni bankka koʻchirish, taklif «bir teginish»ga qisqartirilgan. Koʻrinishidan, kartani hali ulamagan iPhone egalariga moʻljallangan.",
+  "en": "Kapitalbank promotes paying with Apple Pay in a family tone: “every family has someone trusted with the most important things”, and when it comes to paying, “the right choice is Kapitalbank Apple Pay”. The device transfers trust in a loved one onto the bank, with the offer reduced to “one tap”. It seems aimed at iPhone owners who haven’t yet added a card."
+ },
  "ads": [
   "2420462521691360"
  ],
