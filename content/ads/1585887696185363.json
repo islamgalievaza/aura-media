@@ -13,18 +13,19 @@
  ],
  "versions": 2,
  "start": "2026-10-29",
- "last_seen": "2026-12-19",
+ "last_seen": "2026-12-20",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",
-  "INSTAGRAM"
+  "INSTAGRAM",
+  "THREADS"
  ],
  "format": "carousel",
  "catalog": false,
  "body": "Katta oila, doʻstlar bilan sayohatlar, yangi rejalarga eltuvchi yoʻllar — bularning barchasi uchun mashina kerak. Biz esa uni tezroq xarid qilishingizga yordam beramiz.",
  "title": "Mashinani TBC Avto bilan xarid qiling",
- "cta": "Сделать заказ",
+ "cta": "Подробнее",
  "video_src": null,
  "video_exp": null,
  "link_domain": "play.google.com",

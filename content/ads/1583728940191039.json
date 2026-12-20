@@ -12,14 +12,13 @@
  ],
  "versions": 2,
  "start": "2026-12-04",
- "last_seen": "2026-12-19",
+ "last_seen": "2026-12-20",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
-  "THREADS",
-  "WHATSAPP"
+  "THREADS"
  ],
  "format": "carousel",
  "catalog": false,
