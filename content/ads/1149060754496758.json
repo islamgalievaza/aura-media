@@ -18,16 +18,19 @@
  ],
  "versions": 8,
  "start": "2026-12-18",
- "last_seen": "2026-12-19",
+ "last_seen": "2026-12-21",
  "active": true,
  "platforms": [
-  "INSTAGRAM"
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
  ],
  "format": "carousel",
  "catalog": false,
  "body": "Жаңа апта – жаңа жеңілдіктер!\n\nMagnum-да супер тиімді ұсыныстар сізді күтуде! 🤩\n\n17 желтоқсаннан 23 желтоқсанға дейін тауарларды 60%-ға дейінгі жеңілдікпен сатып алыңыз! 😍\n\nMagnum – әрдайым тиімді.\n\n🔁\n\nНовая неделя – новые скидки!\n\nСупервыгодные предложения ждут Вас в Magnum! 🤩\n\nС 17 декабря по 23 декабря покупайте товары со скидкой до -60% 😍\n\nMagnum всегда выгодно.",
- "title": null,
- "cta": "Использовать приложение",
+ "title": "Magnum Club",
+ "cta": "В магазин",
  "video_src": null,
  "video_exp": null,
  "link_domain": "play.google.com",

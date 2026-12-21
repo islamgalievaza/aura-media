@@ -18,7 +18,7 @@
  "versions": 3,
  "start": "2026-12-09",
  "last_seen": "2026-12-19",
- "active": true,
+ "active": false,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",
