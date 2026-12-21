@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@hamkorbank.uz",
  "first_seen": "2026-12-19",
- "analysis": null,
+ "analysis": {
+  "ru": "Hamkorbank рассказывает о digital-скинах для карт Visa в приложении Hamkor: дизайн карты можно выбрать и менять, «когда захочется чего-то нового». Приём — продавать не финансовую выгоду, а самовыражение: «ваша карта — отражение вашего стиля и настроения». Похоже, рассчитано на молодых пользователей, для которых внешний вид карты в телефоне — часть личного стиля.",
+  "uz": "Hamkorbank Hamkor ilovasidagi Visa kartalari uchun digital-skinlar haqida soʻzlaydi: karta dizaynini tanlash va «yangi narsa xohlaganda» almashtirish mumkin. Usul — moliyaviy foydani emas, oʻzini ifodalashni sotish: «kartangiz — uslubingiz va kayfiyatingiz aksi». Koʻrinishidan, telefondagi kartaning koʻrinishi shaxsiy uslubning bir qismi boʻlgan yosh foydalanuvchilarga moʻljallangan.",
+  "en": "Hamkorbank tells users about digital skins for Visa cards in the Hamkor app: the card design can be chosen and changed “whenever you want something new”. The device is selling self-expression rather than a financial benefit: “your card reflects your style and mood”. It seems aimed at young users for whom the look of the card on their phone is part of personal style."
+ },
  "ads": [
   "2260254434873187"
  ],

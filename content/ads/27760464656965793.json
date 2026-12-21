@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@tele2kazakhstan",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Tele2 Kazakhstan предлагает протестировать домашний интернет за 1 тенге: безлимит 4G/5G, 5 номеров для семьи, 200+ телеканалов и онлайн-кинотеатры, бесплатная доставка роутера и 15 дней на тест. Приём — символическая цена входа снимает риск, а список выгод продаёт пакет на всю семью. Кампания идёт с сентября 2026 года; похоже, рассчитана на семьи, которые ещё не провели проводной интернет или недовольны им.",
+  "uz": "Tele2 Kazakhstan uy internetini 1 tengega sinab koʻrishni taklif qiladi: cheksiz 4G/5G, oila uchun 5 ta raqam, 200+ telekanal va onlayn kinoteatrlar, routerni bepul yetkazib berish va sinov uchun 15 kun. Usul — ramziy kirish narxi xavfni olib tashlaydi, afzalliklar roʻyxati esa butun oila uchun paketni sotadi. Kampaniya 2026-yil sentyabrdan beri davom etmoqda; koʻrinishidan, simli internet oʻtkazmagan yoki undan norozi oilalarga moʻljallangan.",
+  "en": "Tele2 Kazakhstan offers to test home internet for 1 tenge: unlimited 4G/5G, 5 family numbers, 200+ TV channels and streaming services, free router delivery and 15 days to try it. The device is a token entry price that removes the risk, while the list of benefits sells a whole-family package. The campaign has run since September 2026; it seems aimed at families without fixed broadband or unhappy with it."
+ },
  "ads": [
   "27760464656965793"
  ],

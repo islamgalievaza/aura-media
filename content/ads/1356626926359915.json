@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif предлагает купить продукты в Korzinka в рассрочку на 30 дней под 0%, оформление — по QR за несколько минут; заголовок спрашивает: «Bugunga mahsulotlar kerakmi?» («Нужны продукты на сегодня?»). Приём — перенести рассрочку из мира техники в ежедневные покупки и подать её как быстрый бытовой инструмент. Кампания держится с мая 2026 года — судя по сроку, это одно из постоянных объявлений бренда.",
+  "uz": "Alif Korzinkadan mahsulotlarni 30 kunlik 0% muddatli toʻlovga xarid qilishni taklif qiladi, rasmiylashtirish — QR orqali bir necha daqiqada; sarlavha «Bugunga mahsulotlar kerakmi?» deb soʻraydi. Usul — muddatli toʻlovni texnika olamidan kundalik xaridlarga koʻchirish va uni tezkor maishiy vosita sifatida taqdim etish. Kampaniya 2026-yil maydan beri faol — muddatiga qaraganda, bu brendning doimiy eʼlonlaridan biri.",
+  "en": "Alif offers to buy groceries at Korzinka on a 30-day 0% instalment plan, set up via QR in a few minutes; the headline asks “Bugunga mahsulotlar kerakmi?” (“Need groceries for today?”). The device is moving instalments from electronics into everyday shopping and presenting them as a quick household tool. The campaign has run since May 2026 — judging by its length, it is one of the brand's always-on ads."
+ },
  "ads": [
   "1361352099377184",
   "1457525678956793"

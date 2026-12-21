@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-20",
- "analysis": null,
+ "analysis": {
+  "ru": "Korzinka продвигает «горячие предложения недели»: подборку любимых товаров по сниженным ценам, действующим до 23 декабря, с текстом на узбекском и русском. Приём — листаемый каталог скидок и аргумент «чтобы большие закупки обходились дешевле». Похоже, рассчитано на семьи, которые перед Новым годом закупаются впрок.",
+  "uz": "Korzinka «haftaning olov takliflari»ni targʻib qiladi: 23-dekabrgacha amal qiladigan pasaytirilgan narxlardagi sevimli mahsulotlar toʻplami, matn oʻzbek va rus tillarida. Usul — varaqlanadigan chegirmalar katalogi va «katta xaridlar arzonroqqa tushishi uchun» degan dalil. Koʻrinishidan, Yangi yil oldidan zaxira xarid qiladigan oilalarga moʻljallangan.",
+  "en": "Korzinka promotes its “hot deals of the week”: a selection of favourite products at reduced prices valid until 23 December, with copy in Uzbek and Russian. The device is a swipeable discount catalogue and the argument that big shopping trips should cost less. It seems aimed at families stocking up before New Year."
+ },
  "ads": [
   "1896134694958062"
  ],

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-19",
- "analysis": null,
+ "analysis": {
+  "ru": "Kapitalbank рекламирует оплату через Apple Pay коротким текстом на узбекском: «в каждой семье есть человек, которому доверяют самое важное — а когда дело доходит до оплаты, правильный выбор — Kapitalbank Apple Pay». Приём — перенос доверия с близкого человека на банк и обещание «одно касание — и оплата прошла». Похоже, рассчитано на семейную аудиторию и обыгрывает тему доверия перед праздничными тратами.",
+  "uz": "Kapitalbank Apple Pay orqali toʻlovni oʻzbek tilidagi qisqa matn bilan reklama qiladi: «Har bir oilada eng muhim narsani ishonib topshiradigan odam bor. Toʻlovga kelganda esa toʻgʻri tanlov — Kapitalbank Apple Pay». Usul — ishonchni yaqin odamdan bankka koʻchirish va «bitta teginish — toʻlov amalga oshdi» vaʼdasi. Koʻrinishidan, oilaviy auditoriyaga moʻljallangan va bayram xarajatlari oldidan ishonch mavzusini oʻynaydi.",
+  "en": "Kapitalbank advertises paying with Apple Pay in a short Uzbek text: “every family has someone they trust with the most important things — and when it comes to paying, the right choice is Kapitalbank Apple Pay”. The device is transferring trust from a loved one to the bank, plus the promise “one touch and the payment's done”. It seems aimed at a family audience and plays on trust ahead of holiday spending."
+ },
  "ads": [
   "1668016541471976"
  ],

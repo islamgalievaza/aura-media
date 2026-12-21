@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-19",
- "analysis": null,
+ "analysis": {
+  "ru": "TBC Bank Uzbekistan предлагает заказать карту в приложении: в первый месяц — 5% кешбэка с каждой покупки по Узбекистану, выпуск и доставка карты бесплатны. Приём — временный повышенный кешбэк как стимул начать пользоваться картой каждый день. Похоже, рассчитано на новых клиентов, которых бонус первого месяца должен превратить в постоянных.",
+  "uz": "TBC Bank Uzbekistan kartani ilovada buyurtma qilishni taklif qiladi: birinchi oyda Oʻzbekistondagi har bir xariddan 5% keshbek, kartani chiqarish va yetkazib berish bepul. Usul — kartadan har kuni foydalanishni boshlash uchun vaqtinchalik oshirilgan keshbek. Koʻrinishidan, birinchi oy bonusi doimiy mijozga aylantirishi kerak boʻlgan yangi mijozlarga moʻljallangan.",
+  "en": "TBC Bank Uzbekistan offers to order a card in its app: 5% cashback on every purchase in Uzbekistan in the first month, with free card issue and delivery. The device is a temporary boosted cashback to get people using the card every day. It seems aimed at new customers whom the first-month bonus should turn into regulars."
+ },
  "ads": [
   "2744870449263626"
  ],

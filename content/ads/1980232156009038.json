@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Uzum рекламирует Uzum Tezkor — быструю доставку еды из любимых кафе и ресторанов города; текст на узбекском, с эмодзи пиццы. Приём — короткое обещание скорости и выбора, карусель блюд и кнопка «Установить». Похоже, рассчитано на городскую молодёжь, которая заказывает еду через приложения.",
+  "uz": "Uzum Uzum Tezkor — shahardagi sevimli kafe va restoranlardan tezkor taom yetkazib berishni reklama qiladi; matn oʻzbek tilida, pitsa emojisi bilan. Usul — tezlik va tanlov haqidagi qisqa vaʼda, taomlar karuseli va «Oʻrnatish» tugmasi. Koʻrinishidan, ilovalar orqali ovqat buyurtma qiladigan shahar yoshlariga moʻljallangan.",
+  "en": "Uzum advertises Uzum Tezkor — fast food delivery from favourite cafés and restaurants in your city; the copy is in Uzbek with a pizza emoji. The device is a short promise of speed and choice, a carousel of dishes and an “Install” button. It seems aimed at urban young people who order food through apps."
+ },
  "ads": [
   "1588561986380583",
   "1618756026520331"

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-19",
- "analysis": null,
+ "analysis": {
+  "ru": "Узбекоязычная версия той же региональной кампании Ucell: в Джизаке запущен 5G со скоростью до 1 Гбит/с (со звёздочкой), сеть 5G в городе расширяют дальше, а по всей области модернизировано более 71% сети. Приём — заголовок про 5G как новость для конкретного города и список выгод с эмодзи. Похоже, оператор параллельно ведёт русскую и узбекскую версии, чтобы охватить всю аудиторию региона.",
+  "uz": "Ucellning ayni hududiy kampaniyasining oʻzbek tilidagi versiyasi: Jizzaxda 1 Gbit/s gacha* tezlikdagi 5G ishga tushirildi, shaharda 5G tarmogʻi yanada kengaytirilmoqda, butun viloyat boʻylab esa tarmoqning 71 foizdan ortigʻi modernizatsiya qilingan. Usul — 5G haqidagi sarlavha aniq bir shahar uchun yangilik sifatida va emojili afzalliklar roʻyxati. Koʻrinishidan, operator hududning butun auditoriyasini qamrab olish uchun rus va oʻzbek versiyalarini parallel yuritmoqda.",
+  "en": "The Uzbek-language version of the same regional Ucell campaign: 5G with speeds of up to 1 Gbit/s (with an asterisk) has launched in Jizzakh, the city's 5G network keeps expanding, and over 71% of the network across the region has been upgraded. The device is a 5G headline framed as news for one specific city plus a list of benefits with emojis. The operator seems to run Russian and Uzbek versions in parallel to reach the region's whole audience."
+ },
  "ads": [
   "1513698184088845",
   "3593047437529921"

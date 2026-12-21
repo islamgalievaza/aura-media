@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-19",
- "analysis": null,
+ "analysis": {
+  "ru": "Anorbank рекламирует покупку в рассрочку через приложение: 0% и без переплат в сети партнёров, лимит до 50 млн сумов, срок от 1 до 12 месяцев, без залога и поручителей — «нужен только паспорт». Приём — список выгод с галочками и обещание, что виртуальная карта выпускается сразу после одобрения заявки. Похоже, рассчитано на тех, кто хочет купить технику или товары к праздникам без визита в банк.",
+  "uz": "Anorbank ilova orqali boʻlib toʻlashga xaridni reklama qiladi: hamkorlar tarmogʻida 0% va ortiqcha toʻlovsiz, 50 mln soʻmgacha limit, 1 oydan 12 oygacha muddat, garov va kafilsiz — «faqat pasport kerak». Usul — belgilar bilan afzalliklar roʻyxati va ariza maʼqullangach virtual karta darhol chiqarilishi haqidagi vaʼda. Koʻrinishidan, bankka bormasdan bayramga texnika yoki tovar olmoqchi boʻlganlarga moʻljallangan.",
+  "en": "Anorbank advertises buy-now-pay-later in its app: 0% with no overpayment at partner stores, a limit of up to 50 million sum, terms from 1 to 12 months, no collateral or guarantors — “just a passport”. The device is a ticked list of benefits and the promise that a virtual card is issued as soon as the application is approved. It seems aimed at people who want to buy electronics or holiday goods without visiting a branch."
+ },
  "ads": [
   "1149386801323497"
  ],

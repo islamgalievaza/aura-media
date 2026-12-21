@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@uzum.market",
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Uzum Market зовёт заказывать товары в приложении по «выгодным ценам» с доставкой; текст на узбекском — одна строка с эмодзи. Приём — короткий видеоформат и прямой призыв установить приложение. Кампания идёт с сентября 2026 года; похоже, это постоянная реклама на привлечение новых покупателей маркетплейса.",
+  "uz": "Uzum Market ilovada «foydali narxlar»da yetkazib berish bilan tovar buyurtma qilishga chaqiradi; oʻzbekcha matn — emojili bitta qator. Usul — qisqa video format va ilovani oʻrnatishga toʻgʻridan-toʻgʻri chaqiruv. Kampaniya 2026-yil sentyabrdan beri davom etmoqda; koʻrinishidan, bu marketpleysga yangi xaridorlarni jalb qilish uchun doimiy reklama.",
+  "en": "Uzum Market invites people to order goods in the app at “good prices” with delivery; the Uzbek copy is a single line with an emoji. The device is a short video format and a direct call to install the app. The campaign has run since September 2026; it looks like always-on advertising to attract new marketplace customers."
+ },
  "ads": [
   "1661988315287649"
  ],

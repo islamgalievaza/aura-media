@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-19",
- "analysis": null,
+ "analysis": {
+  "ru": "Ucell сообщает жителям Джизакской области о модернизации сети: обновлено более 71% сети региона, а значит — выше скорость, лучше покрытие, удобнее видео, соцсети и навигация. Приём — региональный таргетинг с обращением к городу по имени («Джизак, встречайте») и перевод технической новости в бытовые выгоды. Похоже, рассчитано на абонентов области, включая тех, кто думает о смене оператора.",
+  "uz": "Ucell Jizzax viloyati aholisiga tarmoq modernizatsiyasi haqida xabar beradi: viloyat tarmogʻining 71 foizdan ortigʻi yangilangan, demak — tezlik yuqoriroq, qamrov yaxshiroq, video, ijtimoiy tarmoqlar va navigatsiya qulayroq. Usul — shaharga nomi bilan murojaat qiluvchi hududiy targeting («Jizzax, kutib oling») va texnik yangilikni maishiy afzalliklarga aylantirish. Koʻrinishidan, viloyat abonentlariga, jumladan operatorni almashtirishni oʻylayotganlarga moʻljallangan.",
+  "en": "Ucell tells residents of Jizzakh region about its network upgrade: over 71% of the regional network has been modernised, meaning higher speeds, better coverage, smoother video, social media and navigation. The device is regional targeting that greets the city by name (“Jizzakh, meet…”) and turns technical news into everyday benefits. It seems aimed at subscribers in the region, including those thinking of switching operators."
+ },
  "ads": [
   "1431807635430245",
   "2230175157576286"

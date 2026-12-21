@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Payme зовёт бизнес подключить приём оплаты: клиенты платят онлайн по QR-коду, деньги приходят на расчётный счёт уже на следующий рабочий день, а первые 3 месяца — 0 сумов. Приём — две конкретные выгоды для владельца (быстрые деньги и бесплатный старт) и кнопка «Регистрация». Похоже, рассчитано на малый бизнес, которому важны скорость зачисления и нулевые расходы на старте.",
+  "uz": "Payme biznesni toʻlov qabul qilishni ulashga chaqiradi: mijozlar QR-kod orqali onlayn toʻlaydi, pul keyingi ish kuniyoq hisobraqamga tushadi, dastlabki 3 oy esa 0 soʻm. Usul — egasi uchun ikkita aniq foyda (tez pul va bepul boshlash) va «Roʻyxatdan oʻtish» tugmasi. Koʻrinishidan, pul tushish tezligi va boshlangʻich xarajatlar nolga tengligi muhim boʻlgan kichik biznesga moʻljallangan.",
+  "en": "Payme invites businesses to start accepting payments: customers pay online by QR code, money reaches the business account the next working day, and the first 3 months cost 0 sum. The device is two concrete benefits for the owner (fast money and a free start) and a “Sign up” button. It seems aimed at small businesses for whom settlement speed and zero start-up costs matter."
+ },
  "ads": [
   "905709965708894"
  ],

@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-19",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Kazakhstan зовёт перенести номер к себе и подключить тариф «Мега Promo» за 3 999 ₸ в месяц, цена которого зафиксирована до 31.12.2027. Приём — гарантия неизменной цены на год вперёд как ответ на главный страх абонента — подорожание. Похоже, рассчитано на абонентов других операторов, которые выбирают тариф на следующий год.",
+  "uz": "Beeline Kazakhstan raqamni oʻziga koʻchirib, oyiga 3 999 ₸ lik «Mega Promo» tarifini ulashga chaqiradi, uning narxi 31.12.2027 gacha qatʼiy belgilangan. Usul — abonentning asosiy qoʻrquvi — narx oshishiga javob sifatida bir yil oldinga oʻzgarmas narx kafolati. Koʻrinishidan, keyingi yil uchun tarif tanlayotgan boshqa operatorlar abonentlariga moʻljallangan.",
+  "en": "Beeline Kazakhstan invites people to port their number and switch to the “Mega Promo” plan for 3,999 ₸ a month, with the price locked until 31.12.2027. The device is a fixed-price guarantee for a year ahead, answering subscribers' main fear — price rises. It seems aimed at other operators' customers choosing a plan for next year."
+ },
  "ads": [
   "1483919549800318"
  ],

@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Freedom продвигает покупку авиабилетов во Freedom SuperApp под вывеской Freedom Travel; текст объявления — одна строка, остальное несёт карусель. Приём — минимум слов и кнопка «В магазин», которая ведёт сразу в приложение. Кампания идёт с сентября 2026 года; похоже, это постоянная реклама тревел-раздела суперприложения для тех, кто часто летает.",
+  "uz": "Freedom Freedom Travel nomi ostida Freedom SuperApp da aviachiptalar sotib olishni targʻib qiladi; eʼlon matni bir qatordan iborat, qolganini karusel koʻtaradi. Usul — minimal soʻz va toʻgʻridan-toʻgʻri ilovaga olib boradigan «Doʻkonga» tugmasi. Kampaniya 2026-yil sentyabrdan beri davom etmoqda; koʻrinishidan, bu tez-tez uchadiganlar uchun super-ilovaning sayohat boʻlimiga doimiy reklama.",
+  "en": "Freedom promotes buying air tickets in Freedom SuperApp under the Freedom Travel label; the ad copy is a single line and the carousel does the rest. The device is minimal text and a “Shop now” button that leads straight into the app. The campaign has run since September 2026; it looks like always-on advertising for the super-app's travel section aimed at frequent flyers."
+ },
  "ads": [
   "1625166415951995"
  ],
