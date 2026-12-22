@@ -1,0 +1,23 @@
+---
+title: "Dekabr reklamasi allaqachon yanvarni sotmoqda: Markaziy Osiyo brendlari vaʼdalarini Yangi yildan keyinga oʻtkazmoqda"
+dek: "Meta reklama kutubxonasini kuzatishning uchinchi haftasi: tobora koʻproq eʼlonlar 2027-yilgacha narx, yanvarda oʻyin va bahorda sayohat vaʼda qilmoqda."
+word: "Dekabrda xarid qiling,<br><i>2027-yilda foydalaning</i>"
+query: "yanvarda instagram reklamasi markaziy osiyo"
+---
+<p>Ikki hafta oldin men dekabrda Markaziy Osiyo brendlari Instagramda chegirmani emas, toʻlov usulini sotishini yozgan edim. Bir hafta oldin esa — dekabr aksiyalarining tugash sanasi borligi, eng uzoq davom etayotgan kampaniyalarda esa u yoʻqligini. Uchinchi haftada uchinchi narsani payqadim: tugash sanasi tobora koʻproq dekabrda emas.</p>
+<h2>Bayramlardan keyin ham saqlanadigan narx</h2>
+<p>Eng yaqqol misol — Qozogʻiston uyali aloqa operatorlari. Beeline Kazakhstan raqamni koʻchirish haqidagi eʼlonida shunday yozadi: «Tarif narxi 31.12.2027 gacha qatʼiy belgilangan». Tele2 Kazakhstan oyiga 3 990 ₸ lik tarifni «Narx 2027-yil oxirigacha oʻzgarmaydi» degan izoh bilan vaʼda qiladi, uy interneti reklamasida esa — «2028-yilgacha narx oshishidan xavotir olmang». Beeline KG yangi abonentlar uchun aksiyasi 30.06.2027 gacha amal qilishini koʻrsatadi.</p>
+<p>Oʻzbekistonda xuddi shu yoʻl narx orqali emas, muddat orqali qilingan: Mobiuz 5G-router sotib olib, 12 oy davomida cheklovsiz internetdan foydalanishni taklif qiladi, Ucell — «12 oylik internet allaqachon toʻplamda» boʻlgan routerni. Inson dekabrda bir marta toʻlaydi va butun keyingi yil uchun masalani hal qiladi.</p>
+<p>Menimcha, bu har qanday Yangi yil chegirmasidan kuchliroq. Chegirma «nega aynan hozir» degan savolga javob beradi. Qatʼiy narx esa mijoz yanvarda oʻziga beradigan savolga javob beradi: «keyin nima boʻladi».</p>
+<h2>1-yanvardan ataylab oʻtib ketadigan aksiyalar</h2>
+<p>Ikkinchi guruh — finali yangi yilga koʻchirilgan oʻyinlar va bonuslar. Kaspi.kz bonus aksiyasida «2027-yil 18-yanvargacha ulguring» deb yozadi, Kaspi Postomatga bepul yetkazib berishni esa 31-yanvargacha vaʼda qiladi. Click «Click Chamadon» yoʻllanmalar oʻyinini 14-dekabrdan 31-yanvargacha oʻtkazadi. Kapitalbankda Yangi yil marafonining final oʻyini 2027-yil 15-yanvarga belgilangan, smartfon orqali toʻlov aksiyasi esa 30-yanvargacha davom etadi. MBANK Bosch texnikasiga chegirmani 10-yanvargacha saqlaydi. Hatto chakana savdoda ham muddatlar siljigan: Korzinkada narxlar 5-yanvar oxirigacha amal qiladi, Mediapark iPhoneʼni muddatli toʻlovga «faqat 3-yanvargacha» sotadi.</p>
+<p>Mantiq tushunarli: agar aksiya 31-dekabrda tugasa, yanvarning birinchi haftasida mijozning ilovani ochishga sababi qolmaydi. Agar final 15 yoki 31-yanvarda boʻlsa — brendda yilning eng sokin oyida oʻzini eslatish uchun bahona bor.</p>
+<h2>Hozir sotib oling, keyin oling</h2>
+<p>Uchinchi usul — xarid va isteʼmolni ajratish. FlyArystan sotuvida ikki sanani ochiq ajratadi: «Sotib oling: 2026-yil 18–19-dekabr. Sayohat qiling: 2027-yil 18-yanvar – 03-mart». Kcell oilaviy tarifni 7-yanvarda kinoteatrlarda chiqadigan filmga bogʻlaydi. Mijoz pulni bayramdan oldin sarflaydi, foydani esa keyin oladi — va brendni aynan qolgan reklama tinchib qolganda eslaydi.</p>
+<h2>Yanvar uchun mening prognozim</h2>
+<p>Bu hisob emas, kuzatish, lekin men uch narsaga tikaman.</p>
+<p>Birinchi: yanvarning dastlabki ikki haftasida lentada «Yangi yil» reklamasi kamroq boʻladi, lekin umuman reklama kamaymaydi. Dekabrda yanvar finali bilan ishga tushirilgan eʼlonlar hamda ilovalar va kartalarning doimiy kampaniyalari qoladi — ular haqida <a href="/uz/stati/dolgozhiteli-reklama-meta-instagram-2026/">uzoq yashovchilar sharhida</a> yozganmiz.</p>
+<p>Ikkinchi: «narxni muzlatish» operatorlar uchun alohida janrga aylanadi. Dekabrda ikki davlatdagi kamida uchta operator allaqachon shunday gapirmoqda; menimcha, bahorga kelib bu iborani banklar ham ilib oladi — depozit boʻyicha qatʼiy stavka orqali, MBANK 12 oylik «Yangi yil» depoziti bilan allaqachon qilayotganidek.</p>
+<p>Uchinchi: Metadagi keyingi mavsumiy choʻqqi 14-fevral emas, martdagi Nauryz va Navroʻz. FlyArystan sanalariga qarang: sotuv boʻyicha 3-martgacha sayohat qilish mumkin. Dekabrda «keyin»ni sotishni oʻrgangan brendlar fevralda bahorni sota boshlaydi.</p>
+<p>Yanvar rejasini hali tayyorlayotgan brendlarga maslahat: aksiya finalini 31-dekabrga qoʻymang. Uni hech boʻlmaganda yanvar oʻrtasiga suring — boshqalar jim qolganda mijoz bilan gaplashish uchun bahonangiz boʻladi.</p>
+<p>Kolonkadagi barcha eʼlonlar <a href="/uz/vitrina/">Reklama vitrinasi</a>da: u yerda kampaniya qachon boshlangani va hozir davom etayotgani koʻrinadi.</p>
