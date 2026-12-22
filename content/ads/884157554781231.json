@@ -8,12 +8,14 @@
  "analysis": null,
  "ads": [
   "1181963230987446",
-  "28966545839708651"
+  "1674888084682799",
+  "28966545839708651",
+  "996323190010478"
  ],
- "versions": 2,
+ "versions": 3,
  "start": "2026-12-04",
- "last_seen": "2026-12-19",
- "active": false,
+ "last_seen": "2026-12-22",
+ "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",

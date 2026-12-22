@@ -7,23 +7,26 @@
  "first_seen": "2026-12-08",
  "analysis": null,
  "ads": [
-  "1661414032118730"
+  "1661414032118730",
+  "2785219751893677"
  ],
- "versions": 1,
+ "versions": 2,
  "start": "2026-12-04",
- "last_seen": "2026-12-19",
- "active": false,
+ "last_seen": "2026-12-22",
+ "active": true,
  "platforms": [
+  "AUDIENCE_NETWORK",
   "FACEBOOK",
-  "INSTAGRAM"
+  "INSTAGRAM",
+  "THREADS"
  ],
  "format": "video",
  "catalog": false,
  "body": "Чтобы дома всё работало как часы, проверяйте баланс и оплачивайте коммуналку в payme. А мы вернём 1% кешбэком",
  "title": "Переходите по кнопке, чтобы установить приложение",
  "cta": "Установить",
- "video_src": "https://video.ftas2-2.fna.fbcdn.net/o1/v/t2/f2/m366/AQPV75Lt3jR_nrUzRdaSD6vP09uZEZWrQmoaO9sL2E9ClKewPLcIjk8Sf6naIxuxAt5dUuZibuhSi877XRSE6wxvKGiL36SX5KmruE0tKSoo8Q.mp4?_nc_cat=106&_nc_oc=Adp7d0YKLTTVEEXvHmVmEQZnkokXHIXsnPVmWcsWK8Xw1LdfL5W02AvSd0a6cI_59_I&_nc_sid=b66105&_nc_ht=video.ftas2-2.fna.fbcdn.net&_nc_ohc=7OIn5cZmUvsQ7kNvwF0lKfS&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE1NzEzMDc0NTExNzI4NDgsImFzc2V0X2FnZV9kYXlzIjoxNjksInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=b2373c96fc26dd83&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8yNTQyODZCODJBNzc5OTUzRTNBODRGMzI4NzA4OTc4OV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzY2NDY0RDQxNDNGODI1N0EyNUVEMjQ4OUZFOENEMTk0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbgn67nkMbKBRUCKAJDMywXQC49cKPXCj0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=P0PfsjwYQZREA3dU_oTy3A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzLqiS3oj2JCGUvrHwDYbW8o_XaZg3ODKdA_m-ImS166J89yLlOJSTBCh1n47JQ8nqu36OF5wQnKaXhflcOhU19cUSo9UvCAfYt7nJ8TdKV_2Ha8dYhZKPXrYqg&oh=00_AQWr7mYeptYzgNXU_IOsaaw9iTj6DQCTcAL3y_yE5R5mBA&oe=6B2C0E5A",
- "video_exp": "2026-12-23T18:09",
+ "video_src": "https://video.ftas2-2.fna.fbcdn.net/o1/v/t2/f2/m366/AQPV75Lt3jR_nrUzRdaSD6vP09uZEZWrQmoaO9sL2E9ClKewPLcIjk8Sf6naIxuxAt5dUuZibuhSi877XRSE6wxvKGiL36SX5KmruE0tKSoo8Q.mp4?_nc_cat=106&_nc_oc=Adrvvf-Copc1lAIsnDVBRk_Zql-qWhMN1miWznUcX8nd6KSVQpn4g_T68ep0EfVzN34&_nc_sid=b66105&_nc_ht=video.ftas2-2.fna.fbcdn.net&_nc_ohc=c28nizJrV54Q7kNvwG-XJbC&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE1NzEzMDc0NTExNzI4NDgsImFzc2V0X2FnZV9kYXlzIjoxNzIsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=b2373c96fc26dd83&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8yNTQyODZCODJBNzc5OTUzRTNBODRGMzI4NzA4OTc4OV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzY2NDY0RDQxNDNGODI1N0EyNUVEMjQ4OUZFOENEMTk0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbgn67nkMbKBRUCKAJDMywXQC49cKPXCj0YGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=SH6Z1wXgE0KsC4VZoDxJKg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwQ8ym18TmLovrLunXnZat1cfxO86ZD7MxgamJVqAsGgvLnMiB90ZXUQ59i5-pXjq_F5wd4x3q7sJroaOLT3blZcVJSIJo2yLejgJtxqD6hmAlb8j_4VEbVQ5Lo&oh=00_AQWgiVaZsdQzXaCFAHdHLr52kLy5EgAmUn_PopT4eVIqqA&oe=6B3002DA",
+ "video_exp": "2026-12-26T18:09",
  "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/4289578574629912.webp",
  "preview": "https://islamgalievaza.github.io/aura-ads-media/v/4289578574629912.mp4",

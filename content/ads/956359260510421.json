@@ -13,18 +13,19 @@
  ],
  "versions": 2,
  "start": "2026-10-29",
- "last_seen": "2026-12-20",
- "active": false,
+ "last_seen": "2026-12-22",
+ "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",
-  "INSTAGRAM"
+  "INSTAGRAM",
+  "THREADS"
  ],
  "format": "carousel",
  "catalog": false,
  "body": "Большая семья, поездки с друзьями, дорога навстречу новым планам — для всего этого нужна машина. А мы поможем купить её быстрее\n\nПереходите по кнопке, чтобы узнать больше",
  "title": "TBC Avto — покупайте авто тут",
- "cta": "Сделать заказ",
+ "cta": "Подробнее",
  "video_src": null,
  "video_exp": null,
  "link_domain": "play.google.com",

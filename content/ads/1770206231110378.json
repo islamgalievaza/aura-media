@@ -1,0 +1,31 @@
+{
+ "id": "1770206231110378",
+ "brand": "Halyk Bank",
+ "page_id": "138841656150203",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-22",
+ "analysis": null,
+ "ads": [
+  "1072356329209799"
+ ],
+ "versions": 1,
+ "start": "2026-12-21",
+ "last_seen": "2026-12-22",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Получите предварительное решение по партнерской ипотеке онлайн, не выходя из дома",
+ "title": "Выбирайте квартиру онлайн",
+ "cta": "Узнать больше",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "halyk.go.link",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1770206231110378.webp"
+}

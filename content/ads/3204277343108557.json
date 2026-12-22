@@ -11,12 +11,14 @@
   "en": "Payme promotes payme go with 1% cashback “on every payment” and lists where to pay: cafés, shops, pharmacies, petrol stations. The device names everyday places instead of an abstract “everywhere”; the “Install” button leads to Google Play. It seems aimed at people who don’t yet pay by phone offline."
  },
  "ads": [
+  "1202115456086534",
+  "1516516320442543",
   "1663272688436770"
  ],
- "versions": 1,
+ "versions": 2,
  "start": "2026-12-18",
- "last_seen": "2026-12-19",
- "active": false,
+ "last_seen": "2026-12-22",
+ "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",

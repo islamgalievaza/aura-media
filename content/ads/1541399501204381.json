@@ -8,13 +8,15 @@
  "analysis": null,
  "ads": [
   "1023271940217243",
+  "1242317571809425",
+  "1711939537127624",
   "1949221696063993",
   "933467859759945"
  ],
- "versions": 3,
+ "versions": 4,
  "start": "2026-12-09",
- "last_seen": "2026-12-19",
- "active": false,
+ "last_seen": "2026-12-22",
+ "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",
@@ -26,7 +28,7 @@
  "body": "Оплачивайте электричество в payme — и получайте кешбэк 3%. Только до 31 декабря",
  "title": "Платите за свет и экономьте",
  "cta": "Установить",
- "video_src": "https://video.ftas1-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQOQ9uz4UdqP3MlsTnYcKpIXpajT76TiSwf1Z-bLir0yK7ga1vTTXiDwwL72O-FNTUaKey7ZYwXTbPYDBS4Dilckeox6tNSIkwFF-7hIaOeZ6g.mp4?_nc_cat=104&_nc_oc=Adrw5Xwnlvp9NVz7rxE7mkljLHxIwVrz0peoMmKUdkBHx-bzeBBsdoFAl_VMCkyFE9Y&_nc_sid=b66105&_nc_ht=video.ftas1-1.fna.fbcdn.net&_nc_ohc=DfDLRiiAs_cQ7kNvwEedvAg&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjk5MjQ4MDI1NjkxODc3MiwiYXNzZXRfYWdlX2RheXMiOjksInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjoxMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=1a72611f73e87959&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84NzE0NzYwMUY0Mzk0NkNDQTM2NzE4Mjg0QzQxRUU5Rl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NBMkQyMDYzMzZFMjQxMTFBOEUxQjlEMUMzQzYwOURFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbok8iS-qnDAxUCKAJDMywXQCYAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=GUrxoOdyaa49Icn7WWiBXQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5Ja0exQ8dAB-XvaQxvQaSOT7MmwDXSQs-fCdP0m3mUfCqGyZ7Ch1a2C5QzMc1vZAF36vof80QMvr7yhAJWLSpmSmbX97_n9Ycd-QPptFaBbWASnfUOoQ1Hru1M&oh=00_AQWdo70IVNq9H3Mzo_UBXzqoWHrtFLSnNLMOyz3Cc_mBhQ&oe=6B2BEF98",
- "video_exp": "2026-12-23T15:58",
+ "video_src": "https://video.ftas1-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQOQ9uz4UdqP3MlsTnYcKpIXpajT76TiSwf1Z-bLir0yK7ga1vTTXiDwwL72O-FNTUaKey7ZYwXTbPYDBS4Dilckeox6tNSIkwFF-7hIaOeZ6g.mp4?_nc_cat=104&_nc_oc=Adouow10QR7G2iJqBPCYZUyMx4wPfpL8AOuKmzyZWGEJbOgSw3JQcyS3Tchw0mfSBv0&_nc_sid=b66105&_nc_ht=video.ftas1-1.fna.fbcdn.net&_nc_ohc=CSC4wvIL76MQ7kNvwHvl_Qm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjk5MjQ4MDI1NjkxODc3MiwiYXNzZXRfYWdlX2RheXMiOjEyLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=1a72611f73e87959&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC84NzE0NzYwMUY0Mzk0NkNDQTM2NzE4Mjg0QzQxRUU5Rl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0NBMkQyMDYzMzZFMjQxMTFBOEUxQjlEMUMzQzYwOURFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbok8iS-qnDAxUCKAJDMywXQCYAAAAAAAAYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=xRYQU216SUfXF31VgkNueQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3bg7FRdByU9XHG9kc8YPe6BnQbdyo9LwL2SzevZ4B8t_swWTmtzUtVjVfKWGmqjwoGTbNflewamoSpqUua1EdGQA2tm0f1S4YwRMl32WcrDmPjV72ZjoLPE5sQ&oh=00_AQWqjGFzdm3_MWYX1aiqqwwHh9k3fDSMF4l8vLy8dLZhWg&oe=6B2FE418",
+ "video_exp": "2026-12-26T15:58",
  "link_domain": "play.google.com"
 }

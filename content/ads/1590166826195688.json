@@ -9,12 +9,14 @@
  "ads": [
   "1148052134680357",
   "1430843058806037",
+  "1502682795130258",
+  "1949962966012908",
   "1960986055261360"
  ],
- "versions": 3,
+ "versions": 4,
  "start": "2026-12-04",
- "last_seen": "2026-12-19",
- "active": false,
+ "last_seen": "2026-12-22",
+ "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",

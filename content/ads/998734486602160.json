@@ -12,9 +12,10 @@
  ],
  "versions": 2,
  "start": "2026-12-04",
- "last_seen": "2026-12-20",
- "active": false,
+ "last_seen": "2026-12-22",
+ "active": true,
  "platforms": [
+  "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
   "THREADS"
@@ -23,11 +24,11 @@
  "catalog": false,
  "body": "Parvozlarni payme travel’da rejalashtiring: aviachiptalar toping, yoʻnalish tanlang, va toʻlov qiling. Biz esa to'liq summadan 10% qaytaramiz",
  "title": "Keshbekli aviachiptalar",
- "cta": "Узнать больше",
- "link_domain": "payme.uz",
+ "cta": "Установить",
+ "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/998734486602160.webp",
  "preview": "https://islamgalievaza.github.io/aura-ads-media/v/998734486602160.mp4",
  "duration": 10,
- "video_src": "https://video.ftas1-2.fna.fbcdn.net/o1/v/t2/f2/m366/AQONwNveAAAYmnsMNN2Ey81mgDK0zbcncKZwrSRruH3QxAUqB4IrqfUSVaPnKc5_Ge0rs1hVSdE_9iecrdlHwEuPvuXggu0w_bOmyF66v83NYw.mp4?_nc_cat=100&_nc_oc=AdpNAR8lt967gT1btRyiIdIqIrPG0YXz0D0mmtTqcB3gil7FCEe93mkWtSG8jaaRBZo&_nc_sid=b66105&_nc_ht=video.ftas1-2.fna.fbcdn.net&_nc_ohc=4Tf7K0BAxckQ7kNvwG1mPZW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MjE1NjM5MTAxNTk3NTIsImFzc2V0X2FnZV9kYXlzIjo3NCwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=752630126097b1c8&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DRjY3QkNFM0Y1NzQ0NTBEQkVGRUI0REU5REQ3Q0VBMV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0U0QTkwMjU2QjI1MDRGRjFBRUVGQUU5NTkxQUFGOUQwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaQ9p--9LmGBRUCKAJDMywXQCPrhR64UewYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=4k7QprSJ7PfOB51VUZHXxg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uyzzxl7UdFxgHgTc0RPgHjnmGNFrkc-GGRHAnJrogKNQ6XQFnUIbfPGysmQhSq8Y3g1rEaoqK9rPT4UUxaRkhulxfFxuUo94APvQXGK_Z59sc6aI9BAAeMbeeNU&oh=00_AQXwEkBYZlZBbA81o-pKAvj-M_BSaX2jJ3g9NxVxg1vFUA&oe=6B2D4A5C",
- "video_exp": "2026-12-24T16:37"
+ "video_src": "https://video.ftas1-2.fna.fbcdn.net/o1/v/t2/f2/m366/AQONwNveAAAYmnsMNN2Ey81mgDK0zbcncKZwrSRruH3QxAUqB4IrqfUSVaPnKc5_Ge0rs1hVSdE_9iecrdlHwEuPvuXggu0w_bOmyF66v83NYw.mp4?_nc_cat=100&_nc_oc=Ado9lVtMR6BerGIp9y4ev8l6_0aS5qgaT5GSFKIsxbrn87yNDMjBHYmrYFjcs_A0g-w&_nc_sid=b66105&_nc_ht=video.ftas1-2.fna.fbcdn.net&_nc_ohc=UjYQhJnVhEUQ7kNvwFhs3ll&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0MjE1NjM5MTAxNTk3NTIsImFzc2V0X2FnZV9kYXlzIjo3NiwidmlfdXNlY2FzZV9pZCI6MTAxMzksImR1cmF0aW9uX3MiOjksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=752630126097b1c8&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC9DRjY3QkNFM0Y1NzQ0NTBEQkVGRUI0REU5REQ3Q0VBMV9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50L0U0QTkwMjU2QjI1MDRGRjFBRUVGQUU5NTkxQUFGOUQwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaQ9p--9LmGBRUCKAJDMywXQCPrhR64UewYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=Fsh3KAKIh6eku1NHdaka0g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5yJ2rKnO2jYDdL-Xh0gIKc51VZoe-4OkjKcZ1pifPoWVyotubVd6gsuLJ-QgtcUlecDYZVF-2KuxRzFvSJ5IUh-RrDY1GOk6iT69LwCC6rPITzmYJJHf-w9rBM&oh=00_AQU3EcjKd-RSzSJRd1jk-oVt-_0oOU5N8QIp7fFkOgyEng&oe=6B2FED5C",
+ "video_exp": "2026-12-26T16:37"
 }

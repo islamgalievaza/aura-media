@@ -1,0 +1,32 @@
+{
+ "id": "1465935332289991",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-22",
+ "analysis": null,
+ "ads": [
+  "3772554236242456"
+ ],
+ "versions": 1,
+ "start": "2026-12-21",
+ "last_seen": "2026-12-22",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "TBC UZ ilovasida elektr energiyasiga to‘lang va 3% keshbek oling. To‘lovni bir marta saqlab qo‘ysangiz, keyin bir-ikki tugmani bosib to‘layverasiz",
+ "title": "Elektr to‘lovidan 3% keshbek",
+ "cta": "Использовать приложение",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1465935332289991.webp"
+}

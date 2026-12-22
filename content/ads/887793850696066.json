@@ -17,8 +17,8 @@
  ],
  "versions": 2,
  "start": "2026-04-06",
- "last_seen": "2026-12-20",
- "active": false,
+ "last_seen": "2026-12-22",
+ "active": true,
  "platforms": [
   "FACEBOOK",
   "INSTAGRAM",
@@ -27,12 +27,12 @@
  "format": "video",
  "catalog": false,
  "body": "TBC Biznes’da hujjatlar onlayn tayyorlanadi — bankka borish ham, navbat kutish ham shart emas. Ilovani yuklab oling, hamkorlarga kerakli hujjatlarni yuboring va biznes masalalarni vaqtida hal qiling. Knopka orqali o'tib, TBC Biznes'da hisob oching",
- "title": null,
- "cta": "Установить",
- "link_domain": "play.google.com",
+ "title": "TBC Biznes ilovasini yuklab oling",
+ "cta": "Подробнее",
+ "link_domain": "app.tbcbusiness.uz",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/887793850696066.webp",
  "preview": "https://islamgalievaza.github.io/aura-ads-media/v/887793850696066.mp4",
  "duration": 19,
- "video_src": "https://video.ftas2-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQOVfcH2PVgTvOvv6uEy-jNs2n-ho7WwBb5w4myFTiRDrAlwo4NbUC-5O5q3qmyAYQsI78hdfRU79hZLtg0Bx0zh6JmFlseD0HS5lD-x4ST9zw.mp4?_nc_cat=106&_nc_oc=AdquhRSl-xtKTVyBchUAPwgX6VJUA0JkgESoZ9_5dt9eufmGuzWdOTWSAD_DdXQYf3Q&_nc_sid=b66105&_nc_ht=video.ftas2-1.fna.fbcdn.net&_nc_ohc=0MLemhaWuW4Q7kNvwGTgtYS&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4ODAyODY1MDI2MDY3ODksImFzc2V0X2FnZV9kYXlzIjozMDYsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=2e9c057d369d4f33&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85RjQ3MjREMzQ1OEJENjU1RjBDM0U0RDI5Q0VGMzhCNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzUzNDlCNzM5RTg2RDU0RjlBQTczMTQyRTdGRTNGNDk4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaK34KRiofXBhUCKAJDMywXQDL1wo9cKPYYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=CwgLoew2I1eMFJx2ZW9tLA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwmW9BC2kNhPOtlLHXgl3asMWta66rnXvgG4E_Tm6uCLaR-ScWYr4votXoLPjScaUWZKMU5PUWNviqrzSZAwyFN2ePso1A9gObwkZLtyf5uvxDFizVz31kdsL7I&oh=00_AQWn7fbQH7tc5cBLiJndCNreyAUXDgebYsWadnzUn2ylqg&oe=6B2D500A",
- "video_exp": "2026-12-24T17:02"
+ "video_src": "https://video.ftas2-1.fna.fbcdn.net/o1/v/t2/f2/m366/AQOVfcH2PVgTvOvv6uEy-jNs2n-ho7WwBb5w4myFTiRDrAlwo4NbUC-5O5q3qmyAYQsI78hdfRU79hZLtg0Bx0zh6JmFlseD0HS5lD-x4ST9zw.mp4?_nc_cat=106&_nc_oc=AdrVFsHhO1HgpSPkXTxNTd-bcvLT29QgaRMos5RH7Ygq19A_ctpV0-EGI6iXP-MdqFo&_nc_sid=b66105&_nc_ht=video.ftas2-1.fna.fbcdn.net&_nc_ohc=ovCTkyIa6VoQ7kNvwFIuglD&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE4ODAyODY1MDI2MDY3ODksImFzc2V0X2FnZV9kYXlzIjozMDgsInZpX3VzZWNhc2VfaWQiOjEwNzk5LCJkdXJhdGlvbl9zIjoxOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=2e9c057d369d4f33&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC85RjQ3MjREMzQ1OEJENjU1RjBDM0U0RDI5Q0VGMzhCNl9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzUzNDlCNzM5RTg2RDU0RjlBQTczMTQyRTdGRTNGNDk4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaK34KRiofXBhUCKAJDMywXQDL1wo9cKPYYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZd6oAQA&_nc_gid=F3eRGb1OUnrE75ZXTUj-qA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_7W_sol-6EJzz5B0UeJ5Z7Spi9DQs5_YC93tzqSJIPE8WFGnLcTPVqCRocwGfiScKgq6fLE7qhi6wtntSmp5ecy6TiznJvY4c2e_YXW5ELaX9hnNYfERmgqv_s&oh=00_AQXukuQo_uumy5A2_YTAYQOtTpfMD-4VC5dH2eXLyrq0Gw&oe=6B2FF30A",
+ "video_exp": "2026-12-26T17:02"
 }

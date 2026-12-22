@@ -1,0 +1,32 @@
+{
+ "id": "4726000774346548",
+ "brand": "TBC Bank Uzbekistan",
+ "page_id": "103224897741343",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-22",
+ "analysis": null,
+ "ads": [
+  "1496382749121582"
+ ],
+ "versions": 1,
+ "start": "2026-12-21",
+ "last_seen": "2026-12-22",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Свет есть, счета оплачены, а кешбэк получен! Оплачивайте электричество в приложении TBC UZ и получайте кешбэк 3%",
+ "title": "Платите за свет с кешбэком 3%",
+ "cta": "Использовать приложение",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/4726000774346548.webp"
+}

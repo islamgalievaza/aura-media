@@ -13,19 +13,18 @@
  ],
  "versions": 2,
  "start": "2026-10-29",
- "last_seen": "2026-12-20",
- "active": false,
+ "last_seen": "2026-12-22",
+ "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",
-  "INSTAGRAM",
-  "THREADS"
+  "INSTAGRAM"
  ],
  "format": "carousel",
  "catalog": false,
  "body": "Sayohatlar, bayramlar va turli rejalaringiz uchun mashina kerak. Biz esa uni xarid qilishingizga yordam beramiz.\nTBC Avto’da avtomobilni tanlang va rasmiylashtiring\n\nBatafsil maʼlumot olish uchun knopka orqali o'ting",
  "title": "Mashinani TBC Avto bilan xarid qiling",
- "cta": "Подробнее",
+ "cta": "Сделать заказ",
  "video_src": null,
  "video_exp": null,
  "link_domain": "play.google.com",

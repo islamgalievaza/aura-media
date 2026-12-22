@@ -1,0 +1,31 @@
+{
+ "id": "1806403680631866",
+ "brand": "Halyk Bank",
+ "page_id": "138841656150203",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-22",
+ "analysis": null,
+ "ads": [
+  "4561633950768211"
+ ],
+ "versions": 1,
+ "start": "2026-11-17",
+ "last_seen": "2026-12-22",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Сканируйте Halyk QR на столе и оплачивайте счёт быстро и без ожидания",
+ "title": "Оплачивайте счёт через Halyk Рестораны",
+ "cta": "Подробнее",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "halyk.go.link",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1806403680631866.webp"
+}

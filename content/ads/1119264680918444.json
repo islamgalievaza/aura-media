@@ -8,21 +8,24 @@
  "analysis": null,
  "ads": [
   "1170674585468502",
+  "1197882166113833",
   "2040322146663347"
  ],
- "versions": 2,
+ "versions": 3,
  "start": "2026-12-04",
- "last_seen": "2026-12-19",
- "active": false,
+ "last_seen": "2026-12-22",
+ "active": true,
  "platforms": [
+  "AUDIENCE_NETWORK",
   "FACEBOOK",
-  "INSTAGRAM"
+  "INSTAGRAM",
+  "THREADS"
  ],
  "format": "carousel",
  "catalog": false,
  "body": "Sovg‘a xarid qilishni keyinga qoldirmang! payme'da \"Keyinroq to‘lash\" xizmati orqali birinchi marta nasiya orqali xarid qiling — bir so‘m ham ortiqcha to‘lamaysiz. Aksiya faqat noyabr va dekabrda amal qiladi. Undan foydalanishga ulgurib qoling",
  "title": "Ortiqcha to‘lovsiz quvonch",
- "cta": "Установить",
+ "cta": "Показать больше",
  "video_src": null,
  "video_exp": null,
  "link_domain": "play.google.com",

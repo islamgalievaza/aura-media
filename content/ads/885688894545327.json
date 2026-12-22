@@ -9,23 +9,27 @@
  "ads": [
   "1163745819572731",
   "1224168550530568",
-  "1828853015089408"
+  "1828853015089408",
+  "2611108996057119",
+  "4050577325236998"
  ],
- "versions": 3,
+ "versions": 4,
  "start": "2026-12-04",
- "last_seen": "2026-12-21",
+ "last_seen": "2026-12-22",
  "active": true,
  "platforms": [
+  "AUDIENCE_NETWORK",
   "FACEBOOK",
-  "INSTAGRAM"
+  "INSTAGRAM",
+  "THREADS"
  ],
  "format": "video",
  "catalog": false,
  "body": "Oyiga 9 990 so'mlik Asosiy tarifni ulang va payme'da barcha qo'shilgan kartalaringiz bo'yicha xarajatlarni kuzatib boring",
  "title": "Хarajatlarni kuzatib boring",
  "cta": "Установить",
- "video_src": "https://video.ftas2-2.fna.fbcdn.net/o1/v/t2/f2/m366/AQO9Vevg6t8ZIrOGMGlifqeDTVTyCq4kT7e0o_Pt6tllyfGH10ppxT4tjQ0ASu5-NYdgt6vDGQ04vPojX0xs-dfoTaM7L8SzzYIX_3z9E9la-g.mp4?_nc_cat=101&_nc_oc=AdqT9Pwz-b1AiJxcD-88WwA5wFxlo0B4UzcfhRhgkA2B5mMwY_VDDHNyUbsu0D0YQ3g&_nc_sid=b66105&_nc_ht=video.ftas2-2.fna.fbcdn.net&_nc_ohc=5WLki4mzrnMQ7kNvwG_cJcL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0NTY1OTc2ODk4MDMwMjMsImFzc2V0X2FnZV9kYXlzIjozOTAsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo0NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=85e63140ff515611&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wQzQ4NUY4Q0JDOUVCOTk0Mzc1MEQ0QkMxRjcyOEE4RF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzM4NDE5M0NEREI3MTc3MDNCMkY1MDYxQ0E4RDUzMkI1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaehI2-krGWBRUCKAJDMywXQEe3bItDlYEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=lhjS_WXmi625pfS-HG-TXA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uw1Jd0LX5wyojAuTGvTBokYgkfcSGOnTzdUHwrwGerxaLu8puNAqPoksShVrVavZehcgQ8Q-XOG5LnTg0TPgOnFlJfGjJ33oKJy71nQETiKs0_-JIWNuuOeiAGo&oh=00_AQXHuQHR0K27_LRgffYytn0RRtPyvUGZB6Zslh5RLih7YQ&oe=6B2EAA33",
- "video_exp": "2026-12-25T17:38",
+ "video_src": "https://video.ftas2-2.fna.fbcdn.net/o1/v/t2/f2/m366/AQO9Vevg6t8ZIrOGMGlifqeDTVTyCq4kT7e0o_Pt6tllyfGH10ppxT4tjQ0ASu5-NYdgt6vDGQ04vPojX0xs-dfoTaM7L8SzzYIX_3z9E9la-g.mp4?_nc_cat=101&_nc_oc=AdoOGeBGSD-bVFqPZj-zrnrgsrlXJSK_w5QwEWwr9vtjN6qBwoTbmq65LgCNLFaubkc&_nc_sid=b66105&_nc_ht=video.ftas2-2.fna.fbcdn.net&_nc_ohc=5WLki4mzrnMQ7kNvwEMRZgm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjE0NTY1OTc2ODk4MDMwMjMsImFzc2V0X2FnZV9kYXlzIjozOTEsInZpX3VzZWNhc2VfaWQiOjEwMTM5LCJkdXJhdGlvbl9zIjo0NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=85e63140ff515611&_nc_vs=HBksFQIYRWZiX2VwaGVtZXJhbC8wQzQ4NUY4Q0JDOUVCOTk0Mzc1MEQ0QkMxRjcyOEE4RF9tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAVAhhAZmJfcGVybWFuZW50LzM4NDE5M0NEREI3MTc3MDNCMkY1MDYxQ0E4RDUzMkI1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaehI2-krGWBRUCKAJDMywXQEe3bItDlYEYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=intUsB9s1XiGNvRrJwbGHg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uy7cCvGGw6ij_WnNtuxoC2BRdzC3fHRjdcPb08RwQ0W18sVH4ivKRfkjcscw1AjcMBGRaAM1wufXwl20jSL8wzkSNsUQ1UE9A3kxvZxjBqWWR9XzWbn02Oa76hs&oh=00_AQUv7hrSbSw4wbMknRH-eZEajk9r7DHjbtHVg_b5njcBEw&oe=6B2FFBB3",
+ "video_exp": "2026-12-26T17:38",
  "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/885688894545327.webp",
  "preview": "https://islamgalievaza.github.io/aura-ads-media/v/885688894545327.mp4",
