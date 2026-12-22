@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-21",
- "analysis": null,
+ "analysis": {
+  "ru": "Yandex Go продвигает раздел «Магазины» в приложении: «скидки до 50% на продукты в Korzinka». Приём — одна короткая фраза на узбекском с цифрой скидки и известной сетью-партнёром, короткое вертикальное видео в Instagram с кнопкой «Заказать». Похоже, рассчитано на пользователей Yandex Go, которые ещё не заказывали продукты через приложение.",
+  "uz": "Yandex Go ilovadagi «Doʻkonlar» boʻlimini targʻib qiladi: «Korzinkaʼda oziq-ovqat mahsulotlariga 50% gacha chegirma». Usul — chegirma raqami va mashhur hamkor tarmoq bilan oʻzbek tilidagi bitta qisqa jumla, Instagramʼda «Buyurtma berish» tugmali qisqa vertikal video. Koʻrinishidan, ilova orqali hali oziq-ovqat buyurtma qilmagan Yandex Go foydalanuvchilariga moʻljallangan.",
+  "en": "Yandex Go promotes the Shops section of its app: “up to 50% off groceries at Korzinka”. The device is a single short line in Uzbek with a discount figure and a well-known partner chain, in a short vertical Instagram video with an “Order” button. It seems aimed at Yandex Go users who have not yet ordered groceries through the app."
+ },
  "ads": [
   "1719135276500966"
  ],

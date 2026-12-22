@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": "@optimabank.kg",
  "first_seen": "2026-12-21",
- "analysis": null,
+ "analysis": {
+  "ru": "Кыргызоязычная версия рекламы онлайн-кредита в Optima24: пониженная ставка «от 16%*», в заголовке — «онлайн-кредит от 5 000 сомов», решение за 2 минуты. Приём — три шага до заявки и низкий порог входа в заголовке вместо максимальной суммы, как в русской версии; кнопка «Установить» ведёт в Google Play. 4 версии на Facebook, Instagram, Threads и Audience Network; похоже, цель — установки приложения у пользователей Android.",
+  "uz": "Optima24 dagi onlayn-kredit reklamasining qirgʻiz tilidagi versiyasi: pasaytirilgan stavka «16%* dan», sarlavhada — «5 000 somdan onlayn-kredit», qaror 2 daqiqada. Usul — arizagacha uch qadam va sarlavhada rus versiyasidagi kabi maksimal summa emas, balki past kirish chegarasi; «Oʻrnatish» tugmasi Google Playʼga olib boradi. Facebook, Instagram, Threads va Audience Networkʼda 4 ta versiya; koʻrinishidan, maqsad — Android foydalanuvchilari orasida ilovani oʻrnatish.",
+  "en": "The Kyrgyz-language version of the Optima24 online loan ad: a reduced rate “from 16%*”, “online loans from 5,000 som” in the headline and a decision in 2 minutes. The device is three steps to apply and a low entry threshold in the headline rather than the maximum amount used in the Russian version; the “Install” button leads to Google Play. There are 4 versions across Facebook, Instagram, Threads and Audience Network; the goal seems to be app installs among Android users."
+ },
  "ads": [
   "1142533098489440",
   "1630244834981931",

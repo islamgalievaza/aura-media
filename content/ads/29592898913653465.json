@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": "@optimabank.kg",
  "first_seen": "2026-12-21",
- "analysis": null,
+ "analysis": {
+  "ru": "Русскоязычная реклама онлайн-кредита Optima24 для Android: ставка от 16%*, «до 200 000 сомов», решение за 2 минуты после короткой формы, ссылка ведёт в Google Play. В отличие от наборов для App Store, здесь одна версия карусели, показы — в Facebook, Instagram, Threads и Audience Network. Похоже, это ответвление той же кампании на установки приложения, запущенной 20 декабря.",
+  "uz": "Optima24 onlayn-kreditining Android uchun rus tilidagi reklamasi: stavka 16%* dan, «200 000 somgacha», qisqa shakldan soʻng 2 daqiqada qaror, havola Google Playʼga olib boradi. App Store uchun toʻplamlardan farqli oʻlaroq, bu yerda karuselning bitta versiyasi, koʻrsatuvlar — Facebook, Instagram, Threads va Audience Networkʼda. Koʻrinishidan, bu 20-dekabrda boshlangan ilovani oʻrnatish kampaniyasining bir tarmogʻi.",
+  "en": "A Russian-language Optima24 online loan ad for Android: a rate from 16%*, “up to 200,000 som” and a decision in 2 minutes after a short form, with the link leading to Google Play. Unlike the App Store sets, there is a single carousel version here, shown on Facebook, Instagram, Threads and Audience Network. It looks like a branch of the same app-install campaign launched on 20 December."
+ },
  "ads": [
   "1679837546830412"
  ],

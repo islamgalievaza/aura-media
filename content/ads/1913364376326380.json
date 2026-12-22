@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": "@optimabank.kg",
  "first_seen": "2026-12-21",
- "analysis": null,
+ "analysis": {
+  "ru": "Ещё одна карусель Optima Bank с тем же кыргызоязычным текстом про «Пайда!»: рассрочка 0% на 3–6 месяцев, «не выбирайте между модной и удобной обувью — купите обе пары». Запущена 21 декабря на Facebook, Instagram и Threads, кнопка «Смотреть ещё» ведёт на optimabank.kg. Судя по нескольким объявлениям с одинаковым текстом, банк пробует разные визуалы для одного оффера.",
+  "uz": "Optima Bankʼning «Payda!» haqidagi xuddi shu qirgʻizcha matnli yana bir karuseli: 3–6 oyga 0% muddatli toʻlov, «zamonaviy va qulay poyabzal orasida tanlamang — ikkala juftni ham oling». 21-dekabrda Facebook, Instagram va Threadsʼda ishga tushirilgan, «Koʻproq koʻrish» tugmasi optimabank.kg ga olib boradi. Bir xil matnli bir nechta eʼlonlarga qaraganda, bank bitta taklif uchun turli vizuallarni sinab koʻrmoqda.",
+  "en": "Another Optima Bank carousel with the same Kyrgyz-language Payda! copy: 0% instalments over 3–6 months — “don’t choose between stylish and comfortable shoes, buy both pairs”. It launched on 21 December on Facebook, Instagram and Threads, and the “See more” button leads to optimabank.kg. Judging by several ads with identical copy, the bank is testing different visuals for one offer."
+ },
  "ads": [
   "1467658588881063"
  ],

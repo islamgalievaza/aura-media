@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": "@optimabank.kg",
  "first_seen": "2026-12-21",
- "analysis": null,
+ "analysis": {
+  "ru": "Ещё один набор объявлений Optima Bank про онлайн-кредит в Optima24 — 4 версии с тем же русским текстом: ставка «от 16%*», «до 200 000 сомов», решение за 2 минуты после короткой формы. Ссылка ведёт в App Store, показы — в Facebook, Instagram, Threads и Audience Network. Судя по числу версий, банк активно тестирует креативы для этого оффера среди русскоязычной аудитории.",
+  "uz": "Optima Bankʼning Optima24 dagi onlayn-kredit haqidagi yana bir eʼlonlar toʻplami — xuddi shu ruscha matnli 4 ta versiya: stavka «16%* dan», «200 000 somgacha», qisqa shakldan soʻng 2 daqiqada qaror. Havola App Storeʼga olib boradi, koʻrsatuvlar — Facebook, Instagram, Threads va Audience Networkʼda. Versiyalar soniga qaraganda, bank bu taklif uchun rus tilidagi auditoriya orasida kreativlarni faol sinab koʻrmoqda.",
+  "en": "Another Optima Bank ad set for online loans in Optima24 — 4 versions with the same Russian copy: a rate “from 16%*”, “up to 200,000 som” and a decision within 2 minutes after a short form. The link leads to the App Store, with placements on Facebook, Instagram, Threads and Audience Network. Judging by the number of versions, the bank is actively testing creatives for this offer with a Russian-speaking audience."
+ },
  "ads": [
   "1679303033687830",
   "2206908934037055",

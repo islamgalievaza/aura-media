@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": "@optimabank.kg",
  "first_seen": "2026-12-21",
- "analysis": null,
+ "analysis": {
+  "ru": "Русскоязычная реклама онлайн-кредита в Optima24 ещё в 4 версиях: «Успейте подать заявку» под ставку от 16%*, в заголовке «до 200 000 сомов», решение за 2 минуты. Формат — карусель с пошаговой инструкцией, кнопка ведёт в App Store, показы включают Audience Network. Похоже, это часть широкой кампании на установки приложения, запущенной 20 декабря.",
+  "uz": "Optima24 dagi onlayn-kreditning rus tilidagi reklamasi yana 4 ta versiyada: 16%* dan stavka uchun «Arizani topshirishga ulguring», sarlavhada «200 000 somgacha», qaror 2 daqiqada. Format — bosqichma-bosqich yoʻriqnomali karusel, tugma App Storeʼga olib boradi, koʻrsatuvlar Audience Networkʼni ham qamraydi. Koʻrinishidan, bu 20-dekabrda boshlangan ilovani oʻrnatishga qaratilgan keng kampaniyaning bir qismi.",
+  "en": "The Russian-language Optima24 online loan ad in another 4 versions: “Hurry to apply” at a rate from 16%*, “up to 200,000 som” in the headline and a decision in 2 minutes. The format is a carousel with a step-by-step guide; the button leads to the App Store and placements include Audience Network. It looks like part of a broad app-install campaign launched on 20 December."
+ },
  "ads": [
   "1171180442178432",
   "1478686975334846",

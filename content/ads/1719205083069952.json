@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": "@optimabank.kg",
  "first_seen": "2026-12-21",
- "analysis": null,
+ "analysis": {
+  "ru": "Optima Bank зовёт оформить онлайн-кредит в приложении Optima24: ставка «от 16%*», в заголовке — «до 200 000 сомов», решение «за 2 минуты». Приём — короткая инструкция из трёх шагов (скачать, зарегистрироваться, заполнить форму) и срочность «Успейте подать заявку»; кнопка «Использовать приложение» ведёт в App Store. Объявление идёт в 3 версиях, в том числе в Audience Network; похоже, цель — установки приложения у пользователей iPhone.",
+  "uz": "Optima Bank Optima24 ilovasida onlayn-kredit rasmiylashtirishga chaqiradi: stavka «16%* dan», sarlavhada — «200 000 somgacha», qaror «2 daqiqada». Usul — uch qadamli qisqa yoʻriqnoma (yuklab olish, roʻyxatdan oʻtish, shaklni toʻldirish) va «Arizani topshirishga ulguring» degan shoshilinchlik; «Ilovadan foydalanish» tugmasi App Storeʼga olib boradi. Eʼlon 3 ta versiyada, jumladan Audience Networkʼda ham koʻrsatiladi; koʻrinishidan, maqsad — iPhone foydalanuvchilari orasida ilovani oʻrnatish.",
+  "en": "Optima Bank invites people to apply for an online loan in the Optima24 app: a rate “from 16%*”, “up to 200,000 som” in the headline and a decision “in 2 minutes”. The device is a short three-step guide (download, register, fill in the form) plus urgency — “Hurry to apply”; the “Use app” button leads to the App Store. The ad runs in 3 versions, including on Audience Network; the goal seems to be app installs among iPhone users."
+ },
  "ads": [
   "1198979022786583",
   "1467689228284039",
