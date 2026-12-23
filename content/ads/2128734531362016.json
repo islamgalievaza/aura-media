@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-22",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Kazakhstan зовёт в приложение Janymda за ежедневными подарками: «Новый день — новый сюрприз». Формат — карусель, кнопка «Подробнее» ведёт в Google Play; объявление активно с 26 августа 2026 года. Наблюдение: конкретных призов в тексте нет — ставка на привычку заходить в приложение каждый день, похоже, для действующих абонентов.",
+  "uz": "Beeline Kazakhstan har kungi sovgʻalar uchun Janymda ilovasiga chorlaydi: «Yangi kun — yangi syurpriz». Format — karusel, «Подробнее» tugmasi Google Playʼga olib boradi; eʼlon 2026-yil 26-avgustdan beri faol. Kuzatuv: matnda aniq sovgʻalar yoʻq — urgʻu ilovaga har kuni kirish odatiga qaratilgan, koʻrinishidan, amaldagi abonentlar uchun.",
+  "en": "Beeline Kazakhstan invites people into its Janymda app for daily gifts: “A new day, a new surprise”. The format is a carousel and the “Learn more” button leads to Google Play; the ad has been running since 26 August 2026. Observation: the copy names no specific prizes — the bet is on a daily habit of opening the app, apparently among existing subscribers."
+ },
  "ads": [
   "2013821359254685"
  ],

@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Freedom предлагает приглашать друзей впервые купить авиабилет во Freedom SuperApp: пригласившему — 5 000 бонусов, другу — скидка 5 000 ₸ на перелёт. Приём — реферальная механика с выгодой для обеих сторон; текст на русском, формат — карусель под заголовком Freedom Travel. Объявление активно с 22 сентября 2026 года; похоже, рассчитано на действующих пользователей, через которых сервис привлекает новых.",
+  "uz": "Freedom doʻstlarni Freedom SuperAppʼda birinchi marta aviachipta olishga taklif qilishni taklif etadi: taklif qilganga — 5 000 bonus, doʻstga — parvozga 5 000 ₸ chegirma. Usul — ikki tomon uchun ham foydali referal mexanika; matn rus tilida, format — Freedom Travel sarlavhasi ostidagi karusel. Eʼlon 2026-yil 22-sentyabrdan beri faol; koʻrinishidan, servis yangi foydalanuvchilarni jalb qiladigan amaldagi mijozlarga moʻljallangan.",
+  "en": "Freedom asks users to invite friends to buy their first air ticket in Freedom SuperApp: the referrer gets 5,000 bonuses and the friend gets 5,000 ₸ off the flight. The device is a two-sided referral mechanic; the copy is in Russian and the format is a carousel under the Freedom Travel headline. The ad has been running since 22 September 2026 and seems aimed at existing users through whom the service recruits new ones."
+ },
  "ads": [
   "1783965242642105"
  ],

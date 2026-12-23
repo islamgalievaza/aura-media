@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-22",
- "analysis": null,
+ "analysis": {
+  "ru": "Korzinka зовёт в магазины за новогодними товарами: украшения, ёлочные игрушки и декор со скидками до 70%, цены действуют с 22 декабря. Приём — обратный отсчёт («До Нового года осталось всего 10 дней») и вопрос «Не успели создать праздничную атмосферу?»; текст продублирован на узбекском и русском, ссылки и кнопки нет. Похоже, цель — привести покупателей в офлайн-магазины сети.",
+  "uz": "Korzinka yangi yil tovarlari uchun doʻkonlarga chorlaydi: bezaklar, archa oʻyinchoqlari va dekor 70% gacha chegirma bilan, narxlar 22-dekabrdan amal qiladi. Usul — teskari sanoq («Yangi yilga bor-yoʻgʻi 10 kun qoldi») va «Uyingizda bayramona muhit yaratishga ulgurmadingizmi?» degan savol; matn oʻzbek va rus tillarida takrorlangan, havola va tugma yoʻq. Koʻrinishidan, maqsad — xaridorlarni tarmoqning oflayn doʻkonlariga olib kelish.",
+  "en": "Korzinka invites shoppers into its stores for New Year goods: decorations, tree ornaments and décor at up to 70% off, with prices valid from 22 December. The device is a countdown (“Only 10 days left until the New Year”) and the question “Haven’t created a festive mood yet?”; the copy runs in both Uzbek and Russian, with no link or button. The aim seems to be driving footfall to the chain’s physical stores."
+ },
  "ads": [
   "2488995971843151"
  ],

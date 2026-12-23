@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-22",
- "analysis": null,
+ "analysis": {
+  "ru": "TBC Bank Uzbekistan даёт 3% кешбэка за оплату электричества в приложении TBC UZ. Приём — короткий бытовой сценарий в три шага: «Свет есть, счета оплачены, а кешбэк получен!»; текст на русском, формат — карусель, кнопка ведёт в Google Play. Похоже, рассчитано на тех, кто регулярно платит коммунальные счета и может перенести эту привычку в приложение.",
+  "uz": "TBC Bank Uzbekistan TBC UZ ilovasida elektr energiyasi uchun toʻlovga 3% keshbek beradi. Usul — uch bosqichli qisqa maishiy ssenariy: «Chiroq bor, hisoblar toʻlangan, keshbek ham olindi!»; matn rus tilida, format — karusel, tugma Google Playʼga olib boradi. Koʻrinishidan, kommunal hisoblarni muntazam toʻlaydigan va bu odatni ilovaga koʻchirishi mumkin boʻlganlarga moʻljallangan.",
+  "en": "TBC Bank Uzbekistan offers 3% cashback on electricity payments in the TBC UZ app. The device is a short, everyday three-beat line: “The lights are on, the bills are paid and the cashback is in!”; the copy is in Russian, the format is a carousel and the button leads to Google Play. It seems aimed at people who pay utility bills regularly and could move that habit into the app."
+ },
  "ads": [
   "1496382749121582"
  ],

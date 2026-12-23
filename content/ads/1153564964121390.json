@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-22",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif продаёт автомобильный диск Redline GM R15 R15x100 в рассрочку: без первоначального взноса, до 24 месяцев, «oyiga atigi 67 000 so‘mdan» («всего от 67 000 сумов в месяц»). Плюс бесплатная доставка за 1 день по Ташкенту и за 3 дня в регионы; текст на узбекском, формат — карточка товара, кнопка ведёт в Google Play. Наблюдение: Alif запускает такие объявления по отдельным автотоварам на двух языках — похоже, для владельцев машин, которые предпочитают платить частями.",
+  "uz": "Alif Redline GM R15 R15x100 avtomobil diskini muddatli toʻlovga sotadi: boshlangʻich toʻlovsiz, 24 oygacha, «oyiga atigi 67 000 soʻmdan». Bundan tashqari, Toshkent boʻylab 1 kunda, hududlarga 3 kunda bepul yetkazib berish; matn oʻzbek tilida, format — mahsulot kartochkasi, tugma Google Playʼga olib boradi. Kuzatuv: Alif bunday eʼlonlarni alohida avtotovarlar boʻyicha ikki tilda chiqaradi — koʻrinishidan, boʻlib toʻlashni afzal koʻradigan avtomobil egalari uchun.",
+  "en": "Alif sells the Redline GM R15 R15x100 car wheel on instalments: no down payment, up to 24 months, “from just 67,000 soum a month”. Delivery is free — within 1 day in Tashkent and 3 days to the regions; the copy is in Uzbek, the format is a product card and the button leads to Google Play. Observation: Alif runs ads like this for individual car products in two languages — apparently for car owners who prefer to pay in parts."
+ },
  "ads": [
   "1497227439293346"
  ],

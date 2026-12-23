@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-22",
- "analysis": null,
+ "analysis": {
+  "ru": "Magnum предлагает новогодние подарочные наборы: при покупке от 2 наборов действует более выгодная цена. Приём — напоминание о сезоне («Готовитесь к Новому году? Самое время позаботиться о подарках!») и выгода за объём без конкретных цифр; текст на казахском и русском, формат — видео, ссылка на magnum.kz. Похоже, рассчитано на тех, кто собирает подарки сразу для нескольких близких.",
+  "uz": "Magnum yangi yil sovgʻa toʻplamlarini taklif qiladi: 2 va undan ortiq toʻplam olinganda narx foydaliroq boʻladi. Usul — mavsumni eslatish («Yangi yilga tayyorlanyapsizmi? Sovgʻalar haqida qaygʻurish vaqti keldi!») va aniq raqamlarsiz hajm uchun foyda; matn qozoq va rus tillarida, format — video, havola magnum.kz ga. Koʻrinishidan, bir nechta yaqinlariga birdaniga sovgʻa yigʻayotganlarga moʻljallangan.",
+  "en": "Magnum promotes New Year gift sets, with a better price when you buy two or more. The device is a seasonal reminder (“Getting ready for the New Year? Now’s the time to sort out gifts!”) and a volume deal with no specific figures; the copy is in Kazakh and Russian, the format is video and the link goes to magnum.kz. It seems aimed at people buying gifts for several relatives at once."
+ },
  "ads": [
   "1110501255357623"
  ],

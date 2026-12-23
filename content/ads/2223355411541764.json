@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif рекламирует переводы в приложении: от 0,45% на карты HUMO и Uzcard, а для участников Alif A’zolari — до 1 млн сумов в месяц бесплатно. Текст на узбекском («O‘tkazmalar — 0,45% dan» — «Переводы — от 0,45%»), формат — видео, кнопка «Установить» ведёт в Google Play. Объявление активно с 7 сентября 2026 года; похоже, рассчитано на тех, кто часто переводит деньги между картами.",
+  "uz": "Alif ilovadagi pul oʻtkazmalarini reklama qiladi: HUMO va Uzcard kartalariga 0,45% dan, Alif Aʼzolari uchun esa har oyda 1 mln soʻmgacha bepul. Matn oʻzbek tilida («Oʻtkazmalar — 0,45% dan»), format — video, «Установить» tugmasi Google Playʼga olib boradi. Eʼlon 2026-yil 7-sentyabrdan beri faol; koʻrinishidan, kartadan kartaga tez-tez pul oʻtkazadiganlarga moʻljallangan.",
+  "en": "Alif advertises transfers in its app: from 0.45% to HUMO and Uzcard cards, and free up to 1 million soum a month for Alif A’zolari members. The copy is in Uzbek (“O‘tkazmalar — 0,45% dan” — “Transfers from 0.45%”), the format is video and the “Install” button leads to Google Play. The ad has been running since 7 September 2026 and seems aimed at people who often move money between cards."
+ },
  "ads": [
   "1767986467657264"
  ],

@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-22",
- "analysis": null,
+ "analysis": {
+  "ru": "Halyk Bank рекламирует рефинансирование: объединить кредиты и пересмотреть ежемесячный платёж, сумма до 9,5 млн ₸, срок до 5 лет. Приём — конкретные лимиты прямо в тексте под заголовком «Рефинансирование в Halyk»; формат — видео, ссылка ведёт по halyk.page.link. Похоже, рассчитано на тех, у кого несколько кредитов и кто хочет пересмотреть ежемесячную нагрузку.",
+  "uz": "Halyk Bank qayta moliyalashni reklama qiladi: kreditlarni birlashtirish va oylik toʻlovni qayta koʻrib chiqish, summa 9,5 mln ₸ gacha, muddat 5 yilgacha. Usul — «Halykʼda qayta moliyalash» sarlavhasi ostida matnning oʻzida aniq limitlar; format — video, havola halyk.page.link orqali. Koʻrinishidan, bir nechta krediti bor va oylik yukini qayta koʻrib chiqmoqchi boʻlganlarga moʻljallangan.",
+  "en": "Halyk Bank advertises refinancing: combine your loans and rethink your monthly payment, with amounts up to 9.5 million ₸ and terms of up to 5 years. The device is concrete limits stated right in the copy under the headline “Refinancing at Halyk”; the format is video and the link goes via halyk.page.link. It seems aimed at people with several loans who want to rethink their monthly burden."
+ },
  "ads": [
   "1804639857293137"
  ],

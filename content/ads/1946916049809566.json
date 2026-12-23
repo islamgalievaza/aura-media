@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-22",
- "analysis": null,
+ "analysis": {
+  "ru": "Yandex Go сообщает, что рассрочка Split теперь доступна в сервисе Еда. Приём — новогодний повод в первой фразе («Новый год без переплат!») и одна новость без дополнительных условий; формат — видео, ссылка ведёт в приложение. Похоже, рассчитано на тех, кто заказывает еду к праздничному столу и хочет разбить оплату.",
+  "uz": "Yandex Go Split muddatli toʻlovi endi Taomlar xizmatida ham ishlashini maʼlum qiladi. Usul — birinchi jumladagi yangi yil bahonasi («Ortiqcha toʻlovsiz Yangi yil!») va qoʻshimcha shartlarsiz bitta yangilik; format — video, havola ilovaga olib boradi. Koʻrinishidan, bayram dasturxoniga taom buyurtma qilib, toʻlovni boʻlib toʻlashni istaganlarga moʻljallangan.",
+  "en": "Yandex Go announces that Split instalments are now available in its Food service. The device is a New Year hook in the opening line (“A New Year without overpaying!”) and a single piece of news with no extra conditions; the format is video and the link opens the app. It seems aimed at people ordering food for the holiday table who want to split the payment."
+ },
  "ads": [
   "3207851716232178"
  ],

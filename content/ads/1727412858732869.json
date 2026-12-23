@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@clickuz",
  "first_seen": "2026-12-22",
- "analysis": null,
+ "analysis": {
+  "ru": "Click зовёт бесплатно скачать Click SuperApp: «Qulay o'tkazmalar va navbatsiz to'lovlar» («Удобные переводы и платежи без очередей»). Текст в одну строку на узбекском, формат — карусель, кнопка «Установить» ведёт в Google Play. Наблюдение: акций и цифр нет — ставка на базовые функции; похоже, для тех, кто ещё платит в кассах и стоит в очередях.",
+  "uz": "Click Click SuperAppʼni bepul yuklab olishga chaqiradi: «Qulay oʻtkazmalar va navbatsiz toʻlovlar». Matn bir qatorda, oʻzbek tilida, format — karusel, «Установить» tugmasi Google Playʼga olib boradi. Kuzatuv: aksiya va raqamlar yoʻq — urgʻu asosiy funksiyalarda; koʻrinishidan, hali kassada toʻlab, navbatda turadiganlar uchun.",
+  "en": "Click invites people to download Click SuperApp for free: “Convenient transfers and queue-free payments”. The copy is a single line in Uzbek, the format is a carousel and the “Install” button leads to Google Play. Observation: there are no promotions or figures — the pitch rests on core features, apparently for people who still pay at cash desks and stand in queues."
+ },
  "ads": [
   "1727412858732869"
  ],

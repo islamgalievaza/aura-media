@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-22",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Kazakhstan продаёт Samsung Galaxy A57 от 200 000 ₸ по Trade-In при контракте с тарифом «Мега». Приём — цена прямо в заголовке («Galaxy A57 от 200 000 ₸»), условия одной строкой; текст на русском, кнопка ведёт в shop.beeline.kz. Похоже, рассчитано на абонентов, готовых сдать старый смартфон и оформить контракт.",
+  "uz": "Beeline Kazakhstan «Мега» tarifi boʻyicha shartnoma bilan Samsung Galaxy A57ʼni Trade-In orqali 200 000 ₸ dan sotadi. Usul — narx toʻgʻridan-toʻgʻri sarlavhada («Galaxy A57 200 000 ₸ dan»), shartlar bir qatorda; matn rus tilida, tugma shop.beeline.kz ga olib boradi. Koʻrinishidan, eski smartfonini topshirib, shartnoma tuzishga tayyor abonentlarga moʻljallangan.",
+  "en": "Beeline Kazakhstan sells the Samsung Galaxy A57 from 200,000 ₸ via Trade-In with a contract on the “Mega” plan. The device is the price right in the headline (“Galaxy A57 from 200,000 ₸”) with the terms in a single line; the copy is in Russian and the button leads to shop.beeline.kz. It seems aimed at subscribers ready to trade in an old phone and sign a contract."
+ },
  "ads": [
   "2318814662027693"
  ],

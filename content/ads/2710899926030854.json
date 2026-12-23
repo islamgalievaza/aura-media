@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": "@optimabank.kg",
  "first_seen": "2026-12-22",
- "analysis": null,
+ "analysis": {
+  "ru": "Optima Bank предлагает онлайн-кредит в Optima24: от 5 000 до 200 000 сомов, решение за 2 минуты, ставка от 16%*, без визита в банк, можно указать неподтверждённый доход. Приём — праздничный повод «Майрамдык мезгил — жакындарыңызды кубантуу учуру» («Праздничная пора — время радовать близких») и список преимуществ; текст на кыргызском, кнопка ведёт в App Store. Наблюдение: в тексте есть сноска «*Жеке шарттар колдонулат» («*Действуют индивидуальные условия»).",
+  "uz": "Optima Bank Optima24 ilovasida onlayn kredit taklif qiladi: 5 000 dan 200 000 somgacha, qaror 2 daqiqada, foiz stavkasi 16%* dan, bankka bormasdan, tasdiqlanmagan daromadni koʻrsatish mumkin. Usul — «Майрамдык мезгил — жакындарыңызды кубантуу учуру» («Bayram mavsumi — yaqinlarni xursand qilish vaqti») degan bayram bahonasi va afzalliklar roʻyxati; matn qirgʻiz tilida, tugma App Storeʼga olib boradi. Kuzatuv: matnda «*Жеке шарттар колдонулат» («*Individual shartlar amal qiladi») degan izoh bor.",
+  "en": "Optima Bank promotes an online loan in Optima24: from 5,000 to 200,000 som, a decision in 2 minutes, rates from 16%*, no branch visit and unconfirmed income accepted. The device is a holiday hook — “Майрамдык мезгил — жакындарыңызды кубантуу учуру” (“The festive season is the time to delight your loved ones”) — plus a list of benefits; the copy is in Kyrgyz and the button leads to the App Store. Observation: the copy carries the footnote “*Individual terms apply”."
+ },
  "ads": [
   "1224584963431608"
  ],

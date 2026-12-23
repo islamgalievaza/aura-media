@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@hamkorbank.uz",
  "first_seen": "2026-12-22",
- "analysis": null,
+ "analysis": {
+  "ru": "Hamkorbank даёт 0,5% кешбэка за пополнение цифровой карты Leo Card; кешбэк начисляется каждую неделю, оформление и обслуживание карты в приложении Hamkor бесплатные. Текст продублирован на узбекском и русском, формат — карусель, ссылка ведёт на установку приложения (hamkorbank.onelink.me). Наблюдение: у карты своё имя Leo и маркеры-лапки 🐾 в тексте — продукт подан как отдельный бренд внутри банка.",
+  "uz": "Hamkorbank raqamli Leo Card kartasini toʻldirganlik uchun 0,5% keshbek beradi; keshbek har hafta tushadi, kartani Hamkor ilovasida rasmiylashtirish va unga xizmat koʻrsatish bepul. Matn oʻzbek va rus tillarida takrorlangan, format — karusel, havola ilovani oʻrnatishga olib boradi (hamkorbank.onelink.me). Kuzatuv: kartaning oʻz nomi — Leo, matnda esa panja belgilari 🐾 bor; mahsulot bank ichidagi alohida brend sifatida taqdim etilgan.",
+  "en": "Hamkorbank offers 0.5% cashback on top-ups of its digital Leo Card; the cashback is credited weekly, and issuing and servicing the card in the Hamkor app is free. The copy runs in both Uzbek and Russian, the format is a carousel and the link leads to an app install (hamkorbank.onelink.me). Observation: the card has its own name, Leo, and paw-print 🐾 markers in the copy — the product is presented as a separate brand within the bank."
+ },
  "ads": [
   "1629074192599786"
  ],

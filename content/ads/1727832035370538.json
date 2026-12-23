@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-22",
- "analysis": null,
+ "analysis": {
+  "ru": "Kcell продаёт Samsung Galaxy S26 Ultra в магазинах activ/Kcell «айына 11 668 теңгеден бастап» («от 11 668 тенге в месяц»). Текст в одну строку на казахском, акцент на ежемесячном платеже, а не на полной цене; формат — видео в трёх версиях, кнопка «В магазин» ведёт на activ.kz. Похоже, рассчитано на тех, кто хочет флагман, но предпочитает платить помесячно.",
+  "uz": "Kcell Samsung Galaxy S26 Ultraʼni activ/Kcell doʻkonlarida «oyiga 11 668 tengedan boshlab» sotadi. Matn bir qatorda, qozoq tilida, urgʻu toʻliq narxga emas, oylik toʻlovga qaratilgan; format — uch versiyali video, «В магазин» tugmasi activ.kz ga olib boradi. Koʻrinishidan, flagman olmoqchi, lekin oyma-oy toʻlashni afzal koʻradiganlarga moʻljallangan.",
+  "en": "Kcell sells the Samsung Galaxy S26 Ultra in activ/Kcell stores “from 11,668 tenge a month”. The copy is a single line in Kazakh, stressing the monthly payment rather than the full price; the format is video in three versions and the “Shop now” button leads to activ.kz. It seems aimed at people who want a flagship but prefer to pay monthly."
+ },
  "ads": [
   "1506855891509559",
   "1643647167046962",

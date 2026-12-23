@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-22",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Kazakhstan предлагает смартфон за 10 ₸ при оформлении контракта на тариф «Starlink Отбасы x4» или «Starlink Отбасы x6». В заголовке — второй довод: «Тариф бағаларын 2 жылға бекіттік!» («Зафиксировали цены тарифов на 2 года!»); текст на казахском, ссылка ведёт в shop.beeline.kz. Похоже, рассчитано на семьи, которые выбирают общий тариф и хотят предсказуемый платёж.",
+  "uz": "Beeline Kazakhstan «Starlink Отбасы x4» yoki «Starlink Отбасы x6» tarifiga shartnoma tuzganlarga smartfonni 10 ₸ ga taklif qiladi. Sarlavhada ikkinchi dalil bor: «Тариф бағаларын 2 жылға бекіттік!» («Tarif narxlarini 2 yilga muzlatdik!»); matn qozoq tilida, havola shop.beeline.kz ga olib boradi. Koʻrinishidan, umumiy tarif tanlayotgan va toʻlovi oldindan maʼlum boʻlishini istagan oilalarga moʻljallangan.",
+  "en": "Beeline Kazakhstan offers a smartphone for 10 ₸ with a contract on the “Starlink Отбасы x4” or “Starlink Отбасы x6” plan. The headline adds a second argument: “Тариф бағаларын 2 жылға бекіттік!” (“We’ve frozen plan prices for 2 years!”); the copy is in Kazakh and the link leads to shop.beeline.kz. It seems aimed at families choosing a shared plan who want a predictable bill."
+ },
  "ads": [
   "1529899175620014"
  ],
