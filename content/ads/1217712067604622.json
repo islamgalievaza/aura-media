@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@hamkorbank.uz",
  "first_seen": "2026-12-23",
- "analysis": null,
+ "analysis": {
+  "ru": "Вторая версия видео Hamkorbank «bir necha daqiqada pul» с тем же текстом: онлайн-кредит от 23% годовых, без залога и лишних документов, решение за несколько минут. Призыв — оставить заявку и получить деньги без визита в банк, кнопка ведёт на установку приложения. Наблюдение: банк запустил несколько креативов под одно сообщение — похоже, сравнивает, какой видеоряд лучше приводит установки.",
+  "uz": "Hamkorbankʼning «bir necha daqiqada pul» videosining ayni matnli ikkinchi versiyasi: yillik 23% dan onlayn kredit, garovsiz va ortiqcha hujjatlarsiz, bir necha daqiqada qaror. Chaqiriq — ariza qoldirib, bankka bormasdan pul olish, tugma ilovani oʻrnatishga olib boradi. Kuzatuv: bank bitta xabar uchun bir nechta kreativ ishga tushirdi — qaysi video oʻrnatishlarni yaxshiroq olib kelishini solishtirayotganga oʻxshaydi.",
+  "en": "A second version of Hamkorbank’s “bir necha daqiqada pul” video with the same copy: an online loan from 23% a year, no collateral and no extra paperwork, a decision in minutes. The call is to apply and get money without visiting the bank; the button leads to installing the app. Observation: the bank has launched several creatives for one message — apparently comparing which footage drives installs better."
+ },
  "ads": [
   "1124855610532237"
  ],

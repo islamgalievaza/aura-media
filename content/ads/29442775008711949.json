@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": null,
  "first_seen": "2026-12-23",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline KG продвигает роуминг-пакеты на кыргызском языке с ценами прямо в тексте: 1 ГБ — 399 сомов, 5 ГБ — 1 799, 10 ГБ — 2 799, с USSD-кодами для подключения. Дополнительный довод — безлимит для карт, такси и переводчика (2ГИС, Google Карты, Uber, Bolt, Yandex Go, Google Translate) и роуминг в 80+ странах. Наблюдение: объявление рассчитано на зимние поездки и снимает главный страх путешественника — остаться без навигации и такси.",
+  "uz": "Beeline KG qirgʻiz tilida rouming paketlarini matnning oʻzida narxlar bilan targʻib qilmoqda: 1 GB — 399 som, 5 GB — 1 799, 10 GB — 2 799, ulanish uchun USSD-kodlar bilan. Qoʻshimcha dalil — xaritalar, taksi va tarjimon uchun cheksiz trafik (2GIS, Google Xaritalar, Uber, Bolt, Yandex Go, Google Translate) va 80 dan ortiq mamlakatda rouming. Kuzatuv: eʼlon qishki safarlarga moʻljallangan va sayohatchining asosiy qoʻrquvini — navigatsiya va taksisiz qolishni — yoʻqotadi.",
+  "en": "Beeline KG is promoting roaming bundles in Kyrgyz with prices right in the copy: 1 GB for 399 som, 5 GB for 1,799, 10 GB for 2,799, with USSD codes to activate. An extra argument is unlimited data for maps, taxis and translation (2GIS, Google Maps, Uber, Bolt, Yandex Go, Google Translate) and roaming in 80+ countries. Observation: the ad is aimed at winter trips and removes a traveller’s main fear — being left without navigation and taxis."
+ },
  "ads": [
   "1504489178484991"
  ],

@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-23",
- "analysis": null,
+ "analysis": {
+  "ru": "Sulpak рекламирует каталог отопительных котлов в Алматы каруселью с переходом на sulpak.kz. Текст держится на общих доводах — эффективный обогрев, надёжность, выбор моделей — без цен и акций. Наблюдение: это сезонное товарное объявление для владельцев частных домов, которое опирается на сам спрос зимой, а не на скидку.",
+  "uz": "Sulpak Almatidagi isitish qozonlari katalogini sulpak.kz ga oʻtish bilan karusel orqali reklama qilmoqda. Matn umumiy dalillarga tayanadi — samarali isitish, ishonchlilik, modellar tanlovi — narx va aksiyalarsiz. Kuzatuv: bu xususiy uy egalari uchun mavsumiy tovar eʼloni boʻlib, chegirmaga emas, qishdagi talabning oʻziga tayanadi.",
+  "en": "Sulpak is advertising its range of heating boilers in Almaty as a carousel linking to sulpak.kz. The copy rests on general arguments — efficient heating, reliability, a choice of models — with no prices or promotions. Observation: this is a seasonal product ad for private-house owners that relies on winter demand itself rather than a discount."
+ },
  "ads": [
   "1889852318687150"
  ],

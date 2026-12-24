@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Объявление Freedom без текста, с заголовком «Напишите нам» и кнопкой для перехода в WhatsApp, крутится с 20 августа. Что именно продаёт банк, по самому объявлению не видно — оно работает как канал для обращений. Наблюдение: долгий срок показа говорит о том, что такой формат «сразу в чат» стабильно приводит обращения и используется как постоянный, а не сезонный.",
+  "uz": "Freedomʼning matnsiz, «Bizga yozing» sarlavhali va WhatsAppʼga oʻtish tugmasi boʻlgan eʼloni 20-avgustdan beri koʻrsatilmoqda. Bank aynan nimani sotayotgani eʼlonning oʻzidan koʻrinmaydi — u murojaatlar kanali sifatida ishlaydi. Kuzatuv: uzoq koʻrsatish muddati «darhol chatga» formati barqaror ravishda murojaat olib kelayotgani va mavsumiy emas, doimiy sifatida ishlatilayotganini koʻrsatadi.",
+  "en": "A Freedom ad with no copy, the headline “Write to us” and a button that opens WhatsApp has been running since 20 August. The ad itself doesn’t show what exactly is being sold — it works as a channel for enquiries. Observation: the long run suggests that this “straight to chat” format brings in enquiries steadily and is used as an always-on rather than seasonal tool."
+ },
  "ads": [
   "1175615798342157",
   "28019834144345289"

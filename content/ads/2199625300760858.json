@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": null,
  "first_seen": "2026-12-23",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline KG продаёт подписку на Setanta Sports в приложении «Укмуш ТВ» за 220 сомов в месяц, если подключить до конца года. Доводы — прямые трансляции на пяти устройствах, перемотка эфира, выбор качества и уведомления о ключевых матчах. Наблюдение: объявление рассчитано на спортивных болельщиков и строится на ограниченном по времени предложении («успей до конца года»).",
+  "uz": "Beeline KG «Ukmush TV» ilovasida Setanta Sports obunasini yil oxirigacha ulansa, oyiga 220 somdan sotmoqda. Dalillar — beshta qurilmada jonli translyatsiya, efirni orqaga qaytarish, sifatni tanlash va asosiy oʻyinlar haqida bildirishnomalar. Kuzatuv: eʼlon sport muxlislariga moʻljallangan va vaqti cheklangan taklifga («yil oxirigacha ulgurib qoling») quriladi.",
+  "en": "Beeline KG is selling a Setanta Sports subscription in the “Ukmush TV” app for 220 som a month if activated before the year ends. The arguments are live streams on five devices, rewinding, choice of video quality and alerts about key matches. Observation: the ad targets sports fans and is built on a time-limited offer (“sign up before the year ends”)."
+ },
  "ads": [
   "1022644983758322"
  ],

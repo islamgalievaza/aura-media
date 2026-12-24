@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@hamkorbank.uz",
  "first_seen": "2026-12-23",
- "analysis": null,
+ "analysis": {
+  "ru": "Hamkorbank продаёт онлайн-кредит через приложение: «деньги за несколько минут», ставка от 23% годовых, без залога и лишних документов. Приём — снять главные неудобства («не хотите собирать справки и ходить в банк?») и пообещать решение за минуты. Наблюдение: рассчитано на тех, кому деньги нужны быстро и без визита в отделение; кнопка ведёт на установку приложения в Google Play.",
+  "uz": "Hamkorbank ilova orqali onlayn kreditni sotmoqda: «bir necha daqiqada pul», yillik 23% dan, garovsiz va ortiqcha hujjatlarsiz. Usul — asosiy noqulayliklarni olib tashlash («maʼlumotnoma yigʻish va bankka borishni istamaysizmi?») va bir necha daqiqada qaror vaʼda qilish. Kuzatuv: pul tez va filialga bormasdan kerak boʻlganlarga moʻljallangan; tugma Google Playʼda ilovani oʻrnatishga olib boradi.",
+  "en": "Hamkorbank is selling an online loan through its app: “money in a few minutes”, from 23% a year, no collateral and no extra paperwork. The device is to remove the main hassles (“don’t want to collect certificates and go to the bank?”) and promise a decision within minutes. Observation: it targets people who need money fast without visiting a branch; the button leads to installing the app on Google Play."
+ },
  "ads": [
   "2383239242433443"
  ],

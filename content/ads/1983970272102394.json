@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Freedom рекламирует бронирование отелей во Freedom SuperApp: картинка с заголовком «Бронируйте отели во Freedom SuperApp» без основного текста, объявление идёт с 28 августа. Приём — простое напоминание о том, что в финансовом суперприложении есть ещё и путешествия. Наблюдение: банк расширяет повод открывать приложение за пределы платежей — туризм становится частью его экосистемы.",
+  "uz": "Freedom Freedom SuperAppʼda mehmonxonalarni bron qilishni reklama qilmoqda: asosiy matnsiz «Freedom SuperAppʼda mehmonxonalarni bron qiling» sarlavhali rasm, eʼlon 28-avgustdan beri koʻrsatiladi. Usul — moliyaviy superilovada sayohatlar ham borligini oddiy eslatish. Kuzatuv: bank ilovani ochish sababini toʻlovlardan tashqariga kengaytirmoqda — turizm uning ekotizimi qismiga aylanmoqda.",
+  "en": "Freedom is advertising hotel booking in Freedom SuperApp: an image headlined “Book hotels in Freedom SuperApp” with no body copy, running since 28 August. The device is a simple reminder that the financial super-app also handles travel. Observation: the bank is extending the reason to open its app beyond payments — tourism is becoming part of its ecosystem."
+ },
  "ads": [
   "1983970272102394"
  ],

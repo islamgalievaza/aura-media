@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": "@optimabank.kg",
  "first_seen": "2026-12-22",
- "analysis": null,
+ "analysis": {
+  "ru": "Русская версия объявления Optima Bank об онлайн-кредите в Optima24: от 5 до 200 тысяч сомов, решение за 2 минуты, ставка от 16%, можно указать неподтверждённые доходы. Текст подробнее кыргызской версии и расписывает суммы и сроки для разных клиентов. Наблюдение: довод о неподтверждённых доходах явно рассчитан на самозанятых и тех, кто работает неофициально.",
+  "uz": "Optima Bankʼning Optima24 dagi onlayn kredit haqidagi eʼlonining ruscha versiyasi: 5 mingdan 200 ming somgacha, qaror 2 daqiqada, stavka 16% dan, tasdiqlanmagan daromadlarni koʻrsatish mumkin. Matn qirgʻizcha versiyadan batafsilroq va turli mijozlar uchun summa va muddatlarni yozib beradi. Kuzatuv: tasdiqlanmagan daromad haqidagi dalil aniq oʻzini oʻzi band qilganlar va norasmiy ishlaydiganlarga moʻljallangan.",
+  "en": "The Russian-language version of Optima Bank’s ad for online loans in Optima24: 5,000 to 200,000 som, a decision in 2 minutes, from 16%, and unconfirmed income can be declared. The copy is more detailed than the Kyrgyz version and spells out amounts and terms for different customers. Observation: the point about unconfirmed income is clearly aimed at the self-employed and people working informally."
+ },
  "ads": [
   "1211048961683914",
   "1458780892250147",

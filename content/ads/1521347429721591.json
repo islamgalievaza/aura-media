@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@chocolife.me",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Chocolife сообщает, что на сервисе теперь продаются билеты в парки Avatariya в Алматы; текст на казахском и русском. Приём — вопрос родителям «планируете, куда сходить с детьми?» и выбор парка рядом с домом или по любимой теме ребёнка. Наблюдение: объявление идёт с 8 октября и рассчитано на семьи с детьми — купонный сервис расширяется в сторону семейного досуга.",
+  "uz": "Chocolife xizmatda endi Almatidagi Avatariya bogʻlariga chiptalar sotilayotganini xabar qilmoqda; matn qozoq va rus tillarida. Usul — ota-onalarga «bolalar bilan qayerga borishni rejalashtiryapsizmi?» savoli va uyga yaqin yoki bolaga yoqadigan mavzudagi bogʻni tanlash. Kuzatuv: eʼlon 8-oktabrdan beri koʻrsatilmoqda va bolali oilalarga moʻljallangan — kupon xizmati oilaviy hordiq tomon kengaymoqda.",
+  "en": "Chocolife announces that tickets to Avatariya parks in Almaty are now sold on the service; the copy is in Kazakh and Russian. The device is a question to parents — “planning where to go with the kids?” — and choosing a park near home or with a theme the child likes. Observation: the ad has been running since 8 October and targets families with children — the coupon service is expanding into family leisure."
+ },
  "ads": [
   "4576249399287731"
  ],

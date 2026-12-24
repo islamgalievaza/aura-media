@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": "@optimabank.kg",
  "first_seen": "2026-12-23",
- "analysis": null,
+ "analysis": {
+  "ru": "Optima Bank рекламирует на кыргызском онлайн-кредит в приложении Optima24: от 5 до 200 тысяч сомов, решение за 2 минуты, ставка от 16%, без дополнительных комиссий. Приём — короткий список выгод и обещание полностью онлайн-процесса. Наблюдение: у объявления 4 версии креатива, а кнопка ведёт на установку приложения — банк, похоже, тестирует подачу, привлекая новых пользователей Optima24.",
+  "uz": "Optima Bank qirgʻiz tilida Optima24 ilovasidagi onlayn kreditni reklama qilmoqda: 5 mingdan 200 ming somgacha, qaror 2 daqiqada, stavka 16% dan, qoʻshimcha komissiyalarsiz. Usul — qisqa foydalar roʻyxati va toʻliq onlayn jarayon vaʼdasi. Kuzatuv: eʼlonning 4 ta kreativ versiyasi bor, tugma esa ilovani oʻrnatishga olib boradi — bank Optima24 ning yangi foydalanuvchilarini jalb qilib, taqdimotni sinab koʻrayotganga oʻxshaydi.",
+  "en": "Optima Bank is advertising, in Kyrgyz, an online loan in its Optima24 app: 5,000 to 200,000 som, a decision in 2 minutes, from 16%, no extra fees. The device is a short list of benefits and the promise of a fully online process. Observation: the ad has 4 creative versions and the button leads to installing the app — the bank appears to be testing its pitch while acquiring new Optima24 users."
+ },
  "ads": [
   "1091409803854498",
   "1127621039847139"

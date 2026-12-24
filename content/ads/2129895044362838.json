@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@kcell.kz",
  "first_seen": "2026-12-23",
- "analysis": null,
+ "analysis": {
+  "ru": "Kcell рекламирует корпоративный тариф Tańdau для бизнеса: компания сама выбирает дополнительный интернет или минуты и SMS, и стоимость пакета уже включена в абонентскую плату. Приём — узнаваемая ситуация: одни сотрудники работают онлайн, другие постоянно на звонках с клиентами. Наблюдение: рассчитано на руководителей малого и среднего бизнеса; призыв — оставить заявку на business.kcell.kz.",
+  "uz": "Kcell biznes uchun Tańdau korporativ tarifini reklama qilmoqda: kompaniya qoʻshimcha internet yoki daqiqa va SMS ni oʻzi tanlaydi, paket narxi esa abonent toʻloviga kiritilgan. Usul — tanish vaziyat: baʼzi xodimlar onlayn ishlaydi, boshqalari doimo mijozlar bilan qoʻngʻiroqda. Kuzatuv: kichik va oʻrta biznes rahbarlariga moʻljallangan; chaqiriq — business.kcell.kz da ariza qoldirish.",
+  "en": "Kcell is advertising Tańdau, a corporate plan for businesses: the company chooses extra data or minutes and SMS itself, and the bundle’s cost is already included in the monthly fee. The device is a familiar situation: some employees work online while others are constantly on calls with clients. Observation: it targets small and medium business managers; the call is to leave a request on business.kcell.kz."
+ },
  "ads": [
   "1192801323622089"
  ],

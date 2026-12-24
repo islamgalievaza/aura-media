@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-23",
- "analysis": null,
+ "analysis": {
+  "ru": "Technodom рекламирует праздничные предложения на iPhone до 31 декабря: к смартфону добавляют аксессуары и подарки. Текст на казахском и русском построен на эмоции — «Подарите больше эмоций с Apple». Наблюдение: вместо снижения цены ретейлер увеличивает ценность покупки комплектом, что типично для флагманов, на которые скидки редки.",
+  "uz": "Technodom 31-dekabrgacha iPhone uchun bayram takliflarini reklama qilmoqda: smartfonga aksessuarlar va sovgʻalar qoʻshiladi. Qozoq va rus tilidagi matn hissiyotga qurilgan — «Apple bilan koʻproq his-tuygʻu sovgʻa qiling». Kuzatuv: riteyler narxni tushirish oʻrniga xarid qiymatini toʻplam bilan oshiradi — bu kamdan-kam chegirma qilinadigan flagmanlar uchun odatiy.",
+  "en": "Technodom is advertising holiday iPhone offers until 31 December: accessories and gifts are added to the smartphone. The Kazakh and Russian copy is built on emotion — “Give more emotions with Apple”. Observation: instead of cutting the price, the retailer raises the value of the purchase with a bundle, which is typical for flagships that rarely get discounts."
+ },
  "ads": [
   "1103692799356798"
  ],

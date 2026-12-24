@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": "@mbankkgz",
  "first_seen": "2026-12-23",
- "analysis": null,
+ "analysis": {
+  "ru": "MBANK рекламирует «Новогодний» депозит: 16% годовых на 12 месяцев, открыть можно с 1 000 сомов до 30 декабря. Приём — вопрос «на что хотите накопить к следующему Новому году?» и видеоинструкция, как открыть вклад в приложении за три шага. Наблюдение: банк использует праздник не для трат, а для накоплений — довод рассчитан на тех, кто планирует поездку или крупную покупку через год.",
+  "uz": "MBANK «Yangi yil» depozitini reklama qilmoqda: 12 oyga yillik 16%, 30-dekabrgacha 1 000 somdan ochish mumkin. Usul — «keyingi Yangi yilga nima uchun jamgʻarmoqchisiz?» savoli va ilovada omonatni uch qadamda ochish boʻyicha video-yoʻriqnoma. Kuzatuv: bank bayramni xarajat uchun emas, jamgʻarma uchun ishlatadi — dalil bir yildan keyin sayohat yoki yirik xaridni rejalashtirayotganlarga moʻljallangan.",
+  "en": "MBANK is advertising its “New Year” deposit: 16% a year for 12 months, open from 1,000 som until 30 December. The device is the question “What do you want to save for by next New Year?” plus a video guide to opening the deposit in the app in three steps. Observation: the bank uses the holiday for saving rather than spending — the pitch targets people planning a trip or a big purchase a year from now."
+ },
  "ads": [
   "2575090646238106"
  ],
