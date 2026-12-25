@@ -1,0 +1,30 @@
+{
+ "id": "1497852138964064",
+ "brand": "Beeline Uzbekistan",
+ "page_id": "124711857573418",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-25",
+ "analysis": null,
+ "ads": [
+  "1735739181409906"
+ ],
+ "versions": 1,
+ "start": "2026-12-24",
+ "last_seen": "2026-12-25",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Ваш смартфон уже ждет Вас! Подключайте тариф, забирайте новый смартфон!",
+ "title": "Тариф + Смартфон!",
+ "cta": "Регистрация",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "fb.me",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1497852138964064.webp"
+}
