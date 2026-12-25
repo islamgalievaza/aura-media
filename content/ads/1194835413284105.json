@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@hamkorbank.uz",
  "first_seen": "2026-12-24",
- "analysis": null,
+ "analysis": {
+  "ru": "Hamkorbank рекламирует онлайн-кредит через приложение: текст начинается с боли «не хотите собирать справки и идти в банк?», дальше — ставка от 23% годовых, без залога, без лишних документов и решение за несколько минут. Кнопка «Установить» ведёт в Google Play. Наблюдение: банк продаёт прежде всего скорость и отсутствие визита в отделение, а ставку честно выносит в список условий.",
+  "uz": "Hamkorbank ilova orqali onlayn kreditni reklama qiladi: matn «maʼlumotnoma yigʻish va bankka borishni istamaysizmi?» ogʻrigʻi bilan boshlanadi, keyin — yillik 23% dan stavka, garovsiz, ortiqcha hujjatlarsiz va bir necha daqiqada qaror. «Oʻrnatish» tugmasi Google Play’ga olib boradi. Kuzatuv: bank avvalo tezlik va filialga bormaslikni sotadi, stavkani esa shartlar roʻyxatida ochiq koʻrsatadi.",
+  "en": "Hamkorbank advertises an online loan via its app: the copy opens with the pain point “Don’t want to collect certificates and go to the bank?”, then lists a rate from 23% a year, no collateral, no extra paperwork and a decision in minutes. The “Install” button leads to Google Play. Observation: the bank sells speed and skipping the branch first, while stating the rate openly among the terms."
+ },
  "ads": [
   "2182089549071772"
  ],

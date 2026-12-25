@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Freedom с сентября рекламирует туры в Freedom SuperApp с кешбэком до 100 000 ₸; в сноске уточняется, что кешбэк начисляется в инвестиционной валюте Freedom — производной ценной бумаге от акции холдинга. Наблюдение: крупная сумма кешбэка привлекает внимание, а мелкий шрифт о природе «валюты Freedom» связывает туризм с инвестиционными продуктами экосистемы.",
+  "uz": "Freedom sentyabrdan beri Freedom SuperApp’dagi turlarni 100 000 ₸ gacha keshbek bilan reklama qilmoqda; izohda keshbek Freedom investitsiya valyutasida — xolding aksiyasining hosila qimmatli qogʻozida hisoblanishi aniqlashtirilgan. Kuzatuv: katta keshbek summasi eʼtiborni tortadi, «Freedom valyutasi» tabiati haqidagi mayda shrift esa turizmni ekotizimning investitsiya mahsulotlari bilan bogʻlaydi.",
+  "en": "Since September Freedom has advertised tours in Freedom SuperApp with up to 100,000 ₸ cashback; a footnote explains that the cashback is paid in Freedom investment currency — a derivative security based on the holding’s shares. Observation: the large cashback figure grabs attention, while the fine print about “Freedom currency” links tourism to the ecosystem’s investment products."
+ },
  "ads": [
   "1085758777291064",
   "2291036565055458"

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Kapitalbank с октября держит карусель-инструкцию по оплате по QR-коду в KAPITALBANK.Online: открыть «Платежи» → «Оплата по QR-коду», навести камеру, выбрать счёт и сумму, подтвердить; поддерживаются UZCARD, Humo, VISA и Mastercard. Наблюдение: вместо обещаний реклама даёт пошаговую инструкцию — так банк снимает страх перед новой функцией у тех, кто ещё ни разу не платил по QR.",
+  "uz": "Kapitalbank oktyabrdan beri KAPITALBANK.Online’da QR-kod orqali toʻlov boʻyicha yoʻriqnoma-karuselni ushlab turibdi: «Toʻlovlar» → «QR-kod orqali toʻlov»ni oching, kamerani yoʻnaltiring, hisob va summani tanlang, tasdiqlang; UZCARD, Humo, VISA va Mastercard qoʻllab-quvvatlanadi. Kuzatuv: vaʼdalar oʻrniga reklama bosqichma-bosqich yoʻriqnoma beradi — bank shu tarzda hali QR orqali toʻlamaganlarda yangi funksiyadan qoʻrquvni yoʻqotadi.",
+  "en": "Since October Kapitalbank has kept a how-to carousel on paying by QR code in KAPITALBANK.Online: open Payments → Pay by QR code, point the camera, choose the account and amount, confirm; UZCARD, Humo, VISA and Mastercard are supported. Observation: instead of promises, the ad gives step-by-step instructions — easing the fear of a new feature for people who have never paid by QR."
+ },
  "ads": [
   "4098315220299018"
  ],

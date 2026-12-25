@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Halyk Bank с октября держит карусель о международных переводах в Halyk SuperApp с участием в розыгрыше призов; ссылка ведёт на halykbank.kz. Наблюдение: розыгрыш даёт повод попробовать переводы за рубеж именно через приложение банка — услугу, которую клиенты обычно делают нечасто.",
+  "uz": "Halyk Bank oktyabrdan beri sovrinlar oʻyinida ishtirok etish bilan Halyk SuperApp’dagi xalqaro oʻtkazmalar haqidagi karuselni ushlab turibdi; havola halykbank.kz ga. Kuzatuv: sovrinlar oʻyini chet elga oʻtkazmalarni aynan bank ilovasi orqali sinab koʻrishga bahona beradi.",
+  "en": "Since October Halyk Bank has kept a carousel running on international transfers in Halyk SuperApp with entry into a prize draw; the link goes to halykbank.kz. Observation: the draw gives customers a reason to try cross-border transfers through the bank’s app specifically."
+ },
  "ads": [
   "1419812150257595"
  ],

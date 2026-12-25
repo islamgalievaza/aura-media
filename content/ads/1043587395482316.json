@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-24",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Kazakhstan на казахском предлагает подключить тариф «Starlink Отбасы MAX» и получить iPhone 17 Pro Max, стоимость смартфона включена в тариф; кнопка ведёт на shop.beeline.kz. Наблюдение: дорогой флагман превращается в ежемесячный платёж внутри семейного тарифа — так оператор продаёт и смартфон, и долгую подписку.",
+  "uz": "Beeline Kazakhstan qozoq tilida «Starlink Отбасы MAX» tarifini ulab, iPhone 17 Pro Max olishni taklif qiladi, smartfon narxi tarifga kiritilgan; tugma shop.beeline.kz ga olib boradi. Kuzatuv: qimmat flagman oilaviy tarif ichidagi oylik toʻlovga aylanadi — operator shu yoʻl bilan ham smartfonni, ham uzoq obunani sotadi.",
+  "en": "In Kazakh, Beeline Kazakhstan offers the iPhone 17 Pro Max with the “Starlink Otbasy MAX” tariff, with the phone’s cost built into the plan; the button leads to shop.beeline.kz. Observation: an expensive flagship becomes a monthly payment within a family tariff — the operator sells both the phone and a long subscription."
+ },
  "ads": [
   "2366767107388381"
  ],

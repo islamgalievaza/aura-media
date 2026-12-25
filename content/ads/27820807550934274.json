@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Kazakhstan с сентября держит в ротации карусель о полной детализации трафика: «узнайте всё о расходе трафика — полная история доступна в приложении Janymda», кнопка «Установить» ведёт в Google Play. Наблюдение: реклама решает частый вопрос «куда ушли гигабайты» и через него приводит абонентов в приложение оператора.",
+  "uz": "Beeline Kazakhstan sentyabrdan beri trafikning toʻliq tafsilotlari haqidagi karuselni aylantirmoqda: «trafik sarfi haqida hammasini bilib oling — toʻliq tarix Janymda ilovasida», «Oʻrnatish» tugmasi Google Play’ga olib boradi. Kuzatuv: reklama «gigabaytlar qayerga ketdi» degan koʻp uchraydigan savolga javob beradi va shu orqali abonentlarni operator ilovasiga olib keladi.",
+  "en": "Since September Beeline Kazakhstan has kept a carousel on full traffic details in rotation: “find out everything about your data usage — the full history is in the Janymda app”, with an “Install” button to Google Play. Observation: the ad answers the common “where did my gigabytes go?” question and uses it to bring subscribers into the operator’s app."
+ },
  "ads": [
   "951163737357165"
  ],

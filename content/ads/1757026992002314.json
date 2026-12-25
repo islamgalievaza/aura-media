@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Paynet с октября рекламирует Xolis — приложение для бизнеса: «регистрация, приём платежей, фискализация — всё в одном приложении». Наблюдение: объявление обращено к предпринимателям и обещает закрыть сразу три задачи, включая обязательную фискализацию, которая для малого бизнеса часто самая непонятная.",
+  "uz": "Paynet oktyabrdan beri biznes uchun Xolis ilovasini reklama qilmoqda: «roʻyxatdan oʻtish, toʻlovlarni qabul qilish, fiskalizatsiya — hammasi bitta ilovada». Kuzatuv: eʼlon tadbirkorlarga qaratilgan va bir vaqtda uchta vazifani, jumladan kichik biznes uchun koʻpincha eng tushunarsiz boʻlgan majburiy fiskalizatsiyani hal qilishni vaʼda qiladi.",
+  "en": "Since October Paynet has advertised Xolis, an app for businesses: “registration, accepting payments, fiscalisation — all in one app”. Observation: the ad speaks to entrepreneurs and promises to handle three tasks at once, including mandatory fiscalisation, often the most confusing part for small businesses."
+ },
  "ads": [
   "2488512581675149"
  ],

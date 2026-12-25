@@ -38,7 +38,8 @@
   },
   "altel-nol-somneniy-podklyuchit-erkn-ot-altel-30mo": {
     "title": "Altelʼdan «Еркін»ni ulashga zarracha shubha yoʻq",
-    "dek": "Altel operatorining «Еркін» tarifi roligi."
+    "dek": "Altel operatorining «Еркін» tarifi roligi.",
+    "analysis": "«Erkin» tarifi haqidagi yorqin rolik nol soʻz oʻyiniga qurilgan: qahramon yirik «0₸» yozuvli telefonni koʻrsatadi, kadrdagi yozuvlar — «Nol tengega!», «50… bilan birinchi tarif» va «Noldan arzon boʻlmaydi!», sahnalar togʻlardan sartaroshxonagacha tez almashadi. Kuzatuv: «nol» soni ham taklif, ham hazil, ham rolik nomi («Nol shubha») boʻldi — eslab qolish va qayta aytib berish oson boʻlgan oddiy usul."
   },
   "anorbank-anorbank-sovsem-ne-obychnyy-bank-shrj": {
     "title": "ANORBANK — Umuman oddiy boʻlmagan bank",
@@ -183,7 +184,8 @@
   },
   "evos-evos-20-yil-unutilmas-tam-fqgj": {
     "title": "EVOS — 20 yil unutilmas ta’m!",
-    "dek": "EVOSʼning 20 yilligiga bagʻishlangan yubiley roligi."
+    "dek": "EVOSʼning 20 yilligiga bagʻishlangan yubiley roligi.",
+    "analysis": "EVOS’ning 20 yilligiga bagʻishlangan rolik kino kabi suratga olingan: qahramonga projektorlar ostida grim qilinadi, u kameraga jilmayadi, finalda esa yashil EVOS kepkali xodim «20» raqami shaklidagi sham ustida porlaydi. Tavsifda tarmoq mehmonlarga minnatdorchilik bildiradi («siz tufayli biz oʻsyapmiz») va 20 yillikka nimalarni koʻrishni istashlarini soʻraydi. Kuzatuv: brend yubileyni auditoriya bilan birga nishonlaydi va uni darhol izohlarga chaqiradi — yubiley suhbat uchun bahonaga aylanadi."
   },
   "feed-up-feed-up-bz7a": {
     "title": "Feed Up",
@@ -1064,7 +1066,8 @@
   },
   "exclusive-qurylys-ipoteka-s-pervym-vznosom-0-rhg4": {
     "title": "Boshlangʻich toʻlovsiz ipoteka",
-    "dek": "Exclusive Qurylysʼning boshlangʻich toʻlovsiz ipoteka haqidagi qisqa roligi: «Kvartirani hozir sotib olish mumkin boʻlsa, nega kechiktirish kerak?»."
+    "dek": "Exclusive Qurylysʼning boshlangʻich toʻlovsiz ipoteka haqidagi qisqa roligi: «Kvartirani hozir sotib olish mumkin boʻlsa, nega kechiktirish kerak?».",
+    "analysis": "Odamlarsiz qisqa grafik rolik: pushti fonda «Ипотека с первым взносом 0%» («Boshlangʻich toʻlovi 0% ipoteka») sarlavhasi, yirik «0%» yozuvli yashil budilnik va «Не прозевай!» («Qoʻldan boy bermang!») hamda «Ограниченное предложение» («Cheklangan taklif») qizil yorliqlari, pastda — mayda yuridik matn. Kuzatuv: quruvchi kvartira xaridining asosiy toʻsigʻi — boshlangʻich toʻlovga zarba beradi, budilnik va «cheklangan taklif» esa «nima uchun kechiktirish kerak» ruhida shoshilinchlik qoʻshadi."
   },
   "samsung-uzbekistan-galaxy-ai-best-face-udachnye-ka-je_6": {
     "title": "Galaxy AI: Best Face bilan ajoyib kadrlar",
@@ -1141,7 +1144,8 @@
   },
   "air-astana-iz-almaty-v-tokio-teper-napryamuyu-lzve": {
     "title": "Olmaotadan Tokioga — endi toʻgʻridan-toʻgʻri",
-    "dek": "Air Astanaʼning Olmaotadan Tokioga birinchi toʻgʻridan-toʻgʻri reysi haqidagi roligi: aviakompaniya Kunchiqar mamlakatga yoʻnalish ochilishini nishonlamoqda."
+    "dek": "Air Astanaʼning Olmaotadan Tokioga birinchi toʻgʻridan-toʻgʻri reysi haqidagi roligi: aviakompaniya Kunchiqar mamlakatga yoʻnalish ochilishini nishonlamoqda.",
+    "analysis": "Air Astana’ning Olmaotadan Tokioga birinchi toʻgʻridan-toʻgʻri reysi haqidagi uch daqiqalik reportaj: aeroportda yapon soyabonli kimono kiygan qiz kutib oladi, rahbariyat va ekipaj Fudzi togʻi tasvirlangan stend oldida suratga tushadi, yoʻlovchilar taassurotlari bilan oʻrtoqlashadi. Tavsif chiptalarni saytda va ilovada bron qilishga chaqiradi. Kuzatuv: aviakompaniya yoʻnalish ochilishini voqeaga aylantiradi — kadrdagi yapon detallari ortiqcha matnsiz qayerga uchayotganimizni darhol tushuntiradi."
   },
   "samsung-uzbekistan-holodilnik-bespoke-ai-s-ai-home-prtl": {
     "title": "AI Home bilan Bespoke AI sovutgichi",
@@ -1299,7 +1303,8 @@
   },
   "hamkorbank-marta-tolovlarni-bevosita-smartfoningiz-5cey": {
     "title": "MARTA — toʻlovlarni bevosita smartfoningiz orqali qabul qiling!",
-    "dek": "Hamkorbankning MARTA xizmati roligi: NFC li smartfon alohida POS-terminal sotib olmasdan yoki ijaraga olmasdan kontaktsiz toʻlovlarni qabul qiladi; Uzcard, Humo, xalqaro kartalar va QR qoʻllab-quvvatlanadi."
+    "dek": "Hamkorbankning MARTA xizmati roligi: NFC li smartfon alohida POS-terminal sotib olmasdan yoki ijaraga olmasdan kontaktsiz toʻlovlarni qabul qiladi; Uzcard, Humo, xalqaro kartalar va QR qoʻllab-quvvatlanadi.",
+    "analysis": "Rolik hayotiy sahna bilan boshlanadi: xaridorda naqd pul yoʻq va u sotuvchidan «Sizda terminal bormi?» deb soʻraydi (oʻzbekcha subtitrlar). Javob — Hamkorbank’ning MARTA xizmati orqali POS-terminal sotib olmasdan yoki ijaraga olmasdan NFC orqali kontaktsiz toʻlovlarni qabul qiladigan sotuvchi telefoni; yakuniy kadrda Uzcard, Humo, xalqaro kartalar va QR sanab oʻtiladi. Kuzatuv: rolik kichik biznes bilan kassadagi tanish noqulay vaziyat orqali gaplashadi, kartalar roʻyxati esa «meniki qabul qilinadimi?» degan savolni yopadi."
   },
   "kfc-uzbekistan-bu-qarsillashni-taniyapsizmi-0zpe": {
     "title": "Bu qarsillashni taniyapsizmi? 🍗",
@@ -1333,7 +1338,8 @@
   },
   "halyk-market-10-bonusov-na-pokupki-v-halyk-market-3c4e": {
     "title": "Halyk Marketdagi xaridlarga +10% bonus",
-    "dek": "Yangi yil vertikal roligi: qahramon ilovada smartfon, maishiy texnika, kiyim, poyabzal va kosmetika tanlaydi — Halyk Marketda barcha tovarlarga 10% bonus beriladi."
+    "dek": "Yangi yil vertikal roligi: qahramon ilovada smartfon, maishiy texnika, kiyim, poyabzal va kosmetika tanlaydi — Halyk Marketda barcha tovarlarga 10% bonus beriladi.",
+    "analysis": "Yangi yilga bagʻishlangan 20 soniyalik vertikal rolik: «2027» raqamlari fonida qahramon telefonda Halyk Market’ni varaqlaydi, atrofida toifalar kartochkalari — smartfonlar va texnika, kiyim, poyabzal, kosmetika — «Sotib olish» tugmalari bilan chiqadi, yorliq barcha tovarlarga 10% bonus vaʼda qiladi. Kuzatuv: marketpleys interfeysi toʻgʻridan-toʻgʻri kadrga chiqarilgan, shuning uchun rolik bir vaqtning oʻzida taklifni ham, qayerni bosish kerakligini ham koʻrsatadi."
   },
   "fortebank-fortebank-oplachivayte-zarabatyvayte-uch-e_ku": {
     "title": "ForteBank: To‘lang. Ishlang. Ishtirok eting",
@@ -1610,7 +1616,8 @@
   },
   "chery-kazakhstan-dokumentalnyy-film-k-5-letiyu-che-mdmo": {
     "title": "Chery Qozogʻistondagi 5 yilligiga bagʻishlangan hujjatli film",
-    "dek": "Chery Kazakhstan brendining besh yilligiga bagʻishlangan hujjatli film."
+    "dek": "Chery Kazakhstan brendining besh yilligiga bagʻishlangan hujjatli film.",
+    "analysis": "Chery’ning Qozogʻistondagi besh yilligiga bagʻishlangan qariyb 10 daqiqalik hujjatli film egalarning hikoyalaridan tuzilgan: juftliklar va oilalar qishki shahar fonida va mashina yukxonasida birinchi sayohatlar hamda muhim qarorlar haqida soʻzlab beradi, kadr burchagida «Qozogʻistonda 5 yil» yorligʻi. Qozoq va rus tillaridagi tavsifda brend har bir avtomobil ortida odamlar va xotiralar borligini yozadi. Kuzatuv: yubiley mashina xususiyatlari emas, mijozlar ovozi bilan hikoya qilingan — brend besh yil ichida oilaviy hikoyalarning bir qismiga aylanganini shunday koʻrsatadi."
   },
   "gwm-uzbekistan-haval-m6-dlya-goroda-semi-i-poezdok-i36s": {
     "title": "HAVAL M6 — shahar, oila va safarlar uchun",
@@ -1983,34 +1990,42 @@
   },
   "kfc-kyrgyzstan-kfc-kak-kfc-izmenil-zhizn-kalysa-4o1h": {
     "title": "KFC: KFC Kalisning hayotini qanday oʻzgartirdi",
-    "dek": "KFC xodimi Kalis haqidagi imij roligi: u tovuqni panirovka qiladi, restoran esa uning uchun doʻstlik boshlanadigan joy."
+    "dek": "KFC xodimi Kalis haqidagi imij roligi: u tovuqni panirovka qiladi, restoran esa uning uchun doʻstlik boshlanadigan joy.",
+    "analysis": "«KFC hayotimni qanday oʻzgartirdi» turkumidagi rolik xodim Kalis bilan tanishtiradi: u qoʻlida ichimlik bilan kameraga gapiradi, fondagi yirik yozuvlar («Kalisbek — KFC’da 202… yildan», «tovuqni panirovka qilaman») syujetni ochib beradi, keyin oshxonada hamkasbi bilan kulishadi. Tavsifda KFC yozishicha, Kalis uchun restoran doʻstlar orttiradigan joy va hamkasblar bilan xayrlashish unga ogʻir botadi. Kuzatuv: haqiqiy xodim hikoyasi restoran brendiga ham, ish beruvchi brendiga ham ishlaydi — yosh tomoshabin KFC’da faqat kassani emas, jamoani koʻradi."
   },
   "kfc-kyrgyzstan-kfc-istoriya-nazik-i-alishera-jugx": {
     "title": "KFC: Nazik va Alisherning hikoyasi",
-    "dek": "«KFC hayotimni qanday oʻzgartirdi» turkumidagi rolik: toʻy kuni KFCga kirgan juftlik oʻz hikoyasini soʻzlab beradi va bir-birining sevimli taomlarini topishga urinadi."
+    "dek": "«KFC hayotimni qanday oʻzgartirdi» turkumidagi rolik: toʻy kuni KFCga kirgan juftlik oʻz hikoyasini soʻzlab beradi va bir-birining sevimli taomlarini topishga urinadi.",
+    "analysis": "«KFC hayotimni qanday oʻzgartirdi» turkumining yana bir soni: Nozik va Alisher juftligi restoran zalida qizil kartochkalar bilan oʻtirib, toʻy kuni KFC’ga qanday kirganini hikoya qiladi, soʻng KFC chelaklari va stakanlari turgan stolda bir-birining sevimli taomlarini topishga harakat qiladi. Kuzatuv: ijtimoiy tarmoqlardagi videolardan tanish boʻlgan intervyu-oʻyin formati rolikni reklamadan koʻra kontentga oʻxshatadi, toʻy sanasi bilan bogʻliq shaxsiy hikoya esa brendni oilaviy xotiralarga bogʻlaydi."
   },
   "halyk-market-halyk-fresh-novogodniy-dastarhan-na-3-lemk": {
     "title": "Halyk Fresh: 30 000 ₸ ga yangi yil dasturxoni",
-    "dek": "Qahramon Halyk Freshʼda 30 000 ₸ byudjet bilan yangi yil dasturxonini yigʻadi: savat summasi ekranda oʻsib boradi, promokodlar esa buyurtmaga chegirma beradi."
+    "dek": "Qahramon Halyk Freshʼda 30 000 ₸ byudjet bilan yangi yil dasturxonini yigʻadi: savat summasi ekranda oʻsib boradi, promokodlar esa buyurtmaga chegirma beradi.",
+    "analysis": "Rolik challenj sifatida qurilgan: qahramon Halyk Fresh’da 30 000 ₸ ga yangi yil dasturxonini yigʻishni vaʼda qiladi va ekranda, xuddi ilovadagidek, savat summasi oʻsib boradi — salatlar, issiq taomlar, keyingi pozitsiyalar. Oxirida keyingi buyurtma uchun chegirma promokodi chiqadi. Kuzatuv: «byudjetga sigʻish» degan tushunarli maqsad mahsulot yetkazib berishni qiziqarli mini-syujetga aylantiradi, summa hisoblagichi esa buning haqiqiyligini oʻzi isbotlaydi."
   },
   "magnum-magnum-payda-skidki-do-60-na-prazdniki-zcso": {
     "title": "Magnum «Payda»: bayramda 60% gacha chegirmalar",
-    "dek": "Magnumʼning 24-dekabr — 6-yanvar aksiyasi: sariq qoʻlqopli qoʻllar aravacha ustida chegirmadagi mahsulotlarni birin-ketin koʻrsatadi, chegirmalar — 60% gacha."
+    "dek": "Magnumʼning 24-dekabr — 6-yanvar aksiyasi: sariq qoʻlqopli qoʻllar aravacha ustida chegirmadagi mahsulotlarni birin-ketin koʻrsatadi, chegirmalar — 60% gacha.",
+    "analysis": "«Пайда» qisqa promo-roligi xaridor nigohidan suratga olingan: Magnum’ning firma rangidagi sariq qoʻlqopli qoʻl aravacha ustida tovarlarni birin-ketin koʻtaradi, yonida eski va yangi narx hamda katta chegirma foizi (−47%, −24%) chiqadi. Qozoq va rus tillaridagi tavsif 24-dekabrdan 6-yanvargacha 60% gacha chegirma vaʼda qiladi. Kuzatuv: «bitta qoʻl — bitta tovar — bitta narx» formati lentada ovozsiz ham oson oʻqiladi, aksiya davri esa Yangi yilni ham, yanvarning birinchi kunlarini ham qamrab oladi."
   },
   "uzbekistan-travel-is-this-the-best-winter-destinat-zdm0": {
     "title": "Qishki Oʻzbekiston — eng yaxshi qishki yoʻnalishmi?",
-    "dek": "Qorli togʻlar, changʻi trassalari va arqonli yoʻllar: Amirsoy, Chimyon, Beldersoy va Zomin qishki dam olish gʻoyasi sifatida."
+    "dek": "Qorli togʻlar, changʻi trassalari va arqonli yoʻllar: Amirsoy, Chimyon, Beldersoy va Zomin qishki dam olish gʻoyasi sifatida.",
+    "analysis": "29 soniyalik vertikal rolik «Is this the best winter destination?» savol-sarlavhasi va «Magical winter» yozuvi bilan ochiladi, keyin — qorli togʻlar, fristaylerning sakrashi va qishki koʻldagi oqqushlar. Tavsifda Amirsoy, Chimyon, Beldersoy va Zomin, togʻ chang‘isi, snoubord va osma yoʻllar tilga olingan. Kuzatuv: ingliz tilidagi rolik xorijiy sayyohlarga moʻljallangan va Oʻzbekistonning Ipak yoʻlining yozgi yoʻnalishi sifatidagi odatiy obraziga qarshi chiqadi."
   },
   "ucell-ucellga-30-yil-30-yil-davomida-siz-bilan-bir-4zka": {
     "title": "Ucellʼga 30 yil — 30 yil davomida siz bilan birgamiz!",
-    "dek": "Ucell 30 yilligiga bagʻishlangan rolik: yil davomida Oʻzbekiston hududlarida oʻtgan musiqiy festivallar, ijrochilar va eng yorqin lahzalar."
+    "dek": "Ucell 30 yilligiga bagʻishlangan rolik: yil davomida Oʻzbekiston hududlarida oʻtgan musiqiy festivallar, ijrochilar va eng yorqin lahzalar.",
+    "analysis": "Ucell’ning 30 yilligiga bagʻishlangan rolik deyarli butunlay Oʻzbekiston viloyatlaridagi musiqa festivallarining jonli kadrlaridan iborat: tomoshabinlar olomoni sahnani telefonga oladi, boshlovchi maydon fonida kameraga gapiradi. Kuzatuv: aloqa operatori uchun koʻtarilgan smartfonlar kadri aniq obraz: mahsulot har bir qoʻlda koʻrinadi, lekin toʻgʻridan-toʻgʻri sotilmaydi, yubiley esa raqamlar orqali emas, taassurotlar orqali beriladi."
   },
   "beeline-uzbekistan-hatto-kocada-ham-islaydigan-uy-aixz": {
     "title": "Koʻchada ham ishlaydigan uy interneti boʻlsa qaniydi? Bizda bor!",
-    "dek": "Beeline 5G routeri haqida rolik: uydan tashqarida ham ishlaydigan uy interneti, Oila tarifi va KINOM onlayn kinoteatri."
+    "dek": "Beeline 5G routeri haqida rolik: uydan tashqarida ham ishlaydigan uy interneti, Oila tarifi va KINOM onlayn kinoteatri.",
+    "analysis": "Sahna gilam fonidagi bayramona dasturxon atrofida boʻlib oʻtadi: doʻppili keksa qahramon va yosh qahramon internet haqida gaplashadi, stolda router qutisi turibdi. Rolik kartochkasiga koʻra, Beeline 5G-routerni — uydan tashqarida ham ishlaydigan uy internetini — «Oila» tarifi va KINOM onlayn-kinoteatri bilan reklama qiladi. Kuzatuv: oilaviy muhit va oʻzbek tili texnologik mahsulotni odatiy sahnaga bogʻlaydi, «Oila» tarifi nomi esa shu fikrni davom ettiradi."
   },
   "click-click-koshelek-perevody-bez-komissii-wtcf": {
     "title": "Click Koshelyok: komissiyasiz oʻtkazmalar",
-    "dek": "Ikki oʻrtoqning suhbati: biri oʻtkazmalar uchun komissiyadan shikoyat qiladi, ikkinchisi ilovada virtual Click Koshelyokʼni va unga komissiyasiz pul oʻtkazishni koʻrsatadi."
+    "dek": "Ikki oʻrtoqning suhbati: biri oʻtkazmalar uchun komissiyadan shikoyat qiladi, ikkinchisi ilovada virtual Click Koshelyokʼni va unga komissiyasiz pul oʻtkazishni koʻrsatadi.",
+    "analysis": "Rolik ikki doʻstning maishiy suhbati sifatida suratga olingan: biri pul oʻtkazmalari uchun komissiyadan norozi, ikkinchisi esa Click ilovasidagi virtual hamyonni xotirjam koʻrsatadi — kadrdagi yozuvga koʻra, u «roʻyxatdan oʻtish va identifikatsiyadan soʻng avtomatik ochiladi». Final — oʻtkazma koʻrsatilgan smartfonning yirik plani. Kuzatuv: «komissiya» ogʻrigʻi qahramon tilidan yangraydi, yechim esa toʻgʻridan-toʻgʻri interfeysda koʻrsatiladi — tomoshabin qisqa vaqtda ham muammoni, ham yoʻriqnomani oladi."
   }
 }

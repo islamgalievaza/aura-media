@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Uzum Tezkor с сентября крутит простое видео на узбекском: «закажите быструю доставку из любимых кафе и ресторанов», кнопка «Заказать» ведёт в Google Play. Наблюдение: без скидок и промокодов объявление работает как постоянное напоминание о сервисе — такие «вечнозелёные» креативы обычно держат установки приложения между сезонными акциями.",
+  "uz": "Uzum Tezkor sentyabrdan beri oʻzbek tilidagi oddiy videoni aylantirmoqda: «sevimli kafe va restoranlaringizdan tez yetkazib berishni buyurtma qiling», «Buyurtma berish» tugmasi Google Play’ga olib boradi. Kuzatuv: chegirma va promokodlarsiz eʼlon xizmat haqida doimiy eslatma vazifasini bajaradi — bunday «doim yashil» kreativlar odatda mavsumiy aksiyalar oraligʻida ilova oʻrnatishlarini ushlab turadi.",
+  "en": "Since September Uzum Tezkor has run a simple video in Uzbek: “order fast delivery from your favourite cafés and restaurants”, with an “Order” button to Google Play. Observation: with no discounts or codes, the ad works as a standing reminder of the service — such “evergreen” creatives typically sustain app installs between seasonal promotions."
+ },
  "ads": [
   "1116571377668337",
   "2137260343567794",

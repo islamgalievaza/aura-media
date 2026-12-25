@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@safia_uz",
  "first_seen": "2026-12-24",
- "analysis": null,
+ "analysis": {
+  "ru": "Карусель Safia показывает зимнюю коллекцию тортов: «несмотря на сверкающие льдинки и снежинки, это самые тёплые торты в ассортименте», созданные для семейных праздников, с призывом оформить предзаказ уже сейчас. Текст на узбекском и русском, ссылка на safiabakery.uz. Наблюдение: предзаказ заранее помогает кондитерской распределить декабрьскую нагрузку, а покупателю — не остаться без торта к празднику.",
+  "uz": "Safia karuseli qishki tortlar kolleksiyasini koʻrsatadi: «yaltiroq muzchalar va qor parchalariga qaramay, bular assortimentimizdagi eng iliq tortlar», oilaviy bayramlar uchun yaratilgan, hoziroq oldindan buyurtma berishga chaqiriq bilan. Matn oʻzbek va rus tillarida, havola safiabakery.uz ga. Kuzatuv: oldindan buyurtma qandolatxonaga dekabr yuklamasini taqsimlashga, xaridorga esa bayramga tortsiz qolmaslikka yordam beradi.",
+  "en": "A Safia carousel presents its winter cake collection: “despite the sparkling icicles and snowflakes, these are the warmest cakes we make”, created for family celebrations, with a call to pre-order now. The copy is in Uzbek and Russian and links to safiabakery.uz. Observation: early pre-orders help the bakery spread its December workload and help customers avoid ending up without a holiday cake."
+ },
  "ads": [
   "2122015335854374"
  ],

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@safia_uz",
  "first_seen": "2026-12-24",
- "analysis": null,
+ "analysis": {
+  "ru": "Safia приглашает в уютный филиал в Бухаре: «иногда для хорошего дня нужно немного — любимый десерт, чашка кофе и уютное место рядом». Текст на узбекском и русском, кнопка «Меню». Наблюдение: реклама конкретного филиала с локальным символом в тексте (🕌) нацелена на жителей и гостей Бухары, а не на всю аудиторию сети.",
+  "uz": "Safia Buxorodagi shinam filialga taklif qiladi: «baʼzan yaxshi kun uchun koʻp narsa kerak emas — sevimli desert, bir finjon qahva va yaqin atrofdagi shinam joy». Matn oʻzbek va rus tillarida, «Menyu» tugmasi. Kuzatuv: matnda mahalliy ramz (🕌) bilan aniq filial reklamasi butun tarmoq auditoriyasiga emas, Buxoro aholisi va mehmonlariga qaratilgan.",
+  "en": "Safia invites people to its cosy branch in Bukhara: “sometimes a good day doesn’t take much — a favourite dessert, a cup of coffee and a cosy place nearby”. The copy is in Uzbek and Russian with a “Menu” button. Observation: promoting a single branch, with a local symbol (🕌) in the copy, targets Bukhara residents and visitors rather than the chain’s whole audience."
+ },
  "ads": [
   "2062341864465371"
  ],

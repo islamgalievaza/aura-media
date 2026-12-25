@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@clickuz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Click с октября рекламирует коммунальные платежи в приложении: «Все коммунальные платежи в телефоне. Скачай Click SuperApp сейчас», кнопка «Установить» в Google Play. Наблюдение: зимой, когда растут счета за газ и отопление, такая реклама попадает в регулярную ежемесячную задачу — и делает её поводом установить приложение.",
+  "uz": "Click oktyabrdan beri ilovadagi kommunal toʻlovlarni reklama qilmoqda: «Barcha kommunal toʻlovlar telefonda. Click SuperApp’ni hoziroq yuklab oling», «Oʻrnatish» tugmasi Google Play’da. Kuzatuv: qishda, gaz va isitish hisoblari oshganda, bunday reklama har oylik muntazam vazifaga toʻgʻri keladi — va uni ilovani oʻrnatishga bahona qiladi.",
+  "en": "Since October Click has advertised utility payments in its app: “All your utility payments on your phone. Download Click SuperApp now”, with an “Install” button to Google Play. Observation: in winter, when gas and heating bills rise, the ad hits a regular monthly chore and turns it into a reason to install the app."
+ },
  "ads": [
   "1574048357321541"
  ],

@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@airastana",
  "first_seen": "2026-12-24",
- "analysis": null,
+ "analysis": {
+  "ru": "Air Astana на казахском объявляет прямой рейс из Алматы на малайзийский остров Лангкави: белые пляжи, тропическая природа, тёплое море и цена от 207 954 ₸ в одну сторону; купить можно на сайте и в приложении. Наблюдение: зимой авиакомпания продаёт тёплое направление, а цена прямо в тексте помогает зрителю сразу примерить поездку к бюджету.",
+  "uz": "Air Astana qozoq tilida Olmaotadan Malayziyaning Langkavi oroliga toʻgʻridan-toʻgʻri reysni eʼlon qiladi: oppoq plyajlar, tropik tabiat, iliq dengiz va bir tomonga 207 954 ₸ dan narx; chiptani saytda va ilovada olish mumkin. Kuzatuv: qishda aviakompaniya iliq yoʻnalishni sotadi, matndagi narx esa tomoshabinga sayohatni darhol byudjetiga solishtirishga yordam beradi.",
+  "en": "In Kazakh, Air Astana announces a direct flight from Almaty to the Malaysian island of Langkawi: white beaches, tropical nature, a warm sea and fares from 207,954 ₸ one way, bookable on the website and in the app. Observation: in winter the airline sells a warm destination, and putting the fare in the copy lets viewers weigh the trip against their budget right away."
+ },
  "ads": [
   "1490722519242218"
  ],

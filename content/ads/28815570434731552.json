@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Payme с октября предлагает бизнесу онлайн-кассу payme go: подключение бесплатно, оплата по QR-коду клиента без дополнительного оборудования и расходов; кнопка «Регистрация» ведёт на b2b-partner.payme.uz. Наблюдение: главный аргумент — ноль затрат на старт, поэтому объявление, похоже, рассчитано на небольшие точки, которые ещё не принимают карты.",
+  "uz": "Payme oktyabrdan beri biznesga payme go onlayn kassasini taklif qilmoqda: ulash bepul, qoʻshimcha uskuna va xarajatlarsiz mijozning QR kodi orqali toʻlov; «Roʻyxatdan oʻtish» tugmasi b2b-partner.payme.uz ga olib boradi. Kuzatuv: asosiy dalil — boshlash uchun nol xarajat, shuning uchun eʼlon hali karta qabul qilmaydigan kichik savdo nuqtalariga moʻljallanganga oʻxshaydi.",
+  "en": "Since October Payme has offered businesses the payme go online till: free to connect, payments by scanning the customer’s QR code with no extra hardware or costs; the “Register” button leads to b2b-partner.payme.uz. Observation: the main argument is zero start-up cost, so the ad seems aimed at small outlets that don’t yet accept cards."
+ },
  "ads": [
   "1581005189903102"
  ],

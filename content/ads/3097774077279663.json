@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@safia_uz",
  "first_seen": "2026-12-24",
- "analysis": null,
+ "analysis": {
+  "ru": "Safia благодарит Самарканд за открытие нового филиала: в тексте перечислены аниматоры, музыка, DJ, фотозоны и выступление звёздного гостя Ёркинходжи Умарова. Кнопка «Меню» ведёт на safiabakery.uz. Наблюдение: видео с праздника открытия работает как приглашение для тех, кто не пришёл, — сеть показывает, что новый филиал уже живёт.",
+  "uz": "Safia yangi filial ochilishi uchun Samarqandga minnatdorchilik bildiradi: matnda animatorlar, musiqa, DJ, fotohududlar va yulduz mehmon Yorqinxoʻja Umarovning chiqishi sanab oʻtilgan. «Menyu» tugmasi safiabakery.uz ga olib boradi. Kuzatuv: ochilish bayrami videosi kelmaganlar uchun taklifnoma vazifasini bajaradi — tarmoq yangi filial allaqachon gavjum ekanini koʻrsatadi.",
+  "en": "Safia thanks Samarkand for the opening of its new branch: the copy lists animators, music, a DJ, photo zones and a performance by celebrity guest Yorqinxoja Umarov. The “Menu” button leads to safiabakery.uz. Observation: footage of the opening party doubles as an invitation to those who missed it — the chain shows the new branch is already busy."
+ },
  "ads": [
   "1861683178301819"
  ],

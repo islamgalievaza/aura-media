@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-24",
- "analysis": null,
+ "analysis": {
+  "ru": "Freedom дарит сырники на первый заказ от 1 000 ₸ в Qasyq по промокоду SYRNIKIM в разделе «Еда» Freedom SuperApp; кнопка ведёт в App Store. Наблюдение: маленький подарок на первый заказ и низкий порог суммы рассчитаны на новых пользователей суперприложения, а отдельный промокод позволяет считать отдачу именно этой рекламы.",
+  "uz": "Freedom Freedom SuperApp’ning «Taomlar» boʻlimida SYRNIKIM promokodi bilan Qasyq’dagi 1 000 ₸ dan birinchi buyurtmaga sirniki sovgʻa qiladi; tugma App Store’ga olib boradi. Kuzatuv: birinchi buyurtmaga kichik sovgʻa va past summa chegarasi superilovaning yangi foydalanuvchilariga moʻljallangan, alohida promokod esa aynan shu reklama samarasini hisoblash imkonini beradi.",
+  "en": "Freedom gives free syrniki with a first Qasyq order from 1,000 ₸ using the promo code SYRNIKIM in the Food section of Freedom SuperApp; the button leads to the App Store. Observation: a small first-order gift and a low threshold target new super-app users, and a dedicated code lets the brand track this ad’s return."
+ },
  "ads": [
   "1796313924790573",
   "1897164801417850"

@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-24",
- "analysis": null,
+ "analysis": {
+  "ru": "Freedom в карусели предлагает скидку 10% на смартфоны Huawei по промокоду SNOW10 к праздникам; оформить покупку предлагается в Freedom SuperApp. Наблюдение: «снежный» промокод привязан к сезону и к конкретному бренду — похоже, экосистема тестирует отдельные коды под каждую марку смартфонов.",
+  "uz": "Freedom karuselda bayramlarga SNOW10 promokodi bilan Huawei smartfonlariga 10% chegirma taklif qiladi; xaridni Freedom SuperApp’da rasmiylashtirish taklif etiladi. Kuzatuv: «qorli» promokod mavsumga va aniq brendga bogʻlangan — ekotizim har bir smartfon markasi uchun alohida kodlarni sinayotganga oʻxshaydi.",
+  "en": "In a carousel, Freedom offers 10% off Huawei smartphones for the holidays with the promo code SNOW10, to be redeemed in Freedom SuperApp. Observation: the “snow” code is tied to the season and to a single brand — the ecosystem appears to be testing separate codes for each phone brand."
+ },
  "ads": [
   "1675418521056917"
  ],

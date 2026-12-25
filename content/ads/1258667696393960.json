@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif Shop рекламирует смартфон Honor X9D на узбекском: «заряда хватает на весь день», рассрочка без первого взноса до 24 месяцев от 382 000 сумов в месяц, бесплатная доставка по Ташкенту за день и в регионы за 3 дня. Наблюдение: в объявлении собраны три главных аргумента для покупки техники онлайн — польза товара, платёж в месяц вместо полной цены и сроки доставки.",
+  "uz": "Alif Shop oʻzbek tilida Honor X9D smartfonini reklama qiladi: «quvvat kun boʻyi yetadi», boshlangʻich toʻlovsiz 24 oygacha oyiga 382 000 soʻmdan muddatli toʻlov, Toshkent boʻylab 1 kunda va viloyatlarga 3 kunda bepul yetkazib berish. Kuzatuv: eʼlonda texnikani onlayn sotib olishning uchta asosiy dalili jamlangan — tovar foydasi, toʻliq narx oʻrniga oylik toʻlov va yetkazib berish muddati.",
+  "en": "In Uzbek, Alif Shop advertises the Honor X9D smartphone: “battery that lasts all day”, instalments with no down payment for up to 24 months from 382,000 som a month, free one-day delivery in Tashkent and three days to the regions. Observation: the ad packs in the three key arguments for buying electronics online — product benefit, a monthly payment instead of the full price, and delivery time."
+ },
  "ads": [
   "1744224993524757"
  ],

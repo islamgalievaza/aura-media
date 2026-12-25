@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-24",
- "analysis": null,
+ "analysis": {
+  "ru": "FlyArystan объявляет прямые рейсы Уральск — Дубай по четвергам: в тексте только маршрут, день недели, «билеты уже в продаже» и ссылки на приложение и сайт. Наблюдение: короткий формат «маршрут + день + где купить» рассчитан на жителей Западного Казахстана, которым раньше приходилось лететь в Дубай с пересадкой.",
+  "uz": "FlyArystan payshanba kunlari Oral — Dubay toʻgʻridan-toʻgʻri reyslarini eʼlon qiladi: matnda faqat yoʻnalish, hafta kuni, «chiptalar sotuvda» va ilova hamda saytga havolalar bor. Kuzatuv: «yoʻnalish + kun + qayerdan sotib olish» qisqa formati Gʻarbiy Qozogʻiston aholisiga moʻljallangan.",
+  "en": "FlyArystan announces direct Uralsk–Dubai flights on Thursdays: the copy gives only the route, the day, “tickets on sale now” and links to the app and website. Observation: the short “route + day + where to buy” format is aimed at people in western Kazakhstan."
+ },
  "ads": [
   "2121095321874064"
  ],

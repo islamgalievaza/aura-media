@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-24",
- "analysis": null,
+ "analysis": {
+  "ru": "Kapitalbank рекламирует оплату через Apple Pay одной шуткой: «За лучшую цену ещё придётся поторговаться. А вот с оплатой всё просто — одно касание, и готово». Наблюдение: отсылка к торгу на базаре делает тему понятной местной аудитории, а контраст «торг долгий — оплата мгновенная» объясняет пользу без технических деталей.",
+  "uz": "Kapitalbank Apple Pay orqali toʻlovni bitta hazil bilan reklama qiladi: «Eng yaxshi narx uchun hali savdolashish kerak. Toʻlov esa oddiy — bir teginish va tayyor». Kuzatuv: bozordagi savdolashishga ishora mavzuni mahalliy auditoriyaga tushunarli qiladi, «savdo uzoq — toʻlov bir zumda» qarama-qarshiligi esa foydani texnik tafsilotlarsiz tushuntiradi.",
+  "en": "Kapitalbank advertises Apple Pay with a single joke: “You’ll still have to haggle for the best price. Paying, though, is simple — one tap and done.” Observation: the nod to bazaar haggling makes it relatable for a local audience, and the contrast between slow bargaining and instant payment explains the benefit without technical detail."
+ },
  "ads": [
   "1802493207494773"
  ],
