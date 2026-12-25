@@ -1,0 +1,38 @@
+{
+ "path": "content/novosti/opros-tribune-reklamnyy-rynok-kazahstana-itogi-2026.json",
+ "content": {
+  "title": "Опрос Tribune.kz: 16 из 22 участников рекламного рынка Казахстана назвали 2026 год удачным",
+  "dek": "Главным событием года чаще всего называли налоговую реформу, а от 2027-го ждут измеримых результатов рекламы и влияния искусственного интеллекта.",
+  "rubric": "Рынок",
+  "tags": [
+   "рынок рекламы",
+   "итоги года",
+   "опрос",
+   "прогноз"
+  ],
+  "brands": [],
+  "country": "Казахстан",
+  "date": "2026-12-25",
+  "sources": [
+   "https://tribune.kz/reklamnyj-rynok-kazahstana-itogi-2026-goda-i-ozhidaniya-ot-2027-go/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "opros-tribune-reklamnyy-rynok-kazahstana-itogi-2026",
+   "content": {
+    "title": "Tribune.kz soʻrovi: Qozogʻiston reklama bozorining 22 ishtirokchisidan 16 nafari 2026-yilni muvaffaqiyatli deb atadi",
+    "dek": "Yilning asosiy voqeasi sifatida koʻpincha soliq islohoti tilga olindi, 2027-yildan esa reklamaning oʻlchanadigan natijalari va sunʼiy intellekt taʼsiri kutilmoqda."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "opros-tribune-reklamnyy-rynok-kazahstana-itogi-2026",
+   "content": {
+    "title": "Tribune.kz survey: 16 of 22 people in Kazakhstan's ad industry call 2026 a successful year",
+    "dek": "The tax reform was named most often as the event of the year, while expectations for 2027 centre on measurable results and the influence of artificial intelligence."
+   }
+  }
+ }
+}

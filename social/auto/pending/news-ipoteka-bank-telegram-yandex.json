@@ -1,0 +1,41 @@
+{
+ "path": "content/novosti/ipoteka-bank-reklama-telegram-kanaly-yandex-direct.json",
+ "content": {
+  "title": "Ipoteka Bank рассказал о рекламе ипотеки в Telegram-каналах: 10,1 млн показов и заявка примерно за $18",
+  "dek": "Банк запустил через Yandex Direct две кампании на разных языках, а спустя три недели отключил 143 канала, которые давали клики, но редко приводили к заявкам.",
+  "rubric": "Digital",
+  "tags": [
+   "Telegram",
+   "банки",
+   "performance",
+   "кейс"
+  ],
+  "brands": [
+   "Ipoteka Bank",
+   "Yandex Direct"
+  ],
+  "country": "Узбекистан",
+  "date": "2026-12-25",
+  "sources": [
+   "https://uz.kursiv.media/2026-12-24/ipoteka_uz/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "ipoteka-bank-reklama-telegram-kanaly-yandex-direct",
+   "content": {
+    "title": "Ipoteka Bank Telegram-kanallardagi ipoteka reklamasi haqida: 10,1 mln koʻrsatuv va bitta ariza taxminan $18",
+    "dek": "Bank Yandex Direct orqali turli tillarda ikkita kampaniya boshladi, uch haftadan soʻng esa klik bergan, lekin kam ariza keltirgan 143 ta kanalni oʻchirib qoʻydi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "ipoteka-bank-reklama-telegram-kanaly-yandex-direct",
+   "content": {
+    "title": "Ipoteka Bank on advertising mortgages in Telegram channels: 10.1 million impressions and about $18 per application",
+    "dek": "The bank ran two campaigns in different languages via Yandex Direct and, three weeks in, switched off 143 channels that brought clicks but few applications."
+   }
+  }
+ }
+}

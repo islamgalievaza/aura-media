@@ -1,0 +1,40 @@
+{
+ "path": "content/novosti/yandex-ads-potrebitel-2027-kazahstan-trendy.json",
+ "content": {
+  "title": "Yandex Ads о потребителе 2027 года: 90% казахстанцев пропускают видеорекламу, а выгода в объявлении заметнее всего",
+  "dek": "Аналитик компании Кирилл Шаповалов рассказал, какие изменения уже видны в данных, а какие прогнозы об искусственном интеллекте пока преждевременны.",
+  "rubric": "Digital",
+  "tags": [
+   "тренды",
+   "потребители",
+   "искусственный интеллект",
+   "исследование"
+  ],
+  "brands": [
+   "Yandex Ads"
+  ],
+  "country": "Казахстан",
+  "date": "2026-12-25",
+  "sources": [
+   "https://tribune.kz/potrebitel-2027-vosem-trendov-i-dva-hajpa-po-versii-yandex-ads/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "yandex-ads-potrebitel-2027-kazahstan-trendy",
+   "content": {
+    "title": "Yandex Ads 2027-yil isteʼmolchisi haqida: qozogʻistonliklarning 90 foizi videoreklamani oʻtkazib yuboradi, eng koʻzga tashlanadigani — foyda taklif qilgan reklama",
+    "dek": "Kompaniya tahlilchisi Kirill Shapovalov qaysi oʻzgarishlar maʼlumotlarda allaqachon koʻrinayotgani va sunʼiy intellekt haqidagi qaysi prognozlar hali erta ekanini aytib berdi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "yandex-ads-potrebitel-2027-kazahstan-trendy",
+   "content": {
+    "title": "Yandex Ads on the consumer of 2027: 90% of Kazakhstanis skip video ads, and direct benefits get noticed most",
+    "dek": "The company's analyst Kirill Shapovalov on which changes already show in the data and which predictions about artificial intelligence are premature."
+   }
+  }
+ }
+}
