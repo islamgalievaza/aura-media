@@ -1,0 +1,30 @@
+{
+ "id": "1528352149167648",
+ "brand": "Halyk Bank",
+ "page_id": "138841656150203",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-25",
+ "analysis": null,
+ "ads": [
+  "1572297161477737"
+ ],
+ "versions": 1,
+ "start": "2026-12-24",
+ "last_seen": "2026-12-25",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Покупки свыше 5 000 ₸ по Halyk Visa — возможность принять участие в розыгрыше.",
+ "title": "Розыгрыш iPhone и путешествий",
+ "cta": "Подробнее",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "halykbank.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1528352149167648.webp"
+}

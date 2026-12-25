@@ -11,16 +11,16 @@
   "en": "Halyk Bank promotes mortgage refinancing as a way to lower the monthly payment, with terms up to 20 years. It is a short message with no rate figures, and the button leads to the bank’s website. It targets borrowers with an existing mortgage; the ad has run since October."
  },
  "ads": [
-  "1069999868980619"
+  "1069999868980619",
+  "4934999756780615"
  ],
  "versions": 1,
  "start": "2026-10-02",
- "last_seen": "2026-12-24",
+ "last_seen": "2026-12-25",
  "active": true,
  "platforms": [
   "FACEBOOK",
-  "INSTAGRAM",
-  "THREADS"
+  "INSTAGRAM"
  ],
  "format": "image",
  "catalog": false,
