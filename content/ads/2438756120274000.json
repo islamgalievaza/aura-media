@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Та же акция Magnum — скидки до 60% с 24 декабря по 6 января, текст на казахском и русском, — но с кнопкой «Использовать приложение» и без заголовка. Пять версий карусели. Наблюдение: сеть тестирует разные призывы к одному офферу; судя по кнопке, цель — чтобы покупатель пользовался приложением, а не просто зашёл в магазин.",
+  "uz": "Magnumʼning oʻsha aksiyasi — 24-dekabrdan 6-yanvargacha 60% gacha chegirmalar, matn qozoq va rus tillarida, — lekin «Ilovadan foydalanish» tugmasi bilan va sarlavhasiz. Karuselning beshta talqini. Kuzatuv: tarmoq bitta taklifga turli chaqiriqlarni sinab koʻrmoqda; tugmaga qaraganda, maqsad — xaridor shunchaki doʻkonga kirishi emas, ilovadan foydalanishi.",
+  "en": "The same Magnum promotion — up to 60% off from 24 December to 6 January, in Kazakh and Russian — but with a “Use app” button and no headline, in five carousel versions. Observation: the chain is testing different calls to action for one offer; judging by the button, the goal is app usage rather than a store visit."
+ },
  "ads": [
   "1900617454277063"
  ],

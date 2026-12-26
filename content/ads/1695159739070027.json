@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Одиночная картинка Freedom Travel с той же акцией Azerbaijan Airlines: до 25% скидки, покупка 24–30 декабря, перелёты 11 января — 4 марта 2027, текст на казахском. Наблюдение: рядом с каруселью идёт статичная версия — похоже, компания проверяет, какой формат лучше работает для одного и того же туристического оффера.",
+  "uz": "Freedom Travelʼning oʻsha Azerbaijan Airlines aksiyasi bilan yakka rasmi: 25% gacha chegirma, 24–30-dekabrda xarid, 2027-yil 11-yanvar — 4-mart parvozlari, matn qozoq tilida. Kuzatuv: karusel yonida statik talqin ham bor — kompaniya bitta turistik taklif uchun qaysi format yaxshiroq ishlashini tekshirayotganga oʻxshaydi.",
+  "en": "A single-image Freedom Travel ad with the same Azerbaijan Airlines offer: up to 25% off, purchase on 24–30 December, flights from 11 January to 4 March 2027, copy in Kazakh. Observation: a static version runs alongside the carousel — the company appears to be testing which format works better for the same travel offer."
+ },
  "ads": [
   "1695159739070027"
  ],

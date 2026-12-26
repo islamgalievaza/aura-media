@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@hamkorbank.uz",
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Hamkorbank в карусели простыми словами объясняет разницу между виртуальной и цифровой картой и в конце предлагает бесплатно оформить цифровую Leo Card в приложении Hamkor. Наблюдение: банк продаёт через обучение — полезный формат «давайте разберёмся» снимает путаницу в терминах и подводит к продукту без давления.",
+  "uz": "Hamkorbank karuselda virtual va raqamli karta oʻrtasidagi farqni oddiy soʻzlar bilan tushuntiradi va oxirida Hamkor ilovasida raqamli Leo Cardʼni bepul rasmiylashtirishni taklif qiladi. Kuzatuv: bank taʼlim orqali sotadi — foydali «keling, birga tushunib olamiz» formati atamalardagi chalkashlikni yoʻqotadi va bosimsiz mahsulotga olib keladi.",
+  "en": "In a carousel, Hamkorbank explains in plain words the difference between a virtual and a digital card, and ends by offering a free digital Leo Card in the Hamkor app. Observation: the bank sells through education — the helpful “let’s figure it out” format clears up confusing terms and leads to the product without pressure."
+ },
  "ads": [
   "2429085521170411"
  ],

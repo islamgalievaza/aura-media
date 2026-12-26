@@ -5,7 +5,11 @@
  "country": "Таджикистан",
  "instagram": "@alifbank.tj",
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif в Таджикистане на таджикском и русском сообщает, что получил 9 наград на церемонии Visa Momentum Awards, и благодарит Visa за сотрудничество. Видео, ссылка на alif.tj. Наблюдение: это имиджевое объявление без продукта и оффера — банк продвигает признание партнёра, чтобы укрепить доверие клиентов.",
+  "uz": "Alif Tojikistonda tojik va rus tillarida Visa Momentum Awards marosimida 9 ta mukofot olganini xabar qiladi va Visaʼga hamkorlik uchun minnatdorlik bildiradi. Video, alif.tj havolasi. Kuzatuv: bu mahsulot va taklifsiz imij eʼloni — bank mijozlar ishonchini mustahkamlash uchun hamkorning eʼtirofini targʻib qiladi.",
+  "en": "Alif in Tajikistan announces, in Tajik and Russian, that it won 9 awards at the Visa Momentum Awards ceremony, and thanks Visa for the partnership. A video linking to alif.tj. Observation: this is an image ad with no product or offer — the bank promotes a partner’s recognition to build customer trust."
+ },
  "ads": [
   "1491196362383973"
  ],

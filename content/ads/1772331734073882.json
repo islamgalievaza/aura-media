@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif Shop на узбекском продаёт смартфон Honor X9D: «заряда хватает на весь день», рассрочка без первоначального взноса до 24 месяцев — от 349 000 сумов в месяц, бесплатная доставка по Ташкенту за день, в регионы — за 3 дня. Объявление идёт с 15 сентября. Наблюдение: главный довод — ежемесячный платёж вместо полной цены; характеристика телефона одна и бытовая — батарея.",
+  "uz": "Alif Shop oʻzbek tilida Honor X9D smartfonini sotmoqda: «kun boʻyi yetadigan quvvat», boshlangʻich toʻlovsiz 24 oygacha muddatli toʻlov — oyiga 349 000 soʻmdan, Toshkent boʻylab 1 kunda, hududlarga 3 kunda bepul yetkazib berish. Eʼlon 15-sentabrdan beri koʻrsatilmoqda. Kuzatuv: asosiy dalil — toʻliq narx oʻrniga oylik toʻlov; telefon xususiyati bitta va maishiy — batareya.",
+  "en": "Alif Shop sells the Honor X9D smartphone in Uzbek: “power that lasts all day”, instalments with no down payment for up to 24 months from 349,000 soʻm a month, free delivery in Tashkent within a day and to the regions within 3 days. The ad has run since 15 September. Observation: the main argument is the monthly payment rather than the full price; the only phone feature mentioned is an everyday one — the battery."
+ },
  "ads": [
   "2025243381469560"
  ],

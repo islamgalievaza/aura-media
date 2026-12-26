@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Freedom Travel на казахском сообщает о новогодней кампании Azerbaijan Airlines: скидка до 25%, покупка билетов с 24 по 30 декабря 2026, вылеты с 11 января по 4 марта 2027, с перечнем направлений-исключений. Карусель ведёт на промостраницу. Наблюдение: агрегатор внутри экосистемы Freedom использует чужую акцию перевозчика как повод купить билет у себя; короткое окно покупки создаёт срочность.",
+  "uz": "Freedom Travel qozoq tilida Azerbaijan Airlinesʼning yangi yil kampaniyasi haqida xabar beradi: 25% gacha chegirma, chiptalarni 2026-yil 24–30-dekabrda sotib olish, 2027-yil 11-yanvardan 4-martgacha uchish, istisno yoʻnalishlar roʻyxati bilan. Karusel promo-sahifaga olib boradi. Kuzatuv: Freedom ekotizimidagi agregator tashuvchining aksiyasidan oʻzida chipta sotib olishga sabab sifatida foydalanadi; qisqa xarid oynasi shoshilinchlik yaratadi.",
+  "en": "Freedom Travel announces Azerbaijan Airlines’ New Year campaign in Kazakh: up to 25% off, tickets bought between 24 and 30 December 2026, flights from 11 January to 4 March 2027, with a list of excluded routes. The carousel links to a promo page. Observation: the travel service inside the Freedom ecosystem uses a carrier’s promotion as a reason to book through it; the short purchase window adds urgency."
+ },
  "ads": [
   "1575001334685503",
   "1686437109802978"

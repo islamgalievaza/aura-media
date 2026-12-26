@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Freedom с короткой фразой «Покупайте авиабилеты во Freedom SuperApp», заголовок «Freedom Travel», кнопка «В магазин» ведёт на скачивание приложения. Объявление идёт со 2 сентября. Наблюдение: это базовое «вечнозелёное» сообщение экосистемы — долгий показ без смены текста говорит о том, что оно, похоже, служит фоном для сезонных акций Freedom Travel.",
+  "uz": "Freedom qisqa ibora bilan: «Aviachiptalarni Freedom SuperAppʼda sotib oling», sarlavha «Freedom Travel», «Doʻkonga» tugmasi ilovani yuklab olishga olib boradi. Eʼlon 2-sentabrdan beri koʻrsatilmoqda. Kuzatuv: bu ekotizimning asosiy «doimiy» xabari — matn oʻzgarmasdan uzoq koʻrsatilishi uning Freedom Travel mavsumiy aksiyalari uchun fon boʻlib xizmat qilayotganini koʻrsatadi.",
+  "en": "Freedom’s short line “Buy air tickets in Freedom SuperApp”, headlined “Freedom Travel”, with a “Shop” button leading to the app download. The ad has run since 2 September. Observation: this is the ecosystem’s basic evergreen message — running so long unchanged suggests it serves as a backdrop for Freedom Travel’s seasonal promotions."
+ },
  "ads": [
   "2157861874762789"
  ],

@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Halyk Bank использует рекламу для найма: «Станьте частью Halyk!», заголовок «Мы ищем оператора call-центра для нашей команды!», кнопка «Подать заявку» ведёт на сайт откликов. Видео идёт с 13 октября. Наблюдение: банк применяет рекламный кабинет как HR-канал; долгий показ похож на постоянный набор в колл-центр.",
+  "uz": "Halyk Bank reklamadan ishga yollash uchun foydalanadi: «Halykʼning bir qismiga aylaning!», sarlavha «Jamoamizga call-markaz operatorini qidirmoqdamiz!», «Ariza berish» tugmasi javoblar saytiga olib boradi. Video 13-oktabrdan beri koʻrsatilmoqda. Kuzatuv: bank reklama kabinetini HR-kanal sifatida qoʻllaydi; uzoq koʻrsatilishi call-markazga doimiy yollashga oʻxshaydi.",
+  "en": "Halyk Bank uses advertising for hiring: “Become part of Halyk!”, headlined “We are looking for a call-centre operator for our team!”, with an “Apply” button leading to a recruitment site. The video has run since 13 October. Observation: the bank uses its ad account as an HR channel; the long run looks like continuous call-centre recruitment."
+ },
  "ads": [
   "1779605859917913"
  ],

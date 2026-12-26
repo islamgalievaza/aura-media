@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Карусельная версия того же предложения Halyk Bank: онлайн-кредит в Halyk SuperApp до 9,5 млн тенге «на ваши планы», заголовок «Ваши планы с Halyk». Наблюдение: банк запустил один оффер в двух форматах — видео и карусели, — похоже, чтобы сравнить отклик.",
+  "uz": "Halyk Bankʼning oʻsha taklifining karusel talqini: Halyk SuperAppʼda 9,5 mln tengegacha onlayn kredit «rejalaringiz uchun», sarlavha «Ваши планы с Halyk». Kuzatuv: bank bitta taklifni ikki formatda — video va karuselda ishga tushirdi, javobni solishtirish uchunga oʻxshaydi.",
+  "en": "A carousel version of the same Halyk Bank offer: an online loan in Halyk SuperApp of up to 9.5 million tenge “for your plans”, headlined “Your plans with Halyk”. Observation: the bank launched one offer in two formats — video and carousel — apparently to compare response."
+ },
  "ads": [
   "1237646358939156"
  ],

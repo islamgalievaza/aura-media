@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@airastana",
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Air Astana на казахском продаёт прямые рейсы в Салалу — «зелёный оазис Омана»: из Астаны от 158 440 тенге в одну сторону, из Алматы — от 144 730. Покупка на сайте и в приложении. Наблюдение: зимой авиакомпания предлагает тёплое и малоизвестное направление, а цена в заголовке тела делает его понятной альтернативой привычным курортам.",
+  "uz": "Air Astana qozoq tilida Salalaga — «Ummonning yashil vohasi»ga toʻgʻridan-toʻgʻri reyslarni sotmoqda: Astanadan bir tomonga 158 440 tengedan, Olmaotadan — 144 730 dan. Xarid sayt va ilovada. Kuzatuv: qishda aviakompaniya iliq va kam tanilgan yoʻnalishni taklif qiladi, matndagi narx esa uni odatiy kurortlarga tushunarli muqobilga aylantiradi.",
+  "en": "Air Astana sells direct flights to Salalah — “Oman’s green oasis” — in Kazakh: from 158,440 tenge one way from Astana and from 144,730 from Almaty, bookable on the website and app. Observation: in winter the airline offers a warm, lesser-known destination, and the price up front positions it as a clear alternative to familiar resorts."
+ },
  "ads": [
   "1752106993286734"
  ],

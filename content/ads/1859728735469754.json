@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@clickuz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Click на узбекском: «Все коммунальные платежи — в телефоне. Скачайте Click SuperApp сейчас», кнопка «Установить». Карусель идёт с 13 октября. Наблюдение: приложение продвигается через самую частую бытовую задачу — коммуналку; зимой, когда счета растут, этот довод становится особенно понятным.",
+  "uz": "Click oʻzbek tilida: «Barcha kommunal toʻlovlar telefonda. Click SuperAppʼni hozir yuklab oling», tugma — «Oʻrnatish». Karusel 13-oktabrdan beri koʻrsatilmoqda. Kuzatuv: ilova eng koʻp uchraydigan maishiy vazifa — kommunal toʻlovlar orqali targʻib qilinadi; qishda, hisoblar oshganda, bu dalil ayniqsa tushunarli boʻladi.",
+  "en": "Click in Uzbek: “All utility payments on your phone. Download Click SuperApp now”, with an “Install” button. The carousel has run since 13 October. Observation: the app is promoted through the most frequent household task — utility bills; in winter, when bills rise, the argument becomes especially clear."
+ },
  "ads": [
   "2184078775477951"
  ],

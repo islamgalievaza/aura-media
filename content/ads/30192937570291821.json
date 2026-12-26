@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "ForteBank на казахском с застройщиками Qazaq Stroy и Exclusive Qurylys объявляет партнёрскую ипотечную программу: первый взнос от 0%, ставка от 0,1% до 11,2% годовых, срок от 1 до 15 лет; подробности — в отделах продаж застройщиков. Наблюдение: банк продаёт ипотеку через конкретные жилые проекты, а условия с цифрами вынесены прямо в текст.",
+  "uz": "ForteBank qozoq tilida Qazaq Stroy va Exclusive Qurylys quruvchilari bilan hamkorlik ipoteka dasturini eʼlon qiladi: boshlangʻich badal 0% dan, stavka yillik 0,1% dan 11,2% gacha, muddat 1 yildan 15 yilgacha; batafsil — quruvchilarning savdo boʻlimlarida. Kuzatuv: bank ipotekani aniq turar-joy loyihalari orqali sotadi, raqamli shartlar esa toʻgʻridan-toʻgʻri matnga chiqarilgan.",
+  "en": "In Kazakh, ForteBank announces a partner mortgage programme with developers Qazaq Stroy and Exclusive Qurylys: down payment from 0%, rates from 0.1% to 11.2% a year, terms of 1 to 15 years; details at the developers’ sales offices. Observation: the bank sells mortgages through specific housing projects, with the numeric terms placed right in the copy."
+ },
  "ads": [
   "1203027732665366"
  ],

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Paynet на узбекском рекламирует Xolis — «инновационное решение для вашего бизнеса»: регистрация, приём платежей и фискализация в одном приложении. Видео идёт с 8 октября. Наблюдение: это B2B-объявление для предпринимателей, довод — всё в одном приложении вместо нескольких сервисов; долгий показ говорит о постоянном наборе бизнес-клиентов.",
+  "uz": "Paynet oʻzbek tilida Xolisʼni reklama qiladi — «biznesingiz uchun innovatsion yechim»: roʻyxatdan oʻtish, toʻlovlarni qabul qilish va fiskalizatsiya bitta ilovada. Video 8-oktabrdan beri koʻrsatilmoqda. Kuzatuv: bu tadbirkorlar uchun B2B eʼlon, dalil — bir nechta servis oʻrniga hammasi bitta ilovada; uzoq koʻrsatilishi biznes mijozlarni doimiy jalb qilishni bildiradi.",
+  "en": "Paynet advertises Xolis in Uzbek — “an innovative solution for your business”: registration, accepting payments and fiscalisation in one app. The video has run since 8 October. Observation: this is a B2B ad for entrepreneurs, arguing for one app instead of several services; the long run suggests ongoing acquisition of business clients."
+ },
  "ads": [
   "1081756598175797"
  ],

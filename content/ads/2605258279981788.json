@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@airastana",
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Air Astana на узбекском продаёт перелёты из Ташкента в Азию через Алматы: Сеул — от 4 504 736 сумов, Урумчи — от 2 507 172, Гуанчжоу — от 3 879 092. Плюс программа MySTOPOVER: отель, завтрак и трансфер в Алматы от 30 долларов. Наблюдение: авиакомпания говорит с узбекистанцами на их языке и в сумах, а остановку в Алматы превращает из пересадки в бонусное путешествие.",
+  "uz": "Air Astana oʻzbek tilida Toshkentdan Olmaota orqali Osiyoga parvozlarni sotmoqda: Seul — 4 504 736 soʻmdan, Urumchi — 2 507 172 dan, Guanchjou — 3 879 092 dan. Bundan tashqari MySTOPOVER dasturi: Olmaotada mehmonxona, nonushta va transfer 30 dollardan. Kuzatuv: aviakompaniya oʻzbekistonliklar bilan ularning tilida va soʻmda gaplashadi, Olmaotadagi toʻxtashni esa transferdan bonus sayohatga aylantiradi.",
+  "en": "Air Astana sells flights from Tashkent to Asia via Almaty in Uzbek: Seoul from 4,504,736 soʻm, Urumqi from 2,507,172, Guangzhou from 3,879,092. Plus its MySTOPOVER programme: hotel, breakfast and transfers in Almaty from $30. Observation: the airline speaks to Uzbek travellers in their language and currency, and turns the Almaty stop from a layover into a bonus trip."
+ },
  "ads": [
   "1078073478683451",
   "2751924958559696"

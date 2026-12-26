@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Uzbekistan продвигает тариф, где мобильная связь и домашний интернет объединены, «чтобы каждому члену семьи было комфортно дома». Заголовок — «Все необходимое в одном тарифе Beeline», кнопка «Подать заявку». Наблюдение: оператор продаёт не гигабайты, а удобство для всей семьи, и собирает заявки прямо в соцсети.",
+  "uz": "Beeline Uzbekistan mobil aloqa va uy interneti birlashtirilgan tarifni targʻib qiladi — «oilaning har bir aʼzosi uyda qulay boʻlishi uchun». Sarlavha — «Все необходимое в одном тарифе Beeline» («Barcha kerakli narsalar bitta Beeline tarifida»), tugma — «Ariza berish». Kuzatuv: operator gigabaytlarni emas, butun oila uchun qulaylikni sotadi va arizalarni toʻgʻridan-toʻgʻri ijtimoiy tarmoqda yigʻadi.",
+  "en": "Beeline Uzbekistan promotes a tariff that bundles mobile service and home internet “so every family member is comfortable at home”. The headline reads “Everything you need in one Beeline tariff”, with an “Apply” button. Observation: the operator sells convenience for the whole family rather than gigabytes, and collects applications directly on social media."
+ },
  "ads": [
   "1171052028995974"
  ],

@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Sulpak в карусели приглашает выбрать смартфон: широкий выбор брендов и моделей, современные камеры, «смартфоны на любой вкус и бюджет», ссылка на sulpak.kz. Наблюдение: в отличие от товарных объявлений с конкретными моделями, здесь общий имиджевый текст про ассортимент — рассчитан на тех, кто ещё не выбрал модель.",
+  "uz": "Sulpak karuselda smartfon tanlashga taklif qiladi: brend va modellarning keng tanlovi, zamonaviy kameralar, «har qanday did va byudjetga smartfonlar», sulpak.kz havolasi. Kuzatuv: aniq modelli tovar eʼlonlaridan farqli oʻlaroq, bu yerda assortiment haqida umumiy imij matni — hali modelni tanlamaganlarga moʻljallangan.",
+  "en": "In a carousel, Sulpak invites shoppers to pick a smartphone: a wide choice of brands and models, modern cameras, “smartphones for every taste and budget”, linking to sulpak.kz. Observation: unlike its product ads for specific models, this is a general range message — aimed at people who have not yet chosen a model."
+ },
  "ads": [
   "1720207632926850"
  ],

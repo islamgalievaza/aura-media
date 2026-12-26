@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Kazakhstan с сентября показывает объявление о приложении Janymda: «Узнайте всё о расходе трафика: полная история доступна в приложении». Заголовок «Полная детализация трафика», кнопка «Установить». Наблюдение: довод — прозрачность и контроль расходов, рассчитано на абонентов, которые хотят понимать, куда уходит трафик; долгий показ говорит о постоянной задаче — переводить клиентов в приложение.",
+  "uz": "Beeline Kazakhstan sentabrdan beri Janymda ilovasi haqidagi eʼlonni koʻrsatmoqda: «Trafik sarfi haqida hamma narsani biling: toʻliq tarix ilovada». Sarlavha «Полная детализация трафика» («Trafikning toʻliq tafsiloti»), tugma — «Oʻrnatish». Kuzatuv: dalil — shaffoflik va xarajatlarni nazorat qilish, trafik qayerga ketayotganini tushunishni xohlaydigan abonentlarga moʻljallangan; uzoq koʻrsatilishi doimiy vazifani — mijozlarni ilovaga oʻtkazishni bildiradi.",
+  "en": "Since September Beeline Kazakhstan has run an ad for its Janymda app: “Find out everything about your data usage: full history is available in the app.” Headline: “Full traffic breakdown”, button: “Install”. Observation: the argument is transparency and control over spending, aimed at subscribers who want to know where their data goes; the long run points to a standing goal of moving customers into the app."
+ },
  "ads": [
   "936340632875961"
  ],

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Uzbekistan: «Ваш смартфон уже ждет Вас! Подключайте тариф, забирайте новый смартфон!» Заголовок «Тариф + Смартфон!», кнопка «Регистрация». Наблюдение: короткий текст держится на одной выгоде — новый телефон при подключении тарифа; накануне праздников это работает как готовый подарок.",
+  "uz": "Beeline Uzbekistan: «Smartfoningiz sizni kutmoqda! Tarifni ulang, yangi smartfonni oling!» Sarlavha «Тариф + Смартфон!», tugma — «Roʻyxatdan oʻtish». Kuzatuv: qisqa matn bitta foydaga tayanadi — tarif ulanganda yangi telefon; bayram arafasida bu tayyor sovgʻa kabi ishlaydi.",
+  "en": "Beeline Uzbekistan: “Your smartphone is already waiting for you! Connect a tariff, take home a new smartphone!” Headline: “Tariff + Smartphone!”, button: “Register”. Observation: the short copy rests on a single benefit — a new phone with a tariff; just before the holidays it works like a ready-made gift."
+ },
  "ads": [
   "1735739181409906"
  ],

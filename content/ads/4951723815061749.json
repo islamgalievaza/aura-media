@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Safia Catering на русском и узбекском: «До Нового года — всего неделя», кейтеринг возьмёт на себя стол, подачу и сервис, остались последние свободные даты. Наблюдение: срочность («последние даты») и обещание освободить хозяев от хлопот рассчитаны на компании и семьи, которые устраивают праздничные вечера.",
+  "uz": "Safia Catering rus va oʻzbek tillarida: «Yangi yilga atigi bir hafta qoldi», keytering dasturxon, taqdimot va xizmatni oʻz zimmasiga oladi, oxirgi boʻsh sanalar qoldi. Kuzatuv: shoshilinchlik («oxirgi sanalar») va mezbonlarni tashvishdan xalos qilish vaʼdasi bayram kechalarini oʻtkazadigan kompaniyalar va oilalarga moʻljallangan.",
+  "en": "Safia Catering in Russian and Uzbek: “Just a week until New Year” — the caterer will handle the table, presentation and service, and the last free dates remain. Observation: urgency (“last dates”) and the promise to take the hassle off hosts are aimed at companies and families planning holiday parties."
+ },
  "ads": [
   "1255287713844821"
  ],
