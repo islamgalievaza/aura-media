@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Magnum на казахском и русском объявляет «Новая неделя — новые скидки!»: с 24 декабря по 6 января товары со скидкой до 60%. Карусель открывает лапша «Мастер Кан» с тушёной говядиной, кнопка «В магазин» ведёт в приложение. Наблюдение: сеть растягивает акцию на все праздники и показывает конкретный товар повседневного спроса, чтобы скидка выглядела осязаемо.",
+  "uz": "Magnum qozoq va rus tillarida «Yangi hafta — yangi chegirmalar!» deb eʼlon qiladi: 24-dekabrdan 6-yanvargacha tovarlarga 60% gacha chegirma. Karuselni dimlangan mol goʻshtli «Мастер Кан» lagʻmoni ochadi, «Doʻkonga» tugmasi ilovaga olib boradi. Kuzatuv: tarmoq aksiyani butun bayramlarga choʻzadi va chegirma aniq koʻrinishi uchun kundalik talabdagi muayyan tovarni koʻrsatadi.",
+  "en": "Magnum announces in Kazakh and Russian “New week — new discounts!”: up to 60% off from 24 December to 6 January. The carousel opens with Master Kan noodles with stewed beef, and the “Shop” button leads to the app. Observation: the chain stretches the promotion across the whole holiday period and shows a specific everyday product so the discount feels tangible."
+ },
  "ads": [
   "1230857725937624"
  ],

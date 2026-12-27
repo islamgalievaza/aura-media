@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": null,
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline в Кыргызстане на кыргызском: Setanta Sports теперь в «Укмуш ТВ» — «большой спорт за 220 сомов в месяц», просмотр с пяти устройств, перемотка эфира, настройка качества и напоминания; подключить можно в приложениях или USSD-командой, есть суточная подписка за 15 сомов. Наблюдение: оператор продаёт контент, а не трафик, и подогревает спрос сроком «успейте до конца года».",
+  "uz": "Beeline Qirgʻizistonda qirgʻiz tilida: Setanta Sports endi «Укмуш ТВ»da — «oyiga atigi 220 somga katta sport», beshta qurilmadan tomosha, efirni orqaga qaytarish, sifatni sozlash va eslatmalar; ilovalarda yoki USSD-buyruq orqali ulash mumkin, 15 somlik kunlik obuna ham bor. Kuzatuv: operator trafikni emas, kontentni sotadi va «yil oxirigacha ulgurib qoling» muddati bilan talabni qizdiradi.",
+  "en": "Beeline in Kyrgyzstan, in Kyrgyz: Setanta Sports is now on Ukmush TV — “big sport for just 220 som a month”, viewing on five devices, rewind, quality settings and reminders; activation via the apps or a USSD code, plus a 15-som daily pass. Observation: the operator sells content rather than data, and stokes demand with a “sign up before year-end” deadline."
+ },
  "ads": [
   "1173125615359635"
  ],

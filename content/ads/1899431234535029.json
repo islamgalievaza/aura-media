@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "«Найди свой подарок 🎁»: часы Garmin, смарт-очки Ray-Ban, стайлеры, фены и выпрямители Dyson со скидкой 5% по промокоду NY2027 и кешбэком до 25% в Freedom SuperApp — для клиентов уровней Gold и Platinum. Наблюдение: подборка составлена как список готовых подарков, а суперприложение подаётся как место, где их выбирают и оплачивают.",
+  "uz": "«Oʻz sovgʻangni top 🎁»: Freedom SuperApp’da NY2027 promokodi boʻyicha 5% chegirma va 25% gacha keshbek bilan Garmin soatlari, Ray-Ban smart-koʻzoynaklari, Dyson stayler, fen va toʻgʻrilagichlari — Gold va Platinum darajali mijozlar uchun. Kuzatuv: toʻplam tayyor sovgʻalar roʻyxati sifatida tuzilgan, superilova esa ularni tanlash va toʻlash joyi sifatida taqdim etiladi.",
+  "en": "“Find your gift 🎁”: Garmin watches, Ray-Ban smart glasses, Dyson stylers, hair dryers and straighteners at 5% off with the promo code NY2027 and up to 25% cashback in Freedom SuperApp — for Gold and Platinum clients. Observation: the selection reads like a ready-made gift list, positioning the super app as the place to choose and pay for them."
+ },
  "ads": [
   "1208336798201002"
  ],

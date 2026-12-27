@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Карусель Freedom с заголовком «Напишите нам» и кнопкой «Отправить сообщение в WhatsApp» — текста объявления нет. Наблюдение: это объявление ведёт не в приложение, а сразу в переписку; похоже, холдинг тестирует WhatsApp как канал консультаций перед праздниками.",
+  "uz": "Freedom’ning «Напишите нам» («Bizga yozing») sarlavhali va «WhatsApp’da xabar yuborish» tugmali karuseli — eʼlon matni yoʻq. Kuzatuv: bu eʼlon ilovaga emas, toʻgʻridan-toʻgʻri yozishmaga olib boradi; holding bayram oldidan WhatsApp’ni maslahat kanali sifatida sinayotganga oʻxshaydi.",
+  "en": "A Freedom carousel titled “Write to us” with a “Send message on WhatsApp” button and no body copy. Observation: rather than the app, this ad leads straight to a chat; the holding appears to be testing WhatsApp as a consultation channel ahead of the holidays."
+ },
  "ads": [
   "1709615500828787",
   "2080306379309561"

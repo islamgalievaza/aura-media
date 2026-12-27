@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Карусель Beeline Kazakhstan на казахском: «Интернет в отпуске с Travel eSIM» — путешествуйте за границей с Beeline Travel eSIM, доступно клиентам всех операторов. Наблюдение: главный аргумент — открытость для чужих абонентов: оператор использует сезон поездок, чтобы привлечь в приложение людей, которые не являются его клиентами.",
+  "uz": "Beeline Kazakhstan’ning qozoq tilidagi karuseli: «Travel eSIM bilan taʼtildagi internet» — chet elda Beeline Travel eSIM bilan sayohat qiling, barcha operatorlar mijozlari uchun ochiq. Kuzatuv: asosiy dalil — boshqa operatorlar abonentlari uchun ochiqlik: operator safar mavsumidan oʻz mijozi boʻlmagan odamlarni ilovaga jalb qilish uchun foydalanadi.",
+  "en": "A Beeline Kazakhstan carousel in Kazakh: “Holiday internet with Travel eSIM” — travel abroad with Beeline Travel eSIM, available to customers of any operator. Observation: the key argument is openness to other networks’ subscribers: the operator uses travel season to bring non-customers into its app."
+ },
  "ads": [
   "2095328087837593"
  ],

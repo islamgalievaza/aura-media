@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@uzum.market",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Видео Uzum Market с заголовком «Uzum Market: Internet do‘kon» и кнопкой «Установить», ссылка — в Google Play; текста объявления нет. Работает с 24 сентября. Наблюдение: это базовое объявление на установку приложения, где всё держится на самом ролике — маркетплейс напоминает о себе вне сезонных акций.",
+  "uz": "Uzum Market’ning «Uzum Market: Internet doʻkon» sarlavhali va «Oʻrnatish» tugmali videosi, havola — Google Play’ga; eʼlon matni yoʻq. 24-sentabrdan beri ishlaydi. Kuzatuv: bu ilovani oʻrnatishga qaratilgan asosiy eʼlon, unda hammasi videoning oʻziga tayangan — marketpleys mavsumiy aksiyalardan tashqari ham oʻzini eslatib turadi.",
+  "en": "A Uzum Market video titled “Uzum Market: Online store” with an “Install” button linking to Google Play; there is no body copy. Running since 24 September. Observation: a baseline app-install ad that relies entirely on the video — the marketplace keeps itself visible outside seasonal promotions."
+ },
  "ads": [
   "28079623368400722"
  ],

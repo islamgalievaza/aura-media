@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@airastana",
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Видео Air Astana на узбекском: «Salom, Tokio!» — с 30 ноября рейс из Ташкента в столицу Японии через Алматы, билеты в одну сторону от 5 257 387 сумов, бронирование на сайте и в приложении. Наблюдение: казахстанская авиакомпания обращается к узбекской аудитории на её языке и продаёт Алматы как удобный пересадочный узел.",
+  "uz": "Air Astana’ning oʻzbek tilidagi videosi: «Salom, Tokio!» — 30-noyabrdan Toshkentdan Yaponiya poytaxtiga Olmaota orqali reys, bir tomonga chiptalar 5 257 387 soʻmdan, bron qilish saytda va ilovada. Kuzatuv: Qozogʻiston aviakompaniyasi oʻzbek auditoriyasiga uning tilida murojaat qiladi va Olmaotani qulay tranzit nuqtasi sifatida sotadi.",
+  "en": "An Air Astana video in Uzbek: “Salom, Tokio!” — from 30 November a flight from Tashkent to Japan’s capital via Almaty, one-way fares from 5,257,387 soums, booking on the website and app. Observation: the Kazakh airline addresses Uzbek audiences in their own language and sells Almaty as a convenient transfer hub."
+ },
  "ads": [
   "1691160892687216"
  ],

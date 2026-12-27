@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Kazakhstan: «Тариф всегда под рукой: узнавайте остатки и условия мгновенно в Janymda», кнопка «Установить»; объявление крутится с 10 сентября. Наблюдение: вместе с объявлением про обмен минут на гигабайты это постоянная пара сообщений о пользе приложения — простые бытовые задачи вместо промо.",
+  "uz": "Beeline Kazakhstan: «Tarif doim qoʻl ostida: qoldiqlar va shartlarni Janymda’da bir zumda bilib oling», «Oʻrnatish» tugmasi; eʼlon 10-sentabrdan beri aylanmoqda. Kuzatuv: daqiqalarni gigabaytga almashtirish haqidagi eʼlon bilan birga bu ilova foydasi haqidagi doimiy juft xabar — promo oʻrniga oddiy kundalik vazifalar.",
+  "en": "Beeline Kazakhstan: “Your plan always at hand: check balances and terms instantly in Janymda”, with an “Install” button; running since 10 September. Observation: together with the minutes-for-gigabytes ad, this forms a standing pair of app-benefit messages — simple everyday tasks instead of promotions."
+ },
  "ads": [
   "4682242702059521"
  ],

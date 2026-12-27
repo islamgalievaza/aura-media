@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "FlyArystan: «Прямые рейсы в Дубай 🔥» — заголовок уточняет направление Актау — Дубай, полёты по вторникам, субботам и воскресеньям, билеты уже в продаже в приложении и на сайте. Наблюдение: объявление информационное, без цены — расчёт на жителей запада Казахстана, которым не нужно лететь через крупные хабы.",
+  "uz": "FlyArystan: «Dubayga toʻgʻridan-toʻgʻri reyslar 🔥» — sarlavha Aqtau — Dubay yoʻnalishini aniqlashtiradi, parvozlar seshanba, shanba va yakshanba kunlari, chiptalar ilova va saytda sotuvda. Kuzatuv: eʼlon axborot xarakterida, narxsiz — katta xablar orqali uchishi shart boʻlmagan Gʻarbiy Qozogʻiston aholisiga moʻljal.",
+  "en": "FlyArystan: “Direct flights to Dubai 🔥” — the headline specifies the Aktau–Dubai route, flying Tuesdays, Saturdays and Sundays, with tickets on sale in the app and on the website. Observation: an informational ad with no fare — aimed at residents of western Kazakhstan who no longer need to connect through large hubs."
+ },
  "ads": [
   "1311085877889672"
  ],

@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Kazakhstan: «Меняйте лишние минуты на гигабайты в Janymda — получайте больше интернета!», кнопка «Установить». Объявление работает с 10 сентября. Наблюдение: аргумент рассчитан на тех, кто почти не звонит, — неиспользованные минуты превращаются в понятную выгоду и повод установить приложение.",
+  "uz": "Beeline Kazakhstan: «Ortiqcha daqiqalarni Janymda’da gigabaytlarga almashtiring — koʻproq internet oling!», «Oʻrnatish» tugmasi. Eʼlon 10-sentabrdan beri ishlaydi. Kuzatuv: dalil deyarli qoʻngʻiroq qilmaydiganlarga moʻljallangan — ishlatilmagan daqiqalar tushunarli foydaga va ilovani oʻrnatishga sababga aylanadi.",
+  "en": "Beeline Kazakhstan: “Swap spare minutes for gigabytes in Janymda — get more internet!”, with an “Install” button. Running since 10 September. Observation: the pitch targets people who rarely call — unused minutes become a clear benefit and a reason to install the app."
+ },
  "ads": [
   "1625172752327960"
  ],

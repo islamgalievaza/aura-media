@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Freedom Travel на русском: «Приглашайте друзей впервые купить авиабилет во Freedom SuperApp!» — 5 000 бонусов вам и скидка 5 000 ₸ на перелёт другу, кнопка «Забронировать». Наблюдение: русская пара к казахской версии той же реферальной акции; формулировка «впервые» показывает, что цель — новые пользователи раздела авиабилетов.",
+  "uz": "Freedom Travel rus tilida: «Doʻstlaringizni Freedom SuperApp’da birinchi marta aviachipta sotib olishga taklif qiling!» — sizga 5 000 bonus va doʻstingizga parvozga 5 000 ₸ chegirma, «Bron qilish» tugmasi. Kuzatuv: xuddi shu referal aksiyaning qozoqcha versiyasiga rus jufti; «birinchi marta» iborasi maqsad aviachiptalar boʻlimining yangi foydalanuvchilari ekanini koʻrsatadi.",
+  "en": "Freedom Travel in Russian: “Invite friends to buy their first flight in Freedom SuperApp!” — 5,000 bonus points for you and ₸5,000 off a flight for your friend, with a “Book” button. Observation: the Russian counterpart to the Kazakh version of the same referral promo; the word “first” shows the goal is new users of the flights section."
+ },
  "ads": [
   "1110876458554932"
  ],

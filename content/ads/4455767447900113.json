@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Freedom Travel на казахском: пригласите друга впервые купить авиабилет во Freedom SuperApp — вам 5 000 бонусов, другу скидка 5 000 ₸ на билет. Наблюдение: реферальная механика «выгодно обоим» переносит привлечение новых клиентов на существующих; объявление работает с сентября.",
+  "uz": "Freedom Travel qozoq tilida: doʻstingizni Freedom SuperApp’da birinchi marta aviachipta sotib olishga taklif qiling — sizga 5 000 bonus, doʻstingizga chiptaga 5 000 ₸ chegirma. Kuzatuv: «ikkalasiga ham foydali» referal mexanikasi yangi mijozlarni jalb qilishni mavjud mijozlarga yuklaydi; eʼlon sentabrdan beri ishlaydi.",
+  "en": "Freedom Travel in Kazakh: invite a friend to buy their first flight in Freedom SuperApp — you get 5,000 bonus points, your friend gets ₸5,000 off. Observation: a “both sides win” referral mechanic shifts new-customer acquisition onto existing users; the ad has been running since September."
+ },
  "ads": [
   "1631642541695734"
  ],

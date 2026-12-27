@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Uzbekistan на узбекском: «Smartfoningiz Sizni kutmoqda!» — подключитесь к тарифу и получите новый смартфон; заголовок «Tarif + Smartfon!», кнопка «Регистрация». Наблюдение: оффер сформулирован как подарок за подключение, а не как рассрочка, — понятный аргумент для тех, кто выбирает оператора перед праздниками.",
+  "uz": "Beeline Uzbekistan oʻzbek tilida: «Smartfoningiz Sizni kutmoqda!» — tarifga ulaning va yangi smartfonni qoʻlga kiriting; sarlavha «Tarif + Smartfon!», tugma «Roʻyxatdan oʻtish». Kuzatuv: taklif muddatli toʻlov sifatida emas, ulanish uchun sovgʻa sifatida ifodalangan — bayram oldidan operator tanlayotganlar uchun tushunarli dalil.",
+  "en": "Beeline Uzbekistan in Uzbek: “Your smartphone is waiting for you!” — connect to the plan and get a new smartphone; headline “Plan + Smartphone!”, button “Sign up”. Observation: the offer is framed as a reward for connecting rather than an instalment plan — a clear argument for people choosing an operator before the holidays."
+ },
  "ads": [
   "4042227429267897"
  ],

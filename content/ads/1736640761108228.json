@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Короткая карусель Freedom Travel: «Покупайте авиабилеты во Freedom SuperApp», кнопка «В магазин». Объявление крутится со 2 сентября. Наблюдение: долгожитель без цены и повода — похоже, это базовое напоминание о функции, которое работает фоном между сезонными акциями.",
+  "uz": "Freedom Travel’ning qisqa karuseli: «Freedom SuperApp’da aviachiptalar sotib oling», «Doʻkonga» tugmasi. Eʼlon 2-sentabrdan beri aylanmoqda. Kuzatuv: narxsiz va sababsiz uzoq yashovchi eʼlon — mavsumiy aksiyalar orasida fonda ishlaydigan funksiya haqidagi asosiy eslatmaga oʻxshaydi.",
+  "en": "A short Freedom Travel carousel: “Buy flights in Freedom SuperApp”, with a “Shop” button. It has been running since 2 September. Observation: a long-runner with no price or occasion — it looks like a baseline reminder of the feature that runs in the background between seasonal promotions."
+ },
  "ads": [
   "1736640761108228"
  ],

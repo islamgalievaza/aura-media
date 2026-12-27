@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Карусель Halyk Bank «Ваши планы с Halyk»: онлайн-кредит в Halyk SuperApp до 9,5 млн ₸. Наблюдение: текст предельно короткий — сумма и канал; формулировка «на ваши планы» не называет цель, оставляя её зрителю, что удобно в сезон праздничных трат.",
+  "uz": "Halyk Bank’ning «Ваши планы с Halyk» («Halyk bilan rejalaringiz») karuseli: Halyk SuperApp’da 9,5 mln ₸ gacha onlayn kredit. Kuzatuv: matn juda qisqa — summa va kanal; «rejalaringiz uchun» iborasi maqsadni nomlamaydi va uni tomoshabinga qoldiradi, bu bayram xarajatlari mavsumida qulay.",
+  "en": "A Halyk Bank carousel “Your plans with Halyk”: an online loan of up to ₸9.5 million in Halyk SuperApp. Observation: the copy is minimal — amount and channel; “for your plans” leaves the purpose to the viewer, which suits the season of holiday spending."
+ },
  "ads": [
   "1479556037065218"
  ],

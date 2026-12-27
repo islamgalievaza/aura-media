@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "Казахская версия минимальной карусели Freedom: «Выгодные авиабилеты во Freedom SuperApp», кнопка «Узнать больше», работает с 25 сентября. Наблюдение: холдинг дублирует фоновые сообщения на двух языках, судя по объявлениям — чтобы охватить и русско-, и казахоязычную аудиторию без отдельного креатива.",
+  "uz": "Freedom minimal karuselining qozoqcha versiyasi: «Freedom SuperApp’da foydali aviachiptalar», «Batafsil» tugmasi, 25-sentabrdan beri ishlaydi. Kuzatuv: holding fon xabarlarini ikki tilda takrorlaydi — eʼlonlarga qaraganda, alohida kreativsiz ham rus, ham qozoq tilli auditoriyani qamrab olish uchun.",
+  "en": "The Kazakh version of Freedom’s minimal carousel: “Great-value flights in Freedom SuperApp”, with a “Learn more” button, running since 25 September. Observation: the holding duplicates its background messages in two languages — judging by the ads, to reach both Russian- and Kazakh-speaking audiences without separate creative."
+ },
  "ads": [
   "1016986831347736"
  ],

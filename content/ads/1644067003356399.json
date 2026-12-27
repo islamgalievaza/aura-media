@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@airastana",
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Видео Air Astana на казахском призывает скачать приложение: бронь, купленную где угодно, можно добавить в раздел «Мои поездки» и получать уведомления об открытии регистрации, гейте и статусе рейса; там же онлайн-регистрация, выбор места и доплата за багаж. Наблюдение: авиакомпания продаёт не билет, а удобство в дороге — расчёт на тех, кто покупает билеты у агрегаторов, но может перейти в её приложение.",
+  "uz": "Air Astana’ning qozoq tilidagi videosi ilovani yuklab olishga chaqiradi: istalgan joyda sotib olingan bronni «Mening safarlarim» boʻlimiga qoʻshish va roʻyxatdan oʻtish ochilishi, geyt hamda reys holati haqida xabarnomalar olish mumkin; u yerda onlayn roʻyxatdan oʻtish, joy tanlash va bagaj uchun qoʻshimcha toʻlov ham bor. Kuzatuv: aviakompaniya chiptani emas, safardagi qulaylikni sotadi — chiptani agregatorlardan oladigan, lekin uning ilovasiga oʻtishi mumkin boʻlganlarga moʻljal.",
+  "en": "An Air Astana video in Kazakh urges people to download the app: a booking bought anywhere can be added to “My trips” to get alerts about check-in opening, the gate and flight status, with online check-in, seat selection and extra baggage also available. Observation: the airline sells convenience on the road rather than a ticket — aimed at people who buy through aggregators but could move to its app."
+ },
  "ads": [
   "1865959541117454"
  ],
