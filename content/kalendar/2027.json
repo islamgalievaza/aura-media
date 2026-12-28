@@ -1,0 +1,277 @@
+{
+ "year": 2027,
+ "updated": "2026-12-28",
+ "events": [
+  {
+   "date": "2027-01-01",
+   "title": "Новый год",
+   "kind": "prazdnik",
+   "note": "Работающие по пятидневке отдыхают с 31 декабря по 3 января.",
+   "source": "https://kun.uz/ru/news/2026/12/24/polnyy-kalendar-prazdnichnykh-i-vykhodnykh-dney-na-2027-god-65131",
+   "off": 1
+  },
+  {
+   "date": "2027-01-14",
+   "title": "День защитников Родины",
+   "kind": "prazdnik",
+   "note": "Рабочий день. Повод для подборок подарков мужчинам.",
+   "source": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8_%D0%A3%D0%B7%D0%B1%D0%B5%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+  },
+  {
+   "date": "2027-01-14",
+   "title": "Cannes Lions открывает приём работ",
+   "kind": "forum",
+   "note": "С этого дня агентства подают кампании на главный рекламный фестиваль мира.",
+   "source": "https://www.medianews4u.com/cannes-lions-2027-revises-award-categories-introduces-experiential-lion-and-updates-b2b-luxury-and-social-creator-lions/"
+  },
+  {
+   "date": "2027-02-04",
+   "end": "2027-02-05",
+   "title": "Tashkent Content Market",
+   "kind": "forum",
+   "note": "Первый в Ташкенте рынок контента: продюсеры и покупатели фильмов и сериалов. Узэкспоцентр.",
+   "source": "https://www.manilatimes.net/2026/11/20/tmt-newswire/pr-newswire/tashkent-content-market-to-launch-in-february-2027/2474425"
+  },
+  {
+   "date": "2027-02-08",
+   "end": "2027-03-08",
+   "title": "Начало Рамазана",
+   "kind": "prazdnik",
+   "note": "Меняется режим дня: ифтар вечером, сухур под утро. Время выхода рекламы и тон стоит пересмотреть заранее.",
+   "source": "https://kun.uz/ru/news/2026/12/24/polnyy-kalendar-prazdnichnykh-i-vykhodnykh-dney-na-2027-god-65131",
+   "status": "прим"
+  },
+  {
+   "date": "2027-02-14",
+   "title": "День всех влюблённых",
+   "kind": "prazdnik",
+   "note": "Рабочий день. Повод для цветов, кафе и подарков.",
+   "source": "https://ru.wikipedia.org/wiki/%D0%94%D0%B5%D0%BD%D1%8C_%D1%81%D0%B2%D1%8F%D1%82%D0%BE%D0%B3%D0%BE_%D0%92%D0%B0%D0%BB%D0%B5%D0%BD%D1%82%D0%B8%D0%BD%D0%B0"
+  },
+  {
+   "date": "2027-03-08",
+   "title": "Международный женский день",
+   "kind": "prazdnik",
+   "note": "На следующий день ожидается Рамазан хайит, поэтому подарочные кампании сольются.",
+   "source": "https://kun.uz/ru/news/2026/12/24/polnyy-kalendar-prazdnichnykh-i-vykhodnykh-dney-na-2027-god-65131",
+   "off": 1
+  },
+  {
+   "date": "2027-03-09",
+   "title": "Рамазан хайит",
+   "kind": "prazdnik",
+   "note": "Точную дату объявят за несколько дней.",
+   "source": "https://kun.uz/ru/news/2026/12/24/polnyy-kalendar-prazdnichnykh-i-vykhodnykh-dney-na-2027-god-65131",
+   "status": "прим",
+   "off": 1
+  },
+  {
+   "date": "2027-03-13",
+   "title": "Tashkent Marketing Forum",
+   "kind": "forum",
+   "note": "Конференция маркетологов, 50+ спикеров, награждение «Топ-50 маркетологов». AZIMUT Grand Hotel Tashkent, билет 600 000 сум.",
+   "source": "https://tmf27.marketing.uz/"
+  },
+  {
+   "date": "2027-03-16",
+   "end": "2027-03-18",
+   "title": "UzBuild 2027",
+   "kind": "vystavka",
+   "note": "Международная строительная выставка в Ташкенте.",
+   "source": "https://www.advantour.com/rus/uzbekistan/tashkent/exhibitions.htm"
+  },
+  {
+   "date": "2027-03-21",
+   "title": "Навруз",
+   "kind": "prazdnik",
+   "note": "Воскресенье, поэтому отдыхаем и в понедельник, 22 марта.",
+   "source": "https://kun.uz/ru/news/2026/12/24/polnyy-kalendar-prazdnichnykh-i-vykhodnykh-dney-na-2027-god-65131",
+   "off": 1
+  },
+  {
+   "date": "2027-03-24",
+   "end": "2027-03-26",
+   "title": "AgroWorld Uzbekistan 2027",
+   "kind": "vystavka",
+   "note": "Международная сельскохозяйственная выставка в Ташкенте.",
+   "source": "https://www.advantour.com/rus/uzbekistan/tashkent/exhibitions.htm"
+  },
+  {
+   "date": "2027-04-13",
+   "end": "2027-04-15",
+   "title": "UzFood и O‘ZuPACK 2027",
+   "kind": "vystavka",
+   "note": "Продукты, ингредиенты и упаковка. Полезно брендам еды и дизайнерам упаковки.",
+   "source": "https://www.advantour.com/rus/uzbekistan/tashkent/exhibitions.htm"
+  },
+  {
+   "date": "2027-04-20",
+   "end": "2027-04-22",
+   "title": "Beauty Uzbekistan 2027",
+   "kind": "vystavka",
+   "note": "Косметика и парфюмерия. В те же дни идёт медицинская выставка TIHE.",
+   "source": "https://www.advantour.com/rus/uzbekistan/tashkent/exhibitions.htm"
+  },
+  {
+   "date": "2027-04-27",
+   "end": "2027-04-29",
+   "title": "WoodTech & MebelExpo 2027",
+   "kind": "vystavka",
+   "note": "Мебель и интерьер, Ташкент.",
+   "source": "https://www.advantour.com/rus/uzbekistan/tashkent/exhibitions.htm"
+  },
+  {
+   "date": "2027-05-09",
+   "title": "День памяти и почестей",
+   "kind": "prazdnik",
+   "note": "Воскресенье, поэтому отдыхаем и в понедельник, 10 мая. Тон спокойный, без распродаж.",
+   "source": "https://kun.uz/ru/news/2026/12/24/polnyy-kalendar-prazdnichnykh-i-vykhodnykh-dney-na-2027-god-65131",
+   "off": 1
+  },
+  {
+   "date": "2027-05-12",
+   "end": "2027-05-29",
+   "title": "Кубок Азии U-17 в Узбекистане",
+   "kind": "sport",
+   "note": "Юношеский футбол, Ташкент и другие города, 18 дней.",
+   "source": "https://formada.uz/ru/kalendar-2027/"
+  },
+  {
+   "date": "2027-05-16",
+   "title": "Курбан хайит",
+   "kind": "prazdnik",
+   "note": "Воскресенье, выходной переносится на 17 мая. Точную дату объявят за несколько дней.",
+   "source": "https://kun.uz/ru/news/2026/12/24/polnyy-kalendar-prazdnichnykh-i-vykhodnykh-dney-na-2027-god-65131",
+   "status": "прим",
+   "off": 1
+  },
+  {
+   "date": "2027-05-18",
+   "end": "2027-05-20",
+   "title": "TextileExpo Uzbekistan 2027",
+   "kind": "vystavka",
+   "note": "Текстиль и швейная отрасль, Ташкент.",
+   "source": "https://www.advantour.com/rus/uzbekistan/tashkent/exhibitions.htm"
+  },
+  {
+   "date": "2027-06-15",
+   "end": "2027-06-17",
+   "title": "Tashkent International Investment Forum",
+   "kind": "forum",
+   "note": "Главный инвестиционный форум страны. В 2026 году приехали почти 4000 иностранных делегатов.",
+   "source": "https://tiif.online/"
+  },
+  {
+   "date": "2027-06-21",
+   "end": "2027-06-25",
+   "title": "Cannes Lions 2027",
+   "kind": "forum",
+   "note": "Каннские львы: главный мировой фестиваль рекламы. Канны, Франция.",
+   "source": "https://www.canneslions.com/"
+  },
+  {
+   "date": "2027-06-27",
+   "title": "День работников печати и СМИ",
+   "kind": "prazdnik",
+   "note": "Профессиональный праздник журналистов и редакций.",
+   "source": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8_%D0%A3%D0%B7%D0%B1%D0%B5%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+  },
+  {
+   "date": "2027-06-30",
+   "title": "День молодёжи",
+   "kind": "prazdnik",
+   "note": "Рабочий день. Повод для кампаний с молодой аудиторией.",
+   "source": "https://ru.wikipedia.org/wiki/%D0%9F%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8_%D0%A3%D0%B7%D0%B1%D0%B5%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D0%B0"
+  },
+  {
+   "date": "2027-07-20",
+   "end": "2027-07-28",
+   "title": "Чемпионат мира по фехтованию в Ташкенте",
+   "kind": "sport",
+   "note": "9 дней соревнований.",
+   "source": "https://formada.uz/ru/kalendar-2027/"
+  },
+  {
+   "date": "2027-08-15",
+   "title": "Сезон «Снова в школу»",
+   "kind": "sale",
+   "note": "Форма, канцелярия, техника. Начало сезона здесь условное: магазины объявляют скидки каждый в свой день.",
+   "status": "ориентир"
+  },
+  {
+   "date": "2027-09-01",
+   "title": "День независимости",
+   "kind": "prazdnik",
+   "note": "Главный государственный праздник.",
+   "source": "https://kun.uz/ru/news/2026/12/24/polnyy-kalendar-prazdnichnykh-i-vykhodnykh-dney-na-2027-god-65131",
+   "off": 1
+  },
+  {
+   "date": "2027-09-17",
+   "end": "2027-10-09",
+   "title": "Чемпионат мира по футболу U-20",
+   "kind": "sport",
+   "note": "Узбекистан принимает турнир вместе с Азербайджаном.",
+   "source": "https://formada.uz/ru/kalendar-2027/"
+  },
+  {
+   "date": "2027-10-01",
+   "title": "День учителей и наставников",
+   "kind": "prazdnik",
+   "note": "Цветы, подарки, благодарность.",
+   "source": "https://kun.uz/ru/news/2026/12/24/polnyy-kalendar-prazdnichnykh-i-vykhodnykh-dney-na-2027-god-65131",
+   "off": 1
+  },
+  {
+   "date": "2027-10-03",
+   "title": "Jolbors Festival",
+   "kind": "forum",
+   "note": "Фестиваль рекламы Центральной Азии. В 2026 году прошёл 3–4 октября в Ташкенте, даты 2027 пока не объявлены.",
+   "source": "https://jolbors.com/en/",
+   "status": "ориентир"
+  },
+  {
+   "date": "2027-10-09",
+   "title": "TAF: Tashkent Advertising Festival",
+   "kind": "forum",
+   "note": "Конкурс и конференция о рекламе. В 2026 году прошёл 10 октября, работы принимали с 4 июня по 2 сентября. Дата 2027 не объявлена.",
+   "source": "https://tribune.kz/taf-26-priglashaet-uchastnikov-na-mezhdunarodnyj-konkurs-reklamy-i-marketinga/",
+   "status": "ориентир"
+  },
+  {
+   "date": "2027-11-11",
+   "end": "2027-11-17",
+   "title": "Распродажа 11.11",
+   "kind": "sale",
+   "note": "Самая большая распродажа года на Uzum Market. В 2026 году шла с 11 по 17 ноября, скидки обещали до 80%.",
+   "source": "https://www.gazeta.uz/ru/2026/11/06/uzum-market/",
+   "status": "ориентир"
+  },
+  {
+   "date": "2027-11-26",
+   "end": "2027-11-29",
+   "title": "Чёрная пятница",
+   "kind": "sale",
+   "note": "Последняя пятница ноября. В 2026 году Uzum Market провёл в эти дни «Щедрую пятницу» (27–30 ноября).",
+   "source": "https://www.afisha.uz/ru/shops/2026/11/27/uzum-market",
+   "status": "ориентир"
+  },
+  {
+   "date": "2027-12-08",
+   "title": "День Конституции",
+   "kind": "prazdnik",
+   "note": "",
+   "source": "https://kun.uz/ru/news/2026/12/24/polnyy-kalendar-prazdnichnykh-i-vykhodnykh-dney-na-2027-god-65131",
+   "off": 1
+  },
+  {
+   "date": "2027-12-16",
+   "end": "2027-12-31",
+   "title": "Новогодние скидки",
+   "kind": "sale",
+   "note": "В 2026 году новогодний каталог Korzinka начался 16 декабря, скидки в торговых центрах с 14–17 декабря.",
+   "source": "https://korzinka.uz/ru/catalog",
+   "status": "ориентир"
+  }
+ ]
+}

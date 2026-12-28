@@ -1,9 +1,19 @@
 ---
 import Base from '../layouts/Base.astro'; import { ctx } from '../lib/page.js'; import { allBrands } from '../lib/vitrina.js';
-const { D, t } = ctx(Astro);
+import PASS from '../../content/meta/pasporta.json';
+const { D, t, lang } = ctx(Astro);
 const L = allBrands(D.BRANDS).sort((a, b) => a.name.localeCompare(b.name, 'ru'));
+// 20 брендов с паспортом: владелец и год (пока русская версия)
+const P = lang === 'ru' ? L.filter((b) => PASS.brands[b.slug]).map((b) => ({ ...b, ...PASS.brands[b.slug] })) : [];
 ---
 <Base title={t.brandsTitle} description={t.brandsDesc(L.length)} crumbs={[[t.home, D.L('/')], [t.brands, D.L('/brendy/')]]}>
   <div class="ph"><h1>{t.brands}</h1><p>{t.brandsLead(L.length)}</p></div>
+  {P.length > 0 && <section class="blk"><div class="blk-h"><h2>{P.length} заметных брендов Узбекистана</h2></div>
+    <div class="pb">{P.map((b) => <a href={D.L(`/brendy/${b.slug}/`)}><b>{b.name}</b><span>{b.boss}</span><small>с {b.since} года</small></a>)}</div>
+    <p class="meta">По алфавиту, это не рейтинг. На странице бренда: кому он принадлежит, с какого года работает, кто снимал рекламу и три главные рекламы.</p></section>}
   <div class="az" style="margin-top:24px">{L.map((b) => <a href={D.L(`/brendy/${b.slug}/`)}><span>{b.name}</span><small>{b.count + b.ads}</small></a>)}</div>
 </Base>
+<style>
+  .pb{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:0 32px;margin-bottom:14px}.pb a{display:grid;gap:2px;padding:14px 0;border-top:1px solid var(--line);align-content:start}
+  .pb b{font-size:18px;font-weight:600}.pb span{color:var(--ink2);font-size:14px}.pb small{color:var(--muted);font-size:13px}.pb a:hover b{color:var(--brand)}
+</style>
