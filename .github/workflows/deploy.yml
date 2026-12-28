@@ -37,6 +37,10 @@ jobs:
         run: python3 -I tools/sitemap_noindex.py
       - name: Проверка сайта (битые ссылки, пропавшие страницы) — при ошибке сайт не выкладывается
         run: python3 tools/check.py
+      - name: Поиск — проверка страниц и список новых для Яндекса
+        run: |
+          python3 -I tools/seo_audit.py | tee -a "$GITHUB_STEP_SUMMARY" || true
+          python3 -I tools/indexnow.py plan || true
       - run: echo "auramedia.uz" > dist/CNAME
       - uses: peaceiris/actions-gh-pages@v4
         with:
@@ -46,8 +50,8 @@ jobs:
           force_orphan: true
           user_name: aura-media-bot
           user_email: aura-media-bot@users.noreply.github.com
-      - name: Сообщить Яндексу и Bing (IndexNow)
-        if: github.event_name != 'schedule'
+      - name: Сообщить Яндексу и Bing о новых страницах (IndexNow)
         run: |
+          [ -s .indexnow.json ] && [ "$(cat .indexnow.json)" != "[]" ] || exit 0
           sleep 60
-          python3 tools/indexnow.py || true
+          python3 -I tools/indexnow.py || true

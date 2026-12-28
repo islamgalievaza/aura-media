@@ -13,7 +13,9 @@ for (const [dir, prefix] of [['video', '/video/'], ['novosti', '/novosti/'], ['s
     if (date) LASTMOD[prefix + f.replace(/\.(json|md)$/, '') + '/'] = date;
   }
 }
-const BUILD = new Date().toISOString().slice(0, 10);
+// самая свежая дата материала — для главной и лент; у остальных страниц дату не выдумываем: ложный lastmod Google перестаёт учитывать
+const FRESH = Object.values(LASTMOD).filter((d) => d <= new Date().toISOString().slice(0, 10)).sort().at(-1);
+const FEEDS = ['/', '/lenta/', '/video/', '/kampanii/', '/brending/', '/digital/', '/rynok/', '/industriya/'];
 
 export default defineConfig({
   site: 'https://auramedia.uz',
@@ -33,7 +35,8 @@ export default defineConfig({
       serialize: (item) => {
         const p = new URL(item.url).pathname;
         const d = LASTMOD[p.replace(/^\/(uz|en)(?=\/)/, '')];
-        item.lastmod = d && d.length === 10 ? d : BUILD;
+        const lm = d || (FEEDS.includes(p.replace(/^\/(uz|en)(?=\/)/, '')) ? FRESH : null);
+        if (lm) item.lastmod = lm; else delete item.lastmod;
         item.changefreq = d ? 'monthly' : 'daily';
         item.priority = ['/', '/uz/', '/en/'].includes(p) ? 1 : d ? 0.7 : 0.8;
         return item;

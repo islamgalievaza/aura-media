@@ -10,7 +10,13 @@ const ads = adsOfBrand(b.name); const live = ads.filter((c) => c.active);
 const yt = ytOfBrand(b.name).filter((x) => !x.slug).slice(0, 8);
 const makers = [...new Set(L.filter((i) => i.type === 'video').flatMap((i) => [i.agency, i.production].filter(Boolean).flatMap(splitNames)))].filter((n) => D.makers[n]).slice(0, 12);
 const num = (n) => n >= 1e6 ? (n / 1e6).toFixed(1).replace('.0', '') + (lang === 'en' ? 'M' : lang === 'uz' ? ' mln' : ' млн') : n >= 1e3 ? Math.round(n / 1e3) + (lang === 'en' ? 'K' : lang === 'uz' ? ' ming' : ' тыс') : String(n);
-const desc = `${t.brandPage(b.name)}: ${ads.length ? `${ads.length} ${lang === 'en' ? 'Instagram/Facebook campaigns' : lang === 'uz' ? 'Instagram/Facebook kampaniyalari' : 'кампаний в Instagram и Facebook'}, ` : ''}${v} ${lang === 'en' ? 'commercials with credits' : lang === 'uz' ? 'rolik' : 'роликов с создателями'}.`;
+// «1 ролик, 3 ролика, 5 роликов»; нулей в описании не пишем
+const pl = (n, a, b, c) => `${n} ${n % 10 === 1 && n % 100 !== 11 ? a : [2, 3, 4].includes(n % 10) && ![12, 13, 14].includes(n % 100) ? b : c}`;
+const st = L.length - v;
+const parts = lang === 'en' ? [ads.length && `${ads.length} Instagram and Facebook ${ads.length === 1 ? 'campaign' : 'campaigns'}`, v && `${v} ${v === 1 ? 'commercial' : 'commercials'}`, st && `${st} ${st === 1 ? 'story' : 'stories'}`]
+  : lang === 'uz' ? [ads.length && `Instagram va Facebook’da ${ads.length} ta kampaniya`, v && `${v} ta rolik`, st && `${st} ta material`]
+  : [ads.length && `${pl(ads.length, 'кампания', 'кампании', 'кампаний')} в Instagram и Facebook`, v && pl(v, 'ролик', 'ролика', 'роликов'), st && pl(st, 'материал', 'материала', 'материалов')];
+const desc = `${t.brandPage(b.name)}${parts.some(Boolean) ? `: ${parts.filter(Boolean).join(', ')}` : ''}.`;
 ---
 <Base title={t.brandPage(b.name)} description={desc} langs={langsBrand(b.slug)} crumbs={[[t.home, D.L('/')], [t.brands, D.L('/brendy/')], [b.name, Astro.url.pathname]]}>
   <div class="ph"><span class="tagc">{t.brand}</span><h1>{t.brandPage(b.name)}</h1>

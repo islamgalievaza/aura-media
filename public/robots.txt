@@ -8,3 +8,4 @@ Disallow: /uz/poisk/
 Disallow: /en/poisk/
 
 Sitemap: https://auramedia.uz/sitemap-index.xml
+Sitemap: https://auramedia.uz/news-sitemap.xml
