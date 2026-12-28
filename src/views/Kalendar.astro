@@ -1,0 +1,47 @@
+---
+// Календарь маркетолога 2027: праздники, распродажи, форумы. Данные — content/kalendar/2027.json
+import Base from '../layouts/Base.astro'; import C from '../../content/kalendar/2027.json';
+const M = ['Январь', 'Февраль', 'Март', 'Апрель', 'Май', 'Июнь', 'Июль', 'Август', 'Сентябрь', 'Октябрь', 'Ноябрь', 'Декабрь'];
+const MG = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
+const WD = ['вс', 'пн', 'вт', 'ср', 'чт', 'пт', 'сб'];
+const KIND = { prazdnik: 'Праздники', sale: 'Распродажи', forum: 'Форумы и фестивали', vystavka: 'Выставки', sport: 'Спорт' };
+const n = (d) => +d.slice(8), m = (d) => +d.slice(5, 7) - 1, wd = (d) => WD[new Date(d + 'T12:00:00Z').getUTCDay()];
+const span = (e) => e.end ? (m(e.end) === m(e.date) ? `по ${n(e.end)} ${MG[m(e.end)]}` : `до ${n(e.end)} ${MG[m(e.end)]}`) : wd(e.date);
+const ev = C.events; const cnt = (k) => ev.filter((e) => e.kind === k).length;
+const months = M.map((name, i) => ({ name, i, list: ev.filter((e) => m(e.date) === i) })).filter((x) => x.list.length);
+const ld = { '@context': 'https://schema.org', '@type': 'ItemList', name: 'Календарь маркетолога 2027, Узбекистан', itemListElement: ev.map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: `${n(e.date)} ${MG[m(e.date)]}: ${e.title}` })) };
+---
+<Base title="Календарь 2027 Узбекистан: праздники, распродажи, форумы" description="Календарь маркетолога на 2027 год: праздники и выходные в Узбекистане, Рамазан и хайиты, распродажи 11.11 и чёрная пятница, форумы и выставки в Ташкенте." langs={['ru']} jsonld={ld} crumbs={[['Главная', '/'], ['Календарь 2027', '/kalendar-2027/']]}>
+  <div class="ph"><h1>Календарь 2027</h1><p>Праздники, выходные, распродажи и форумы Узбекистана на одной странице. Чтобы запускать рекламу вовремя, а не в последний день.</p></div>
+  <div class="kn" id="next" hidden><span>Ближайшее</span><strong></strong><em></em></div>
+  <div class="kt"><div class="kf" role="group" aria-label="Что показать"><button type="button" data-k="" aria-pressed="true">Всё</button><button type="button" data-k="off" aria-pressed="false">Выходные</button>{Object.entries(KIND).map(([k, v]) => <button type="button" data-k={k} aria-pressed="false">{v} <small>{cnt(k)}</small></button>)}</div>
+    <a class="btn sm" href="/kalendar-2027.ics" download>Скачать в телефон</a></div>
+  {months.map((x) => <section class="km" id={`m${x.i + 1}`}><h2>{x.name}</h2><ul>{x.list.map((e) => <li data-k={e.kind} data-off={e.off ? '1' : null} data-d={e.date} data-e={e.end || e.date} data-t={e.title}>
+    <div class="kd"><b>{n(e.date)}</b><span>{span(e)}</span></div>
+    <div><h3>{e.title}{e.off && <i class="off">выходной</i>}{e.status === 'прим' && <i>примерно</i>}{e.status === 'ориентир' && <i>по опыту 2026</i>}</h3>{(e.note || e.source) && <p>{e.note}{e.source && <> <a class="src" href={e.source} target="_blank" rel="noopener">{new URL(e.source).hostname.replace('www.', '')}</a></>}</p>}</div></li>)}</ul></section>)}
+  <section class="blk kq"><h2>Когда Рамазан и хайиты в 2027 году</h2><p>По предварительным расчётам Рамазан начнётся 8 февраля, Рамазан хайит будет 9 марта, Курбан хайит 16 мая. Дата может сдвинуться на день: её объявляет Управление мусульман Узбекистана.</p>
+    <h2>Будут ли дополнительные выходные</h2><p>На 28 декабря 2026 года указа о дополнительных выходных на 2027 год нет. Когда он выйдет, обновим календарь.</p>
+    <h2>Что значит «по опыту 2026»</h2><p>Организатор ещё не назвал дату. Мы поставили время, когда событие прошло в 2026 году, чтобы вы успели подготовиться.</p></section>
+</Base>
+<style>
+  .kn{margin-top:24px;background:var(--brand);color:#fff;border-radius:18px;padding:18px 22px;display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline}.kn[hidden]{display:none}.kn span{font-size:14px;opacity:.85}.kn strong{font-size:22px;font-weight:600}.kn em{font-style:normal}
+  .kt{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center;margin:24px 0 8px}.kf{display:flex;flex-wrap:wrap;gap:8px}
+  .kf button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:9px 15px;font-size:14px;font-weight:500;cursor:pointer}.kf button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}.kf small{opacity:.65}
+  .km{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 32px;padding:30px 0;border-bottom:1px solid var(--line)}.km[hidden],.km li[hidden]{display:none}.km h2{font-size:28px}
+  .km ul{list-style:none;margin:0;padding:0;display:grid;gap:22px}.km li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px}
+  .kd b{display:block;font-size:32px;line-height:1;font-weight:600;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}.kd span{font-size:13px;color:var(--muted)}
+  .km h3{font-size:18px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}.km h3 i{font-style:normal;font-size:12.5px;font-weight:500;letter-spacing:0;color:var(--muted)}.km h3 i.off{color:var(--brand)}
+  .km p{margin-top:4px;color:var(--ink2);max-width:64ch}.src{font-size:12.5px;color:var(--muted);text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+  .kq h2{font-size:20px;margin-top:24px}.kq p{max-width:68ch;color:var(--ink2);margin-top:6px}
+  @media(max-width:760px){.km{grid-template-columns:minmax(0,1fr);gap:16px}.km li{grid-template-columns:78px minmax(0,1fr);gap:12px}.kd b{font-size:28px}}
+</style>
+<script>
+  const li = [...document.querySelectorAll('.km li')], bt = [...document.querySelectorAll('.kf button')];
+  bt.forEach((b) => b.addEventListener('click', () => { const k = b.dataset.k; bt.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    li.forEach((l) => { l.hidden = !(!k || (k === 'off' ? l.dataset.off : l.dataset.k === k)); });
+    document.querySelectorAll('.km').forEach((s) => { s.hidden = ![...s.querySelectorAll('li')].some((l) => !l.hidden); }); }));
+  // ближайшее событие — по дате в Ташкенте
+  const now = new Date(Date.now() + 5 * 36e5).toISOString().slice(0, 10); const e = li.find((l) => l.dataset.e >= now);
+  if (e) { const q = Math.round((Date.parse(e.dataset.d) - Date.parse(now)) / 864e5), n = document.querySelector('#next'); const w = q % 10 === 1 && q % 100 !== 11 ? 'день' : [2, 3, 4].includes(q % 10) && ![12, 13, 14].includes(q % 100) ? 'дня' : 'дней';
+    n.querySelector('strong').textContent = e.dataset.t; n.querySelector('em').textContent = q > 0 ? `через ${q} ${w}` : 'уже идёт'; n.hidden = false; }
+</script>

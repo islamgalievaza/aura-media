@@ -3,6 +3,7 @@
 // материалы Aura Media, люди, кто снимал (по титрам).
 import Base from '../layouts/Base.astro'; import Feed from '../components/Feed.astro'; import { ctx } from '../lib/page.js'; import { langsBrand } from '../lib/routes.js';
 import { adsOfBrand, ytOfBrand } from '../lib/vitrina.js'; import { headline, daysOn } from '../lib/ads.js'; import { splitNames, slug } from '../lib/data.js';
+import PASS from '../../content/meta/pasporta.json';
 const { D, t, lang } = ctx(Astro);
 const { b } = Astro.props; const L = D.brandItems(b.name); const v = L.filter((i) => i.type === 'video').length;
 const ppl = D.PEOPLE.filter((p) => p.brand_ru.includes(b.name) || b.name.includes(p.brand_ru));
@@ -16,17 +17,36 @@ const st = L.length - v;
 const parts = lang === 'en' ? [ads.length && `${ads.length} Instagram and Facebook ${ads.length === 1 ? 'campaign' : 'campaigns'}`, v && `${v} ${v === 1 ? 'commercial' : 'commercials'}`, st && `${st} ${st === 1 ? 'story' : 'stories'}`]
   : lang === 'uz' ? [ads.length && `Instagram va Facebook’da ${ads.length} ta kampaniya`, v && `${v} ta rolik`, st && `${st} ta material`]
   : [ads.length && `${pl(ads.length, 'кампания', 'кампании', 'кампаний')} в Instagram и Facebook`, v && pl(v, 'ролик', 'ролика', 'роликов'), st && pl(st, 'материал', 'материала', 'материалов')];
-const desc = `${t.brandPage(b.name)}${parts.some(Boolean) ? `: ${parts.filter(Boolean).join(', ')}` : ''}.`;
+// паспорт бренда: владелец, логотип, акции (пока русская версия)
+const pass = lang === 'ru' ? PASS.brands[b.slug] : null; const today = new Date().toISOString().slice(0, 10);
+const promo = pass ? pass.promo.filter((x) => !x[3] || x[3] >= today) : [];
+const dm = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', timeZone: 'UTC' });
+const host = (u) => new URL(u).hostname.replace('www.', '');
+const has = pass ? ['владелец', pass.logo.length && 'логотип', 'акции', 'реклама'].filter(Boolean).join(', ') : '';
+const title = pass ? `${b.name}: ${has}` : t.brandPage(b.name);
+const desc = pass ? `${b.name}: ${pass.owner[0][0][0].toLowerCase() + pass.owner[0][0].slice(1)} — ${pass.owner[0][1].split('. ')[0].replace(/\.$/, '')}. ${pass.logo.length ? 'Кто делал логотип, какие' : 'Какие'} акции идут сейчас и вся реклама бренда.` : `${t.brandPage(b.name)}${parts.some(Boolean) ? `: ${parts.filter(Boolean).join(', ')}` : ''}.`;
 ---
-<Base title={t.brandPage(b.name)} description={desc} langs={langsBrand(b.slug)} crumbs={[[t.home, D.L('/')], [t.brands, D.L('/brendy/')], [b.name, Astro.url.pathname]]}>
-  <div class="ph"><span class="tagc">{t.brand}</span><h1>{t.brandPage(b.name)}</h1>
-    <p>{[ads.length && `${live.length} ${lang === 'en' ? 'live in Instagram & Facebook' : lang === 'uz' ? 'ta Instagram va Facebook’da efirda' : 'в эфире в Instagram и Facebook'}`, v && `${v} ${lang === 'en' ? 'commercials' : lang === 'uz' ? 'ta rolik' : 'роликов'}`, (L.length - v) && `${L.length - v} ${lang === 'en' ? 'stories' : lang === 'uz' ? 'ta material' : 'материалов'}`].filter(Boolean).join(' · ')}</p>
+<Base title={title} description={desc} langs={langsBrand(b.slug)} crumbs={[[t.home, D.L('/')], [t.brands, D.L('/brendy/')], [b.name, Astro.url.pathname]]}>
+  <div class="ph"><span class="tagc">{t.brand}</span><h1>{pass ? b.name : t.brandPage(b.name)}</h1>
+    {pass && <p>{pass.lead}</p>}
+    <p>{[ads.length && `${live.length} ${lang === 'en' ? 'live in Instagram & Facebook' : lang === 'uz' ? 'ta Instagram va Facebook’da efirda' : 'в эфире в Instagram и Facebook'}`, v && (lang === 'ru' ? pl(v, 'ролик', 'ролика', 'роликов') : `${v} ${lang === 'en' ? 'commercials' : 'ta rolik'}`), st && (lang === 'ru' ? pl(st, 'материал', 'материала', 'материалов') : `${st} ${lang === 'en' ? 'stories' : 'ta material'}`)].filter(Boolean).join(' · ')}</p>
     {ppl.length > 0 && <div class="chips">{ppl.map((p) => <a class="pill" href={D.L(`/lyudi/${p.slug}/`)}>{p.name} · {p.role}</a>)}</div>}
     {makers.length > 0 && <p class="meta">{t.whoMade}: {makers.map((n, k) => <>{k > 0 && ', '}<a href={D.L(`/kto-snimaet/${slug(n)}/`)}>{n}</a></>)}</p>}</div>
-  {ads.length > 0 && <section class="blk"><div class="blk-h"><h2>{t.srcMeta}</h2><a class="more" href={D.L('/vitrina/')}>{t.vitrina} →</a></div>
+  {pass && <div class="pass">
+    <section><h2>Кому принадлежит {b.name}</h2><dl>{pass.owner.map(([k, v, u]) => <div><dt>{k}</dt><dd>{v} <a class="src" href={u} rel="noopener" target="_blank">{host(u)}</a></dd></div>)}</dl></section>
+    {pass.logo.length > 0 && <section><h2>Логотип и стиль {b.name}</h2><dl>{pass.logo.map(([k, v, u]) => <div><dt>{k}</dt><dd>{v} <a class="src" href={u} rel="noopener" target="_blank">{host(u)}</a></dd></div>)}</dl></section>}
+    <section class="promo"><h2>Акции {b.name} сейчас</h2>{promo.length > 0 ? <dl>{promo.map(([k, v, u, d]) => <div><dt>{k}{d && <b>до {dm(d)}</b>}</dt><dd>{v} <a class="src" href={u} rel="noopener" target="_blank">{host(u)}</a></dd></div>)}</dl> : <p>Акций с понятными условиями и датами на {dm(PASS.checked)} мы не нашли.</p>}{pass.season && <p>{pass.season}</p>}<p class="meta">Проверено {dm(PASS.checked)} {PASS.checked.slice(0, 4)} года. <a href="/kalendar-2027/">Все распродажи 2027 года</a></p></section>
+  </div>}
+  {ads.length > 0 && <section class="blk"><div class="blk-h"><h2>{pass ? `Реклама ${b.name}` : t.srcMeta}</h2><a class="more" href={D.L('/vitrina/')}>{t.vitrina} →</a></div>
     <div class="wall">{ads.slice(0, 15).map((c) => <a class="wc" href={D.L(`/vitrina/${c.id}/`)}><span class="wt">{c.poster && <img src={c.poster} alt="" loading="lazy" width="480" height="600">}<span class={daysOn(c) >= 30 ? 'wd long' : 'wd'}>{c.active ? t.days(daysOn(c)) : t.ended}</span>{c.format === 'video' && <span class="play" aria-hidden="true"></span>}</span><span class="wx"><span class="wh">{headline(c)}</span><span class="wm">{D.fdx(c.start)}</span></span></a>)}</div></section>}
   {yt.length > 0 && <section class="blk"><div class="blk-h"><h2>YouTube</h2><a class="more" href={D.L('/socseti/')}>{t.socseti} →</a></div>
     <div class="wall">{yt.map((x) => <a class="wc" href={`https://www.youtube.com/watch?v=${x.yt}`} data-yt={x.yt} data-title={x.title}><span class="wt"><img src={`https://i.ytimg.com/vi/${x.yt}/hqdefault.jpg`} alt="" loading="lazy" width="480" height="360"><span class="wf yt">YouTube</span><span class="wd">{num(x.views)} {t.viewsShort}</span><span class="play" aria-hidden="true"></span></span><span class="wx"><span class="wh">{x.title}</span><span class="wm">{D.fdx(x.published.slice(0, 10))}</span></span></a>)}</div></section>}
   {L.length > 0 && <section class="blk"><div class="blk-h"><h2>{lang === 'en' ? 'On Aura Media' : lang === 'uz' ? 'Aura Media’da' : 'На Aura Media'}</h2></div><Feed list={L} carousels={false} /></section>}
   <div class="box blue" style="margin-top:28px"><h3>{t.razborCta}</h3><p>{t.razborCtaP}</p><a class="btn light sm" href={D.L('/razbor/')}>{t.razborBtn}</a></div>
 </Base>
+<style>
+  .pass{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:36px 40px;margin-top:32px}
+  .pass h2{font-size:22px;margin-bottom:14px}.pass dl{margin:0;display:grid;gap:14px}.pass dt{font-weight:600;font-size:14px;display:flex;gap:10px;justify-content:space-between;align-items:baseline}
+  .pass dt b{color:var(--brand);white-space:nowrap;font-weight:600}.pass dd{margin:2px 0 0;color:var(--ink2)}.pass p{color:var(--ink2);margin-top:12px}
+  .src{font-size:12.5px;color:var(--muted);text-decoration:underline;text-underline-offset:2px;white-space:nowrap}.src:hover,.pass .meta a{color:var(--brand)}
+</style>
