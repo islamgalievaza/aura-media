@@ -1,5 +1,5 @@
 {
- "_": "Паспорта брендов (только русская версия). Каждый факт: [подпись, текст, источник]; акция: [название, условия, источник, действует до]. Акция с прошедшей датой сама пропадает при сборке.",
+ "_": "Паспорта 20 брендов (только русская версия). owner и logo: [подпись, текст, источник]. since и boss — короткие ответы для шапки и списка брендов. top — самые просматриваемые ролики на YouTube (просмотры на дату checked); если их меньше трёх, страница добирает объявления, которые дольше всех идут в Meta.",
  "checked": "2026-12-28",
  "brands": {
   "uzum": {
@@ -33,18 +33,28 @@
      "https://manobranding.uz/ru/work/identity/fin/id-007/uzum"
     ]
    ],
-   "promo": [
-    [
-     "Новогодний розыгрыш квартиры и призов",
-     "Нужны заказы в Uzum Market и Uzum Tezkor на сумму из правил. Последний розыгрыш 30 декабря.",
-     "https://uzum.uz/ru/landing/newyear",
-     "2026-12-30"
-    ]
-   ],
-   "season": "Крупные распродажи Uzum Market в 2026 году: 11.11 (11–17 ноября) и «Щедрая пятница» (27–30 ноября)."
+   "since": "2022",
+   "boss": "Джасур Джумаев и инвесторы",
+   "top": [
+    {
+     "yt": "6KwXq_Tv58g",
+     "views": 1139799,
+     "title": "Uzum Avto — Hammasi Oddiy!"
+    },
+    {
+     "yt": "Yhr5QCo17sw",
+     "views": 1125511,
+     "title": "11.11 — главная распродажа года на Uzum Market"
+    },
+    {
+     "yt": "ddDl7KWHaqA",
+     "views": 434849,
+     "title": "11.11 — самая большая акция года"
+    }
+   ]
   },
   "korzinka": {
-   "lead": "Сеть супермаркетов, первый магазин открылся в Ташкенте в 1997 году.",
+   "lead": "Сеть супермаркетов, работает под управлением компании Anglesey Food.",
    "owner": [
     [
      "Основатель",
@@ -60,6 +70,16 @@
      "Гендиректор",
      "Педро Мартиньо, со 2 сентября 2026 года.",
      "https://www.spot.uz/ru/2026/09/02/martinho-korzinka"
+    ],
+    [
+     "Год основания",
+     "1996 год.",
+     "https://ru.wikipedia.org/wiki/Korzinka"
+    ],
+    [
+     "Год основания",
+     "1996 год.",
+     "https://ru.wikipedia.org/wiki/Korzinka"
     ]
    ],
    "logo": [
@@ -74,13 +94,24 @@
      "https://www.gazeta.uz/ru/2024/09/06/korzinka/"
     ]
    ],
-   "promo": [
-    [
-     "Новогодний каталог скидок",
-     "Действует с 16 декабря по 5 января в супермаркетах Korzinka. В Korzinka Mahalla цены могут отличаться.",
-     "https://korzinka.uz/ru/catalog",
-     "2027-01-05"
-    ]
+   "since": "1996",
+   "boss": "Зафар Хашимов",
+   "top": [
+    {
+     "yt": "90Kz8HgoH9w",
+     "views": 20876,
+     "title": "Korzinka — odatdagidan yaxshi ish"
+    },
+    {
+     "yt": "W3IhXv4c6Ds",
+     "views": 6312,
+     "title": "Помните фильм «Дорогая, я уменьшил детей»?"
+    },
+    {
+     "yt": "Fdczj4mbn8I",
+     "views": 743,
+     "title": "Иногда самое ценное, что мы уносим из Корзинки, не помещается в пакет"
+    }
    ]
   },
   "payme": {
@@ -100,6 +131,11 @@
      "Что меняется",
      "В 2026 году часть технологий и команды передают новой компании TBC Tech.",
      "https://www.spot.uz/ru/2026/03/14/payme/"
+    ],
+    [
+     "С какого года",
+     "Компания с 2011 года, платёжный сервис с 2013-го.",
+     "https://ru.wikipedia.org/wiki/Payme"
     ]
    ],
    "logo": [
@@ -114,7 +150,25 @@
      "https://www.spot.uz/ru/2024/05/17/payme/"
     ]
    ],
-   "promo": []
+   "since": "2013",
+   "boss": "TBC Bank Group, Грузия",
+   "top": [
+    {
+     "yt": "IL4VzS7zl0A",
+     "views": 2216,
+     "title": "Будь впереди, с Payme плати! (ролик 1)"
+    },
+    {
+     "yt": "XcFKSH-iuGM",
+     "views": 998,
+     "title": "Payme Plus — Dorama"
+    },
+    {
+     "yt": "bkXdtP9-qv8",
+     "views": 228,
+     "title": "Не надо спектакля! Плати с Payme Go!"
+    }
+   ]
   },
   "alif": {
    "lead": "Финтех-компания: рассрочка, платежи и маркетплейс. В Узбекистане с 2019 года.",
@@ -133,18 +187,33 @@
      "Банк в Узбекистане",
      "В сентябре 2025 года компания объявила, что будет просить лицензию. Подтверждения, что лицензия получена, мы не нашли.",
      "https://www.spot.uz/ru/2025/09/03/alif/"
+    ],
+    [
+     "С какого года",
+     "В Таджикистане с 2014 года, в Узбекистане с 2019-го.",
+     "https://www.spot.uz/ru/2025/09/03/alif/"
     ]
    ],
    "logo": [],
-   "promo": [
-    [
-     "Кешбэк до 2,2%",
-     "За покупки, рассрочку и оплату услуг в приложении. Срок не указан.",
-     "https://www.alif.uz/",
-     ""
-    ]
-   ],
-   "season": "Акция Alif Juma с особыми условиями рассрочки проходит несколько раз в год. Последняя закончилась 18 декабря 2026 года."
+   "since": "2014",
+   "boss": "Холдинг Alif",
+   "top": [
+    {
+     "yt": "y7Oz0YTwNvU",
+     "views": 1658,
+     "title": "Знакомо?"
+    },
+    {
+     "yt": "yCu6FyvZkOA",
+     "views": 1570,
+     "title": "Где TezQR — там 2% кешбэка"
+    },
+    {
+     "yt": "DGu6uPv9EHA",
+     "views": 1516,
+     "title": "«Мы все знаем, чем это закончится»"
+    }
+   ]
   },
   "evos": {
    "lead": "Сеть быстрого питания, которая началась с лаваша.",
@@ -172,7 +241,623 @@
      "https://reformat.uz/eng/cases/evos"
     ]
    ],
-   "promo": []
+   "since": "2006",
+   "boss": "Хусамиддин Каюмов",
+   "top": [
+    {
+     "yt": "PLsYks0P9-k",
+     "views": 1341,
+     "title": "EVOS — 15 лет"
+    },
+    {
+     "yt": "M7ycV1UJWYQ",
+     "views": 945,
+     "title": "В новый год с новыми вкусами"
+    },
+    {
+     "yt": "FqgjkaBuwrw",
+     "views": 760,
+     "title": "EVOS — 20 yil unutilmas ta’m!"
+    }
+   ]
+  },
+  "safia": {
+   "since": "2001",
+   "boss": "Семья основателей",
+   "lead": "Семейная сеть кондитерских: началась с домашней выпечки на базаре.",
+   "owner": [
+    [
+     "Основатели",
+     "Мухае Касымова и Акмаль Аюпов. Дело развивает семья, сооснователь компании — их внук Бекзод Самикжонов.",
+     "https://www.spot.uz/ru/2021/03/19/safia/"
+    ],
+    [
+     "Год основания",
+     "2001 год, торговля домашней выпечкой. Первый магазин открыли в 2005-м.",
+     "https://www.spot.uz/ru/2021/03/19/safia/"
+    ]
+   ],
+   "logo": [
+    [
+     "Ребрендинг",
+     "2015 год: новый бренд вместо прежнего семейного дела, после этого сеть начала быстро расти.",
+     "https://careers.safiabakery.uz/ru/project-safia"
+    ]
+   ],
+   "top": [
+    {
+     "yt": "zueirA-EbkA",
+     "views": 35483,
+     "title": "Турецкое солнышко уже в Safia"
+    },
+    {
+     "yt": "hkMI8XXnIxk",
+     "views": 28283,
+     "title": "Больше не нужно гадать, чей кофе готов"
+    },
+    {
+     "yt": "45Gr7JMEkfU",
+     "views": 26125,
+     "title": "Торт «Динь-Динь»"
+    }
+   ]
+  },
+  "click": {
+   "since": "2011",
+   "boss": "Частная компания",
+   "lead": "Платёжное приложение: переводы, оплата услуг, карты и финансовые сервисы.",
+   "owner": [
+    [
+     "Гендиректор",
+     "Улугбек Рустамов (на июль 2025 года).",
+     "https://astanatimes.com/2025/07/halyk-bank-and-uzbekistans-click-join-forces-in-major-fintech-deal/"
+    ],
+    [
+     "Акционеры",
+     "Полный список и доли мы в открытых источниках не нашли. Казахстанский Halyk Bank собирался купить 49% за $176,4 млн, но сделка не состоялась.",
+     "https://paddock.pro/2026/03/19/halyk-bank-ne-smog-kupit-platyozhnuyu-sistemu-v-uzbekistane-i-natselilsya-na-druguyu/"
+    ],
+    [
+     "Год основания",
+     "Ноябрь 2011 года.",
+     "https://click.uz/ru/about"
+    ]
+   ],
+   "logo": [],
+   "top": [
+    {
+     "yt": "yRAqi_FLzLs",
+     "views": 4581,
+     "title": "Переводи по номеру телефона в Click"
+    },
+    {
+     "yt": "zuxQUH3osuo",
+     "views": 3646,
+     "title": "Пока ты спишь, Click оплачивает твои счета"
+    },
+    {
+     "yt": "rr2blbWDGRE",
+     "views": 3331,
+     "title": "Даже самым крутым парням иногда нужен личный водитель"
+    }
+   ]
+  },
+  "humo": {
+   "since": "2018",
+   "boss": "Paynet",
+   "lead": "Платёжная система: карты Humo и приём оплаты по ним.",
+   "owner": [
+    [
+     "Владелец",
+     "Paynet. Купил 100% госдоли за $65 млн, о сделке объявили в январе 2025 года.",
+     "https://www.gazeta.uz/en/2025/01/14/humo-paynet/"
+    ],
+    [
+     "Компания",
+     "Национальный межбанковский процессинговый центр.",
+     "https://www.spot.uz/ru/2025/01/14/paynet-humo/"
+    ],
+    [
+     "Год основания",
+     "Центр создан в 2018 году, система заработала весной 2019-го.",
+     "https://www.spot.uz/ru/2025/01/14/paynet-humo/"
+    ]
+   ],
+   "logo": [],
+   "top": [
+    {
+     "yt": "c3nVsa8l0EI",
+     "views": 558,
+     "title": "Humo card (реклама)"
+    }
+   ]
+  },
+  "hamkorbank": {
+   "since": "1991",
+   "boss": "Икрам Ибрагимов",
+   "lead": "Частный банк.",
+   "owner": [
+    [
+     "Главный владелец",
+     "Икрам Ибрагимов, 61,88% (на март 2026 года).",
+     "https://www.spot.uz/ru/2026/03/25/hamkorbank/"
+    ],
+    [
+     "Год основания",
+     "Август 1991 года.",
+     "https://www.spot.uz/ru/2026/03/25/hamkorbank/"
+    ]
+   ],
+   "logo": [
+    [
+     "Ребрендинг",
+     "2013 год: новый фирменный знак и логотип.",
+     "https://ru.wikipedia.org/wiki/Hamkorbank"
+    ]
+   ],
+   "top": [
+    {
+     "yt": "VcjKQBl6P-s",
+     "views": 1214,
+     "title": "Зарабатывайте на рекомендациях вместе с Hamkorbank!"
+    },
+    {
+     "yt": "ipyLi-X4wqc",
+     "views": 1052,
+     "title": "MARTA — приём оплаты прямо со смартфона"
+    },
+    {
+     "yt": "WiLEHa4e1ls",
+     "views": 666,
+     "title": "Покупки с Hamkorbank стали ещё удобнее!"
+    }
+   ]
+  },
+  "beeline-uzbekistan": {
+   "since": "2006",
+   "boss": "VEON, Дубай",
+   "lead": "Мобильный оператор.",
+   "owner": [
+    [
+     "Владелец",
+     "VEON, международная группа из Дубая.",
+     "https://www.gazeta.uz/en/2026/10/20/veon-perfectum/"
+    ],
+    [
+     "С какого года",
+     "Под брендом Beeline в Узбекистане с сентября 2006 года. Компания называется Unitel.",
+     "https://www.veon.com/newsroom/press-releases/veon-accelerates-telecom-market-consolidation-in-uzbekistan-a-market-of-nearly-40-million-people"
+    ],
+    [
+     "Последняя сделка",
+     "В октябре 2026 года VEON объявила о покупке оператора Perfectum примерно за $207 млн.",
+     "https://www.gazeta.uz/en/2026/10/20/veon-perfectum/"
+    ]
+   ],
+   "logo": [],
+   "top": [
+    {
+     "yt": "GveHMzT610s",
+     "views": 1103884,
+     "title": "Где найти новый iPhone Duo"
+    },
+    {
+     "yt": "1mMz7G4z2Sg",
+     "views": 928613,
+     "title": "Будни любого главы семьи"
+    },
+    {
+     "yt": "UStdR6ihTPI",
+     "views": 4021,
+     "title": "Раздаём смартфоны на тарифе OILA"
+    }
+   ]
+  },
+  "ucell": {
+   "since": "1996",
+   "boss": "Государство",
+   "lead": "Мобильный оператор.",
+   "owner": [
+    [
+     "Владелец",
+     "Государство, 100%. В декабре 2018 года выкупило компанию у шведской Telia за $215 млн.",
+     "https://ucell.uz/en/company_news/official_information"
+    ],
+    [
+     "Год основания",
+     "1996 год, под именем Coscom.",
+     "https://en.wikipedia.org/wiki/Ucell"
+    ]
+   ],
+   "logo": [
+    [
+     "Название",
+     "Coscom стал Ucell в 2008 году, после прихода Telia.",
+     "https://en.wikipedia.org/wiki/Ucell"
+    ]
+   ],
+   "top": [
+    {
+     "yt": "12EJohjZ9R0",
+     "views": 6463,
+     "title": "Ucell — 30 лет связи, сближающей сердца"
+    },
+    {
+     "yt": "PsobxWICu_4",
+     "views": 1484,
+     "title": "Новогодняя акция «Omadli Yil»"
+    },
+    {
+     "yt": "spZD4mQtRBk",
+     "views": 237,
+     "title": "Приведи друга в Ucell: другу 10 000 баллов, вам - 5 000"
+    }
+   ]
+  },
+  "mobiuz": {
+   "since": "2014",
+   "boss": "Государство, идёт продажа",
+   "lead": "Мобильный оператор.",
+   "owner": [
+    [
+     "Владелец",
+     "Государство продаёт 100%. В июне 2026 года конкурс выиграл консорциум во главе с американской McKim and Company, оценка компании $351 млн. Подтверждения, что сделка закрыта, мы не нашли.",
+     "https://www.gazeta.uz/en/2026/06/04/mobiuz/"
+    ],
+    [
+     "Год основания",
+     "2014 год, совместная компания с российской МТС.",
+     "https://tashkenttimes.uz/business/17831-uzbekistan-completes-sale-of-state-owned-mobile-operator-mobiuz-to-us-led-investor-consortium"
+    ]
+   ],
+   "logo": [
+    [
+     "Название",
+     "До 2019 года оператор назывался UMS.",
+     "https://en.wikipedia.org/wiki/Universal_Mobile_Systems"
+    ]
+   ],
+   "top": [
+    {
+     "yt": "maEbNRJgnB8",
+     "views": 111108,
+     "title": "MobiChess: онлайн-турнир по шахматам"
+    },
+    {
+     "yt": "02GZQibeLVU",
+     "views": 13177,
+     "title": "Mobiuz «Mobi 60» с Шохруххоном"
+    },
+    {
+     "yt": "q8MtJibZ0po",
+     "views": 2285,
+     "title": "«GG» — первый игровой тариф Mobiuz"
+    }
+   ]
+  },
+  "paynet": {
+   "since": "2005",
+   "boss": "New Industrial Technologies",
+   "lead": "Платёжный сервис: приложение, терминалы и пункты оплаты.",
+   "owner": [
+    [
+     "Владелец",
+     "New Industrial Technologies. На апрель 2024 года её учредители: Алекс Ли (60%) и Мустафа Абдурахманов (40%).",
+     "https://www.gazeta.uz/ru/2024/04/24/uzpaynet/"
+    ],
+    [
+     "До этого",
+     "Компания принадлежала государству, в ноябре 2023 года её приватизировали.",
+     "https://www.gazeta.uz/ru/2024/05/20/paynet/"
+    ],
+    [
+     "Год основания",
+     "2005",
+     "https://www.gazeta.uz/ru/2024/05/20/paynet/"
+    ]
+   ],
+   "logo": [
+    [
+     "Ребрендинг",
+     "Август 2023 года.",
+     "https://www.gazeta.uz/ru/2024/05/20/paynet/"
+    ]
+   ],
+   "top": [
+    {
+     "yt": "hOScB5XU6WQ",
+     "views": 4476,
+     "title": "PAYNET ARCHASI"
+    },
+    {
+     "yt": "yeJQesFJRXo",
+     "views": 559,
+     "title": "Paynet — Eshitdingmi? (Слышал?)"
+    },
+    {
+     "yt": "d9b6p6x3Gos",
+     "views": 476,
+     "title": "FITNA BO‘LIB QOLADI"
+    }
+   ]
+  },
+  "tbc-bank-uzbekistan": {
+   "since": "2020",
+   "boss": "TBC Bank Group, Грузия",
+   "lead": "Цифровой банк без отделений, часть грузинской группы TBC.",
+   "owner": [
+    [
+     "Владельцы",
+     "Холдинг TBC Digital: 79,7% у TBC Bank Group, по 10,15% у ЕБРР и IFC.",
+     "https://www.trend.az/casia/uzbekistan/4261196.html"
+    ],
+    [
+     "Сестринский бренд",
+     "Группе принадлежит и Payme.",
+     "https://www.spot.uz/ru/2023/05/23/payme-tbc/"
+    ],
+    [
+     "Год основания",
+     "2020, банк зарегистрирован в апреле.",
+     "https://bnn.uz/en/directory/tbs-bank"
+    ]
+   ],
+   "logo": [],
+   "top": [
+    {
+     "yt": "E-qgJuKTww4",
+     "views": 8390,
+     "title": "Salom Card — sizga kerakli karta"
+    },
+    {
+     "yt": "JWpCELcDVnM",
+     "views": 2028,
+     "title": "TBC Salom Visa: на кассе все смотрят на вашу карту"
+    },
+    {
+     "yt": "50ZtHU3x13Y",
+     "views": 1645,
+     "title": "Дед Мороз в этом году немного грустит: ему никто не пишет писем"
+    }
+   ]
+  },
+  "kapitalbank": {
+   "since": "2001",
+   "boss": "Uzum Holding",
+   "lead": "Частный банк, входит в группу Uzum.",
+   "owner": [
+    [
+     "Владелец",
+     "KPB Property Holding, 100%. Она принадлежит Uzum Holding (на май 2025 года).",
+     "https://yep.uz/ru/2025/05/kapitalbank-priobrel-sportkompleks-yoshlik/"
+    ],
+    [
+     "Год основания",
+     "2001, работает с апреля.",
+     "https://alluzbekistan.com/en/banklar/kapitalbank"
+    ]
+   ],
+   "logo": [],
+   "top": [
+    {
+     "yt": "Qbgztkd5bHc",
+     "views": 290,
+     "title": "25 yil — bu shunchaki vaqt emas. Bu yo‘l (25 лет — это путь)"
+    }
+   ]
+  },
+  "artel": {
+   "since": "2011",
+   "boss": "Холдинг «Акфа»",
+   "lead": "Производитель бытовой техники и электроники.",
+   "owner": [
+    [
+     "Владелец",
+     "По данным TAdviser, входит в частный холдинг «Акфа». Доли владельцев мы в открытых источниках не нашли.",
+     "https://www.tadviser.ru/index.php/%D0%9A%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F:%D0%90%D1%80%D1%82%D0%B5%D0%BB%D1%8C_(Artel)"
+    ],
+    [
+     "Год основания",
+     "2011, первый завод в Ташкенте выпускал газовые плиты.",
+     "https://ru.ruwiki.ru/wiki/Artel"
+    ]
+   ],
+   "logo": [],
+   "top": [
+    {
+     "yt": "EZZahEKHJyI",
+     "views": 2974,
+     "title": "Artel — новогодний ролик"
+    },
+    {
+     "yt": "JVGfQMy1hBE",
+     "views": 1883,
+     "title": "«В Узбекистане все так играют в футбол?!» — Artel и Manchester City"
+    },
+    {
+     "yt": "j6BnefjEDPo",
+     "views": 637,
+     "title": "Artel «Симфония»"
+    }
+   ]
+  },
+  "uzcard": {
+   "since": "2004",
+   "boss": "IMC-Capital",
+   "lead": "Национальная платёжная система: карты Uzcard.",
+   "owner": [
+    [
+     "Владельцы",
+     "IMC-Capital, 75%, и Камрон Акбаров, 25% (на сентябрь 2023 года).",
+     "https://kun.uz/ru/news/2023/09/15/kontrolnyy-paket-aksiy-uzcard-pereshel-k-imc-capital"
+    ],
+    [
+     "Год основания",
+     "2004",
+     "https://ru.wikipedia.org/wiki/Uzcard"
+    ]
+   ],
+   "logo": [
+    [
+     "Обновление",
+     "Апрель 2026 года: логотип стал современнее, но остался узнаваемым.",
+     "https://nuz.uz/2026/04/08/zhivi-udobno-uzcard-predstavil-novyj-slogan-i-oboznachil-sleduyushhij-etap-razvitiya-brenda/"
+    ],
+    [
+     "Слоган",
+     "«Живи удобно», с апреля 2026 года.",
+     "https://nuz.uz/2026/04/08/zhivi-udobno-uzcard-predstavil-novyj-slogan-i-oboznachil-sleduyushhij-etap-razvitiya-brenda/"
+    ]
+   ],
+   "top": [
+    {
+     "yt": "xY1OxQUi-5A",
+     "views": 1380,
+     "title": "Apple Pay теперь в UZCARD"
+    },
+    {
+     "yt": "2reNPRTdN80",
+     "views": 714,
+     "title": "Uzcard. Easy payment (Платить легко)"
+    },
+    {
+     "yt": "9QWhite_lVo",
+     "views": 656,
+     "title": "UZCARD. Qulay yashang (Живите удобно)"
+    }
+   ]
+  },
+  "oqtepa-lavash": {
+   "since": "2010",
+   "boss": "Семья Гуломовых",
+   "lead": "Сеть ресторанов быстрого обслуживания, в мае 2026 года открыла сотый ресторан.",
+   "owner": [
+    [
+     "Основатели",
+     "Братья Бегзод и Фарход Гуломовы открыли первое кафе на Чиланзаре.",
+     "https://www.spot.uz/ru/2024/12/27/oqtepa-lavash/"
+    ],
+    [
+     "Основатель сети",
+     "Хает Гуломов, так его называет компания в 2026 году.",
+     "https://www.gazeta.uz/ru/2026/05/26/oqtepa-lavash/"
+    ],
+    [
+     "Год основания",
+     "2010",
+     "https://www.spot.uz/ru/2024/12/27/oqtepa-lavash/"
+    ]
+   ],
+   "logo": [
+    [
+     "Ребрендинг",
+     "Август 2024 года.",
+     "https://www.spot.uz/ru/2024/12/27/oqtepa-lavash/"
+    ],
+    [
+     "Кто делал",
+     "Своя команда, арт-директор Ильхом Зарипов.",
+     "https://vc.ru/marketing/1430093-my-pridumali-lavash-put-ot-odnogo-vertela-do-krupneishei-seti-restoranov-fast-service-v-uzbekistane-kak-menyalsya-oqtepa-lavash-za-14-let"
+    ],
+    [
+     "Знак",
+     "«Солнце» появилось в логотипе в 2018 году.",
+     "https://vc.ru/marketing/1430093-my-pridumali-lavash-put-ot-odnogo-vertela-do-krupneishei-seti-restoranov-fast-service-v-uzbekistane-kak-menyalsya-oqtepa-lavash-za-14-let"
+    ]
+   ],
+   "top": [
+    {
+     "yt": "AsewMlZLd4g",
+     "views": 27837,
+     "title": "Mazali gaplar joyi — Oqtepa Lavash"
+    },
+    {
+     "yt": "HVSxWCss8sI",
+     "views": 1599,
+     "title": "Две шаурмы всего за 49 000 сум"
+    }
+   ]
+  },
+  "uzbekistan-airways": {
+   "since": "1992",
+   "boss": "Государство",
+   "lead": "Национальная авиакомпания.",
+   "owner": [
+    [
+     "Владелец",
+     "Государство. 25% держит государственный инвестиционный фонд UzNIF.",
+     "https://www.flightglobal.com/archive/2026/04/uzbekistan-airways-privatisation-nears-with-investment-fund-ipo/"
+    ],
+    [
+     "Что меняется",
+     "Выход на биржу перенесли на 2027 год.",
+     "https://kun.uz/en/news/2026/07/01/govt-plans-to-delay-uzbekistan-airways-and-uztelecom-ipos-until-2027-0f5ea6"
+    ],
+    [
+     "Год основания",
+     "28 января 1992 года.",
+     "https://en.wikipedia.org/wiki/Uzbekistan_Airways"
+    ]
+   ],
+   "logo": [
+    [
+     "Знак",
+     "Зелёная птица в жёлтом круге с красной обводкой, с середины 1990-х.",
+     "https://tafkonkurs-2024.marketing.uz/case/525.htm"
+    ],
+    [
+     "Обновление",
+     "Поправили пропорции и цвета, собрали логобук. Работа участвовала в конкурсе TAF!2024.",
+     "https://tafkonkurs-2024.marketing.uz/case/525.htm"
+    ]
+   ],
+   "top": [
+    {
+     "yt": "zubtVFs1-B0",
+     "views": 1804415,
+     "title": "Uzbekistan airways - крылья Центральной Азии"
+    },
+    {
+     "yt": "fRXu70OKNXw",
+     "views": 158271,
+     "title": "Safety Video | Uzbekistan Airways"
+    },
+    {
+     "yt": "CSR5g_guwdY",
+     "views": 4062,
+     "title": "Presentation of the Branded Boeing 787 Dreamliner in Support of the National Team"
+    }
+   ]
+  },
+  "anorbank": {
+   "since": "2020",
+   "boss": "Bekamin B.V. и Кахрамонжон Олимов",
+   "lead": "Цифровой банк без отделений.",
+   "owner": [
+    [
+     "Владельцы",
+     "Нидерландская Bekamin B.V., 50%, и Кахрамонжон Олимов, 49,38% (на декабрь 2025 года).",
+     "https://www.spot.uz/ru/2025/12/25/anorbank"
+    ],
+    [
+     "Год основания",
+     "2020",
+     "https://www.spot.uz/ru/2020/09/28/anorbank/"
+    ]
+   ],
+   "logo": [],
+   "top": [
+    {
+     "yt": "CU-CPuwfbIE",
+     "views": 31527,
+     "title": "Anorbank. Сумовой вклад («Бухгалтеры»)"
+    },
+    {
+     "yt": "Shrj4ikiD-M",
+     "views": 355,
+     "title": "ANORBANK — Совсем не обычный банк"
+    }
+   ]
   }
  }
 }

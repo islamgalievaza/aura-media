@@ -17,36 +17,61 @@ const st = L.length - v;
 const parts = lang === 'en' ? [ads.length && `${ads.length} Instagram and Facebook ${ads.length === 1 ? 'campaign' : 'campaigns'}`, v && `${v} ${v === 1 ? 'commercial' : 'commercials'}`, st && `${st} ${st === 1 ? 'story' : 'stories'}`]
   : lang === 'uz' ? [ads.length && `Instagram va Facebook’da ${ads.length} ta kampaniya`, v && `${v} ta rolik`, st && `${st} ta material`]
   : [ads.length && `${pl(ads.length, 'кампания', 'кампании', 'кампаний')} в Instagram и Facebook`, v && pl(v, 'ролик', 'ролика', 'роликов'), st && pl(st, 'материал', 'материала', 'материалов')];
-// паспорт бренда: владелец, логотип, акции (пока русская версия)
-const pass = lang === 'ru' ? PASS.brands[b.slug] : null; const today = new Date().toISOString().slice(0, 10);
-const promo = pass ? pass.promo.filter((x) => !x[3] || x[3] >= today) : [];
-const dm = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', timeZone: 'UTC' });
+// паспорт бренда: владелец, год, логотип, кто снимал и три главные рекламы (пока русская версия)
+const pass = lang === 'ru' ? PASS.brands[b.slug] : null;
+const dm = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).replace(' г.', ' года');
 const host = (u) => new URL(u).hostname.replace('www.', '');
-const has = pass ? ['владелец', pass.logo.length && 'логотип', 'акции', 'реклама'].filter(Boolean).join(', ') : '';
-const title = pass ? `${b.name}: ${has}` : t.brandPage(b.name);
-const desc = pass ? `${b.name}: ${pass.owner[0][0][0].toLowerCase() + pass.owner[0][0].slice(1)} — ${pass.owner[0][1].split('. ')[0].replace(/\.$/, '')}. ${pass.logo.length ? 'Кто делал логотип, какие' : 'Какие'} акции идут сейчас и вся реклама бренда.` : `${t.brandPage(b.name)}${parts.some(Boolean) ? `: ${parts.filter(Boolean).join(', ')}` : ''}.`;
+// топ-3: сначала ролики по просмотрам, если их меньше трёх — объявления, которые дольше всех идут в Meta
+const onSite = Object.fromEntries(D.ITEMS.filter((i) => i.yt).map((i) => [i.yt, i]));
+const by = (i) => i && [i.agency, i.production].filter(Boolean).flatMap(splitNames).filter((n) => D.makers[n]);
+const clean = (h) => h.replace(/[\p{Extended_Pictographic}\uFE0F]/gu, '').trim();
+// у объявления вместо заголовка бывает юридическое имя — тогда берём первую строку текста; один макет на двух языках считаем один раз
+const adH = (c) => (/^(АКБ|АО|ООО|JSC)\b|^(АКБ|АО|ООО) /.test(headline(c)) && (c.body || '').split('\n').map((l) => l.trim()).find((l) => l.length > 12)) || headline(c);
+const seen = new Set(); const fresh = (c) => { const k = c.start + c.last_seen; return !seen.has(k) && seen.add(k); };
+const top = pass ? [...pass.top.map((x) => { const i = onSite[x.yt]; return { href: i ? D.url(i) : `https://www.youtube.com/watch?v=${x.yt}`, yt: x.yt, img: `https://i.ytimg.com/vi/${x.yt}/hqdefault.jpg`, h: clean(i ? i.title : x.title), why: `${pl(x.views, 'просмотр', 'просмотра', 'просмотров').replace(/^\d+/, x.views.toLocaleString('ru-RU'))} на YouTube`, by: by(i) || [] }; }),
+  ...ads.filter((c) => c.poster).sort((x, y) => daysOn(y) - daysOn(x)).filter(fresh).map((c) => ({ href: D.L(`/vitrina/${c.id}/`), img: c.poster, h: clean(adH(c)), why: `${pl(daysOn(c), 'день', 'дня', 'дней')} в эфире Instagram и Facebook`, by: [] }))].slice(0, 3) : [];
+const names = pass ? [...new Set([...top.flatMap((x) => x.by), ...makers])] : [];
+const crew = names.filter((n) => !names.some((m) => m !== n && m.startsWith(n + ' '))).slice(0, 12); const short = (n) => n.replace(/^BTL — /, '');
+const topIds = new Set(top.map((x) => x.yt)); const news = L.filter((i) => i.type !== 'video'); const rest = L.filter((i) => i.type === 'video' && !topIds.has(i.yt));
+const title = pass ? `${b.name}: владелец, год основания, ${pass.logo.length ? 'логотип, ' : ''}реклама` : t.brandPage(b.name);
+const desc = pass ? `Чей бренд ${b.name}, с какого года работает${pass.logo.length ? ', как менялся логотип' : ''}${crew.length ? ', кто снимал рекламу' : ''} и ${top.length === 3 ? 'три главные рекламы' : 'главная реклама'}. Факты со ссылками на источники.` : `${t.brandPage(b.name)}${parts.some(Boolean) ? `: ${parts.filter(Boolean).join(', ')}` : ''}.`;
 ---
 <Base title={title} description={desc} langs={langsBrand(b.slug)} crumbs={[[t.home, D.L('/')], [t.brands, D.L('/brendy/')], [b.name, Astro.url.pathname]]}>
   <div class="ph"><span class="tagc">{t.brand}</span><h1>{pass ? b.name : t.brandPage(b.name)}</h1>
     {pass && <p>{pass.lead}</p>}
-    <p>{[ads.length && `${live.length} ${lang === 'en' ? 'live in Instagram & Facebook' : lang === 'uz' ? 'ta Instagram va Facebook’da efirda' : 'в эфире в Instagram и Facebook'}`, v && (lang === 'ru' ? pl(v, 'ролик', 'ролика', 'роликов') : `${v} ${lang === 'en' ? 'commercials' : 'ta rolik'}`), st && (lang === 'ru' ? pl(st, 'материал', 'материала', 'материалов') : `${st} ${lang === 'en' ? 'stories' : 'ta material'}`)].filter(Boolean).join(' · ')}</p>
+    {!pass && <p>{[ads.length && `${live.length} ${lang === 'en' ? 'live in Instagram & Facebook' : lang === 'uz' ? 'ta Instagram va Facebook’da efirda' : 'в эфире в Instagram и Facebook'}`, v && (lang === 'ru' ? pl(v, 'ролик', 'ролика', 'роликов') : `${v} ${lang === 'en' ? 'commercials' : 'ta rolik'}`), st && (lang === 'ru' ? pl(st, 'материал', 'материала', 'материалов') : `${st} ${lang === 'en' ? 'stories' : 'ta material'}`)].filter(Boolean).join(' · ')}</p>}
     {ppl.length > 0 && <div class="chips">{ppl.map((p) => <a class="pill" href={D.L(`/lyudi/${p.slug}/`)}>{p.name} · {p.role}</a>)}</div>}
-    {makers.length > 0 && <p class="meta">{t.whoMade}: {makers.map((n, k) => <>{k > 0 && ', '}<a href={D.L(`/kto-snimaet/${slug(n)}/`)}>{n}</a></>)}</p>}</div>
-  {pass && <div class="pass">
+    {!pass && makers.length > 0 && <p class="meta">{t.whoMade}: {makers.map((n, k) => <>{k > 0 && ', '}<a href={D.L(`/kto-snimaet/${slug(n)}/`)}>{n}</a></>)}</p>}</div>
+  {pass && <>
+  <dl class="key"><div><dt>С какого года</dt><dd>{pass.since}</dd></div><div><dt>Чей бренд</dt><dd>{pass.boss}</dd></div><div><dt>Кто снимал рекламу</dt><dd>{crew.length > 0 ? crew.map((n, k) => <>{k > 0 && ', '}<a href={D.L(`/kto-snimaet/${slug(n)}/`)}>{short(n)}</a></>) : 'В титрах не указано'}</dd></div></dl>
+  <div class="pass">
     <section><h2>Кому принадлежит {b.name}</h2><dl>{pass.owner.map(([k, v, u]) => <div><dt>{k}</dt><dd>{v} <a class="src" href={u} rel="noopener" target="_blank">{host(u)}</a></dd></div>)}</dl></section>
     {pass.logo.length > 0 && <section><h2>Логотип и стиль {b.name}</h2><dl>{pass.logo.map(([k, v, u]) => <div><dt>{k}</dt><dd>{v} <a class="src" href={u} rel="noopener" target="_blank">{host(u)}</a></dd></div>)}</dl></section>}
-    <section class="promo"><h2>Акции {b.name} сейчас</h2>{promo.length > 0 ? <dl>{promo.map(([k, v, u, d]) => <div><dt>{k}{d && <b>до {dm(d)}</b>}</dt><dd>{v} <a class="src" href={u} rel="noopener" target="_blank">{host(u)}</a></dd></div>)}</dl> : <p>Акций с понятными условиями и датами на {dm(PASS.checked)} мы не нашли.</p>}{pass.season && <p>{pass.season}</p>}<p class="meta">Проверено {dm(PASS.checked)} {PASS.checked.slice(0, 4)} года. <a href="/kalendar-2027/">Все распродажи 2027 года</a></p></section>
-  </div>}
-  {ads.length > 0 && <section class="blk"><div class="blk-h"><h2>{pass ? `Реклама ${b.name}` : t.srcMeta}</h2><a class="more" href={D.L('/vitrina/')}>{t.vitrina} →</a></div>
+  </div>
+  {top.length > 0 && <section class="blk"><div class="blk-h"><h2>{top.length === 3 ? `Топ-3 рекламы ${b.name}` : `Главная реклама ${b.name}`}</h2>{ads.length > 0 && <a class="more" href={D.L('/vitrina/')}>Вся реклама в витрине →</a>}</div>
+    <div class="top3">{top.map((x) => <article><a href={x.href} data-yt={x.yt} data-title={x.yt && x.h}><span class="tc"><img src={x.img} alt="" loading="lazy" width="480" height="300">{x.yt && <span class="play" aria-hidden="true"></span>}</span><b>{x.why}</b><h3>{x.h}</h3></a>{x.by.length > 0 && <p class="meta">Снимали: {x.by.map(short).join(', ')}</p>}</article>)}</div>
+    <p class="meta note">Отбирали по просмотрам на YouTube, похожие ролики не повторяли{top.some((x) => !x.yt) && '. Где роликов мало, добавили рекламу, которая дольше всех в эфире'}. Просмотры могут включать платное продвижение. Проверено {dm(PASS.checked)}.</p></section>}
+  {rest.length > 0 && <details class="rest"><summary>Ещё {pl(rest.length, 'ролик', 'ролика', 'роликов')} {b.name}</summary><ul>{rest.map((i) => <li><a href={D.url(i)}>{i.title}</a></li>)}</ul></details>}
+  {news.length > 0 && <section class="blk"><div class="blk-h"><h2>На Aura Media</h2></div><Feed list={news} carousels={false} /></section>}
+  </>}
+  {!pass && ads.length > 0 && <section class="blk"><div class="blk-h"><h2>{t.srcMeta}</h2><a class="more" href={D.L('/vitrina/')}>{t.vitrina} →</a></div>
     <div class="wall">{ads.slice(0, 15).map((c) => <a class="wc" href={D.L(`/vitrina/${c.id}/`)}><span class="wt">{c.poster && <img src={c.poster} alt="" loading="lazy" width="480" height="600">}<span class={daysOn(c) >= 30 ? 'wd long' : 'wd'}>{c.active ? t.days(daysOn(c)) : t.ended}</span>{c.format === 'video' && <span class="play" aria-hidden="true"></span>}</span><span class="wx"><span class="wh">{headline(c)}</span><span class="wm">{D.fdx(c.start)}</span></span></a>)}</div></section>}
-  {yt.length > 0 && <section class="blk"><div class="blk-h"><h2>YouTube</h2><a class="more" href={D.L('/socseti/')}>{t.socseti} →</a></div>
+  {!pass && yt.length > 0 && <section class="blk"><div class="blk-h"><h2>YouTube</h2><a class="more" href={D.L('/socseti/')}>{t.socseti} →</a></div>
     <div class="wall">{yt.map((x) => <a class="wc" href={`https://www.youtube.com/watch?v=${x.yt}`} data-yt={x.yt} data-title={x.title}><span class="wt"><img src={`https://i.ytimg.com/vi/${x.yt}/hqdefault.jpg`} alt="" loading="lazy" width="480" height="360"><span class="wf yt">YouTube</span><span class="wd">{num(x.views)} {t.viewsShort}</span><span class="play" aria-hidden="true"></span></span><span class="wx"><span class="wh">{x.title}</span><span class="wm">{D.fdx(x.published.slice(0, 10))}</span></span></a>)}</div></section>}
-  {L.length > 0 && <section class="blk"><div class="blk-h"><h2>{lang === 'en' ? 'On Aura Media' : lang === 'uz' ? 'Aura Media’da' : 'На Aura Media'}</h2></div><Feed list={L} carousels={false} /></section>}
+  {!pass && L.length > 0 && <section class="blk"><div class="blk-h"><h2>{lang === 'en' ? 'On Aura Media' : lang === 'uz' ? 'Aura Media’da' : 'На Aura Media'}</h2></div><Feed list={L} carousels={false} /></section>}
   <div class="box blue" style="margin-top:28px"><h3>{t.razborCta}</h3><p>{t.razborCtaP}</p><a class="btn light sm" href={D.L('/razbor/')}>{t.razborBtn}</a></div>
 </Base>
 <style>
-  .pass{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:36px 40px;margin-top:32px}
-  .pass h2{font-size:22px;margin-bottom:14px}.pass dl{margin:0;display:grid;gap:14px}.pass dt{font-weight:600;font-size:14px;display:flex;gap:10px;justify-content:space-between;align-items:baseline}
-  .pass dt b{color:var(--brand);white-space:nowrap;font-weight:600}.pass dd{margin:2px 0 0;color:var(--ink2)}.pass p{color:var(--ink2);margin-top:12px}
-  .src{font-size:12.5px;color:var(--muted);text-decoration:underline;text-underline-offset:2px;white-space:nowrap}.src:hover,.pass .meta a{color:var(--brand)}
+  .key{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px 40px;margin:24px 0 0;padding-bottom:24px;border-bottom:1px solid var(--line)}
+  .key dt{font-size:13px;color:var(--muted)}.key dd{margin:4px 0 0;font-size:20px;font-weight:600;line-height:1.3;text-wrap:balance}.key a:hover{color:var(--brand)}
+  .pass{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:36px 40px;margin-top:32px}
+  .pass h2{font-size:22px;margin-bottom:14px}.pass dl{margin:0;display:grid;gap:14px}.pass dt{font-weight:600;font-size:14px}
+  .pass dd{margin:2px 0 0;color:var(--ink2);max-width:60ch}
+  .src{font-size:12.5px;color:var(--muted);text-decoration:underline;text-underline-offset:2px;white-space:nowrap}.src:hover{color:var(--brand)}
+  .top3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.top3 a{display:grid;gap:8px}
+  .tc{position:relative;display:block;aspect-ratio:16/10;border-radius:14px;overflow:hidden;background:var(--bg2)}.tc img{width:100%;height:100%;object-fit:cover}
+  .top3 b{font-size:14px;color:var(--brand);font-weight:600;margin-top:4px}.top3 h3{font-size:18px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.top3 a:hover h3{color:var(--brand)}
+  .top3 .meta{margin-top:6px}.note{margin-top:18px}
+  .rest{margin-top:22px;border-top:1px solid var(--line);padding-top:16px}.rest summary{cursor:pointer;font-weight:600;color:var(--brand)}.rest ul{margin:12px 0 0;padding-left:18px;display:grid;gap:8px}.rest a:hover{color:var(--brand)}
+  @media(max-width:760px){.top3{grid-template-columns:1fr}}
 </style>
