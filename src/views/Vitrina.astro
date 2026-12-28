@@ -1,4 +1,5 @@
 ---
+import Mini from '../components/Mini.astro';
 // Витрина рекламы: Instagram и Facebook (Meta) + YouTube в одном месте. Первые 48 карточек — в HTML (для поиска),
 // остальное и фильтры — из /vitrina.json. Ролик открывается прямо на сайте.
 import Base from '../layouts/Base.astro'; import { AGENCY } from '../lib/data.js'; import { VITRINA, COUNTS, INDUSTRIES } from '../lib/vitrina.js'; import { ctx } from '../lib/page.js';
@@ -18,6 +19,8 @@ const href = (c) => c.src === 'yt' ? `https://www.youtube.com/watch?v=${c.yt}` :
 const label = (c) => c.src === 'yt' ? 'YouTube' : c.src === 'ig' ? 'Instagram' : (fmtName[c.f] || c.f);
 const I18N = { lang, src: SRC, W: Object.fromEntries(countries.map((c) => [c, D.w(c)])), F: fmtName, T: { onAir: t.onAirFrom, versions: t.versions, button: t.button, ended: t.ended, views: t.viewsShort, published: lang === 'en' ? 'Published' : lang === 'uz' ? 'Chiqqan sana' : 'Опубликован', channel: t.channel, more: t.more, watchMeta: t.watchMeta, watchYt: lang === 'en' ? 'On YouTube' : lang === 'uz' ? 'YouTube’da' : 'На YouTube', watchIg: lang === 'en' ? 'On Instagram' : lang === 'uz' ? 'Instagram’da' : 'В Instagram', likes: lang === 'en' ? 'Likes' : lang === 'uz' ? 'Layklar' : 'Лайки', comments: lang === 'en' ? 'Comments' : lang === 'uz' ? 'Izohlar' : 'Комментарии', account: lang === 'en' ? 'Account' : lang === 'uz' ? 'Akkaunt' : 'Аккаунт', whoMade: t.whoMade, copies: t.copies },
   campBase: D.L('/vitrina/'), openCampaign: t.openCampaign, daysForms: lang === 'ru' ? ['день', 'дня', 'дней'] : lang === 'uz' ? ['kun', 'kun', 'kun'] : ['day', 'days', 'days'], videoBase: D.L('/video/') };
+// еженедельные разборы «Реклама недели» живут здесь, а не на главной
+const weekly = D.ITEMS.filter((i) => i.type === 'article' && /^Реклама недели/.test(i.title_ru || i.title)).slice(0, 4);
 ---
 <Base noreferrer title={NAME} description={SOC ? t.socsetiDesc : t.vitrinaDesc} crumbs={[[t.home, D.L('/')], [NAME, D.L(PATH)]]}>
   <div class="ph"><h1>{SOC ? t.socsetiTitle : t.vitrinaTitle}</h1><p>{SOC ? t.socsetiLead : t.vitrinaLead}</p>
@@ -34,6 +37,7 @@ const I18N = { lang, src: SRC, W: Object.fromEntries(countries.map((c) => [c, D.
       <span class="wx"><span class="wb">{c.b} · {D.w(c.co)}{cp(c)}</span><span class="wh">{c.h}</span></span>
     </a>)}</div>
   <button class="btn sm morebtn" type="button" id="vmore" hidden>{t.more}</button>
+  {!SOC && weekly.length > 0 && <section class="blk"><div class="blk-h"><h2>{{ ru: 'Реклама недели', uz: 'Hafta reklamasi', en: 'Ads of the week' }[lang]}</h2></div><div class="row4">{weekly.map((i) => <Mini i={i} />)}</div></section>}
   <p class="meta" style="margin-top:16px">{SOC ? t.radarNote : t.socialNote}</p>
   <div class="vm" id="vm" hidden role="dialog" aria-modal="true"><div class="vm-in"><button class="lb-x" id="vmx" type="button" aria-label={t.close}>×</button>
     <div class="vm-media" id="vmm"></div>

@@ -11,5 +11,5 @@ const ld = { '@context': 'https://schema.org', '@type': i.kind === 'opinion' ? '
     <figure class="figc"><Cover i={i} eager />{i.image_credit && lang === 'ru' && <figcaption>{i.image_video ? <a href={`/video/${i.image_video}/`}>{i.image_credit}</a> : i.image_credit}</figcaption>}</figure>
     <div class="prose" set:html={D.fixLinks(i.body)} /></div>
     <aside class="side"><div class="box"><h3>{t.readAlso}</h3><div class="list">{rel.map((x) => <a href={D.url(x)}><span class="tagc">{D.tagOf(x)}</span><b>{x.title}</b></a>)}</div></div>
-      <div class="box blue"><h3>{t.costH}</h3><p>{t.costP}</p><a class="btn light sm" href={D.L('/kalkulyator/')}>{t.calc}</a></div></aside></div>
+      <div class="box blue"><h3>{t.costH}</h3><p>{t.costP}</p><a class="btn light sm" href={D.L('/kalkulyator/')}>{t.countCost}</a></div></aside></div>
 </Base>

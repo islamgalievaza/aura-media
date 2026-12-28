@@ -7,6 +7,7 @@ export function ty(s) {
   let t = esc(s);
   t = t.replace(new RegExp(`(^|[\\s(«„"])(${SHORT})\\s+`, 'gi'), (m, a, w) => `${a}${w} `);
   t = t.replace(/\s+(—|–)\s/g, ' $1 ');
+  t = t.replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0');
   t = t.replace(/(\d)\s+(млн|млрд|тыс|сум|%|лет|года?|дней|минут|наград|роликов)/g, '$1 $2');
   t = t.replace(/([A-Za-zА-Яа-яЁё0-9!]+(?:-[A-Za-zА-Яа-яЁё0-9!]+)+)/g, '<span class="nw">$1</span>');
   return t;

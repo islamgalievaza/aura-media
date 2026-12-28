@@ -12,5 +12,5 @@ const ld = { '@context': 'https://schema.org', '@type': 'NewsArticle', headline:
       {(i.brands || []).length > 0 && <div class="chips">{i.brands.map((b) => <a class="pill" href={D.L(`/brendy/${slug(b)}/`)}>{b}</a>)}</div>}
       {(i.sources || []).length > 0 && <p class="src">{t.sources}: {i.sources.map((u, k) => <>{k > 0 && ', '}<a href={u} target="_blank" rel="noopener">{host(u)}</a></>)}</p>}</div></div>
     <aside class="side"><div class="box"><h3>{t.readAlso}</h3><div class="list">{rel.map((x) => <a href={D.url(x)}><span class="tagc">{D.tagOf(x)}</span><b>{x.title}</b></a>)}</div></div>
-      <div class="box blue"><h3>{t.costH}</h3><p>{t.costP}</p><a class="btn light sm" href={D.L('/kalkulyator/')}>{t.calc}</a></div></aside></div>
+      <div class="box blue"><h3>{t.costH}</h3><p>{t.costP}</p><a class="btn light sm" href={D.L('/kalkulyator/')}>{t.countCost}</a></div></aside></div>
 </Base>

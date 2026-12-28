@@ -6,7 +6,7 @@ import '@fontsource/inter-tight/700.css';
 import '@fontsource/fraunces/500-italic.css';
 import '../styles/global.css';
 import { TG, TG_INBOX } from '../lib/data.js'; import ProjectForm from '../components/ProjectForm.astro';
-import { LANGS, LANG_NAMES, L, bare } from '../lib/i18n.js'; import { ctx } from '../lib/page.js';
+import { LANGS, LANG_NAMES, L, bare } from '../lib/i18n.js'; import { ctx } from '../lib/page.js'; import { menu } from '../lib/nav.js';
 import Analytics from '../components/Analytics.astro'; import { seoTitle, seoDesc } from '../lib/seo.js';
 
 interface Props { title: string; description: string; image?: string; type?: string; jsonld?: object; lang?: string; noindex?: boolean; noreferrer?: boolean; current?: string; crumbs?: [string, string][]; langs?: string[]; }
@@ -14,10 +14,12 @@ const { lang, D, t } = ctx(Astro);
 const { title, description: rawDesc, image = '/img/og-aura-media.jpg', type = 'website', jsonld, noindex = false, noreferrer = false, current = '', crumbs, langs = LANGS } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const fullTitle = seoTitle(title, t.tagline); const description = seoDesc(rawDesc, t.tagline);
-const R = D.RUBRICS;
-const NAV = [['/lenta/', t.lenta], ['/kampanii/', R.kampanii.title], ['/video/', t.video], ['/vitrina/', t.vitrina], ...(lang === 'ru' ? [['/kalendar-2027/', 'Календарь 2027']] : []), ['/socseti/', t.socseti], ['/brending/', R.brending.title], ['/digital/', R.digital.title], ['/rynok/', R.rynok.title], ['/festivali/', R.festivali.title], ['/industriya/', R.industriya.title], ['/brendy/', t.brands], ['/lyudi/', t.people], ['/gidy/', t.guides], [lang === 'ru' ? '/ceny/' : '/stati/skolko-stoit-snyat-reklamnyj-rolik/', t.prices], ['/en/production-uzbekistan/', t.production]].map(([h, n]) => [L(lang, h), n]);
+const MENU = menu(lang, D, t);
 const path = Astro.url.pathname;
 const base = bare(path);
+// страны показываем только там, где они фильтруют материалы
+const showCountries = base === '/' || base === '/lenta/' || base.startsWith('/strana/');
+const isOn = (h) => path === h || (h !== L(lang, '/') && path.startsWith(h)) || current === h;
 const isProd = path.startsWith('/en/production-uzbekistan');
 // адреса этой же страницы на других языках (если перевода нет — ведём на главную языка)
 const alt = Object.fromEntries(LANGS.map((l) => [l, isProd ? (l === 'en' ? path : L(l, '/')) : langs.includes(l) ? L(l, base) : L(l, '/')]));
@@ -58,7 +60,7 @@ const ld = crumbs ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList
     <div class="hdr-top">
       <a class="logo" href={L(lang, '/')} aria-label={`Aura Media, ${t.home}`}><img src="/img/aura-word-dark.png" alt="AURA" width="96" height="24"><span>media</span></a>
       <nav class="nav" aria-label={t.rubrics}>
-        {NAV.map(([h, n]) => <a href={h} aria-current={path.startsWith(h) || current === h ? 'page' : undefined}>{n}</a>)}
+        {MENU.map((g) => <details class="mg"><summary aria-current={g.links.some(([h]) => isOn(h)) ? 'true' : undefined}>{g.t}</summary><div class="mp">{g.links.map(([h, n]) => <a href={h} aria-current={isOn(h) ? 'page' : undefined}>{n}</a>)}</div></details>)}
       </nav>
       <div class="tools">
         <nav class="lang" aria-label={t.lang}>{LANGS.map((l) => <a href={alt[l]} hreflang={l} lang={l} aria-current={l === lang ? 'true' : undefined}>{LANG_NAMES[l]}</a>)}</nav>
@@ -66,10 +68,10 @@ const ld = crumbs ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList
         <a class="icon-btn tg" href={TG} target="_blank" rel="noopener">Telegram</a>
       </div>
     </div>
-    <nav class="cbar" aria-label={t.country}>
+    {showCountries && <nav class="cbar" aria-label={t.country}>
       <a class="cbtn" href={L(lang, '/')} aria-pressed={!base.startsWith('/strana/') ? 'true' : 'false'}>{t.allCountries}</a>
       {D.liveCountries.map(([s, n]) => <a class="cbtn" href={L(lang, `/strana/${s}/`)} aria-pressed={base.startsWith(`/strana/${s}/`) ? 'true' : 'false'}>{D.w(n)}</a>)}
-    </nav>
+    </nav>}
   </div>
 </header>
 <main class="wrap">
@@ -80,9 +82,8 @@ const ld = crumbs ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList
   <div class="wrap">
     <div class="ft">
       <div style="display:grid;gap:14px;align-content:start"><a class="logo" href={L(lang, '/')}><img src="/img/aura-word-light.png" alt="AURA" width="100" height="25"><span>media</span></a><p style="font-size:14px;max-width:38ch">{t.taglineFull}</p></div>
-      <div><h4>{t.rubrics}</h4><a href={L(lang, '/kampanii/')}>{R.kampanii.title}</a><a href={L(lang, '/video/')}>{t.video}</a><a href={L(lang, '/vitrina/')}>{t.vitrina}</a><a href={L(lang, '/socseti/')}>{t.socseti}</a><a href={L(lang, '/brending/')}>{R.brending.title}</a><a href={L(lang, '/rynok/')}>{R.rynok.title}</a><a href={L(lang, '/festivali/')}>{R.festivali.title}</a><a href={L(lang, '/mnenie/')}>{R.mnenie.title}</a></div>
-      <div><h4>{t.directory}</h4><a href={L(lang, '/brendy/')}>{t.brands}</a><a href={L(lang, '/lyudi/')}>{t.people}</a><a href={L(lang, '/kto-snimaet/')}>{t.makers}</a><a href={L(lang, lang === 'ru' ? '/ceny/' : '/stati/skolko-stoit-snyat-reklamnyj-rolik/')}>{t.pricesLong}</a><a href={L(lang, '/kalkulyator/')}>{t.calc}</a>{lang === 'ru' && <a href="/kalendar-2027/">Календарь 2027</a>}<a href="/en/production-uzbekistan/">Production in Uzbekistan</a></div>
-      <div><h4>Aura Media</h4><a href={L(lang, '/o-redakcii/')}>{t.about}</a><a href={L(lang, '/proekt/')} data-project="footer">{t.pf.link}</a><a href={L(lang, '/razbor/')}>{t.razborTitle}</a><a href={L(lang, '/aura-agency/')}>{t.cases}</a><a href={TG_INBOX} target="_blank" rel="noopener">{t.send}</a></div>
+      {MENU.map((g) => <div><h4>{g.t}</h4>{g.links.map(([h, n]) => <a href={h}>{n}</a>)}</div>)}
+      <div><h4>Aura Media</h4><a href={L(lang, '/o-redakcii/')}>{t.about}</a><a href={L(lang, '/proekt/')} data-project="footer">{t.pf.link}</a><a href={L(lang, '/aura-agency/')}>{t.cases}</a><a href={TG_INBOX} target="_blank" rel="noopener">{t.send}</a></div>
     </div>
     <div class="legal"><span>{t.legal1}</span><span>{t.legal2} · <a href="/privacy/">Privacy</a></span></div>
   </div>
@@ -111,7 +112,7 @@ const ld = crumbs ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList
     lb.addEventListener('click', (e) => { if (e.target === lb) close(); });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !lb.hidden) close(); });
   })();
-  // бесконечная лента: следующие куски берутся с /f/<лента>/<n>/ по кнопке и автоматически при прокрутке
+  // следующие материалы берутся с /f/<лента>/<n>/ только по кнопке «Показать ещё», страница сама не растёт
   document.querySelectorAll('.morebtn[data-feed-src]').forEach((btn) => {
     const feed = btn.previousElementSibling; let busy = false;
     const more = async () => {
@@ -125,8 +126,11 @@ const ld = crumbs ? { '@context': 'https://schema.org', '@type': 'BreadcrumbList
       } catch (e) {} finally { busy = false; }
     };
     btn.addEventListener('click', more);
-    new IntersectionObserver((es) => { if (es[0].isIntersecting) more(); }, { rootMargin: '800px' }).observe(btn);
   });
+  // меню: открыта одна группа, закрывается по клику мимо и по Escape
+  const mgs = [...document.querySelectorAll('.mg')];
+  document.addEventListener('click', (e) => mgs.forEach((m) => { if (!m.contains(e.target)) m.open = false; }));
+  document.addEventListener('keydown', (e) => { if (e.key !== 'Escape') return; const m = mgs.find((x) => x.open); if (m) { m.open = false; m.querySelector('summary').focus(); } });
   // вкладки «Свежее / Выбор редакции»
   document.querySelectorAll('.tabs').forEach((tabs) => tabs.addEventListener('click', (e) => {
     const b = e.target.closest('[data-t]'); if (!b) return;
