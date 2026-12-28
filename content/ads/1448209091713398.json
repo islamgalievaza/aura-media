@@ -14,11 +14,13 @@
   "1100491349691286",
   "1181301337809010",
   "1194340146467773",
-  "1671860061315171"
+  "1264194752968206",
+  "1671860061315171",
+  "2388977218610272"
  ],
- "versions": 4,
+ "versions": 2,
  "start": "2026-12-08",
- "last_seen": "2026-12-23",
+ "last_seen": "2026-12-28",
  "active": true,
  "platforms": [
   "INSTAGRAM"
@@ -30,6 +32,6 @@
  "cta": "Узнать больше",
  "video_src": null,
  "video_exp": null,
- "link_domain": "tele2.kz",
+ "link_domain": "instagram.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1448209091713398.webp"
 }

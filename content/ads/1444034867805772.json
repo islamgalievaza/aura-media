@@ -1,0 +1,31 @@
+{
+ "id": "1444034867805772",
+ "brand": "Freedom",
+ "page_id": "1045440548655379",
+ "country": "Казахстан",
+ "instagram": null,
+ "first_seen": "2026-12-28",
+ "analysis": null,
+ "ads": [
+  "2316488558917244"
+ ],
+ "versions": 1,
+ "start": "2026-12-28",
+ "last_seen": "2026-12-28",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "MESSENGER"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "💰 Доход до 1 000 000 ₸\n💸 Выплаты каждый день\n🕒 Гибкий график — работай, когда удобно\n✅ С 18 лет\nНапиши нам в WhatsApp!",
+ "title": "Напишите нам",
+ "cta": "Отправить сообщение в WhatsApp",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "api.whatsapp.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1444034867805772.webp"
+}
