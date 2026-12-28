@@ -901,5 +901,47 @@
   "kind": "brand",
   "brand": "Eldik Bank",
   "country": "Кыргызстан"
+ },
+ {
+  "name": "olcha",
+  "id": "UCQteJAhIQLsAGbt-kB35LOw",
+  "kind": "brand",
+  "brand": "Olcha",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Biznesni Rivojlantirish Banki",
+  "id": "UCMVPj6cMPLktJ9yw6ZWBONg",
+  "kind": "brand",
+  "brand": "BRB",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "Agrobank",
+  "id": "UCfcKd5Ixx1800abABlBIQBg",
+  "kind": "brand",
+  "brand": "Agrobank",
+  "country": "Узбекистан"
+ },
+ {
+  "name": "EVRIKA",
+  "id": "UCWagl_Sz3tU3IshjsXnhtlQ",
+  "kind": "brand",
+  "brand": "Evrika",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Hyundai Auto Kazakhstan",
+  "id": "UC9YO09L6LRJhd9vYgJDoLmw",
+  "kind": "brand",
+  "brand": "Hyundai",
+  "country": "Казахстан"
+ },
+ {
+  "name": "Subaru Kazakhstan",
+  "id": "UCb7n97wTrzZGBxSBVIVJJfw",
+  "kind": "brand",
+  "brand": "Subaru",
+  "country": "Казахстан"
  }
 ]
