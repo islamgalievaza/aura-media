@@ -240,7 +240,25 @@ function duoImage(src, pos, color) {
   return 'data:image/png;base64,' + new Resvg(svg, { fitTo: { mode: 'width', value: W } }).render().asPng().toString('base64');
 }
 const LOGO_W = 'data:image/png;base64,' + new Resvg(fs.readFileSync(path.join(root, 'social/brand/aura-media-white.svg'), 'utf8'), { fitTo: { mode: 'width', value: 600 } }).render().asPng().toString('base64');
+// "side": "кадр.jpg" — обложка Telegram к материалам сайта (tools/tg_sync.py, 28.12.2026): слева чистое поле с заголовком, справа кадр на всю высоту
+// шириной "sideW"; "side": "" — без кадра, только заголовок. Слово в *звёздочках* — красно-оранжевым.
+function sideSlide(s) {
+  const L = Math.round(W * 0.055), sw = s.side ? (s.sideW || 440) : 0, maxW = W - sw - 2 * L;
+  const words = String(s.title || '').split(/\s+/).filter(Boolean); let on = false;
+  const len = words.join(' ').replace(/\*/g, '').length, longest = Math.max(...words.map((w) => w.replace(/\*/g, '').length));
+  const max = s.side ? 104 : 140;
+  const px = Math.max(46, Math.min(max, Math.floor(maxW / (longest * 0.6)), Math.floor(maxW * (s.side ? 3.6 : 3) / (len * 0.6))));
+  const kids = words.map((w) => { if (w.startsWith('*')) on = true; const c = on ? '#ff6a3d' : '#ffffff'; if (/\*[.,:!?]?$/.test(w) && w.length > 1) on = false; return h('div', { color: c }, w.replace(/\*/g, '')); });
+  const lw = 150;
+  return h('div', { width: W, height: H, position: 'relative', background: '#111418', fontFamily: 'ITL, ITC', color: '#fff' },
+    ...(s.side ? [{ type: 'img', props: { src: img64(path.resolve(base, s.side)), width: sw, height: H, style: { position: 'absolute', right: 0, top: 0, width: sw, height: H, objectFit: 'cover' } } }] : []),
+    { type: 'img', props: { src: LOGO_W, width: lw, height: Math.round(lw * 272 / 596), style: { position: 'absolute', left: L - 10, top: 52 } } },
+    h('div', { position: 'absolute', left: L, width: maxW, bottom: 64, flexDirection: 'column', gap: 22 },
+      h('div', { fontSize: 32, fontWeight: 600, color: 'rgba(255,255,255,0.72)' }, s.rubric || ''),
+      h('div', { flexWrap: 'wrap', columnGap: Math.round(px * 0.24), fontSize: px, fontWeight: 800, lineHeight: 1.0, letterSpacing: -px * 0.03 }, ...kids)));
+}
 function duoSlide(s) {
+  if (s.side !== undefined) return sideSlide(s);
   const plain = !!s.plain, sh = plain ? '0,0,0' : '0,26,77';
   const L = Math.round(W * (LAND ? 0.05 : 0.07));
   const maxW = LAND ? Math.round(W * 0.62) : W - 2 * L;

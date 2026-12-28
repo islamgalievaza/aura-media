@@ -174,10 +174,12 @@ async function notifyOthers(except: string, text: string) {
 // 16–17.12.2026 Азамат: «только статьи, никаких рилсов и шортс, больше не делай ролики вообще».
 // Настройка only_articles = "on": бот выкладывает только kind "article" (сайт). Ролики, Telegram, Instagram, Threads —
 // отклоняются здесь, кто бы их ни прислал (облако, Mac Диёры, «Ролик дня»). Вернуть: only_articles = "off".
+// Исключение (Диера 28.12.2026): посты канала о материалах сайта, id tg-site-… (tools/tg_sync.py). Ролики и остальное — по-прежнему стоп.
+const isSitePost = (d: any) => d.kind === "telegram" && /^tg-site-/.test(String(d.id));
 const onlyArticles = async () => (await setting("only_articles")) === "on";
 async function approve(d: any, chat: string | number): Promise<string> {
   if (d.status === "published") return "Уже опубликовано";
-  if (d.kind !== "article" && await onlyArticles()) {
+  if (d.kind !== "article" && !isSitePost(d) && await onlyArticles()) {
     await sql`update aura.drafts set status = 'rejected', updated_at = now() where id = ${d.id}`;
     await sql`update aura.settings set value = '' where key = ${"due:" + d.id}`;
     return "Не выложено: у Aura сейчас только статьи на сайт (решение Азамата 17.12)";

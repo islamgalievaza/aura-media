@@ -1,0 +1,40 @@
+# Telegram-канал следом за сайтом (Диера 28.12.2026): после каждой выкладки сайта один новый материал уходит постом в канал.
+# Публикует бот @auramedia_press_bot; редакторам приходит превью с кнопкой «⛔ Не выкладывать». Компьютер не нужен.
+# Темп и часы — в tools/tg_sync.py, правила текста — social/tg/ПРАВИЛА.md.
+name: Пост в Telegram
+on:
+  workflow_run:
+    workflows: ["Выкладка сайта"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: telegram
+  cancel-in-progress: false
+jobs:
+  post:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Следующий пост
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+          python3 -I tools/tg_sync.py next
+      - name: Отдать боту
+        run: |
+          git add social/queue social/tg
+          git diff --cached --quiet && exit 0
+          python3 tools/check_covers.py $(git diff --cached --name-only -- 'social/queue/*.json')
+          git config user.name aura-media-bot
+          git config user.email aura-media-bot@users.noreply.github.com
+          git commit -qm "Telegram: пост о материале сайта"
+          git pull --rebase -q && git push -q
+          sleep 30
+          curl -sf -X POST "https://zsdtutbqiyrzwrzhqlql.supabase.co/functions/v1/aura-review?api=sync"
