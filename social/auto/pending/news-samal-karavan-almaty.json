@@ -1,0 +1,43 @@
+{
+ "path": "content/novosti/samal-novogodniy-karavan-almaty-2026.json",
+ "content": {
+  "title": "Бренд воды Samal запустил в Алматы новогодний караван: 18 машин можно отслеживать на онлайн-карте",
+  "dek": "Колонна ездит по городу до 30 декабря. На сайте samal.live видно маршрут и расписание остановок, туда же можно загрузить свои фото и видео.",
+  "rubric": "Кампании",
+  "tags": [
+   "Новый год",
+   "событийный маркетинг",
+   "FMCG",
+   "digital"
+  ],
+  "brands": [
+   "Samal"
+  ],
+  "country": "Казахстан",
+  "date": "2026-12-28",
+  "sources": [
+   "https://the-steppe.com/novosti/samal-zapustil-v-almaty-karavan-s-dedom-morozom-kak-ego-pojmat",
+   "https://inbusiness.kz/ru/last/samal-darit-almaty-novogodnee-chudo-prazdnichnyj-karavan-tysyachi-ognej-i-1-000-podarkov",
+   "https://tribune.kz/vremya-chudes-i-kreativa-kak-brendy-v-kazahstane-sozdayut-prazdnichnoe-nastroenie/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "samal-novogodniy-karavan-almaty-2026",
+   "content": {
+    "title": "Samal suv brendi Olmaotada yangi yil karvonini yoʻlga chiqardi: 18 ta mashinani onlayn xaritada kuzatish mumkin",
+    "dek": "Karvon shahar boʻylab 30-dekabrgacha yuradi. samal.live saytida marshrut va toʻxtash jadvali koʻrinadi, u yerga oʻz foto va videolaringizni ham yuklash mumkin."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "samal-novogodniy-karavan-almaty-2026",
+   "content": {
+    "title": "Water brand Samal launches a New Year caravan in Almaty, with 18 vehicles trackable on an online map",
+    "dek": "The convoy is touring the city until 30 December. The samal.live website shows the route and stop schedule and lets people upload their own photos and videos."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу, обложка — tools/make_covers.py, затем tools/images.py"
+}

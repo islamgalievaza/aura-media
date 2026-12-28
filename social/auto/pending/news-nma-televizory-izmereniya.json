@@ -1,0 +1,39 @@
+{
+ "path": "content/novosti/nma-itogi-2026-televizory-smart-tv-teleizmereniya-kazahstan.json",
+ "content": {
+  "title": "Smart TV есть в 75% семей Казахстана, а выборку телеизмерений хотят увеличить в десять раз",
+  "dek": "Национальная медиа ассоциация подвела итоги года: люди смотрят телевизор в среднем 169 минут в день, а к данным пиплметров планируют добавить данные операторов.",
+  "rubric": "Рынок",
+  "tags": [
+   "телевидение",
+   "медиаизмерения",
+   "исследование",
+   "Smart TV"
+  ],
+  "brands": [],
+  "country": "Казахстан",
+  "date": "2026-12-28",
+  "sources": [
+   "https://tribune.kz/bolshe-televizorov-tochnee-izmereniya-itogi-goda-dlya-teleindustrii-kazahstana/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "nma-itogi-2026-televizory-smart-tv-teleizmereniya-kazahstan",
+   "content": {
+    "title": "Qozogʻiston oilalarining 75 foizida Smart TV bor, teleoʻlchovlar tanlanmasini esa oʻn baravar kengaytirmoqchi",
+    "dek": "Milliy media assotsiatsiya yil yakunlarini eʼlon qildi: odamlar kuniga oʻrtacha 169 daqiqa televizor koʻradi, piplmetr maʼlumotlariga operatorlar maʼlumotlarini qoʻshish rejalashtirilmoqda."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "nma-itogi-2026-televizory-smart-tv-teleizmereniya-kazahstan",
+   "content": {
+    "title": "75% of households in Kazakhstan now have a Smart TV, and the TV measurement sample could grow tenfold",
+    "dek": "The National Media Association has summed up the year: people watch TV for an average of 169 minutes a day, and operator data may be added to peoplemeter data."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу, обложка — tools/make_covers.py, затем tools/images.py"
+}
