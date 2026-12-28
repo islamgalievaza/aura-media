@@ -1,0 +1,32 @@
+---
+title: "Ad of the week: 34 December at Mediapark, Magnum’s “Ayaz Ata Post” and free delivery from Kaspi.kz"
+dek: "What brands in Uzbekistan, Kazakhstan and Kyrgyzstan launched between 19 and 25 December 2026, based on YouTube and the Meta Ad Library."
+word: "Ad<br><i>of the week</i>"
+query: "advertising of the week uzbekistan kazakhstan"
+---
+<p>A roundup for 19–25 December 2026, the last full week before New Year. We took the most-watched videos on brands’ YouTube channels and the campaigns that started in the Meta Ad Library during these days. Roughly one in four new campaigns mentions the holiday, and many offers already run into January.</p>
+<h2>The week’s highlights</h2>
+<ul>
+<li><b>Kaspi.kz — free delivery to Kaspi Postomat.</b> Until 31 January delivery is free for any order value, even below 5,000 tenge. This is the most-watched video of the week on brand channels: the Russian version has about 841 thousand views, the Kazakh one about 805 thousand. The same offer runs on Instagram and Facebook. <a href="https://www.youtube.com/watch?v=JEX5lLrxKgA">Watch on YouTube</a>, <a href="/en/vitrina/1870960204146936/">the ad in the showcase</a>.</li>
+<li><b>Magnum — “Payda” and “Ayaz Ata Post”.</b> The new edition of “Payda” (“Value”) promises discounts of up to 60% from 24 December to 6 January: hands in yellow gloves show off purchases above a trolley. About 293 thousand views. Alongside it, the chain put Ayaz Ata (Father Frost) postboxes in its stores: post a letter, film a Reel about it with the “magnum_2027” jingle and tag the store. The reward is 30 gift sets. <a href="/en/video/magnum-magnum-payda-skidki-do-60-na-prazdniki-zcso/">Watch the video</a>, <a href="/en/vitrina/1119300824454753/">the “Post” in the showcase</a>.</li>
+<li><b>Mediapark — “December has 34 days”.</b> The Uzbek electronics chain “added” three days to December: discounts of up to 60% run from 21 December to 3 January. The whole offer period fits into one calendar joke. <a href="/en/vitrina/1829784461618429/">Open in the showcase</a>.</li>
+<li><b>Beeline Kazakhstan — “Starlink Family” plans.</b> 22 new campaigns in a week. The family plan comes with a Yandex Station Lite 2 or a smartphone for 10 tenge, and plan prices are promised to stay unchanged for two years. The holiday headline: “Alice, turn on the holiday!”. <a href="/en/vitrina/1759640262387136/">Speaker for 10 tenge</a>, <a href="/en/vitrina/1487013600246629/">smartphone for 10 tenge</a>.</li>
+<li><b>Yandex Go in Uzbekistan — the holiday from childhood.</b> Konsta, Charos, A’zam and Jamshidxon recall why they loved New Year. With the Tosh café they cooked dishes from family recipes, and with Lyogkoye Retro they turned Olivier salad and dressed herring into sweaters, scarves and mittens. <a href="/en/vitrina/1699281698216050/">Open in the showcase</a>.</li>
+</ul>
+<h2>By country</h2>
+<p><b>Uzbekistan.</b> The most new Meta campaigns came from Alif (18): tyres, wheels, car batteries and radar detectors, many of them with instalments for up to 24 months. Next are Korzinka (12) and Texnomart (10). Korzinka reminds shoppers that its draw for seven cars and more than 100,000 other prizes ends on 31 December. <a href="/en/vitrina/1377106264440389/">Korzinka in the showcase</a>. On YouTube, Asakabank and Uzcard launched the “Aylantir!” promotion with a red drum on the snow, while in the Murad Buildings video children drop letters with kind wishes into a “magic post”. <a href="/en/video/asakabank-asakabank-i-uzcard-krutite-baraban-i-vyi-2t3k/">Asakabank and Uzcard</a>, <a href="/en/video/murad-buildings-murad-buildings-yaxshilik-tilang-hyqi/">Murad Buildings</a>.</p>
+<p><b>Kazakhstan.</b> On Meta, Freedom (23 new campaigns) and Beeline (22) are ahead. Freedom promotes electronics in its SuperApp with holiday promo codes, including a “Secret Santa” with vivo. <a href="/en/vitrina/4557887801115929/">Open in the showcase</a>. Airlines are inviting people somewhere warm: Air Astana is opening a direct flight from Almaty to Langkawi, and FlyArystan offers New Year discounts on international flights bought by 5 January. <a href="/en/vitrina/4657735347842111/">Air Astana</a>, <a href="/en/vitrina/1166874286133782/">FlyArystan</a>. In its Halyk Fresh video, Halyk Market puts together a New Year table for 30,000 tenge. <a href="/en/video/halyk-market-halyk-fresh-novogodniy-dastarhan-na-3-lemk/">Watch the video</a>.</p>
+<p><b>Kyrgyzstan.</b> 45 new campaigns. Of these, 35 belong to Optima Bank, the most in this roundup: an online loan in Optima24 and the “Payda!” instalment plan, shown through a pair of shoes for the New Year office party. <a href="/en/vitrina/1900200404624602/">Open in the showcase</a>. Another 10 come from Beeline: roaming and Setanta Sports on Ukmush TV for 220 soms a month. <a href="/en/video/beeline-kyrgyzstan-setanta-sports-teper-v-ukmush-t-wfth/">Watch the video</a>.</p>
+<h2>What keeps repeating</h2>
+<p>Offers run past 31 December: Mediapark until 3 January, FlyArystan until the 5th, Magnum until the 6th, Kaspi.kz until the end of the month. The second shared theme is letters and post: the Ayaz Ata postbox at Magnum and the “magic post” at Murad Buildings. The third is prize draws for everyday purchases: cars at Korzinka, an iPhone at ForteBank and Halyk Bank, cash prizes at Asakabank and Uzcard. Instalments are still put up front: “0–0–24” at Kaspi.kz and ForteBank, up to 24 months at Alif and Texnomart, 3 or 6 payments at Optima Bank.</p>
+<h2>The week in numbers</h2>
+<ul>
+<li>The showcase holds 244 campaigns that started from 19 December: Kazakhstan — 113, Uzbekistan — 85, Kyrgyzstan — 45, Tajikistan — 1.</li>
+<li>Formats: 114 carousels, 69 videos, 61 images.</li>
+<li>The most new campaigns came from Optima Bank (35), Freedom (23) and Beeline Kazakhstan (22). The most common button is “Learn more” (96).</li>
+<li>65 of the 244 campaigns mention New Year or the holidays.</li>
+<li>The most campaigns running as of 25 December belong to Freedom (378), TBC Bank Uzbekistan (349) and Payme (301).</li>
+<li>Brands’ YouTube channels released 188 videos during the week. The most-watched is the Kaspi.kz free delivery video, about 841 thousand views.</li>
+</ul>
+<p>Data: Meta Ad Library measured on 25 December 2026, YouTube views on 28 December. Campaigns are counted by start date; those from the last few days, including 25 December, appear in the library with a delay and are not included here.</p>
+<p>Want us to review your advertising? <a href="/en/razbor/">Leave a request</a>.</p>
