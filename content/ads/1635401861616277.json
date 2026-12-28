@@ -5,7 +5,11 @@
  "country": "Таджикистан",
  "instagram": "@alifbank.tj",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif в Таджикистане на двух языках рекламирует переводы без комиссии по Mastercard: в Узбекистан, Казахстан, Грузию, ОАЭ, Великобританию и ещё 190+ стран. Приём — перечислить конкретные направления, куда чаще всего отправляют деньги. Наблюдение: объявление рассчитано на семьи трудовых мигрантов и тех, кто регулярно переводит деньги за рубеж.",
+  "uz": "Alif Tojikistonda ikki tilda Mastercard orqali komissiyasiz oʻtkazmalarni reklama qilmoqda: Oʻzbekiston, Qozogʻiston, Gruziya, BAA, Buyuk Britaniya va yana 190 dan ortiq mamlakatga. Usul — pul eng koʻp yuboriladigan aniq yoʻnalishlarni sanab oʻtish. Kuzatuv: eʼlon mehnat muhojirlari oilalari va chet elga muntazam pul oʻtkazadiganlarga moʻljallangan.",
+  "en": "In Tajikistan, Alif advertises commission-free Mastercard transfers in two languages: to Uzbekistan, Kazakhstan, Georgia, the UAE, the UK and 190+ countries. The device lists the specific destinations people send money to most. Observation: the ad targets labour migrants’ families and people who regularly send money abroad."
+ },
  "ads": [
   "2586651505172705"
  ],

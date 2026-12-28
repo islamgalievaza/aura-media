@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-24",
- "analysis": null,
+ "analysis": {
+  "ru": "Technodom на двух языках: с 11 по 31 декабря — скидка до 15% на мелкую бытовую технику (чайники, утюги, фены, мультиварки) при покупке от 30 000 ₸, на сайте и в магазинах. Заголовок — «Прокачай свою МБТ». Наблюдение: категория недорогой техники — типичный новогодний подарок, а порог покупки подталкивает взять сразу несколько вещей.",
+  "uz": "Technodom ikki tilda: 11–31-dekabr kunlari 30 000 ₸ dan boshlab xarid qilinganda mayda maishiy texnikaga (choynaklar, dazmollar, fenlar, multivarkalar) 15% gacha chegirma, saytda va doʻkonlarda. Sarlavha — «Прокачай свою МБТ» («MBTʼingizni kuchaytiring»). Kuzatuv: arzon texnika toifasi — odatiy yangi yil sovgʻasi, xarid chegarasi esa bir nechta narsani birdaniga olishga undaydi.",
+  "en": "Technodom, in two languages: from 11 to 31 December, up to 15% off small home appliances (kettles, irons, hair dryers, multicookers) on purchases from 30,000 ₸, online and in stores. The headline is “Level up your small appliances”. Observation: inexpensive appliances are a typical New Year gift, and the purchase threshold nudges shoppers to buy several items at once."
+ },
  "ads": [
   "1640468664050566"
  ],

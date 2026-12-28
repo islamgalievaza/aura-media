@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@clickuz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Click рекламирует оплату интернета: «Все провайдеры в одном приложении. Оплачивайте интернет в Click SuperApp», кнопка — установка из Google Play. Приём — одна бытовая задача вместо списка функций суперапа. Наблюдение: долгоживущее объявление (с середины октября) работает на установки приложения через самый частый регулярный платёж.",
+  "uz": "Click internet uchun toʻlovni reklama qilmoqda: «Barcha provayderlar bitta ilovada. Internetni Click SuperAppʼda toʻlang», tugma — Google Playʼdan oʻrnatish. Usul — superilova funksiyalari roʻyxati oʻrniga bitta maishiy vazifa. Kuzatuv: uzoq muddatli eʼlon (oktyabr oʻrtasidan beri) eng koʻp uchraydigan muntazam toʻlov orqali ilovani oʻrnatishga ishlaydi.",
+  "en": "Click advertises internet bill payment: “All providers in one app. Pay for internet in Click SuperApp”, with a Google Play install button. The device is one everyday task instead of a list of super-app features. Observation: running since mid-October, the ad drives installs through the most frequent recurring payment."
+ },
  "ads": [
   "2888650794853252"
  ],

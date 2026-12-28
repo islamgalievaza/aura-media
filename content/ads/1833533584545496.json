@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Magnum зовёт за скидками на двух языках: «Новая неделя — новые скидки!», с 24 декабря по 6 января — товары со скидкой до 60%; в карусели — конкретные продукты, например докторская колбаса «Папа может». Кнопка ведёт в приложение в Google Play. Наблюдение: период акции захватывает и Новый год, и первую неделю января, когда покупатели особенно считают деньги.",
+  "uz": "Magnum ikki tilda chegirmalarga chaqiradi: «Yangi hafta — yangi chegirmalar!», 24-dekabrdan 6-yanvargacha — 60% gacha chegirmali mahsulotlar; karuselda — aniq mahsulotlar, masalan «Папа может» doktor kolbasasi. Tugma Google Playʼdagi ilovaga olib boradi. Kuzatuv: aksiya davri ham Yangi yilni, ham xaridorlar pulni ayniqsa hisoblaydigan yanvarning birinchi haftasini qamrab oladi.",
+  "en": "Magnum calls shoppers to discounts in two languages: “New week, new discounts!”, with up to 60% off from 24 December to 6 January; the carousel shows specific products, such as “Papa Mozhet” doctor’s sausage. The button leads to the app on Google Play. Observation: the promotion covers both New Year and the first week of January, when shoppers count their money most carefully."
+ },
  "ads": [
   "1833533584545496"
  ],

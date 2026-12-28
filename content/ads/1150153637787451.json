@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Kazakhstan продвигает спутниковую связь: «Не ловит сеть? Оставайтесь на связи с первой космической мобильной связью Starlink от Beeline», кнопка — «Использовать приложение». Приём — начать с боли (нет сигнала) и ответить технологической новинкой. Наблюдение: объявление рассчитано на тех, кто ездит по трассам и в отдалённые районы большой страны, где обычной сети нет.",
+  "uz": "Beeline Kazakhstan sunʼiy yoʻldosh aloqasini targʻib qilmoqda: «Tarmoq tutmayaptimi? Beelineʼdan birinchi kosmik mobil aloqa Starlink bilan aloqada qoling», tugma — «Ilovadan foydalanish». Usul — ogʻriqdan (signal yoʻq) boshlab, texnologik yangilik bilan javob berish. Kuzatuv: eʼlon katta mamlakatning oddiy tarmoq yoʻq trassalari va chekka hududlariga qatnaydiganlarga moʻljallangan.",
+  "en": "Beeline Kazakhstan promotes satellite connectivity: “No signal? Stay connected with Starlink from Beeline, the first space-based mobile service”, with a “Use app” button. The device starts with a pain point (no signal) and answers it with a tech novelty. Observation: the ad targets people travelling highways and remote areas of a large country where there is no regular network."
+ },
  "ads": [
   "1150153637787451"
  ],

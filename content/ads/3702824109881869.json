@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-24",
- "analysis": null,
+ "analysis": {
+  "ru": "Kapitalbank в видео на узбекском разыгрывает бытовую сцену: «Мясо выбрано. Хорошее ли? Проверим за дастарханом», а дальше — «в выборе способа оплаты наш герой точно не ошибся — Kapitalbank Apple Pay». Приём — встроить оплату в предпраздничный поход за продуктами, где сомнение вызывает товар, а не платёж. Наблюдение: банк, похоже, хочет закрепить Apple Pay как привычку на ежедневных покупках, а не только в поездках.",
+  "uz": "Kapitalbank oʻzbek tilidagi videoda maishiy sahna oʻynaydi: «Goʻsht tanlandi. Yaxshimikan? Dasturxon atrofida tekshirib koʻramiz», keyin esa — «Toʻlov usulini tanlashda esa qahramonimiz adashmagani aniq — Kapitalbank Apple Pay». Usul — toʻlovni bayram oldi oziq-ovqat xaridiga joylash, bunda shubhani toʻlov emas, mahsulot uygʻotadi. Kuzatuv: bank Apple Payʼni faqat safarlarda emas, kundalik xaridlarda odatga aylantirmoqchiga oʻxshaydi.",
+  "en": "In an Uzbek-language video Kapitalbank stages an everyday scene: “The meat is chosen. Is it good? We’ll check at the dastarkhan”, followed by “but our hero certainly didn’t go wrong choosing how to pay — Kapitalbank Apple Pay”. The device places payment inside a pre-holiday grocery run, where the doubt is about the product, not the payment. Observation: the bank seems to want Apple Pay to become a habit for everyday purchases, not just travel."
+ },
  "ads": [
   "1296222236787169",
   "2141264363169416"

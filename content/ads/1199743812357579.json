@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Uzum Tezkor набирает курьеров на узбекском: гарантированные 2 500 000 сумов в неделю за 100 заказов, работа на мопеде с правами категории A, а если мопеда нет — его можно купить через партнёров со 100% компенсацией; плюс регулярные выплаты, бесплатная форма и термосумка. Кнопка ведёт на анкету. Наблюдение: это реклама найма, а не сервиса — платформа решает проблему нехватки курьеров, снимая главный барьер, покупку транспорта.",
+  "uz": "Uzum Tezkor oʻzbek tilida kuryerlar yollamoqda: 100 ta buyurtma uchun haftasiga kafolatlangan 2 500 000 soʻm, A toifali guvohnoma bilan mopedda ishlash, moped boʻlmasa — hamkorlar orqali 100% kompensatsiya bilan sotib olish mumkin; shuningdek doimiy toʻlovlar, bepul forma va termosumka. Tugma anketaga olib boradi. Kuzatuv: bu xizmat emas, yollash reklamasi — platforma asosiy toʻsiqni, transport sotib olishni olib tashlab, kuryer yetishmasligi muammosini hal qilmoqda.",
+  "en": "Uzum Tezkor is recruiting couriers in Uzbek: a guaranteed 2,500,000 som a week for 100 orders, work on a moped with a category A licence, and if you have no moped you can buy one through partners with 100% compensation; plus regular payouts, a free uniform and thermal bag. The button leads to an application form. Observation: this is a hiring ad, not a service ad — the platform tackles its courier shortage by removing the main barrier, buying a vehicle."
+ },
  "ads": [
   "28678696535130668"
  ],

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "EVOS на двух языках анонсирует открытие в Ангрене: «Ангрен, мы добрались и до вас!», скоро там появится место «для вкусных встреч и тёплых моментов», призыв следить за новостями и не пропустить праздничное открытие. Приём — обращение к городу по имени и интрига вместо даты. Наблюдение: сеть разогревает аудиторию заранее, ещё до запуска, и проверяет интерес в новом регионе.",
+  "uz": "EVOS ikki tilda Angrenda ochilishini eʼlon qilmoqda: «ANGREN, BIZ SIZGACHA YETIB KELDIK!», tez orada u yerda «mazali uchrashuvlar va iliq onlar» uchun makon paydo boʻladi, yangiliklarni kuzatish va bayramona ochilishni oʻtkazib yubormaslikka chaqiriq. Usul — shaharga nomi bilan murojaat va sana oʻrniga intriga. Kuzatuv: tarmoq auditoriyani ishga tushirishdan oldin qizdirmoqda va yangi hududdagi qiziqishni tekshirmoqda.",
+  "en": "EVOS announces an opening in Angren in two languages: “Angren, we’ve made it to you too!”, soon there will be a place “for tasty get-togethers and warm moments”, with a call to follow the news and not miss the festive opening. The device addresses the city by name and builds intrigue instead of giving a date. Observation: the chain warms up its audience ahead of launch and tests interest in a new region."
+ },
  "ads": [
   "2363972944390143"
  ],

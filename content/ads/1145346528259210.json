@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Объявление со страницы Arbuz.kz продвигает Freedom Продукты: доставка продуктов на дом, кешбэк до 25%, более 10 000 товаров — овощи, фрукты, молочка, мясо и всё для дома, заказ в Freedom SuperApp. Ссылка ведёт на freedom-grocery.kz. Наблюдение: судя по тексту, доставка продуктов теперь продаётся под брендом суперапа Freedom, а не только Arbuz.",
+  "uz": "Arbuz.kz sahifasidagi eʼlon Freedom Продукты xizmatini targʻib qiladi: mahsulotlarni uyga yetkazib berish, 25% gacha keshbek, 10 000 dan ortiq mahsulot — sabzavot, meva, sut mahsulotlari, goʻsht va uy uchun hamma narsa, buyurtma Freedom SuperAppʼda. Havola freedom-grocery.kz ga olib boradi. Kuzatuv: matnga koʻra, oziq-ovqat yetkazib berish endi faqat Arbuz emas, Freedom superilovasi brendi ostida sotilmoqda.",
+  "en": "An ad from the Arbuz.kz page promotes Freedom Groceries: home delivery, cashback up to 25%, more than 10,000 products — vegetables, fruit, dairy, meat and household goods — ordered in Freedom SuperApp. The link goes to freedom-grocery.kz. Observation: judging by the text, grocery delivery is now sold under the Freedom super-app brand rather than Arbuz alone."
+ },
  "ads": [
   "1145346528259210"
  ],

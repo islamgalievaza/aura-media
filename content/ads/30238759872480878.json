@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": "@optimabank.kg",
  "first_seen": "2026-12-24",
- "analysis": null,
+ "analysis": {
+  "ru": "Optima Bank продвигает рассрочку «Пайда!» на кыргызском через бытовой вопрос: «Какую обувь выбрать на зиму — модную или удобную? Не выбирайте, купите обе пары», а оплату разбить на части без переплаты. Заголовок — «Купите сейчас — платите потом». Наблюдение: приём «не выбирай, бери оба» снимает чувство вины за покупку и рассчитан на молодых покупателей в магазинах-партнёрах.",
+  "uz": "Optima Bank «Пайда!» boʻlib toʻlash xizmatini qirgʻiz tilida maishiy savol orqali targʻib qilmoqda: «Qishga qanday poyabzal tanlash kerak — chiroylimi yoki qulaymi? Tanlamang, ikkala juftni oling», toʻlovni esa ortiqcha toʻlovsiz boʻlib toʻlang. Sarlavha — «Hozir sotib oling — keyin toʻlang». Kuzatuv: «tanlama, ikkalasini ol» usuli xarid uchun aybdorlik hissini olib tashlaydi va hamkor doʻkonlardagi yosh xaridorlarga moʻljallangan.",
+  "en": "Optima Bank promotes its “Paida!” instalment service in Kyrgyz with an everyday question: “Which winter shoes should you choose — stylish or comfortable? Don’t choose, buy both pairs”, then split the payment with no overpayment. The headline is “Buy now, pay later”. Observation: the “don’t choose, take both” device removes guilt from the purchase and targets young shoppers at partner stores."
+ },
  "ads": [
   "2434497327290951"
  ],

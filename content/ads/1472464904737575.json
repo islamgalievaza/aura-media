@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Halyk Bank размещает вакансию: «Станьте частью Halyk! Мы ищем оператора call-центра для нашей команды», кнопка «Подать заявку» ведёт на sobes.kz. Приём — короткий HR-призыв от имени крупного бренда-работодателя. Наблюдение: банк использует рекламу в Meta не только для продуктов, но и для массового найма.",
+  "uz": "Halyk Bank vakansiya joylashtirmoqda: «Halykning bir qismiga aylaning! Jamoamiz uchun call-markaz operatorini qidirmoqdamiz», «Ariza berish» tugmasi sobes.kz ga olib boradi. Usul — yirik ish beruvchi brend nomidan qisqa HR-chaqiriq. Kuzatuv: bank Metaʼdagi reklamadan faqat mahsulotlar uchun emas, ommaviy yollash uchun ham foydalanadi.",
+  "en": "Halyk Bank posts a vacancy: “Become part of Halyk! We are looking for a call-centre operator for our team”, with an “Apply” button leading to sobes.kz. The device is a short HR call from a large employer brand. Observation: the bank uses Meta ads not only for products but also for volume hiring."
+ },
  "ads": [
   "4013008925505761"
  ],

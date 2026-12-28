@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Sulpak продаёт отопительные котлы в Алматы; текст на казахском обещает тепло и уют в доме, эффективный обогрев и выбор моделей под разные нужды. Приём — сезонный товар в разгар зимы и каталог-карусель со ссылкой на sulpak.kz. Наблюдение: объявление рассчитано на владельцев частных домов, которые выбирают котёл сейчас, когда отопление нужнее всего.",
+  "uz": "Sulpak Olmatida isitish qozonlarini sotmoqda; qozoq tilidagi matn uyda iliqlik va shinamlik, samarali isitish va turli ehtiyojlar uchun modellar tanlovini vaʼda qiladi. Usul — qish avjida mavsumiy mahsulot va sulpak.kz havolali katalog-karusel. Kuzatuv: eʼlon isitish eng zarur boʻlgan hozirgi paytda qozon tanlayotgan xususiy uy egalariga moʻljallangan.",
+  "en": "Sulpak is selling heating boilers in Almaty; the Kazakh-language text promises warmth and comfort at home, efficient heating and a choice of models for different needs. The device is a seasonal product in the depth of winter and a catalogue carousel linking to sulpak.kz. Observation: the ad targets private-house owners choosing a boiler now, when heating matters most."
+ },
  "ads": [
   "1658156492728837"
  ],

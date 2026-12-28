@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@clickuz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Click продвигает переводы: «Быстрые и безопасные переводы с карты на карту в Click SuperApp. Скачивайте приложение». Приём — два обещания, скорость и безопасность, без цифр и комиссий. Наблюдение: объявление, запущенное одновременно с рекламой оплаты интернета, похоже, входит в одну серию на установку приложения, где каждая карточка закрывает одну задачу.",
+  "uz": "Click oʻtkazmalarni targʻib qilmoqda: «Click SuperAppʼda kartadan kartaga tez va xavfsiz oʻtkazmalar. Ilovani yuklab oling». Usul — raqam va komissiyalarsiz ikki vaʼda: tezlik va xavfsizlik. Kuzatuv: internet toʻlovi reklamasi bilan bir vaqtda ishga tushirilgan eʼlon har bir kartochka bitta vazifani yopadigan ilovani oʻrnatish seriyasining bir qismiga oʻxshaydi.",
+  "en": "Click promotes transfers: “Fast and secure card-to-card transfers in Click SuperApp. Download the app.” The device makes two promises, speed and security, with no figures or fees. Observation: launched at the same time as the internet-payment ad, it seems part of one app-install series where each card covers a single task."
+ },
  "ads": [
   "2098010027497262"
  ],

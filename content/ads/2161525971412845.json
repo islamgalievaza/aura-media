@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Freedom на казахском обещает кешбэк до 100 000 ₸ за тур, купленный в Freedom SuperApp; кешбэк приходит на карту после оплаты. Сноска уточняет, что кешбэк начисляется во «Freedom валюте» — ценной бумаге холдинга. Наблюдение: долгоживущее объявление (с сентября) продаёт турпоездки через суперапп, а механика кешбэка заодно знакомит клиентов с инвестиционным продуктом группы.",
+  "uz": "Freedom qozoq tilida Freedom SuperAppʼda sotib olingan tur uchun 100 000 ₸ gacha keshbek vaʼda qiladi; keshbek toʻlovdan soʻng kartaga tushadi. Izohda keshbek «Freedom valyutasi» — xolding qimmatli qogʻozi sifatida berilishi aniqlashtirilgan. Kuzatuv: uzoq muddatli eʼlon (sentyabrdan beri) superilova orqali turistik safarlarni sotadi, keshbek mexanikasi esa mijozlarni guruhning investitsion mahsuloti bilan ham tanishtiradi.",
+  "en": "Freedom promises cashback of up to 100,000 ₸ in Kazakh for a tour bought in Freedom SuperApp; the cashback lands on the card after payment. A footnote specifies that it is credited in “Freedom currency”, a security of the holding. Observation: this long-running ad (since September) sells tours through the super app, and the cashback mechanic also introduces customers to the group’s investment product."
+ },
  "ads": [
   "1361516762630175",
   "4646621905582426"

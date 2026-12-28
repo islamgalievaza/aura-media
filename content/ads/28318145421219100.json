@@ -5,7 +5,11 @@
  "country": "Таджикистан",
  "instagram": "@alifbank.tj",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif в Таджикистане на таджикском и русском рекламирует автокредит: «Уже выбрали машину?» — электромобиль или авто на топливе, условия — 23% годовых в сомони или 15% в долларах, первый взнос 20%, расчёт платежа онлайн-калькулятором на alif.tj; машину можно выбрать на somon.tj, в автосалоне или на «Мошин бозор». Наблюдение: банк открыто пишет ставки в объявлении и, похоже, отдельно упоминает электромобили, чтобы поймать растущий интерес к ним.",
+  "uz": "Alif Tojikistonda tojik va rus tillarida avtokreditni reklama qilmoqda: «Mashinani allaqachon tanladingizmi?» — elektromobil yoki yoqilgʻidagi avto, shartlar — somoniyda yillik 23% yoki dollarda 15%, boshlangʻich toʻlov 20%, toʻlovni alif.tj dagi onlayn-kalkulyator bilan hisoblash; mashinani somon.tj, avtosalon yoki «Moshin bozor»dan tanlash mumkin. Kuzatuv: bank eʼlonda stavkalarni ochiq yozadi va elektromobillarga ortib borayotgan qiziqishni ushlash uchun ularni alohida tilga olayotganga oʻxshaydi.",
+  "en": "In Tajikistan, Alif advertises a car loan in Tajik and Russian: “Already picked a car?” — electric or fuel-powered, at 23% a year in somoni or 15% in dollars, 20% down payment, and a payment calculator on alif.tj; the car can be chosen on somon.tj, at a dealership or at the “Moshin Bozor” market. Observation: the bank states its rates openly in the ad and seems to single out electric cars to catch growing interest in them."
+ },
  "ads": [
   "1587546743119817"
  ],

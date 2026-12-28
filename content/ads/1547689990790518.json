@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Uzbekistan рекламирует семейное предложение на узбекском: «Всё нужное — в одном тарифе Beeline», то есть мобильная связь для всей семьи плюс домашний интернет. Кнопка «Подать заявку» ведёт на форму. Наблюдение: оператор продаёт пакет «связь + интернет» как способ собрать все расходы семьи у одного провайдера.",
+  "uz": "Beeline Uzbekistan oʻzbek tilida oilaviy taklifni reklama qilmoqda: «Barcha kerakli narsalar bitta Beeline tarifida» — butun oila uchun mobil aloqa va tezkor uy interneti. «Ariza berish» tugmasi shaklga olib boradi. Kuzatuv: operator «aloqa + internet» paketini oilaning barcha xarajatlarini bitta provayderda jamlash usuli sifatida sotmoqda.",
+  "en": "Beeline Uzbekistan advertises a family offer in Uzbek: “Everything you need in one Beeline tariff” — mobile service for the whole family plus fast home internet. The “Apply” button leads to a form. Observation: the operator sells the mobile-plus-internet bundle as a way to keep all of a family’s telecom spending with one provider."
+ },
  "ads": [
   "1171388419146085"
  ],

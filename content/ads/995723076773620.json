@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@airastana",
  "first_seen": "2026-12-25",
- "analysis": null,
+ "analysis": {
+  "ru": "Air Astana видеообъявлением продвигает своё приложение: даже если билет куплен не у авиакомпании, бронь можно добавить в «Мои поездки» и получать уведомления о регистрации, выходе на посадку и статусе рейса; там же — онлайн-регистрация, выбор места и оплата багажа. Приём — продать приложение через пользу, а не через скидку. Наблюдение: авиакомпания, похоже, хочет вернуть в своё приложение пассажиров, которые покупают билеты у агрегаторов.",
+  "uz": "Air Astana video-eʼlon bilan oʻz ilovasini targʻib qilmoqda: chipta aviakompaniyadan olinmagan boʻlsa ham, bronni «Mening safarlarim»ga qoʻshib, roʻyxatdan oʻtish, chiqish yoʻlagi va reys holati haqida bildirishnomalar olish mumkin; u yerda — onlayn roʻyxatdan oʻtish, joy tanlash va bagaj uchun toʻlov. Usul — ilovani chegirma emas, foyda orqali sotish. Kuzatuv: aviakompaniya agregatorlardan chipta oladigan yoʻlovchilarni oʻz ilovasiga qaytarmoqchiga oʻxshaydi.",
+  "en": "Air Astana uses a video ad to promote its app: even if the ticket wasn’t bought from the airline, the booking can be added to “My trips” to get alerts about check-in, gate and flight status; the app also offers online check-in, seat selection and baggage payment. The device sells the app through usefulness rather than a discount. Observation: the airline seems to want passengers who buy through aggregators back in its own app."
+ },
  "ads": [
   "1004221272772739"
  ],

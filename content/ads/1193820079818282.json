@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-24",
- "analysis": null,
+ "analysis": {
+  "ru": "Mediapark на двух языках задаёт загадку: «Знаете, почему в MEDIAPARK декабрь длится 34 дня?» — потому что финальные скидки года до 60% продолжатся до 3 января, и на выбор новогодних подарков ещё есть время. Кнопка ведёт в Instagram-профиль. Приём — вопрос-крючок вместо «скидки продлены». Наблюдение: объявление, похоже, адресовано тем, кто не успел купить подарки до праздника.",
+  "uz": "Mediapark ikki tilda topishmoq beradi: «MEDIAPARKʼda dekabr nega 34 kun davom etishini bilasizmi?» — chunki yilning 60% gacha FINAL chegirmalari 3-yanvargacha davom etadi va yangi yil sovgʻalarini tanlashga hali vaqt bor. Tugma Instagram profiliga olib boradi. Usul — «chegirmalar uzaytirildi» oʻrniga savol-ilmoq. Kuzatuv: eʼlon bayramgacha sovgʻa olishga ulgurmaganlarga qaratilganga oʻxshaydi.",
+  "en": "Mediapark poses a riddle in two languages: “Do you know why December lasts 34 days at MEDIAPARK?” — because the year’s final discounts of up to 60% continue until 3 January, so there is still time to choose New Year gifts. The button leads to its Instagram profile. The device is a hook question instead of “discounts extended”. Observation: the ad seems aimed at people who didn’t manage to buy gifts before the holiday."
+ },
  "ads": [
   "1200882342457254"
  ],
