@@ -1,0 +1,42 @@
+{
+ "path": "content/novosti/tashkent-drive-igra-306-tysyach-igrokov.json",
+ "content": {
+  "title": "Игра Tashkent Drive за три дня собрала 306 тысяч игроков: о ней рассказали ролики пользователей",
+  "dek": "Команда насчитала 94 публикации и больше 6,9 млн просмотров. У собственного Instagram-аккаунта игры в это время было 467 подписчиков.",
+  "rubric": "Digital",
+  "tags": [
+   "игры",
+   "пользовательский контент",
+   "запуск",
+   "Instagram"
+  ],
+  "brands": [
+   "Tashkent Drive"
+  ],
+  "country": "Узбекистан",
+  "date": "2026-12-29",
+  "sources": [
+   "https://kun.uz/ru/news/2026/12/28/kak-nazyvaetsya-igra-virtualnyy-tashkent-za-tri-dnya-sobral-306-tysyach-igrokov-i-pochti-7-mln-prosmotrov-66823",
+   "https://tashkentdrive.com"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "tashkent-drive-igra-306-tysyach-igrokov",
+   "content": {
+    "title": "Tashkent Drive oʻyini uch kunda 306 ming oʻyinchi yigʻdi: u haqda foydalanuvchilarning roliklari xabar tarqatdi",
+    "dek": "Jamoa 94 ta post va 6,9 mln dan ortiq koʻrishni sanab chiqdi. Oʻyinning oʻz Instagram sahifasida esa bu vaqtda 467 obunachi bor edi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "tashkent-drive-igra-306-tysyach-igrokov",
+   "content": {
+    "title": "Tashkent Drive game draws 306,000 players in three days as users' videos spread the word",
+    "dek": "The team counted 94 posts with more than 6.9 million views. The game's own Instagram account had 467 followers at the time."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу, обложка — tools/make_covers.py, затем tools/images.py. Пост для канала уже лежит в social/tg/"
+}

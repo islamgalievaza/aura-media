@@ -1,0 +1,40 @@
+{
+ "path": "content/novosti/kyrgyzstan-reklama-zhk-do-nulevogo-cikla-licenziya.json",
+ "content": {
+  "title": "В Кыргызстане застройщику вернули лицензию, которую отозвали за рекламу ЖК до завершения «нулевого цикла»",
+  "dek": "O2 Development оштрафовали и проверили повторно, после чего вопрос решила комиссия Минстроя. Компания рекламировала дом, которого ещё не было в реестре строительства.",
+  "rubric": "Рынок",
+  "tags": [
+   "закон о рекламе",
+   "недвижимость",
+   "штрафы"
+  ],
+  "brands": [
+   "O2 Development"
+  ],
+  "country": "Кыргызстан",
+  "date": "2026-12-29",
+  "sources": [
+   "https://economist.kg/niedvizhimost/2026/12/28/zastroishchiku-reklamirovavshemu-zhk-na-etape-nulevogo-tsikla-vernuli-litsenziiu/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "kyrgyzstan-reklama-zhk-do-nulevogo-cikla-licenziya",
+   "content": {
+    "title": "Qirgʻizistonda turar joy majmuasini «nol sikl» tugamasdan reklama qilgani uchun litsenziyasidan ayrilgan quruvchiga u qaytarildi",
+    "dek": "O2 Development jarimaga tortildi va qayta tekshirildi, soʻng masalani Qurilish vazirligi komissiyasi hal qildi. Kompaniya hali qurilish reyestrida boʻlmagan uyni reklama qilgan edi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "kyrgyzstan-reklama-zhk-do-nulevogo-cikla-licenziya",
+   "content": {
+    "title": "Kyrgyzstan restores the licence of a developer that lost it for advertising a housing complex before foundation work was finished",
+    "dek": "O2 Development was fined and re-inspected before a Construction Ministry commission decided the matter. The company had advertised a building not yet listed in the construction register."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу, обложка — tools/make_covers.py, затем tools/images.py. Пост для канала уже лежит в social/tg/"
+}
