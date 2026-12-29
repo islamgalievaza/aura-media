@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-28",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif продаёт парфюм в рассрочку: Christian Dior Sauvage «без первоначального взноса и на 12 месяцев, всего за 274 000 сум/мес.», бесплатная доставка за 1 день по Ташкенту и за 3 дня в регионы. Приём — цена названа как ежемесячный платёж, а не полная стоимость, и подарочный товар в канун праздника. Наблюдение: объявление ведёт в Google Play и рассчитано на тех, кто ищет новогодний подарок и привык покупать в рассрочку через приложение.",
+  "uz": "Alif atirni muddatli toʻlovga sotmoqda: Christian Dior Sauvage «boshlangʻich toʻlovsiz va 12 oyga, oyiga atigi 274 000 soʻmdan», Toshkent boʻylab 1 kunda, viloyatlarga 3 kunda bepul yetkazib berish. Usul — narx toʻliq qiymat emas, oylik toʻlov sifatida aytilgan, bayram arafasida esa sovgʻabop mahsulot. Kuzatuv: eʼlon Google Playʼga olib boradi va yangi yil sovgʻasini izlayotgan hamda ilova orqali muddatli toʻlovga xarid qilishga oʻrganganlarga moʻljallangan.",
+  "en": "Alif sells perfume on instalments: Christian Dior Sauvage “no down payment, 12 months, just 274,000 sum a month”, with free delivery in 1 day in Tashkent and 3 days to the regions. The device quotes the price as a monthly payment rather than the full cost, and picks a giftable product on the eve of the holidays. Observation: the ad links to Google Play and targets people looking for a New Year gift who are used to buying on instalments in the app."
+ },
  "ads": [
   "1518881547098419"
  ],

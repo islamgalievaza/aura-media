@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@safia_uz",
  "first_seen": "2026-12-28",
- "analysis": null,
+ "analysis": {
+  "ru": "Вторая версия той же акции Safia и Mastercard — на двух языках, узбекском и русском, с тёплым заходом «Приятные моменты начинаются с чашечки кофе». Механика та же: Mastercard в Wallet на iPhone — промокод — напиток на выбор в Safia, каждый промокод один раз, до 31 декабря 2026 года. Наблюдение: двуязычный текст и эмоциональный первый абзац, похоже, нужны, чтобы акция читалась как подарок, а не как банковская инструкция.",
+  "uz": "Safia va Mastercard aksiyasining ikkinchi versiyasi — ikki tilda, oʻzbek va rus tillarida, «Yoqimli lahzalar bir finjon qahvadan boshlanadi» degan iliq kirish bilan. Mexanika oʻsha: iPhoneʼdagi Walletʼga Mastercard — promokod — Safiaʼda tanlangan ichimlik, har bir promokod bir marta, 2026-yil 31-dekabrgacha. Kuzatuv: ikki tilli matn va hissiy birinchi xatboshi aksiya bank yoʻriqnomasi emas, sovgʻa sifatida oʻqilishi uchun kerakka oʻxshaydi.",
+  "en": "A second version of the same Safia and Mastercard promotion, in two languages, Uzbek and Russian, opening warmly with “Pleasant moments start with a cup of coffee”. The mechanic is the same: Mastercard in iPhone Wallet, a promo code, a drink of choice at Safia, each code once, until 31 December 2026. Observation: the bilingual copy and emotional first paragraph seem meant to make the promotion read as a gift rather than bank instructions."
+ },
  "ads": [
   "1904538050672686"
  ],

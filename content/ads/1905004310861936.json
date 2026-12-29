@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "TBC Bank Uzbekistan продвигает сервис TBC Avto: «Для поездок, праздников и любых планов — нужна машина. А мы поможем её купить. Выбирайте и оформляйте в TBC Avto», заголовок — «покупайте авто тут». Приём — банк встраивается в выбор машины, а не только в кредит; ведёт в Google Play. Наблюдение: объявление шло с конца октября до 22 декабря в двух версиях и рассчитано на тех, кто планирует покупку авто и готов оформлять её в приложении.",
+  "uz": "TBC Bank Uzbekistan TBC Avto xizmatini targʻib qiladi: «Sayohatlar, bayramlar va har qanday rejalar uchun mashina kerak. Biz uni sotib olishga yordam beramiz. TBC Avtoʼda tanlang va rasmiylashtiring», sarlavha — «avtomobilni shu yerda xarid qiling». Usul — bank faqat kreditga emas, mashina tanlashga ham kirib boradi; Google Playʼga olib boradi. Kuzatuv: eʼlon oktabr oxiridan 22-dekabrgacha ikki versiyada ishladi va avtomobil xaridini rejalashtirayotgan hamda uni ilovada rasmiylashtirishga tayyor boʻlganlarga moʻljallangan.",
+  "en": "TBC Bank Uzbekistan promotes TBC Avto: “For trips, holidays and any plans you need a car. We’ll help you buy one. Choose and apply in TBC Avto”, headlined “buy a car here”. The device puts the bank into the car choice, not just the loan, and links to Google Play. Observation: the ad ran from late October to 22 December in two versions and targets people planning a car purchase who are ready to arrange it in the app."
+ },
  "ads": [
   "1437507991089610",
   "4019887024817740",

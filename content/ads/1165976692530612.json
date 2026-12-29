@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-28",
- "analysis": null,
+ "analysis": {
+  "ru": "Русская версия того же предложения Mobiuz: «Домашний интернет. Год безлимитного интернета + 5G роутер! Всего за 1 190 000 сум!», кнопка — «Подать заявку» на mobi.uz. Приём — тот же пакет «год + оборудование за одну цену», запущенный в один день на двух языках. Наблюдение: двуязычная пара объявлений, похоже, нужна, чтобы охватить и узбеко-, и русскоязычные семьи в Ташкенте и регионах.",
+  "uz": "Mobiuzʼning xuddi shu taklifining ruscha versiyasi: «Uy interneti. Bir yil cheksiz internet + 5G router! Atigi 1 190 000 soʻm!», tugma — mobi.uzʼda «Ariza berish». Usul — bir kunda ikki tilda ishga tushirilgan oʻsha «bir yil + uskuna bitta narxda» paketi. Kuzatuv: ikki tilli eʼlonlar jufti Toshkent va viloyatlardagi oʻzbek va rus tilida soʻzlashuvchi oilalarni qamrash uchun kerakka oʻxshaydi.",
+  "en": "The Russian version of the same Mobiuz offer: “Home internet. A year of unlimited internet + a 5G router! Just 1,190,000 sum!”, with an “Apply” button on mobi.uz. The device is the same “year plus equipment for one price” bundle launched the same day in two languages. Observation: the bilingual pair seems meant to reach both Uzbek- and Russian-speaking families in Tashkent and the regions."
+ },
  "ads": [
   "30204151319195236"
  ],

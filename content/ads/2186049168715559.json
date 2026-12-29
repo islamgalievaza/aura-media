@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@safia_uz",
  "first_seen": "2026-12-28",
- "analysis": null,
+ "analysis": {
+  "ru": "Safia вместе с Mastercard дарит кофе: добавьте карту Mastercard в Wallet на iPhone, банк пришлёт промокод по SMS или пуш-уведомлением, и в Safia его можно обменять на американо, капучино, эспрессо или латте. Условия — один промокод на один напиток, до 31 декабря 2026 года. Наблюдение: это партнёрская механика, где платёжная система получает подключения карт, а Safia — визиты в кафе; рассчитано на владельцев iPhone.",
+  "uz": "Safia Mastercard bilan birga qahva sovgʻa qiladi: Mastercard kartasini iPhoneʼdagi Walletʼga qoʻshing, bank SMS yoki push-xabarnoma orqali promokod yuboradi, Safiaʼda uni amerikano, kapuchino, espresso yoki lattega almashtirish mumkin. Shartlar — bitta promokod bitta ichimlik uchun, 2026-yil 31-dekabrgacha. Kuzatuv: bu toʻlov tizimi karta ulanishlarini, Safia esa kafega tashriflarni oladigan hamkorlik mexanikasi; iPhone egalariga moʻljallangan.",
+  "en": "Safia and Mastercard give away coffee: add a Mastercard to Wallet on iPhone, the bank sends a promo code by SMS or push, and at Safia it can be swapped for an americano, cappuccino, espresso or latte. Terms: one code per drink, valid until 31 December 2026. Observation: it is a partner mechanic where the payment system gets card activations and Safia gets café visits; aimed at iPhone owners."
+ },
  "ads": [
   "2186049168715559"
  ],

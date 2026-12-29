@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Долгоиграющее объявление Freedom Travel, которое шло со 2 сентября до середины декабря: «Покупайте авиабилеты во Freedom SuperApp», формат — карусель, кнопка «В магазин». Приём — одна простая фраза без цен и направлений, задача — привести в приложение. Наблюдение: это базовая «вечнозелёная» реклама сервиса внутри экосистемы, которая работает фоном между сезонными акциями.",
+  "uz": "2-sentyabrdan dekabr oʻrtasigacha davom etgan Freedom Travelʼning uzoq muddatli eʼloni: «Freedom SuperAppʼda aviachiptalar xarid qiling», format — karusel, tugma «Doʻkonga». Usul — narx va yoʻnalishlarsiz bitta oddiy ibora, vazifa — ilovaga olib kelish. Kuzatuv: bu mavsumiy aksiyalar orasida fon sifatida ishlaydigan ekotizim ichidagi xizmatning asosiy «doimiy» reklamasi.",
+  "en": "A long-running Freedom Travel ad that ran from 2 September to mid-December: “Buy air tickets in Freedom SuperApp”, a carousel with a “Shop now” button. The device is one plain line with no prices or destinations; the goal is to drive people into the app. Observation: it is basic always-on advertising for a service inside the ecosystem, running in the background between seasonal promotions."
+ },
  "ads": [
   "911904218270467"
  ],

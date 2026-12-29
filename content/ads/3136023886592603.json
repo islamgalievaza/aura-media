@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Payme обращается к бизнесу: «Подключите payme go и принимайте оплату онлайн, сканируя QR-код клиента», первый месяц обслуживания бесплатно, заявка — на сайте для партнёров. Приём — бесплатный пробный период как снятие риска («чтобы попробовать и убедиться, что это действительно выгодно»). Наблюдение: это B2B-объявление для владельцев магазинов и кафе, которое шло с середины октября до конца декабря.",
+  "uz": "Payme biznesga murojaat qiladi: «payme goʼni ulang va mijozning QR-kodini skanerlab onlayn toʻlov qabul qiling», birinchi oy xizmat bepul, ariza — hamkorlar saytida. Usul — xavfni olib tashlovchi bepul sinov davri («sinab koʻrish va haqiqatan foydali ekaniga ishonch hosil qilish uchun»). Kuzatuv: bu oktabr oʻrtasidan dekabr oxirigacha ishlagan, doʻkon va kafe egalariga moʻljallangan B2B-eʼlon.",
+  "en": "Payme addresses businesses: “Connect payme go and accept payments online by scanning the customer’s QR code”, with the first month free and applications on the partner site. The device is a free trial as risk removal (“to try it and make sure it really pays off”). Observation: this is a B2B ad for shop and café owners that ran from mid-October to late December."
+ },
  "ads": [
   "2905539143142754"
  ],

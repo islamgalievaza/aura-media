@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-28",
- "analysis": null,
+ "analysis": {
+  "ru": "Mobiuz на узбекском продаёт домашний интернет пакетом: «Год безлимитного интернета + 5G-роутер всего за 1 190 000 сумов». Приём — одна цена за целый год вместе с оборудованием, без помесячных расчётов; кнопка — «Подать заявку» на mobi.uz. Наблюдение: предложение рассчитано на семьи, которые хотят решить вопрос с домашним интернетом одной покупкой, возможно, к праздникам.",
+  "uz": "Mobiuz oʻzbek tilida uy internetini paket sifatida sotmoqda: «Bir yil cheksiz internet + 5G-router! Atigi 1 190 000 soʻm!». Usul — oylik hisob-kitobsiz, uskuna bilan birga butun yil uchun bitta narx; tugma — mobi.uzʼda «Ariza berish». Kuzatuv: taklif uy interneti masalasini bitta xarid bilan hal qilmoqchi boʻlgan oilalarga, ehtimol, bayramlarga moʻljallangan.",
+  "en": "Mobiuz sells home internet as a bundle in Uzbek: “A year of unlimited internet + a 5G router for just 1,190,000 sum”. The device is one price for the whole year including equipment, with no monthly maths; the button is “Apply” on mobi.uz. Observation: the offer targets families who want to sort home internet with a single purchase, possibly for the holidays."
+ },
  "ads": [
   "1983148116428416"
  ],

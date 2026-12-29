@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Kapitalbank на узбекском предлагает купить российские рубли «по сниженному курсу» в приложении KAPITALBANK.Online в удобное время, а наличные забрать в отделении банка. Приём — сочетание онлайн-оформления и офлайн-выдачи, справки — в отделениях и по номеру 1340. Наблюдение: объявление рассчитано на тех, кто ездит в Россию или отправляет туда деньги, и шло с середины октября до конца декабря.",
+  "uz": "Kapitalbank oʻzbek tilida KAPITALBANK.Online ilovasida qulay vaqtda «pasaytirilgan kurs boʻyicha» Rossiya rubllarini sotib olish va naqd pulni bank boʻlimidan olishni taklif qiladi. Usul — onlayn rasmiylashtirish va oflayn berishni birlashtirish, maʼlumot — boʻlimlarda va 1340 raqami orqali. Kuzatuv: eʼlon Rossiyaga boradigan yoki u yerga pul yuboradiganlarga moʻljallangan va oktabr oʻrtasidan dekabr oxirigacha ishladi.",
+  "en": "Kapitalbank offers in Uzbek to buy Russian roubles “at a reduced rate” in the KAPITALBANK.Online app at any convenient time and collect the cash at a branch. The device combines online ordering with offline pickup, with information at branches and on 1340. Observation: the ad targets people who travel to Russia or send money there, and ran from mid-October to late December."
+ },
  "ads": [
   "1776197893661554"
  ],

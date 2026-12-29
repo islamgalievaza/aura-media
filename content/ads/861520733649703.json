@@ -5,7 +5,11 @@
  "country": "Таджикистан",
  "instagram": "@alifbank.tj",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Алиф в Таджикистане на таджикском и русском продвигает карту Mastercard для поездок: «За границей или собираетесь путешествовать? Картой Mastercard можно оплачивать более чем в 190+ странах мира в магазинах, кафе и отелях». Приём — вопрос-узнавание в начале и одна цифра охвата. Наблюдение: объявление шло с середины октября до конца декабря и рассчитано на тех, кто ездит за рубеж — на отдых, учёбу или работу.",
+  "uz": "Tojikistondagi Alif tojik va rus tillarida sayohat uchun Mastercard kartasini targʻib qiladi: «Chet eldamisiz yoki sayohatga ketyapsizmi? Mastercard kartasi bilan dunyoning 190+ dan ortiq mamlakatida doʻkonlar, kafelar va mehmonxonalarda toʻlash mumkin». Usul — boshida tanish savol va qamrovning bitta raqami. Kuzatuv: eʼlon oktabr oʻrtasidan dekabr oxirigacha ishladi va chet elga — dam olish, oʻqish yoki ish uchun boradiganlarga moʻljallangan.",
+  "en": "Alif in Tajikistan promotes its Mastercard for travel in Tajik and Russian: “Abroad or planning a trip? You can pay with Mastercard in more than 190+ countries in shops, cafés and hotels.” The device is a recognition question up front and a single reach figure. Observation: the ad ran from mid-October to late December and targets people who travel abroad — for holidays, study or work."
+ },
  "ads": [
   "2262062984647941"
  ],

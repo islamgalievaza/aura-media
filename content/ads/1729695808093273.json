@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Halyk Bank рекламирует онлайн-кредит: «Оформите онлайн-кредит в Halyk SuperApp. До 9,5 млн ₸ на ваши планы», заголовок — «Ваши планы с Halyk». Приём — максимальная сумма как главный аргумент и нейтральное «на ваши планы» вместо конкретной цели. Наблюдение: объявление шло с середины октября почти до Нового года и рассчитано на клиентов банка, которым нужны деньги на крупные покупки или поездки.",
+  "uz": "Halyk Bank onlayn kreditni reklama qiladi: «Halyk SuperAppʼda onlayn kredit rasmiylashtiring. Rejalaringiz uchun 9,5 mln ₸ gacha», sarlavha — «Rejalaringiz Halyk bilan». Usul — asosiy dalil sifatida maksimal summa va aniq maqsad oʻrniga neytral «rejalaringiz uchun». Kuzatuv: eʼlon oktabr oʻrtasidan deyarli yangi yilgacha ishladi va yirik xarid yoki sayohat uchun pul kerak boʻlgan bank mijozlariga moʻljallangan.",
+  "en": "Halyk Bank advertises an online loan: “Apply for an online loan in Halyk SuperApp. Up to 9.5 million ₸ for your plans”, headlined “Your plans with Halyk”. The device uses the maximum amount as the main argument and a neutral “for your plans” instead of a specific goal. Observation: the ad ran from mid-October almost to New Year and targets bank customers needing money for big purchases or trips."
+ },
  "ads": [
   "1774589023754894"
  ],

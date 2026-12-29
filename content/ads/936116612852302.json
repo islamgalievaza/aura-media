@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-28",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Uzbekistan продвигает семейный тариф: «Мобильная связь и домашний интернет в одном тарифе, чтобы каждому члену семьи было комфортно дома», заголовок — «Все необходимое в одном тарифе Beeline». Приём — объединение двух услуг и аргумент удобства для всей семьи вместо цены. Наблюдение: в эти же дни Mobiuz рекламирует домашний интернет на год, и, судя по объявлениям, операторы Узбекистана в конце года борются именно за домашнее подключение.",
+  "uz": "Beeline Uzbekistan oilaviy tarifni targʻib qilmoqda: «Oilaning har bir aʼzosi uyda qulay boʻlishi uchun mobil aloqa va uy interneti bitta tarifda», sarlavha — «Kerakli hamma narsa bitta Beeline tarifida». Usul — ikki xizmatni birlashtirish va narx oʻrniga butun oila uchun qulaylik dalili. Kuzatuv: shu kunlarda Mobiuz bir yillik uy internetini reklama qilmoqda va, eʼlonlarga qaraganda, yil oxirida Oʻzbekiston operatorlari aynan uy ulanishi uchun kurashmoqda.",
+  "en": "Beeline Uzbekistan promotes a family plan: “Mobile and home internet in one plan, so every family member is comfortable at home”, headlined “Everything you need in one Beeline plan”. The device bundles two services and argues convenience for the whole family rather than price. Observation: Mobiuz is advertising a year of home internet at the same time, and judging by the ads, Uzbek operators are competing for home connections at year’s end."
+ },
  "ads": [
   "1192932136447205"
  ],

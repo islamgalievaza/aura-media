@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-28",
- "analysis": null,
+ "analysis": {
+  "ru": "Вариант того же карьерного объявления FlyArystan на казахском («Мир ближе, чем ты думаешь! Построй карьеру в авиации!»), но кнопка ведёт уже на job.airastana.com — карьерный сайт группы Air Astana. Приём — короткий видеоролик и одна фраза без условий и зарплат. Наблюдение: две версии с разными ссылками, запущенные в один день, похоже, сравнивают, откуда соискатели охотнее откликаются — через простую форму или через полноценный сайт вакансий.",
+  "uz": "FlyArystanʼning xuddi shu martaba eʼlonining qozoqcha varianti («Dunyo sen oʻylagandan ham yaqin! Aviatsiyada martabangni qur!»), lekin tugma endi Air Astana guruhining martaba sayti job.airastana.comʼga olib boradi. Usul — qisqa video va shartlar hamda maoshsiz bitta ibora. Kuzatuv: bir kunda ishga tushirilgan turli havolali ikki versiya, ish izlovchilar qayerdan koʻproq javob berishini — oddiy forma orqalimi yoki toʻliq vakansiyalar saytimi — solishtirayotganga oʻxshaydi.",
+  "en": "A variant of the same FlyArystan careers ad in Kazakh (“The world is closer than you think! Build a career in aviation!”), but the button now goes to job.airastana.com, the Air Astana group’s careers site. The device is a short video and a single line with no terms or salary. Observation: two versions with different links launched the same day seem to test where applicants respond more readily — a simple form or a full vacancies site."
+ },
  "ads": [
   "2386360052218048"
  ],

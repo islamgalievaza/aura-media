@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@hamkorbank.uz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Hamkorbank на узбекском объявляет о запуске Apple Pay: «Встречайте Apple Pay! Теперь ваш iPhone — это ваша карта Hamkorbank», оплачивать покупки и утренний кофе можно прямо с телефона. Приём — бытовые сценарии (кофе, «неожиданные радости») и короткий блок «Что такое Apple Pay?» для тех, кто ещё не пользовался. Наблюдение: объявление рассчитано на владельцев iPhone среди клиентов банка и одновременно объясняет саму технологию.",
+  "uz": "Hamkorbank oʻzbek tilida Apple Pay ishga tushganini eʼlon qiladi: «Apple Payʼni kutib oling! Endi iPhoneʼingiz — Sizning Hamkorbank kartangiz!», xaridlar va ertalabki qahva uchun toʻgʻridan-toʻgʻri telefondan toʻlash mumkin. Usul — maishiy vaziyatlar (qahva, «kutilmagan quvonchlar») va hali foydalanmaganlar uchun qisqa «Apple Pay nima?» bloki. Kuzatuv: eʼlon bank mijozlari orasidagi iPhone egalariga moʻljallangan va bir vaqtning oʻzida texnologiyaning oʻzini tushuntiradi.",
+  "en": "Hamkorbank announces Apple Pay in Uzbek: “Meet Apple Pay! Your iPhone is now your Hamkorbank card”, letting customers pay for purchases and morning coffee straight from the phone. The device uses everyday scenes (coffee, “unexpected joys”) and a short “What is Apple Pay?” block for first-timers. Observation: the ad targets iPhone owners among the bank’s customers while explaining the technology itself."
+ },
  "ads": [
   "1694472402436514"
  ],
