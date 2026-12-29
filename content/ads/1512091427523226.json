@@ -19,7 +19,7 @@
  "versions": 6,
  "start": "2026-12-02",
  "last_seen": "2026-12-23",
- "active": true,
+ "active": false,
  "platforms": [
   "INSTAGRAM",
   "THREADS"
