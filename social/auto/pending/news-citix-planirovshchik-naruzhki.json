@@ -1,0 +1,41 @@
+{
+ "path": "content/novosti/citix-izmerenie-auditorii-naruzhnoy-reklamy-planirovshchik.json",
+ "content": {
+  "title": "CITIX запустила в Казахстане измерение аудитории наружной рекламы: охват и цену контакта видно до размещения",
+  "dek": "Рекламодатель задаёт охват и частоту, система подбирает экраны и считает бюджет. Всех партнёров подключат в первом квартале 2027 года.",
+  "rubric": "Рынок",
+  "tags": [
+   "наружная реклама",
+   "измерения",
+   "медиапланирование",
+   "запуск"
+  ],
+  "brands": [
+   "CITIX"
+  ],
+  "country": "Казахстан",
+  "date": "2026-12-29",
+  "sources": [
+   "https://tribune.kz/citix-otkryvaet-mediaagentstvam-dostup-k-planirovshhiku-naruzhnoj-reklamy/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "citix-izmerenie-auditorii-naruzhnoy-reklamy-planirovshchik",
+   "content": {
+    "title": "CITIX Qozogʻistonda tashqi reklama auditoriyasini oʻlchashni ishga tushirdi: qamrov va kontakt narxi joylashtirishdan oldin koʻrinadi",
+    "dek": "Reklama beruvchi qamrov va chastotani belgilaydi, tizim ekranlarni tanlab, byudjetni hisoblaydi. Barcha hamkorlar 2027-yilning birinchi choragida ulanadi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "citix-izmerenie-auditorii-naruzhnoy-reklamy-planirovshchik",
+   "content": {
+    "title": "CITIX launches audience measurement for outdoor advertising in Kazakhstan, showing reach and cost per contact before booking",
+    "dek": "Advertisers set reach and frequency, and the system selects screens and calculates the budget. All partners will be connected in the first quarter of 2027."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу, обложка — tools/make_covers.py, затем tools/images.py. Пост для канала уже лежит в social/tg/"
+}

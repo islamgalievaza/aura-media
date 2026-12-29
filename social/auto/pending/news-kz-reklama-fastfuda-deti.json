@@ -1,0 +1,39 @@
+{
+ "path": "content/novosti/kazahstan-reklama-fastfuda-detskiy-kontent-popravki.json",
+ "content": {
+  "title": "Казахстан не планирует полностью запрещать рекламу фастфуда: ограничения предлагают для детских эфиров и таргета",
+  "dek": "Проект поправок Минздрава согласуют госорганы, окончательного решения нет. Рекламная ассоциация ЦАРА говорит, что подход стал точнее.",
+  "rubric": "Рынок",
+  "tags": [
+   "закон о рекламе",
+   "фастфуд",
+   "дети",
+   "регулирование"
+  ],
+  "brands": [],
+  "country": "Казахстан",
+  "date": "2026-12-29",
+  "sources": [
+   "https://bes.media/news/v-kazahstane-ne-budut-zapreschat-reklamu-fastfuda-ogranicheniya-kosnutsya-detskogo-kontenta/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "kazahstan-reklama-fastfuda-detskiy-kontent-popravki",
+   "content": {
+    "title": "Qozogʻiston fastfud reklamasini toʻliq taqiqlashni rejalashtirmayapti: cheklovlar bolalar efiri va target uchun taklif qilinmoqda",
+    "dek": "Sogʻliqni saqlash vazirligi tayyorlagan tuzatishlar loyihasi davlat organlarida kelishilmoqda, yakuniy qaror yoʻq. CARA reklama assotsiatsiyasi yondashuv aniqroq boʻlganini aytmoqda."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "kazahstan-reklama-fastfuda-detskiy-kontent-popravki",
+   "content": {
+    "title": "Kazakhstan does not plan a full ban on fast-food advertising: limits proposed for children's programming and targeted ads",
+    "dek": "The Health Ministry's draft amendments are being reviewed by government bodies and no final decision has been made. The advertising association CARA says the approach has become more targeted."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу, обложка — tools/make_covers.py, затем tools/images.py. Пост для канала уже лежит в social/tg/"
+}

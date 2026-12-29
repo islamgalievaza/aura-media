@@ -1,0 +1,40 @@
+{
+ "path": "content/novosti/higgsfield-ii-agent-reklamnye-kampanii-2027.json",
+ "content": {
+  "title": "Higgsfield планирует ИИ-агента, который сам ведёт рекламу в соцсетях: от сценария до бюджета",
+  "dek": "Запуск обещают в первом квартале 2027 года. Цену сервиса и список соцсетей компания пока не назвала.",
+  "rubric": "Digital",
+  "tags": [
+   "искусственный интеллект",
+   "реклама в соцсетях",
+   "стартап"
+  ],
+  "brands": [
+   "Higgsfield"
+  ],
+  "country": "Казахстан",
+  "date": "2026-12-29",
+  "sources": [
+   "https://kz.kursiv.media/2026-12-29/kaye-kazahstanskii-higgsfield-hochet-doverit-reklamnye-byudzhety-iskusstvennomu-intellektu/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "higgsfield-ii-agent-reklamnye-kampanii-2027",
+   "content": {
+    "title": "Higgsfield ijtimoiy tarmoqlarda reklamani oʻzi yuritadigan SI-agentni rejalashtirmoqda: ssenariydan byudjetgacha",
+    "dek": "Ishga tushirish 2027-yilning birinchi choragiga vaʼda qilingan. Kompaniya xizmat narxi va ijtimoiy tarmoqlar roʻyxatini hozircha aytmagan."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "higgsfield-ii-agent-reklamnye-kampanii-2027",
+   "content": {
+    "title": "Higgsfield plans an AI agent to run social media advertising on its own, from script to budget",
+    "dek": "The launch is promised for the first quarter of 2027. The company has not yet named a price or the social networks it will support."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу, обложка — tools/make_covers.py, затем tools/images.py. Пост для канала уже лежит в social/tg/"
+}

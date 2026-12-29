@@ -1,0 +1,40 @@
+{
+ "path": "content/novosti/bishkek-led-ekrany-reklamnaya-podsvetka-otklyuchenie.json",
+ "content": {
+  "title": "В Бишкеке до 22 января приостановят работу LED-экранов и рекламной подсветки",
+  "dek": "Так мэрия хочет снизить нагрузку на электросеть. Владельцев конструкций на это время планируют освободить от арендной платы.",
+  "rubric": "Рынок",
+  "tags": [
+   "наружная реклама",
+   "LED-экраны",
+   "энергосбережение",
+   "Бишкек"
+  ],
+  "brands": [],
+  "country": "Кыргызстан",
+  "date": "2026-12-29",
+  "sources": [
+   "https://meria.kg/ru/post/35137",
+   "https://24.kg/article/ekonomiya-elektroenergii-v-bishkeke-otklyuchat-led-ekrany-i-reklamnuyu-podsvetku"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "bishkek-led-ekrany-reklamnaya-podsvetka-otklyuchenie",
+   "content": {
+    "title": "Bishkekda 22-yanvargacha LED-ekranlar va reklama yoritgichlari ishi toʻxtatib turiladi",
+    "dek": "Meriya shu yoʻl bilan elektr tarmogʻiga yuklamani kamaytirmoqchi. Konstruksiya egalarini bu davrda ijara toʻlovidan ozod qilish rejalashtirilmoqda."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "bishkek-led-ekrany-reklamnaya-podsvetka-otklyuchenie",
+   "content": {
+    "title": "Bishkek to suspend LED screens and advertising lighting until 22 January",
+    "dek": "The mayor's office wants to reduce the load on the power grid. Owners of the structures are expected to be exempt from rent during this period."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу, обложка — tools/make_covers.py, затем tools/images.py. Пост для канала уже лежит в social/tg/"
+}
