@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-29",
- "analysis": null,
+ "analysis": {
+  "ru": "Ещё одна карточка той же недельной акции Magnum (скидки до −60%, 24 декабря — 6 января), здесь — куриная грудка «Казмясопродукт». Двуязычный текст повторяет слоган «Magnum всегда выгодно». Наблюдение: сеть показывает товар крупно в каждой версии, чтобы скидку было видно на конкретной позиции, а не абстрактно.",
+  "uz": "Magnum’ning xuddi shu haftalik aksiyasining yana bir kartochkasi (−60% gacha chegirmalar, 24-dekabr — 6-yanvar), bu yerda — «Kazmyasoprodukt» tovuq koʻkragi. Ikki tilli matn «Magnum har doim foydali» shiorini takrorlaydi. Kuzatuv: tarmoq har bir versiyada mahsulotni yirik koʻrsatadi, toki chegirma mavhum emas, aniq pozitsiyada koʻrinsin.",
+  "en": "Another card from the same weekly Magnum promotion (up to 60% off, 24 December to 6 January), this time featuring Kazmyasoprodukt chicken breast. The bilingual text repeats the slogan “Magnum is always a good deal”. Observation: the chain shows a product up close in each version so the discount is visible on a specific item rather than in the abstract."
+ },
  "ads": [
   "1930523075056595"
  ],

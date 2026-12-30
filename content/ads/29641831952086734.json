@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Русская версия той же кампании Paynet с вулканом и вертолётом: «Ака, на карту можно? — Кидайте, взлетаем!», переводы до 3 млн сумов без комиссии. В заголовке осталась служебная пометка «Заголовок:» перед фразой «Ты оплати, я сейчас скину». Наблюдение: бренд держит одну шутку на двух языках, чтобы охватить и узбекоязычную, и русскоязычную аудиторию.",
+  "uz": "Paynet’ning vulqon va vertolyotli xuddi shu kampaniyasining rus tilidagi versiyasi: «Aka, kartaga mumkinmi? — Tashlang, uchamiz!», 3 mln soʻmgacha komissiyasiz oʻtkazmalar. Sarlavhada «Ty oplati, ya seychas skinu» iborasi oldida «Zagolovok:» degan texnik belgi qolib ketgan. Kuzatuv: brend oʻzbek tilli va rus tilli auditoriyani qamrab olish uchun bitta hazilni ikki tilda ushlab turadi.",
+  "en": "The Russian version of the same Paynet volcano-and-helicopter campaign: “Can I pay by card? — Go ahead, we’re taking off!”, with commission-free transfers up to 3 mln sum. A working label “Headline:” was left in the title before the phrase “You pay, I’ll send it back now”. Observation: the brand runs one joke in two languages to reach both Uzbek- and Russian-speaking audiences."
+ },
  "ads": [
   "1411710937257834"
  ],

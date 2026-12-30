@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-29",
- "analysis": null,
+ "analysis": {
+  "ru": "Magnum зовёт за скидками до 60% с 24 декабря по 6 января; в карусели — конкретные товары, в этом варианте мука «Цесна». Текст на казахском и русском, кнопка ведёт на скачивание приложения. Наблюдение: на праздники сеть делает ставку на базовые продукты для стола и переводит покупателя в приложение.",
+  "uz": "Magnum 24-dekabrdan 6-yanvargacha 60% gacha chegirmalarga chorlaydi; karuselda aniq mahsulotlar, bu variantda «Tsesna» uni. Matn qozoq va rus tillarida, tugma ilovani yuklab olishga olib boradi. Kuzatuv: bayramlarda tarmoq dasturxon uchun asosiy mahsulotlarga tayanadi va xaridorni ilovaga oʻtkazadi.",
+  "en": "Magnum promotes discounts of up to 60% from 24 December to 6 January; the carousel features specific products, in this version Tsesna flour. The text is in Kazakh and Russian and the button leads to an app download. Observation: for the holidays the chain leans on staple groceries for the festive table and pushes shoppers into its app."
+ },
  "ads": [
   "1714066630161256"
  ],

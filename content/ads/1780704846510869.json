@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Uzum Tezkor набирает курьеров среди студентов: работать пешком или на электровелосипеде в свободное от учёбы время, велосипед можно арендовать у партнёров. Аргументы списком — бесплатная форма и сумка, удобный график, опыт не нужен; кнопка ведёт на анкету. Наблюдение: объявление идёт с октября, то есть это постоянный канал найма, а не разовая акция.",
+  "uz": "Uzum Tezkor talabalar orasidan kuryer yollamoqda: darsdan boʻsh vaqtda piyoda yoki elektrovelosipedda ishlash, velosipedni hamkorlardan ijaraga olish mumkin. Dalillar roʻyxat bilan — bepul forma va sumka, qulay jadval, tajriba kerak emas; tugma anketaga olib boradi. Kuzatuv: eʼlon oktyabrdan beri ishlaydi, yaʼni bu bir martalik aksiya emas, doimiy yollash kanali.",
+  "en": "Uzum Tezkor is recruiting student couriers: work on foot or by e-bike in time free from classes, with bikes available to rent through partners. The arguments are listed — free uniform and bag, flexible hours, no experience needed — and the button leads to an application form. Observation: the ad has run since October, so this is a standing hiring channel rather than a one-off promotion."
+ },
  "ads": [
   "1467916055281454",
   "4617260281845990"

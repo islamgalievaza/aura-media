@@ -5,7 +5,11 @@
  "country": "Таджикистан",
  "instagram": "@alifbank.tj",
  "first_seen": "2026-12-28",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif в Таджикистане запускает социальное видео о мошенничестве: «Вам тоже обещали лёгкий заработок в интернете?». Во второй части ролика показывают ещё одну схему обманщиков, текст на таджикском и русском, призыв — предупредить близких. Наблюдение: банк строит доверие через финансовую грамотность, а не через продажу.",
+  "uz": "Tojikistondagi Alif firibgarlik haqida ijtimoiy video ishga tushiradi: «Sizga ham internetda oson daromad vaʼda qilishganmi?». Rolikning ikkinchi qismida firibgarlarning yana bir sxemasi koʻrsatiladi, matn tojik va rus tillarida, chaqiriq — yaqinlarni ogohlantirish. Kuzatuv: bank ishonchni sotuv emas, moliyaviy savodxonlik orqali quradi.",
+  "en": "Alif in Tajikistan runs a public-interest video about fraud: “Have you also been promised easy money online?” The second part of the video shows another scam scheme; the text is in Tajik and Russian, and the call is to warn loved ones. Observation: the bank builds trust through financial literacy rather than selling."
+ },
  "ads": [
   "1196111252876523"
  ],

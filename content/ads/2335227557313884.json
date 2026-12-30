@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-10",
- "analysis": null,
+ "analysis": {
+  "ru": "Halyk Bank на казахском продвигает сервис «Проверка автомобиля» в Halyk SuperApp: «покупка подержанной машины не должна быть лотереей». По номеру, техпаспорту или VIN — пробег, ДТП и страховые случаи, запреты и ограничения, история обслуживания. Наблюдение: банк расширяет суперприложение небанковскими сервисами и цепляет болью конкретной покупки.",
+  "uz": "Halyk Bank qozoq tilida Halyk SuperApp’dagi «Avtomobilni tekshirish» xizmatini targʻib qiladi: «ishlatilgan mashina sotib olish lotereya boʻlmasligi kerak». Raqam, texpasport yoki VIN boʻyicha — yurgan masofa, YTH va sugʻurta holatlari, taqiqlar va cheklovlar, xizmat tarixi. Kuzatuv: bank super-ilovani bankdan tashqari xizmatlar bilan kengaytiradi va aniq xarid ogʻrigʻiga ilinadi.",
+  "en": "Halyk Bank promotes the “Car check” service in Halyk SuperApp in Kazakh: “buying a used car shouldn’t be a lottery”. By plate, registration certificate or VIN it shows mileage, accidents and insurance claims, bans and restrictions, and service history. Observation: the bank is expanding its super app with non-banking services and hooks into the pain point of a specific purchase."
+ },
  "ads": [
   "2661966280910957",
   "28435722236100459"

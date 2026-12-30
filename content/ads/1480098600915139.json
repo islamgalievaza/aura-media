@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": "@optimabank.kg",
  "first_seen": "2026-12-29",
- "analysis": null,
+ "analysis": {
+  "ru": "Та же рассрочка «Пайда!» от Optima Bank, но про обувь: «Встретили идеальную пару? Не откладывайте — купите сегодня, а оплатить можно позже». Обещание — 3 или 6 равных платежей без переплат в магазинах Бишкека, подборка по ссылке. Наблюдение: банк режет один продукт на категории покупок, чтобы каждое объявление попадало в конкретное желание.",
+  "uz": "Optima Bankning xuddi shu «Paida!» boʻlib toʻlashi, lekin poyabzal haqida: «Ideal juftlikni uchratdingizmi? Kechiktirmang — bugun sotib oling, toʻlashni keyinroq qilsa boʻladi». Vaʼda — Bishkek doʻkonlarida ortiqcha toʻlovsiz 3 yoki 6 teng toʻlov, roʻyxat havolada. Kuzatuv: bank bitta mahsulotni xarid toifalariga boʻlib, har bir eʼlonni aniq xohishga moʻljallaydi.",
+  "en": "The same Paida! instalment plan from Optima Bank, this time about shoes: “Found the perfect pair? Don’t wait — buy today and pay later.” The promise is 3 or 6 equal payments with no mark-up at Bishkek stores, with a store list behind the link. Observation: the bank slices one product into purchase categories so each ad hits a specific desire."
+ },
  "ads": [
   "1869410001052765"
  ],

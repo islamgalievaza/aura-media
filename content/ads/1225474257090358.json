@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@airastana",
  "first_seen": "2026-12-29",
- "analysis": null,
+ "analysis": {
+  "ru": "Air Astana продаёт перелёты с пересадкой в Алматы: скидка 15% на базовый тариф бизнес- и эконом-класса, «количество мест ограничено». Текст на узбекском, кнопка ведёт на airastana.com. Наблюдение: авиакомпания зовёт пассажиров из Узбекистана летать дальше через свой хаб и подгоняет срочностью.",
+  "uz": "Air Astana Olmaota orqali ulanishli parvozlarni sotmoqda: biznes va ekonom klassning bazaviy tarifiga 15% chegirma, «joylar soni cheklangan». Matn oʻzbek tilida, tugma airastana.com saytiga olib boradi. Kuzatuv: aviakompaniya Oʻzbekistondan yoʻlovchilarni oʻz xabi orqali uzoqroqqa uchishga chorlaydi va shoshilinchlik bilan undaydi.",
+  "en": "Air Astana is selling connecting flights via Almaty: 15% off base business and economy fares, with “limited seats”. The text is in Uzbek and the button leads to airastana.com. Observation: the airline invites passengers from Uzbekistan to fly onward through its hub and adds urgency."
+ },
  "ads": [
   "1225474257090358"
  ],

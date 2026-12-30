@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline KG зовёт в офисы продаж на акцию «Колесо призов»: купить новую SIM, выбрать тариф от 330 сомов и потратить на связь от 866 сомов — тогда можно выбрать конверт с подарком. Условия расписаны по шагам на кыргызском. Наблюдение: оператор использует игровую механику, чтобы привести новых абонентов в офлайн-точки; кампания идёт с конца октября.",
+  "uz": "Beeline KG sotuv ofislariga «Sovgʻalar gʻildiragi» aksiyasiga chorlaydi: yangi SIM sotib olish, 330 somdan tarif tanlash va aloqaga kamida 866 som sarflash — shundan keyin sovgʻali konvert tanlash mumkin. Shartlar qirgʻiz tilida bosqichma-bosqich yozilgan. Kuzatuv: operator yangi abonentlarni oflayn nuqtalarga olib kelish uchun oʻyin mexanikasidan foydalanadi; kampaniya oktyabr oxiridan beri davom etmoqda.",
+  "en": "Beeline KG invites people to its sales offices for a “Prize wheel” promotion: buy a new SIM, choose a plan from 330 som and spend at least 866 som on services, then pick an envelope with a gift. The conditions are laid out step by step in Kyrgyz. Observation: the operator uses a game mechanic to bring new subscribers into physical stores; the campaign has run since late October."
+ },
  "ads": [
   "1638465017821212"
  ],

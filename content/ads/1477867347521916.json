@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Kapitalbank объясняет оплату по QR-коду в приложении KAPITALBANK.Online пошаговой инструкцией: раздел «Платежи», сканировать код продавца, выбрать счёт, подтвердить. Приём — не оффер, а обучение: объявление снимает страх «не разберусь». Наблюдение: инструктивный формат на узбекском рассчитан на тех, кто ещё платит картой или наличными; кампания идёт с октября.",
+  "uz": "Kapitalbank KAPITALBANK.Online ilovasida QR-kod orqali toʻlovni bosqichma-bosqich koʻrsatma bilan tushuntiradi: «Toʻlovlar» boʻlimi, sotuvchi kodini skanerlash, hisobni tanlash, tasdiqlash. Usul — taklif emas, oʻrgatish: eʼlon «tushunolmayman» degan qoʻrquvni yoʻqotadi. Kuzatuv: oʻzbek tilidagi yoʻriqnoma formati hali karta yoki naqd bilan toʻlayotganlarga moʻljallangan; kampaniya oktyabrdan beri davom etmoqda.",
+  "en": "Kapitalbank explains QR-code payments in the KAPITALBANK.Online app with step-by-step instructions: open Payments, scan the seller’s code, choose an account, confirm. The device is education rather than an offer: the ad removes the fear of “I won’t figure it out”. Observation: the Uzbek-language how-to format targets people who still pay by card or cash; the campaign has run since October."
+ },
  "ads": [
   "1781060916279953"
  ],

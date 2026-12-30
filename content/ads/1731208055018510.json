@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-28",
- "analysis": null,
+ "analysis": {
+  "ru": "Видео Beeline Kazakhstan на казахском о Starlink Direct to Mobile — связи смартфона напрямую со спутниками там, где раньше не было покрытия. Аргумент — социальное доказательство: «более 3 миллионов абонентов уже воспользовались». Наблюдение: оператор подаёт технологию как символ связи Казахстана с космосом, то есть через гордость, а не через тарифы.",
+  "uz": "Beeline Kazakhstan’ning Starlink Direct to Mobile haqidagi qozoq tilidagi videosi — avval qamrov boʻlmagan joylarda smartfonni toʻgʻridan-toʻgʻri sunʼiy yoʻldoshlarga ulash. Dalil — ijtimoiy isbot: «3 milliondan ortiq abonent allaqachon foydalandi». Kuzatuv: operator texnologiyani tariflar emas, gʻurur orqali — Qozogʻistonning koinot bilan bogʻliqligi ramzi sifatida taqdim etadi.",
+  "en": "A Kazakh-language Beeline Kazakhstan video about Starlink Direct to Mobile, which connects smartphones directly to satellites where there used to be no coverage. The argument is social proof: “more than 3 million subscribers have already used it”. Observation: the operator presents the technology as a symbol of Kazakhstan’s link with space — through pride rather than tariffs."
+ },
  "ads": [
   "1549517757231445"
  ],

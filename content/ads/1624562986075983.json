@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Пятая версия той же кампании TBC Bank Uzbekistan: кредит со скидкой до 50% до конца года, без залога и поручителей, ответ за минуту. Наблюдение: пять версий одного объявления с конца октября — признак того, что оффер «скидка на кредит» для банка рабочий и он продолжает обновлять только визуал.",
+  "uz": "TBC Bank Uzbekistan’ning xuddi shu kampaniyasining beshinchi versiyasi: yil oxirigacha 50% gacha chegirmali kredit, garov va kafilsiz, javob bir daqiqada. Kuzatuv: oktyabr oxiridan beri bitta eʼlonning beshta versiyasi — «kreditga chegirma» taklifi bank uchun ishlayotgani va u faqat vizualni yangilab borayotganining belgisi.",
+  "en": "The fifth version of the same TBC Bank Uzbekistan campaign: a loan at up to 50% off until year-end, with no collateral or guarantors and an answer in a minute. Observation: five versions of one ad since late October suggest the “loan discount” offer works for the bank, which keeps refreshing only the visuals."
+ },
  "ads": [
   "1137992915522220",
   "1414366863916835",

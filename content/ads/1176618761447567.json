@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-28",
- "analysis": null,
+ "analysis": {
+  "ru": "Ещё одна видеоверсия кампании Mediapark «продлили декабрь»: «34 декабря» вместо 3 января и скидки до 60% на технику для себя и близких. Ведёт в профиль Instagram, а не в магазин. Наблюдение: бренд запускает одно сообщение в нескольких роликах параллельно — судя по датам, первая версия вышла 25 декабря.",
+  "uz": "Mediapark’ning «dekabrni uzaytirdik» kampaniyasining yana bir video versiyasi: 3-yanvar oʻrniga «34-dekabr» va oʻzingiz hamda yaqinlaringiz uchun texnikaga 60% gacha chegirmalar. Doʻkonga emas, Instagram profilga olib boradi. Kuzatuv: brend bitta xabarni bir nechta rolikda parallel ishga tushiradi — sanalarga koʻra, birinchi versiya 25-dekabrda chiqqan.",
+  "en": "Another video version of Mediapark’s “we extended December” campaign: “34 December” instead of 3 January and up to 60% off electronics for yourself and loved ones. It leads to the Instagram profile rather than the store. Observation: the brand runs one message across several videos in parallel — judging by the dates, the first version went live on 25 December."
+ },
  "ads": [
   "1176141804821130"
  ],

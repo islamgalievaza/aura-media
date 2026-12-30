@@ -5,7 +5,11 @@
  "country": "Таджикистан",
  "instagram": "@alifbank.tj",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif в Таджикистане продвигает карту Visa для онлайн-покупок: Pinduoduo, Taobao, Amazon, eBay, Zara и Alibaba названы прямо в тексте. Обещание — «быстро, удобно и безопасно», текст на таджикском и русском. Наблюдение: объявление идёт с октября и опирается на узнаваемые площадки — покупателю сразу понятно, зачем нужна карта.",
+  "uz": "Tojikistondagi Alif onlayn xaridlar uchun Visa kartasini targʻib qiladi: Pinduoduo, Taobao, Amazon, eBay, Zara va Alibaba matnda toʻgʻridan-toʻgʻri nomlangan. Vaʼda — «tez, qulay va xavfsiz», matn tojik va rus tillarida. Kuzatuv: eʼlon oktyabrdan beri ishlaydi va taniqli maydonchalarga tayanadi — xaridorga karta nima uchun kerakligi darhol tushunarli.",
+  "en": "Alif in Tajikistan promotes a Visa card for online shopping, naming Pinduoduo, Taobao, Amazon, eBay, Zara and Alibaba right in the text. The promise is “fast, convenient and secure”, in Tajik and Russian. Observation: the ad has run since October and leans on well-known marketplaces, so shoppers instantly see why they need the card."
+ },
  "ads": [
   "4528170097452660"
  ],

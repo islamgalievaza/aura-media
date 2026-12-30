@@ -5,7 +5,11 @@
  "country": "Таджикистан",
  "instagram": "@alifbank.tj",
  "first_seen": "2026-12-28",
- "analysis": null,
+ "analysis": {
+  "ru": "Вторая версия антимошеннической кампании Alif в Таджикистане с тем же текстом о «лёгком заработке в интернете», но без кнопки и ссылки. Наблюдение: объявление работает как чистое предупреждение — бренд не ведёт пользователя на сайт, а просит быть бдительным и поделиться с близкими.",
+  "uz": "Alif’ning Tojikistondagi firibgarlikka qarshi kampaniyasining ikkinchi versiyasi — «internetda oson daromad» haqidagi xuddi shu matn, lekin tugma va havolasiz. Kuzatuv: eʼlon sof ogohlantirish sifatida ishlaydi — brend foydalanuvchini saytga yetaklamaydi, hushyor boʻlish va yaqinlarga ulashishni soʻraydi.",
+  "en": "A second version of Alif’s anti-fraud campaign in Tajikistan with the same text about “easy money online”, but without a button or link. Observation: the ad works as a pure warning — the brand doesn’t send users to a site but asks them to stay alert and share with loved ones."
+ },
  "ads": [
   "1501014365456182"
  ],

@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@airastana",
  "first_seen": "2026-12-29",
- "analysis": null,
+ "analysis": {
+  "ru": "Вторая версия той же акции Air Astana для Узбекистана: −15% на рейсы через Алматы, бизнес и эконом, места ограничены, бронь на сайте или в приложении. Оффер одной цифрой и простой путь к покупке. Наблюдение: несколько одинаковых объявлений с разными картинками похожи на тест креативов под одну скидку.",
+  "uz": "Air Astana’ning Oʻzbekiston uchun xuddi shu aksiyasining ikkinchi versiyasi: Olmaota orqali reyslarga −15%, biznes va ekonom, joylar cheklangan, bron saytda yoki ilovada. Taklif bitta raqam bilan va xaridga oddiy yoʻl. Kuzatuv: turli rasmli bir xil eʼlonlar bitta chegirma uchun kreativlar sinoviga oʻxshaydi.",
+  "en": "A second version of the same Air Astana promotion for Uzbekistan: 15% off flights via Almaty, business and economy, limited seats, booking on the website or app. The offer is a single number with a simple path to purchase. Observation: several identical ads with different images look like a creative test for one discount."
+ },
  "ads": [
   "1969107887139598"
  ],

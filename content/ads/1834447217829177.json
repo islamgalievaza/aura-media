@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-28",
- "analysis": null,
+ "analysis": {
+  "ru": "Paynet продвигает переводы без комиссии через праздничный вопрос: «Почему мы должны платить, чтобы поздравить своих?». Обещание простое — «сколько отправили, столько и получат», кнопка ведёт на установку приложения. Наблюдение: в сезон денежных поздравлений бренд привязывает бесплатные переводы к семейному поводу.",
+  "uz": "Paynet komissiyasiz oʻtkazmalarni bayram savoli orqali targʻib qiladi: «Nega oʻzimiznikini tabriklash uchun pul toʻlashimiz kerak?». Vaʼda oddiy — «qancha yuborsangiz, shuncha oladi», tugma ilovani oʻrnatishga olib boradi. Kuzatuv: pul bilan tabriklash mavsumida brend bepul oʻtkazmalarni oilaviy bahona bilan bogʻlaydi.",
+  "en": "Paynet promotes commission-free transfers with a holiday question: “Why should we pay to congratulate our own people?” The promise is simple — “they get exactly what you send” — and the button leads to an app install. Observation: in the season of cash gifts, the brand ties free transfers to a family occasion."
+ },
  "ads": [
   "1640190394531423"
  ],

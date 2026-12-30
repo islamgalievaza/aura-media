@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-28",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Kazakhstan продаёт тариф «Starlink Семья MAX» с iPhone 17 Pro Max: «стоимость смартфона уже включена в тариф». Приём — флагманский смартфон как главный крючок семейного тарифа, кнопка ведёт в интернет-магазин оператора. Наблюдение: оператор продаёт не связь, а дорогую покупку без отдельного платежа.",
+  "uz": "Beeline Kazakhstan iPhone 17 Pro Max bilan «Starlink Oila MAX» tarifini sotadi: «smartfon narxi tarifga allaqachon kiritilgan». Usul — flagman smartfon oilaviy tarifning asosiy ilmogʻi, tugma operatorning internet-doʻkoniga olib boradi. Kuzatuv: operator aloqani emas, alohida toʻlovsiz qimmat xaridni sotadi.",
+  "en": "Beeline Kazakhstan is selling the “Starlink Family MAX” plan with an iPhone 17 Pro Max: “the cost of the smartphone is already included in the plan”. The device makes a flagship phone the main hook of a family plan, with the button leading to the operator’s online store. Observation: the operator is selling not connectivity but an expensive purchase without a separate payment."
+ },
  "ads": [
   "1915799566503907"
  ],
