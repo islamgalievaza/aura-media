@@ -1,0 +1,41 @@
+{
+ "path": "content/novosti/tashkent-366-ostanovok-arenda-pod-reklamu-aukcion.json",
+ "content": {
+  "title": "В Ташкенте 366 остановок сдадут в аренду под рекламу на 10 лет: два лота уйдут на аукцион",
+  "dek": "Победители вложат не менее 49,47 млрд сумов и приведут в порядок ещё 366 остановок. Пятая часть объявлений должна быть социальной.",
+  "rubric": "Рынок",
+  "tags": [
+   "наружная реклама",
+   "остановки",
+   "аукцион",
+   "Ташкент"
+  ],
+  "brands": [],
+  "country": "Узбекистан",
+  "date": "2026-12-30",
+  "sources": [
+   "https://www.uzdaily.uz/ru/tashkent-vystavit-na-auktsion-arendu-366-ostanovok-na-10-let/",
+   "https://uznews.uz/ru/news/115426",
+   "https://daryo.uz/ru/2026/12/30/ostanovki-v-tashkente-sdadut-v-arendu-predprinimatelyam-na-10-let/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "tashkent-366-ostanovok-arenda-pod-reklamu-aukcion",
+   "content": {
+    "title": "Toshkentda 366 ta bekat reklama uchun 10 yilga ijaraga beriladi: ikki lot auksionga chiqariladi",
+    "dek": "Gʻoliblar kamida 49,47 mlrd soʻm sarmoya kiritadi va yana 366 ta bekatni tartibga keltiradi. Eʼlonlarning beshdan biri ijtimoiy boʻlishi kerak."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "tashkent-366-ostanovok-arenda-pod-reklamu-aukcion",
+   "content": {
+    "title": "Tashkent to lease 366 bus stops for advertising for 10 years, with two lots going to auction",
+    "dek": "Winners must invest at least 49.47 billion soums and build or repair another 366 stops. A fifth of the ads must carry social messages."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу, обложка — tools/make_covers.py, затем tools/images.py. Пост для канала уже лежит в social/tg/"
+}

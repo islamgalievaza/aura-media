@@ -1,0 +1,40 @@
+{
+ "path": "content/novosti/wildberries-pust-prazdnik-slozhitsya-sem-rynkov.json",
+ "content": {
+  "title": "Wildberries запустил одну новогоднюю кампанию для семи стран: праздник в ней собирают как пазл",
+  "dek": "Единую идею для Узбекистана, Казахстана, Кыргызстана, Таджикистана и ещё трёх рынков придумало агентство Ogilvy ATA.",
+  "rubric": "Кампании",
+  "tags": [
+   "Новый год",
+   "маркетплейс",
+   "региональная кампания"
+  ],
+  "brands": [
+   "Wildberries"
+  ],
+  "country": "Центральная Азия",
+  "date": "2026-12-30",
+  "sources": [
+   "https://tribune.kz/vremya-chudes-i-kreativa-kak-brendy-v-kazahstane-sozdayut-prazdnichnoe-nastroenie-chast-2/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "wildberries-pust-prazdnik-slozhitsya-sem-rynkov",
+   "content": {
+    "title": "Wildberries yetti mamlakat uchun bitta yangi yil kampaniyasini boshladi: unda bayram pazl kabi yigʻiladi",
+    "dek": "Oʻzbekiston, Qozogʻiston, Qirgʻiziston, Tojikiston va yana uch bozor uchun yagona gʻoyani Ogilvy ATA agentligi ishlab chiqqan."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "wildberries-pust-prazdnik-slozhitsya-sem-rynkov",
+   "content": {
+    "title": "Wildberries launches one New Year campaign for seven countries, with the holiday assembled like a puzzle",
+    "dek": "Ogilvy ATA developed the single idea for Uzbekistan, Kazakhstan, Kyrgyzstan, Tajikistan and three other markets."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу, обложка — tools/make_covers.py, затем tools/images.py. Пост для канала уже лежит в social/tg/"
+}

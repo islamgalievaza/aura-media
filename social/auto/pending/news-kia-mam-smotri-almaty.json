@@ -1,0 +1,42 @@
+{
+ "path": "content/novosti/kia-qazaqstan-mam-smotri-vladelcy-na-ekranah-almaty.json",
+ "content": {
+  "title": "Kia Qazaqstan показывает на экранах Алматы своих клиентов: детское фото рядом с фото у машины",
+  "dek": "Новогодняя кампания «Мам, смотри…» идёт до 10 января. Снимки владельцы присылают в Telegram-канал бренда.",
+  "rubric": "Кампании",
+  "tags": [
+   "Новый год",
+   "наружная реклама",
+   "автомобили",
+   "пользовательский контент"
+  ],
+  "brands": [
+   "Kia"
+  ],
+  "country": "Казахстан",
+  "date": "2026-12-30",
+  "sources": [
+   "https://kia.com.kz/news/mam-smotri-kia/",
+   "https://tribune.kz/vremya-chudes-i-kreativa-kak-brendy-v-kazahstane-sozdayut-prazdnichnoe-nastroenie-chast-2/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "kia-qazaqstan-mam-smotri-vladelcy-na-ekranah-almaty",
+   "content": {
+    "title": "Kia Qazaqstan Olmaota ekranlarida oʻz mijozlarini koʻrsatmoqda: bolalikdagi surat va mashina yonidagi surat",
+    "dek": "«Мам, смотри…» («Oyi, qarang…») yangi yil kampaniyasi 10-yanvargacha davom etadi. Suratlarni avtomobil egalari brendning Telegram-kanaliga yuboradi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "kia-qazaqstan-mam-smotri-vladelcy-na-ekranah-almaty",
+   "content": {
+    "title": "Kia Qazaqstan puts its customers on Almaty screens, pairing childhood photos with pictures by their cars",
+    "dek": "The New Year campaign “Mum, look…” runs until 10 January. Owners send their photos through the brand's Telegram channel."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу, обложка — tools/make_covers.py, затем tools/images.py. Пост для канала уже лежит в social/tg/"
+}
