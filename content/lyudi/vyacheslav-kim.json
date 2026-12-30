@@ -1,13 +1,15 @@
 {
- "country": "Казахстан",
- "name": "Вячеслав Ким",
- "brand": "Kaspi.kz",
- "role": "Председатель совета директоров, крупный акционер",
- "bio": "Родился 12 июня 1969 года в Алматы. В 1990-е с партнёром открыл офтальмологическую клинику, затем основал сеть электроники «Планета электроники». В начале 2000-х стал совладельцем Банка Каспийского (Kaspi Bank), с 14.12.2006 председатель совета директоров. Forbes Kazakhstan в 2024 году поставил его на первое место среди богатейших бизнесменов страны (около $5,8 млрд). Совладелец Magnum; в 2025 году подал заявку на покупку 97,5% Jusan Bank (Alatau City Bank).",
- "source_urls": [
-  "https://www.inform.kz/person/viacheslav-konstantinovich-kim-1736849348",
-  "https://forbes.kz/articles/chem-zanimaetsya-samyy-bogatyy-biznesmen-kazahstana",
-  "https://forbes.kz/articles/jusan-bank-stanet-alatau-city-bank",
-  "https://forbes.kz/articles/vyacheslav_kim_vyikupil_u_kenesa_rakisheva_dolyu_v_magnum"
- ]
+  "country": "Казахстан",
+  "name": "Вячеслав Ким",
+  "brand": "Kaspi.kz",
+  "role": "Председатель совета директоров, крупный акционер",
+  "bio": "Родился 12 июня 1969 года в Алматы. В 1990-е с партнёром открыл офтальмологическую клинику, затем основал сеть электроники «Планета электроники». В начале 2000-х стал совладельцем Банка Каспийского, из которого вырос Kaspi Bank; с 14 декабря 2006 года — председатель совета директоров банка. Возглавляет и совет директоров Kaspi.kz: на 1 июля 2026 года ему принадлежало 19,1% компании, сооснователю и CEO Михаилу Ломтадзе — 21,95%. В 2013 году вместе с Ломтадзе купил компанию «Колеса» с сайтами «Колеса» и «Крыша». К маю 2017 года владел 35% сети Magnum; Forbes Kazakhstan называет его конечным бенефициаром ретейлера. В 2025 году выкупил Jusan Bank, который переименовали в Alatau City Bank. В 2026 году занял первое место в двух списках Forbes Kazakhstan: богатейших и самых влиятельных бизнесменов страны.",
+  "source_urls": [
+    "https://www.inform.kz/person/viacheslav-konstantinovich-kim-1736849348",
+    "https://forbes.kz/articles/chem-zanimaetsya-samyy-bogatyy-biznesmen-kazahstana",
+    "https://forbes.kz/articles/jusan-bank-stanet-alatau-city-bank",
+    "https://forbes.kz/articles/vyacheslav_kim_vyikupil_u_kenesa_rakisheva_dolyu_v_magnum",
+    "https://forbes.kz/ranking/object/54",
+    "https://forbes.kz/articles/vyacheslav-kim-za-chetyre-mesyatsa-prodal-aktsii-kaspikz-pochti-na-152-mln-0957dc"
+  ]
 }
