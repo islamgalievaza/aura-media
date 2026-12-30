@@ -1,0 +1,41 @@
+{
+ "path": "content/novosti/yandex-go-legkoe-retro-kollekciya-novogodnie-blyuda.json",
+ "content": {
+  "title": "Yandex Go и ташкентский бренд «Лёгкое Ретро» выпустили одежду про оливье и селёдку под шубой",
+  "dek": "Коллекцию продают в поп-апе в ресторане Tosh до конца января. К ней сделали праздничное меню и новогоднюю песню.",
+  "rubric": "Кампании",
+  "tags": [
+   "Новый год",
+   "коллаборация",
+   "доставка еды"
+  ],
+  "brands": [
+   "Yandex Go",
+   "Лёгкое Ретро"
+  ],
+  "country": "Узбекистан",
+  "date": "2026-12-30",
+  "sources": [
+   "https://www.afisha.uz/ru/gorod/2026/12/30/yandex"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "yandex-go-legkoe-retro-kollekciya-novogodnie-blyuda",
+   "content": {
+    "title": "Yandex Go va Toshkentning «Лёгкое Ретро» brendi olivye va «shuba ostidagi selyodka» mavzusida kiyimlar chiqardi",
+    "dek": "Kolleksiya yanvar oxirigacha Tosh restoranidagi pop-apda sotiladi. Unga bayram menyusi va yangi yil qoʻshigʻi ham tayyorlangan."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "yandex-go-legkoe-retro-kollekciya-novogodnie-blyuda",
+   "content": {
+    "title": "Yandex Go and Tashkent label Legkoe Retro release clothes inspired by Olivier salad and dressed herring",
+    "dek": "The collection is on sale at a pop-up in the Tosh restaurant until the end of January, with a festive menu and a New Year song to match."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу, обложка — tools/make_covers.py, затем tools/images.py. Пост для канала уже лежит в social/tg/"
+}

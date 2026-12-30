@@ -1,0 +1,40 @@
+{
+ "path": "content/novosti/yandex-maps-navigator-uzbekistan-auditoriya-itogi-2026.json",
+ "content": {
+  "title": "Аудитория Yandex Maps и Navigator в Узбекистане за год выросла на треть",
+  "dek": "По данным сервиса, в Ташкенте прибавилось 1,24 млн пользователей в месяц. Внутри восьми торговых центров появилась навигация до магазина.",
+  "rubric": "Digital",
+  "tags": [
+   "карты",
+   "аудитория",
+   "итоги года"
+  ],
+  "brands": [
+   "Yandex"
+  ],
+  "country": "Узбекистан",
+  "date": "2026-12-30",
+  "sources": [
+   "https://uznews.uz/ru/news/115432"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "yandex-maps-navigator-uzbekistan-auditoriya-itogi-2026",
+   "content": {
+    "title": "Oʻzbekistonda Yandex Maps va Navigator auditoriyasi bir yilda uchdan bir qismga oshdi",
+    "dek": "Servis maʼlumotiga koʻra, Toshkentda oyiga 1,24 mln foydalanuvchi qoʻshilgan. Sakkizta savdo markazi ichida doʻkongacha navigatsiya paydo boʻldi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "yandex-maps-navigator-uzbekistan-auditoriya-itogi-2026",
+   "content": {
+    "title": "Yandex Maps and Navigator audience in Uzbekistan grew by a third in a year",
+    "dek": "The service says Tashkent added 1.24 million monthly users. Eight shopping centres now have indoor navigation to individual shops."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу, обложка — tools/make_covers.py, затем tools/images.py. Пост для канала уже лежит в social/tg/"
+}

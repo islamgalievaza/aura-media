@@ -1,0 +1,40 @@
+{
+ "path": "content/novosti/pubg-mobile-flash-novogodnyaya-elka-central-park-tashkent.json",
+ "content": {
+  "title": "PUBG Mobile Flash поставил в Ташкенте ёлку из символов игры: подарки выдают по кнопке Airdrop",
+  "dek": "Площадка работает в Central Park. Розыгрыш призов на месте идёт до 3 января, общий челлендж — до 9 января.",
+  "rubric": "Кампании",
+  "tags": [
+   "Новый год",
+   "игры",
+   "событийный маркетинг"
+  ],
+  "brands": [
+   "PUBG Mobile"
+  ],
+  "country": "Узбекистан",
+  "date": "2026-12-30",
+  "sources": [
+   "https://uznews.uz/ru/news/115423"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "pubg-mobile-flash-novogodnyaya-elka-central-park-tashkent",
+   "content": {
+    "title": "PUBG Mobile Flash Toshkentda oʻyin ramzlaridan archa oʻrnatdi: sovgʻalar Airdrop tugmasi orqali beriladi",
+    "dek": "Maydoncha Central Parkda ishlamoqda. Joyidagi sovrinlar oʻyini 3-yanvargacha, umumiy chellenj 9-yanvargacha davom etadi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "pubg-mobile-flash-novogodnyaya-elka-central-park-tashkent",
+   "content": {
+    "title": "PUBG Mobile Flash puts up a game-themed New Year tree in Tashkent, with gifts at the press of an Airdrop button",
+    "dek": "The installation is in Central Park. The on-site prize draw runs until 3 January and the wider challenge until 9 January."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу, обложка — tools/make_covers.py, затем tools/images.py. Пост для канала уже лежит в social/tg/"
+}

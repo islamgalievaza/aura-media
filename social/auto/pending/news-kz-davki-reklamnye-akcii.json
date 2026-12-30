@@ -1,0 +1,39 @@
+{
+ "path": "content/novosti/kazahstan-davki-na-reklamnyh-akciyah-pravila-bezopasnosti.json",
+ "content": {
+  "title": "В Казахстане предлагают отдельный штраф за давку на рекламных акциях",
+  "dek": "Депутат Курултая просит ввести единые правила безопасности для раздач и распродаж, а торговые центры обязать следить за числом посетителей.",
+  "rubric": "Рынок",
+  "tags": [
+   "закон о рекламе",
+   "промоакции",
+   "торговые центры"
+  ],
+  "brands": [],
+  "country": "Казахстан",
+  "date": "2026-12-30",
+  "sources": [
+   "https://inbusiness.kz/ru/last/deputat-dovodit-lyudej-do-davki-radi-deshevoj-reklamy-i-pribyli-eto-udar-po-nashej-kulture",
+   "https://informburo.kz/novosti/obiazat-trc-kontrolirovat-cislo-posetitelei-vo-vremia-reklamnyx-akcii-predlozili-v-kazaxstane"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "kazahstan-davki-na-reklamnyh-akciyah-pravila-bezopasnosti",
+   "content": {
+    "title": "Qozogʻistonda reklama aksiyalaridagi tiqilinch uchun alohida jarima taklif qilindi",
+    "dek": "Qurultoy deputati bepul tarqatish va chegirma aksiyalari uchun yagona xavfsizlik qoidalarini, savdo markazlariga esa tashrif buyuruvchilar sonini nazorat qilish majburiyatini joriy etishni soʻramoqda."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "kazahstan-davki-na-reklamnyh-akciyah-pravila-bezopasnosti",
+   "content": {
+    "title": "Kazakhstan: MP proposes a separate fine for crowd crushes at promotional events",
+    "dek": "A Kurultai deputy wants common safety rules for giveaways and sales, and wants shopping centres to monitor visitor numbers."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу, обложка — tools/make_covers.py, затем tools/images.py. Пост для канала уже лежит в social/tg/"
+}
