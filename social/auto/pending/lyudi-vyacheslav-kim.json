@@ -1,0 +1,38 @@
+{
+ "path": "content/lyudi/vyacheslav-kim.json",
+ "content": {
+  "country": "Казахстан",
+  "name": "Вячеслав Ким",
+  "brand": "Kaspi.kz",
+  "role": "Председатель совета директоров, крупный акционер",
+  "bio": "Родился 12 июня 1969 года в Алматы. В 1990-е с партнёром открыл офтальмологическую клинику, затем основал сеть электроники «Планета электроники». В начале 2000-х стал совладельцем Банка Каспийского, из которого вырос Kaspi Bank; с 14 декабря 2006 года — председатель совета директоров банка. Возглавляет и совет директоров Kaspi.kz: на 1 июля 2026 года ему принадлежало 19,1% компании, сооснователю и CEO Михаилу Ломтадзе — 21,95%. В 2013 году вместе с Ломтадзе купил компанию «Колеса» с сайтами «Колеса» и «Крыша». К маю 2017 года владел 35% сети Magnum; Forbes Kazakhstan называет его конечным бенефициаром ретейлера. В 2025 году выкупил Jusan Bank, который переименовали в Alatau City Bank. В 2026 году занял первое место в двух списках Forbes Kazakhstan: богатейших и самых влиятельных бизнесменов страны.",
+  "source_urls": [
+   "https://www.inform.kz/person/viacheslav-konstantinovich-kim-1736849348",
+   "https://forbes.kz/articles/chem-zanimaetsya-samyy-bogatyy-biznesmen-kazahstana",
+   "https://forbes.kz/articles/jusan-bank-stanet-alatau-city-bank",
+   "https://forbes.kz/articles/vyacheslav_kim_vyikupil_u_kenesa_rakisheva_dolyu_v_magnum",
+   "https://forbes.kz/ranking/object/54",
+   "https://forbes.kz/articles/vyacheslav-kim-za-chetyre-mesyatsa-prodal-aktsii-kaspikz-pochti-na-152-mln-0957dc"
+  ]
+ },
+ "i18n": {
+  "uz": {
+   "path": "content/i18n/uz/lyudi.json",
+   "key": "vyacheslav-kim",
+   "value": {
+    "role": "Direktorlar kengashi raisi, yirik aksiyador",
+    "bio": "1969-yil 12-iyunda Olmaotada tugʻilgan. 1990-yillarda hamkori bilan oftalmologiya klinikasini ochgan, soʻng «Planeta elektroniki» elektronika tarmogʻiga asos solgan. 2000-yillar boshida Kaspiy banki hammulkdori boʻlgan, undan Kaspi Bank oʻsib chiqqan; 2006-yil 14-dekabrdan bank direktorlar kengashi raisi. Kaspi.kz direktorlar kengashiga ham raislik qiladi: 2026-yil 1-iyul holatiga kompaniyaning 19,1% ulushi unga, 21,95% ulushi hammuassis va CEO Mixail Lomtadzega tegishli boʻlgan. 2013-yilda Lomtadze bilan birga «Kolesa» va «Krisha» saytlariga ega «Kolesa» kompaniyasini sotib olgan. 2017-yil mayiga kelib Magnum tarmogʻining 35% ulushiga ega edi; Forbes Kazakhstan uni riteylerning yakuniy benefitsiari deb ataydi. 2025-yilda Jusan Bankni sotib olgan, bank Alatau City Bank deb qayta nomlangan. 2026-yilda Forbes Kazakhstanning ikki roʻyxatida — mamlakatning eng boy va eng nufuzli biznesmenlari — birinchi oʻrinni egallagan.",
+    "name": "Vyacheslav Kim"
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/lyudi.json",
+   "key": "vyacheslav-kim",
+   "value": {
+    "name": "Vyacheslav Kim",
+    "role": "Chairman of the Board of Directors, major shareholder",
+    "bio": "Born on 12 June 1969 in Almaty. In the 1990s he and a partner opened an eye clinic, then he founded the electronics chain Planeta Elektroniki. In the early 2000s he became a co-owner of Bank Kaspiyskiy, which grew into Kaspi Bank; he has chaired the bank's board of directors since 14 December 2006. He also chairs the board of Kaspi.kz: as of 1 July 2026 he held 19.1% of the company, while co-founder and CEO Mikheil Lomtadze held 21.95%. In 2013 he and Lomtadze bought Kolesa, the company behind the Kolesa and Krisha websites. By May 2017 he owned 35% of the Magnum chain; Forbes Kazakhstan names him as the retailer's ultimate beneficiary. In 2025 he bought out Jusan Bank, which was renamed Alatau City Bank. In 2026 he ranked first on two Forbes Kazakhstan lists: the country's richest and its most influential businesspeople."
+   }
+  }
+ }
+}
