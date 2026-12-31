@@ -12,21 +12,19 @@
   "1877158723631801",
   "2274929170041976"
  ],
- "versions": 3,
+ "versions": 2,
  "start": "2026-12-04",
- "last_seen": "2026-12-22",
- "active": false,
+ "last_seen": "2026-12-30",
+ "active": true,
  "platforms": [
-  "AUDIENCE_NETWORK",
   "FACEBOOK",
-  "INSTAGRAM",
-  "THREADS"
+  "INSTAGRAM"
  ],
  "format": "carousel",
  "catalog": false,
  "body": "Faqat noyabr va dekabrda payme'dagi “Keyinroq to‘lash” xizmati orqali birinchi nasiya uchun ortiqcha to‘lov bo‘lmaydi. Dekabr oxirigacha nasiyadan foydalanishga ulgurib qoling",
  "title": "Ortiqcha to‘lovsiz nasiya",
- "cta": "Показать больше",
+ "cta": "Установить",
  "video_src": null,
  "video_exp": null,
  "link_domain": "play.google.com",
