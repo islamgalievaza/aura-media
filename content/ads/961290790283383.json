@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-28",
- "analysis": null,
+ "analysis": {
+  "ru": "FlyArystan анонсирует прямые рейсы Тбилиси — Актау с 31 марта, по средам и пятницам. Текст на английском, заголовок с лозунгом «Say YES to travel!», ссылка на сайт и приложение. Наблюдение: англоязычная версия, похоже, рассчитана на пассажиров из Грузии и иностранных путешественников, а не только на жителей Казахстана.",
+  "uz": "FlyArystan 31-martdan chorshanba va juma kunlari Tbilisi — Aqtov toʻgʻridan-toʻgʻri reyslarini eʼlon qiladi. Matn ingliz tilida, sarlavhada «Say YES to travel!» shiori, sayt va ilovaga havola. Kuzatuv: inglizcha versiya faqat Qozogʻiston aholisiga emas, Gruziyadagi yoʻlovchilar va xorijiy sayyohlarga moʻljallanganga oʻxshaydi.",
+  "en": "FlyArystan announces direct Tbilisi–Aktau flights from 31 March, on Wednesdays and Fridays. The copy is in English, the headline carries the «Say YES to travel!» line, and the ad links to the website and app. Observation: the English version appears aimed at travellers from Georgia and international visitors, not only at residents of Kazakhstan."
+ },
  "ads": [
   "1153708604115066"
  ],

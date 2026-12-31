@@ -5,7 +5,11 @@
  "country": "Таджикистан",
  "instagram": "@alifbank.tj",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif продвигает карту Visa Platinum для путешествий: «Путешествуйте с Visa Platinum». В тексте — покупка билетов, бронирование отелей, бесплатный доступ в бизнес-залы Lounge Key в аэропортах и оплата за границей «даже со счёта сомони»; текст на таджикском и русском, кнопка «Заказать». Наблюдение: кампания идёт с 13 октября, премиальная карта, похоже, обращена к часто летающим клиентам.",
+  "uz": "Alif sayohat uchun Visa Platinum kartasini reklama qiladi: «Visa Platinum bilan sayohat qiling». Matnda chipta xaridi, mehmonxona bron qilish, aeroportlardagi Lounge Key biznes-zallariga bepul kirish va xorijda «hatto somoniy hisobidan ham» toʻlash; matn tojik va rus tillarida, tugma — «Заказать». Kuzatuv: kampaniya 13-oktyabrdan beri davom etmoqda, premium karta tez-tez uchadigan mijozlarga moʻljallanganga oʻxshaydi.",
+  "en": "Alif promotes its Visa Platinum card for travel: «Путешествуйте с Visa Platinum» (travel with Visa Platinum). The copy covers buying tickets, booking hotels, free access to Lounge Key business lounges at airports and paying abroad «even from a somoni account», in Tajik and Russian with an «Order» button. Observation: running since 13 October, the premium card appears aimed at frequent flyers."
+ },
  "ads": [
   "1489299666358604"
  ],

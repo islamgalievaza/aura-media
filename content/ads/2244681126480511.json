@@ -5,7 +5,11 @@
  "country": "Таджикистан",
  "instagram": "@alifbank.tj",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif в Таджикистане продвигает карту Mastercard для онлайн-покупок: в тексте прямо названы Pinduoduo, Taobao, Amazon, eBay и Zara. Обещание — «удобные и безопасные покупки онлайн», текст на таджикском и русском, кнопка «Заказать». Наблюдение: кампания идёт с 13 октября, и банк, похоже, целится в тех, кто заказывает товары на зарубежных площадках.",
+  "uz": "Alif Tojikistonda onlayn xaridlar uchun Mastercard kartasini reklama qiladi: matnda Pinduoduo, Taobao, Amazon, eBay va Zara toʻgʻridan-toʻgʻri tilga olinadi. Vaʼda — «qulay va xavfsiz onlayn xaridlar», matn tojik va rus tillarida, tugma — «Заказать». Kuzatuv: kampaniya 13-oktyabrdan beri davom etmoqda, bank xorijiy maydonchalardan buyurtma beradiganlarni nishonga olayotganga oʻxshaydi.",
+  "en": "Alif in Tajikistan promotes its Mastercard for online shopping, naming Pinduoduo, Taobao, Amazon, eBay and Zara outright. The promise is «convenient and secure online shopping», with copy in Tajik and Russian and an «Order» button. Observation: the campaign has been running since 13 October and appears to target people who buy from foreign marketplaces."
+ },
  "ads": [
   "1128760466514690"
  ],

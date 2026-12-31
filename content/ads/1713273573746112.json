@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-29",
- "analysis": null,
+ "analysis": {
+  "ru": "Карусель Magnum из новогодней распродажи до 60% (24 декабря — 6 января) с варёной колбасой «Курочка Ряба» Рамазан. Тексты дублируются на казахском и русском: «Новая неделя – новые скидки!», кнопка «В магазин» открывает Google Play. Наблюдение: каждый товар получает отдельное объявление с одинаковым текстом — меняется только заголовок.",
+  "uz": "Magnum’ning 60% gacha yangi yil chegirmasidan (24-dekabr — 6-yanvar) karusel, unda «Курочка Ряба» Рамазан qaynatilgan kolbasasi. Matnlar qozoq va rus tillarida takrorlanadi: «Yangi hafta – yangi chegirmalar!», «В магазин» tugmasi Google Play’ni ochadi. Kuzatuv: har bir mahsulotga alohida eʼlon beriladi, matn bir xil — faqat sarlavha oʻzgaradi.",
+  "en": "A Magnum carousel from the up-to-60% holiday sale (24 December to 6 January), featuring «Курочка Ряба» Ramazan boiled sausage. The copy is mirrored in Kazakh and Russian, «Новая неделя – новые скидки!» (new week, new discounts), and the «В магазин» button opens Google Play. Observation: each product gets its own ad with identical copy, only the headline changes."
+ },
  "ads": [
   "1713273573746112"
  ],

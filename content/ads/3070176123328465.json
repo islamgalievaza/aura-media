@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-28",
- "analysis": null,
+ "analysis": {
+  "ru": "ForteBank зовёт покупать на ForteMarket в рассрочку 0-0-12 с Forte One и обещает шанс выиграть iPhone 18 Pro Max. Короткий русский текст с лозунгом «Свободный шоппинг всегда и везде!», кнопка «Регистрация» ведёт в App Store, у объявления 4 версии. Наблюдение: розыгрыш смартфона, похоже, работает как крючок для установки приложения.",
+  "uz": "ForteBank ForteMarket’da Forte One bilan 0-0-12 muddatli toʻlovga xarid qilishga chaqiradi va iPhone 18 Pro Max yutib olish imkoniyatini vaʼda qiladi. Qisqa ruscha matn «Erkin shopping har doim va hamma joyda!» shiori bilan, «Регистрация» tugmasi App Store’ga olib boradi, eʼlonning 4 ta versiyasi bor. Kuzatuv: smartfon oʻyini ilovani oʻrnatish uchun ilmoq vazifasini bajarayotganga oʻxshaydi.",
+  "en": "ForteBank invites shoppers to buy on ForteMarket with 0-0-12 instalments via Forte One and offers a chance to win an iPhone 18 Pro Max. The short Russian copy ends on «Свободный шоппинг всегда и везде!» (free shopping always and everywhere), the «Register» button leads to the App Store, and the ad runs in 4 versions. Observation: the phone giveaway appears to serve as the hook for app installs."
+ },
  "ads": [
   "1495614772773563",
   "1547769677194476"

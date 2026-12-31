@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-28",
- "analysis": null,
+ "analysis": {
+  "ru": "Sulpak в Казахстане продвигает смартфоны: «Sulpak-тан өзіңізге мінсіз смартфонды табыңыз!» («Найдите идеальный смартфон в Sulpak!»). Карусель на казахском перечисляет широкий выбор брендов, современные камеры и модели «под любой вкус и бюджет», ведёт на sulpak.kz. Наблюдение: цен и скидок в тексте нет — это имиджевое объявление об ассортименте для казахоязычной аудитории.",
+  "uz": "Sulpak Qozogʻistonda smartfonlarni reklama qiladi: «Sulpak’dan oʻzingizga mukammal smartfonni toping!». Qozoq tilidagi karusel brendlar va modellarning keng tanlovi, zamonaviy kameralar va «har qanday did va byudjetga mos» smartfonlarni sanaydi, sulpak.kz’ga olib boradi. Kuzatuv: matnda narx va chegirma yoʻq — bu qozoq tilli auditoriya uchun assortiment haqidagi imidj eʼloni.",
+  "en": "Sulpak in Kazakhstan promotes smartphones: «Sulpak-тан өзіңізге мінсіз смартфонды табыңыз!» (find your perfect smartphone at Sulpak). The Kazakh-language carousel lists a wide choice of brands, modern cameras and phones «for every taste and budget», linking to sulpak.kz. Observation: there are no prices or discounts in the copy, making it a range-awareness ad for a Kazakh-speaking audience."
+ },
  "ads": [
   "1420163963390455"
  ],

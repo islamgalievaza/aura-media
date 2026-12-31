@@ -5,7 +5,11 @@
  "country": "Таджикистан",
  "instagram": "@alifbank.tj",
  "first_seen": "2026-12-28",
- "analysis": null,
+ "analysis": {
+  "ru": "Alif в Таджикистане продвигает кредитный счёт в приложении через формат викторины: «А вы тоже угадали правильный ответ?». Призыв — активировать счёт в приложении Alif и «пользоваться его возможностями», текст на таджикском и русском, кнопка «Заказать». Наблюдение: банк, похоже, вовлекает зрителя игрой, а не прямым перечислением условий — их в тексте нет.",
+  "uz": "Alif Tojikistonda ilovadagi kredit hisobini viktorina formati orqali reklama qiladi: «Siz ham toʻgʻri javobni topdingizmi?». Chaqiriq — Alif ilovasida hisobni faollashtirish va «uning imkoniyatlaridan foydalanish», matn tojik va rus tillarida, tugma — «Заказать». Kuzatuv: bank tomoshabinni shartlarni sanab emas, oʻyin orqali jalb qilayotganga oʻxshaydi — matnda shartlar yoʻq.",
+  "en": "Alif in Tajikistan promotes the credit account in its app through a quiz format: «А вы тоже угадали правильный ответ?» (did you guess the right answer too?). The call is to activate the account in the Alif app and «use its features», with copy in Tajik and Russian and an «Order» button. Observation: the bank seems to draw viewers in with a game rather than listing terms, which the copy does not mention."
+ },
  "ads": [
   "1922290398961636"
  ],

@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-28",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Kazakhstan рекламирует Starlink Direct to Mobile — прямое подключение смартфонов к спутникам, чтобы оставаться на связи там, где её раньше не было. Видео открывается образом «Этот луч — символ особой связи Казахстана с космосом», в тексте — цифра оператора: услугой воспользовались более 3 миллионов абонентов. Наблюдение: технологию продают через национальную тему космоса, текст только на русском.",
+  "uz": "Beeline Kazakhstan Starlink Direct to Mobile xizmatini reklama qiladi — smartfonlarni sunʼiy yoʻldoshlarga toʻgʻridan-toʻgʻri ulash, aloqa ilgari boʻlmagan joylarda ham aloqada boʻlish uchun. Video «Bu nur — Qozogʻistonning kosmos bilan alohida aloqasi ramzi» obrazi bilan ochiladi, matnda operator raqami: xizmatdan 3 milliondan ortiq abonent foydalangan. Kuzatuv: texnologiya milliy kosmos mavzusi orqali sotiladi, matn faqat rus tilida.",
+  "en": "Beeline Kazakhstan advertises Starlink Direct to Mobile, which connects smartphones directly to satellites so users stay connected where there was no signal before. The video opens on the line «Этот луч — символ особой связи Казахстана с космосом» (this beam is a symbol of Kazakhstan's special bond with space), and the copy cites the operator's figure of more than 3 million subscribers who have used it. Observation: the technology is sold through the national theme of space, with copy in Russian only."
+ },
  "ads": [
   "1029751650195190"
  ],

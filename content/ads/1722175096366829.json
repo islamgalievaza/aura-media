@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-29",
- "analysis": null,
+ "analysis": {
+  "ru": "Magnum в Казахстане продвигает новогоднюю распродажу: с 24 декабря по 6 января скидки до 60%, в этой карусели — консервированная кукуруза и зелёный горошек Bonduelle. Текст на казахском и русском с общим слоганом «Magnum – әрдайым тиімді» («Magnum всегда выгодно»), кнопка «В магазин» ведёт в Google Play. Наблюдение: сеть, похоже, переводит покупателей из магазина в своё приложение.",
+  "uz": "Magnum Qozogʻistonda yangi yil chegirmalarini reklama qiladi: 24-dekabrdan 6-yanvargacha 60% gacha chegirma, bu karuselda — Bonduelle konservalangan makkajoʻxori va yashil noʻxati. Matn qozoq va rus tillarida, umumiy shior — «Magnum – әрдайым тиімді», «В магазин» tugmasi Google Play’ga olib boradi. Kuzatuv: tarmoq xaridorlarni oʻz ilovasiga yoʻnaltirmoqchi.",
+  "en": "Magnum in Kazakhstan is pushing its holiday sale: up to 60% off from 24 December to 6 January, with this carousel featuring Bonduelle canned corn and green peas. The copy runs in Kazakh and Russian under the slogan «Magnum – әрдайым тиімді» (Magnum is always a good deal), and the «В магазин» button links to Google Play. Observation: the chain appears to be steering shoppers into its app."
+ },
  "ads": [
   "1722175096366829"
  ],

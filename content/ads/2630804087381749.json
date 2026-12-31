@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Русская видеоверсия кампании Paynet с вулканом и вертолётом: «Когда за спиной вулкан, искать наличку уже некогда». Оффер — переводы до 3 млн сумов без комиссии, заголовок «Бонус для новых пользователей», кнопка «Установить» в Google Play. Наблюдение: объявление идёт с 16 октября параллельно с узбекскими версиями — бренд, похоже, ведёт кампанию сразу на двух языках.",
+  "uz": "Paynet’ning vulqon va vertolyotli kampaniyasining ruscha video versiyasi: «Orqangizda vulqon boʻlsa, naqd pul qidirishga vaqt yoʻq». Taklif — 3 mln soʻmgacha komissiyasiz oʻtkazmalar, sarlavha «Yangi foydalanuvchilar uchun bonus», «Установить» tugmasi Google Play’ga. Kuzatuv: eʼlon 16-oktyabrdan beri oʻzbekcha versiyalar bilan parallel ketmoqda — brend kampaniyani bir vaqtda ikki tilda olib borayotganga oʻxshaydi.",
+  "en": "The Russian video version of Paynet's volcano-and-helicopter campaign: «Когда за спиной вулкан, искать наличку уже некогда» (with a volcano behind you, there's no time to look for cash). The offer is fee-free transfers of up to 3 million sum, headlined «Бонус для новых пользователей» (bonus for new users), with an «Install» button to Google Play. Observation: running since 16 October alongside the Uzbek versions, the brand appears to run the campaign in two languages at once."
+ },
  "ads": [
   "2300435594056638"
  ],

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Узбекская видеоверсия сюжета Paynet с вулканом: «Aka, kartaga tashlasam bo‘ladimi? — Tashlayvering, uchamiz!» («Ака, можно на карту? — Кидайте, взлетаем!»). Оффер тот же — переводы до 3 млн сумов без комиссии, но заголовок другой: «Birinchi to‘lov uchun 10% gacha sovg‘a qilamiz» («Дарим до 10% за первый платёж»), кнопка «Установить» ведёт в Google Play. Наблюдение: идёт с 16 октября; для узбекоязычной аудитории бренд добавляет к шутке конкретный бонус новичкам.",
+  "uz": "Paynet’ning vulqonli syujetining oʻzbekcha video versiyasi: «Aka, kartaga tashlasam boʻladimi? — Tashlayvering, uchamiz!». Taklif oʻsha — 3 mln soʻmgacha komissiyasiz oʻtkazmalar, lekin sarlavha boshqa: «Birinchi toʻlov uchun 10% gacha sovgʻa qilamiz», «Установить» tugmasi Google Play’ga olib boradi. Kuzatuv: 16-oktyabrdan beri davom etmoqda; oʻzbek tilli auditoriya uchun brend hazilga yangi foydalanuvchilarga aniq bonusni qoʻshadi.",
+  "en": "The Uzbek video version of Paynet's volcano storyline: «Aka, kartaga tashlasam bo‘ladimi? — Tashlayvering, uchamiz!» (Can I send it to your card? Go ahead, we're taking off!). The offer is the same, fee-free transfers of up to 3 million sum, but the headline differs: «Birinchi to‘lov uchun 10% gacha sovg‘a qilamiz» (up to 10% back on your first payment), with an «Install» button to Google Play. Observation: running since 16 October, this version pairs the joke with a concrete new-user bonus."
+ },
  "ads": [
   "2372764480201227"
  ],

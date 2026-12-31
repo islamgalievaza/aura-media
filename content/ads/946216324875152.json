@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Тот же узбекоязычный сюжет Paynet про бегство от вулкана, но в формате карусели. Текст повторяет видео: переводы без комиссии до 3 млн сумов, а приложение «пригодится не только для побега на вертолёте, но и в обычной жизни»; заголовок обещает до 10% за первый платёж. Наблюдение: кампания крутится с 16 октября, и бренд, похоже, тестирует одну идею в разных форматах — видео и карусели.",
+  "uz": "Paynet’ning vulqondan qochish haqidagi oʻsha oʻzbekcha syujeti, lekin karusel formatida. Matn videoni takrorlaydi: 3 mln soʻmgacha komissiyasiz oʻtkazmalar, ilova esa «faqat vertolyotda qochayotganda emas, oddiy hayotda ham asqatadi»; sarlavha birinchi toʻlov uchun 10% gacha sovgʻa vaʼda qiladi. Kuzatuv: kampaniya 16-oktyabrdan beri aylanmoqda, brend bitta gʻoyani turli formatlarda — video va karuselda sinab koʻrayotganga oʻxshaydi.",
+  "en": "The same Uzbek-language Paynet volcano escape storyline, this time as a carousel. The copy repeats the video: fee-free transfers of up to 3 million sum, and an app that comes in handy «not only when fleeing by helicopter, but in everyday life too», with a headline promising up to 10% back on the first payment. Observation: running since 16 October, the brand appears to be testing one idea across formats, video and carousel."
+ },
  "ads": [
   "2546975075801046"
  ],

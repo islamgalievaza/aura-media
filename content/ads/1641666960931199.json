@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Paynet продвигает мгновенные переводы без комиссии до 3 млн сумов через пародию на супергеройскую историю: «Укус паука? Не нужен. Секретная лаборатория? Тоже». Финальная шутка — «Из суперспособностей сегодня „уже перевёл“», карусель на русском с заголовком «На старт. Внимание. Уже пришли!», кнопка «Установить» в Google Play. Наблюдение: кампания идёт с 21 октября и, похоже, отсылает к истории Человека-паука, не называя его.",
+  "uz": "Paynet 3 mln soʻmgacha komissiyasiz tezkor oʻtkazmalarni superqahramon hikoyasiga parodiya orqali reklama qiladi: «Oʻrgimchak chaqishi? Kerak emas. Maxfiy laboratoriya? U ham». Yakuniy hazil — bugungi superqobiliyat «allaqachon oʻtkazdim», rus tilidagi karusel «Startga. Diqqat. Allaqachon keldi!» sarlavhasi bilan, «Установить» tugmasi Google Play’ga. Kuzatuv: kampaniya 21-oktyabrdan beri davom etmoqda va Oʻrgimchak-odam hikoyasiga uni nomlamasdan ishora qilayotganga oʻxshaydi.",
+  "en": "Paynet promotes instant fee-free transfers of up to 3 million sum with a superhero parody: «Укус паука? Не нужен. Секретная лаборатория? Тоже» (a spider bite? Not needed. A secret lab? Neither). The punchline is that today's superpower is «already sent», in a Russian carousel headlined «На старт. Внимание. Уже пришли!» (ready, set, already arrived), with an «Install» button to Google Play. Observation: running since 21 October, it appears to nod to the Spider-Man origin story without naming it."
+ },
  "ads": [
   "1897039861275076"
  ],

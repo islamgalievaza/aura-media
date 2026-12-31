@@ -5,7 +5,11 @@
  "country": "Таджикистан",
  "instagram": "@alifbank.tj",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Ещё одно объявление Alif о Mastercard, на этот раз про валюты и переводы: карта поддерживает доллары, евро и сомони, деньги можно отправлять в «190+ стран мира». Формат — список из трёх преимуществ (глобальные переводы, платежи в кафе и магазинах по всему миру, безопасные онлайн-покупки), текст на таджикском и русском. Наблюдение: идёт с 13 октября, похоже, для тех, кто путешествует или отправляет деньги за границу.",
+  "uz": "Alif’ning Mastercard haqidagi yana bir eʼloni, bu safar valyutalar va oʻtkazmalar haqida: karta dollar, yevro va somoniyni qoʻllab-quvvatlaydi, pulni «dunyoning 190+ mamlakatiga» yuborish mumkin. Format — uchta afzallik roʻyxati (global oʻtkazmalar, butun dunyo boʻylab kafe va doʻkonlarda toʻlov, xavfsiz onlayn xaridlar), matn tojik va rus tillarida. Kuzatuv: 13-oktyabrdan beri davom etmoqda, sayohat qiladigan yoki chet elga pul yuboradiganlar uchun moʻljallanganga oʻxshaydi.",
+  "en": "Another Alif Mastercard ad, this time about currencies and transfers: the card supports dollars, euros and somoni, and money can be sent to «190+ countries». The format is a three-point list (global transfers, payments in cafes and shops worldwide, secure online shopping), with copy in Tajik and Russian. Observation: running since 13 October, it appears aimed at people who travel or send money abroad."
+ },
  "ads": [
   "4619719564914179"
  ],

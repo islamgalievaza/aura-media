@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-28",
- "analysis": null,
+ "analysis": {
+  "ru": "Paynet запускает новогоднюю акцию «Paynet Archa» («Ёлка Paynet»): за платежи и переводы пользователь собирает игрушки, украшает виртуальную ёлку и участвует в розыгрыше. Среди призов, по тексту, — 10 игровых консолей PlayStation 5, денежные призы и кешбэк; объявление только на узбекском. Наблюдение: сервис превращает обычные платежи в игру, чтобы чаще возвращать пользователей в приложение.",
+  "uz": "Paynet «Paynet Archa» yangi yil aksiyasini boshlaydi: toʻlov va pul oʻtkazmalari uchun foydalanuvchi oʻyinchoqlar yigʻadi, virtual archani bezatadi va sovrinlar oʻyinida qatnashadi. Matnga koʻra sovgʻalar orasida 10 ta PlayStation 5 oʻyin konsoli, pul mukofotlari va keshbek bor; eʼlon faqat oʻzbek tilida. Kuzatuv: servis oddiy toʻlovlarni oʻyinga aylantirib, foydalanuvchilarni ilovaga tez-tez qaytarmoqchi.",
+  "en": "Paynet launches its «Paynet Archa» (Paynet Tree) New Year promotion: users collect ornaments for payments and transfers, decorate a virtual tree and enter a prize draw. According to the copy, prizes include 10 PlayStation 5 consoles, cash and cashback; the ad is in Uzbek only. Observation: the service gamifies routine payments to bring users back to the app more often."
+ },
  "ads": [
   "1195687163352959"
  ],

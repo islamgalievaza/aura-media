@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-29",
- "analysis": null,
+ "analysis": {
+  "ru": "Ещё одна карточка той же новогодней акции Magnum: скидки до 60% с 24 декабря по 6 января, здесь — мука «Цесна». Двуязычный текст на казахском и русском, кнопка «В магазин» ведёт в Google Play. Наблюдение: в карусели сеть делает ставку на базовые продукты, которые покупают перед праздниками.",
+  "uz": "Magnum’ning xuddi shu yangi yil aksiyasidan yana bir kartochka: 24-dekabrdan 6-yanvargacha 60% gacha chegirma, bu safar — «Цесна» uni. Matn qozoq va rus tillarida, «В магазин» tugmasi Google Play’ga olib boradi. Kuzatuv: tarmoq bayram oldidan olinadigan asosiy mahsulotlarga urgʻu bermoqda.",
+  "en": "Another card from the same Magnum holiday sale: up to 60% off from 24 December to 6 January, this time featuring «Цесна» flour. Bilingual Kazakh and Russian copy, with the «В магазин» button linking to Google Play. Observation: the chain is leaning on pantry staples people stock up on before the holidays."
+ },
  "ads": [
   "2460709804758115"
  ],

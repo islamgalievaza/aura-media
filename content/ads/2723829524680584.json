@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Видеоверсия супергеройской кампании Paynet: тот же текст про «укус паука» и «секретную лабораторию», оффер — мгновенные переводы без комиссии до 3 млн сумов. Заголовок здесь другой — «Оплачивайте коммуналку с кешбэком!», кнопка «Установить» ведёт в Google Play. Наблюдение: объявление идёт с 21 октября, и заголовок, похоже, проверяет второе преимущество приложения — оплату коммунальных услуг, о которой в основном тексте не говорится.",
+  "uz": "Paynet superqahramon kampaniyasining video versiyasi: «oʻrgimchak chaqishi» va «maxfiy laboratoriya» haqidagi oʻsha matn, taklif — 3 mln soʻmgacha komissiyasiz tezkor oʻtkazmalar. Bu yerda sarlavha boshqa — «Kommunal toʻlovlarni keshbek bilan toʻlang!», «Установить» tugmasi Google Play’ga olib boradi. Kuzatuv: eʼlon 21-oktyabrdan beri davom etmoqda, sarlavha ilovaning ikkinchi afzalligini — asosiy matnda aytilmagan kommunal toʻlovlarni sinab koʻrayotganga oʻxshaydi.",
+  "en": "The video version of Paynet's superhero campaign: the same «spider bite» and «secret lab» copy, offering instant fee-free transfers of up to 3 million sum. The headline here is different, «Оплачивайте коммуналку с кешбэком!» (pay your utility bills with cashback), with an «Install» button to Google Play. Observation: running since 21 October, the headline appears to test a second app benefit, utility payments, which the main copy does not mention."
+ },
  "ads": [
   "2037211793617327"
  ],

@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@airastana",
  "first_seen": "2026-12-29",
- "analysis": null,
+ "analysis": {
+  "ru": "Air Astana предлагает скидку 15% на перелёты через Алматы — на базовый тариф бизнес- и эконом-класса, «Joylar soni çeklangan» («количество мест ограничено»). Объявление целиком на узбекском, бронировать зовут на сайте или в приложении авиакомпании. Наблюдение: казахстанский перевозчик, похоже, обращается к пассажирам из Узбекистана, которым предлагает транзит через Алматы.",
+  "uz": "Air Astana Olmaota orqali parvozlarga 15% chegirma taklif qiladi — biznes va ekonom klassdagi bazaviy tarifga, «joylar soni cheklangan». Eʼlon toʻliq oʻzbek tilida, chiptani aviakompaniya sayti yoki ilovasida band qilishga chaqiradi. Kuzatuv: Qozogʻiston tashuvchisi Olmaota orqali tranzitni Oʻzbekistondagi yoʻlovchilarga taklif qilayotganga oʻxshaydi.",
+  "en": "Air Astana is offering 15% off flights via Almaty, valid on base business and economy fares, with «Joylar soni çeklangan» (seats are limited). The ad is entirely in Uzbek and points to booking on the airline's website or app. Observation: the Kazakh carrier appears to be courting travellers from Uzbekistan with transit through Almaty."
+ },
  "ads": [
   "3308254036039588"
  ],
