@@ -1,0 +1,32 @@
+{
+ "id": "1210218965291501",
+ "brand": "Paynet",
+ "page_id": "760110867188630",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-31",
+ "analysis": null,
+ "ads": [
+  "1530210499053404"
+ ],
+ "versions": 1,
+ "start": "2026-12-25",
+ "last_seen": "2026-12-31",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Голубь летел бы неделю, и не факт, что долетел 🕊️ Paynet доставит перевод за секунды.",
+ "title": "За секунды, а не за неделю",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1210218965291501.webp"
+}

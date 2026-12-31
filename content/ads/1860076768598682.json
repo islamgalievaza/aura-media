@@ -1,0 +1,29 @@
+{
+ "id": "1860076768598682",
+ "brand": "Tele2 Kazakhstan",
+ "page_id": "188516827854930",
+ "country": "Казахстан",
+ "instagram": "@tele2kazakhstan",
+ "first_seen": "2026-12-31",
+ "analysis": null,
+ "ads": [
+  "1190140713498832"
+ ],
+ "versions": 1,
+ "start": "2026-12-23",
+ "last_seen": "2026-12-31",
+ "active": true,
+ "platforms": [
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Встречайте Новый год со скоростным интернетом. Домашний 5G-интернет от Tele2 работает на скорости до 1 Гбит/с, без сверления стен и лишних проводов: просто включите роутер в розетку. Подключайте и проводите праздники на связи с близкими. Услуга доступна в зоне покрытия 5G.",
+ "title": "Tele2",
+ "cta": "Узнать больше",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "tele2.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1860076768598682.webp"
+}

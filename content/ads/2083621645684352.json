@@ -1,0 +1,33 @@
+{
+ "id": "2083621645684352",
+ "brand": "Yandex Go",
+ "page_id": "1758971190863849",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2026-12-31",
+ "analysis": null,
+ "ads": [
+  "1242616924757998",
+  "1262081036489707",
+  "1766299568249422"
+ ],
+ "versions": 3,
+ "start": "2026-12-30",
+ "last_seen": "2026-12-31",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Комплимент 50 000 сумов на первый заказ в Ultima  — используйте промокод SUSHIUZ",
+ "title": "Скидки в приложении",
+ "cta": "Заказать",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/2083621645684352.webp"
+}

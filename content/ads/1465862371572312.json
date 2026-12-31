@@ -13,10 +13,10 @@
   "1613936647239423",
   "1937039740599269"
  ],
- "versions": 4,
+ "versions": 2,
  "start": "2026-12-04",
- "last_seen": "2026-12-22",
- "active": false,
+ "last_seen": "2026-12-31",
+ "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",

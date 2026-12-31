@@ -10,20 +10,19 @@
   "1717462826571507",
   "2592573347909086"
  ],
- "versions": 2,
+ "versions": 1,
  "start": "2026-11-26",
- "last_seen": "2026-12-22",
- "active": false,
+ "last_seen": "2026-12-31",
+ "active": true,
  "platforms": [
-  "FACEBOOK",
   "INSTAGRAM"
  ],
  "format": "image",
  "catalog": false,
  "body": "Супержылдамдықты шексіз үйге арналған 5G\nБейнелер қараңыз, ойындар ойнаңыз, үйде жұмыс істеңіз - үйдегі интернет айына небәрі 2 990 ₸",
- "title": "Бізге жазыңыз",
- "cta": "Отправить сообщение в WhatsApp",
- "link_domain": "api.whatsapp.com",
+ "title": null,
+ "cta": "Подробнее",
+ "link_domain": "tele2.kz",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/923369903469431.webp",
  "video_src": null,
  "video_exp": null

@@ -11,12 +11,13 @@
   "en": "Since October Halyk Bank has kept a carousel running on international transfers in Halyk SuperApp with entry into a prize draw; the link goes to halykbank.kz. Observation: the draw gives customers a reason to try cross-border transfers through the bank’s app specifically."
  },
  "ads": [
-  "1419812150257595"
+  "1419812150257595",
+  "1493017422306523"
  ],
  "versions": 1,
  "start": "2026-10-08",
- "last_seen": "2026-12-24",
- "active": false,
+ "last_seen": "2026-12-31",
+ "active": true,
  "platforms": [
   "FACEBOOK",
   "INSTAGRAM",

@@ -11,21 +11,20 @@
   "28635899442750356",
   "4721523701499650"
  ],
- "versions": 2,
+ "versions": 1,
  "start": "2026-10-29",
- "last_seen": "2026-12-22",
- "active": false,
+ "last_seen": "2026-12-31",
+ "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",
-  "INSTAGRAM",
-  "THREADS"
+  "INSTAGRAM"
  ],
  "format": "carousel",
  "catalog": false,
  "body": "Для поездок, праздников и любых планов — нужна машина. А мы поможем её купить.\nВыбирайте и оформляйте в TBC Avto\n\nПрейдите по кнопке, чтобы узнать больше",
  "title": "TBC Avto — покупайте авто тут",
- "cta": "Подробнее",
+ "cta": "Сделать заказ",
  "video_src": null,
  "video_exp": null,
  "link_domain": "play.google.com",

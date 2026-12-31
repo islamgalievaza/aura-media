@@ -12,8 +12,8 @@
  ],
  "versions": 2,
  "start": "2026-12-11",
- "last_seen": "2026-12-22",
- "active": false,
+ "last_seen": "2026-12-31",
+ "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",
@@ -25,9 +25,9 @@
  "catalog": false,
  "body": "Комплимент 80 000 сум к вашему первому заказу в Ultima с кодом BM80",
  "title": "Комплимент 80 000 сум на первый заказ",
- "cta": "Установить",
+ "cta": "Заказать",
  "video_src": null,
  "video_exp": null,
- "link_domain": "itunes.apple.com",
+ "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1037303498703681.webp"
 }

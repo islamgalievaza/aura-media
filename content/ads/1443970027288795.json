@@ -11,10 +11,10 @@
   "1357120709819077",
   "2202297470499105"
  ],
- "versions": 2,
+ "versions": 1,
  "start": "2026-10-29",
- "last_seen": "2026-12-22",
- "active": false,
+ "last_seen": "2026-12-31",
+ "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",

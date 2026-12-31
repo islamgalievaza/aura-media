@@ -11,22 +11,25 @@
   "en": "A variant of the same FlyArystan careers ad in Kazakh (“The world is closer than you think! Build a career in aviation!”), but the button now goes to job.airastana.com, the Air Astana group’s careers site. The device is a short video and a single line with no terms or salary. Observation: two versions with different links launched the same day seem to test where applicants respond more readily — a simple form or a full vacancies site."
  },
  "ads": [
+  "1717620983162889",
   "2386360052218048"
  ],
  "versions": 1,
  "start": "2026-12-27",
- "last_seen": "2026-12-29",
+ "last_seen": "2026-12-31",
  "active": true,
  "platforms": [
-  "INSTAGRAM"
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
  ],
  "format": "video",
  "catalog": false,
  "body": "Әлем ойлағаныңнан да жақын! Авиация саласында мансабыңды құр!",
  "title": null,
  "cta": "Узнать больше",
- "video_src": "https://video.ftas2-2.fna.fbcdn.net/o1/v/t2/f2/m366/AQMgT2kmYV05v15X30Rxeibw4_zHjnunQRKNQ6yKxMm8c--qYAFka7QuV_p-mEWhknV4DjSQChE5wGOpTTbQw0lZj5pRq5CrBLZ8oVWzfSg4iQ.mp4?_nc_cat=109&_nc_oc=AdoduboE5fmWh354BjyzggL-iVN3P6CyfxjPhCfbwsy8ItUfZO0-JtKfX2H2j6JCWms&_nc_sid=b66105&_nc_ht=video.ftas2-2.fna.fbcdn.net&_nc_ohc=grFP4COc02EQ7kNvwG6Q9zi&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMzE4NzU5NTk4ODU2MDAsImFzc2V0X2FnZV9kYXlzIjoxLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=ecd8a653e3560fae&_nc_vs=HBkcFQIYRWZiX2VwaGVtZXJhbC81NDA5NTM2MUUzQjM0NTA2QTdBNDg3OTdDODE4ODVBQ19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbAvKaI7duCBBUCKAJDMywXQCaIMSbpeNUYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=uB6gHnOQS207LPRxQrHCyg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VEYCdI6E8sCKZOiKXpTZNNb2NrwRobEDtken6W8vM4diFaFWa7VLvAHPea7xT1T6JF059B9hPKMa3O6dlYOolokzsS_upNc46v33ZNMZWddYeNR6fKBBamqAzrU&oh=00_AQZ4DB_VmVvcCiljgJS9cAojo6S4wKrPVQCSjtUudX_DxA&oe=6B39020F",
- "video_exp": "2027-01-02T13:56",
+ "video_src": "https://video.ftas2-2.fna.fbcdn.net/o1/v/t2/f2/m366/AQMgT2kmYV05v15X30Rxeibw4_zHjnunQRKNQ6yKxMm8c--qYAFka7QuV_p-mEWhknV4DjSQChE5wGOpTTbQw0lZj5pRq5CrBLZ8oVWzfSg4iQ.mp4?_nc_cat=109&_nc_oc=AdrXw5DngMDCNBJdCOzwHQHNPOwdN_qBLL3G5Epagg-BGq9HiCy2l4M7gwnbxQr12vE&_nc_sid=b66105&_nc_ht=video.ftas2-2.fna.fbcdn.net&_nc_ohc=grFP4COc02EQ7kNvwFNVTLg&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuNzIwLmRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHAiLCJ4cHZfYXNzZXRfaWQiOjExMzE4NzU5NTk4ODU2MDAsImFzc2V0X2FnZV9kYXlzIjozLCJ2aV91c2VjYXNlX2lkIjoxMDEzOSwiZHVyYXRpb25fcyI6MTEsIndhdGNoX3RpbWVfcyI6NTU1NzMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=ecd8a653e3560fae&_nc_vs=HBkcFQIYRWZiX2VwaGVtZXJhbC81NDA5NTM2MUUzQjM0NTA2QTdBNDg3OTdDODE4ODVBQ19tdF8xX3ZpZGVvX2Rhc2hpbml0Lm1wNBUAAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbAvKaI7duCBBUCKAJDMywXQCaIMSbpeNUYGWRhc2hfaDI2NC1iYXNpYy1nZW4yXzcyMHARAHUAZbaeAQA&_nc_gid=LpjjOlhdBG0Im8nC5MmKkg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=VMImZ0xgTgMhxr76-7fOK8dl15_jrMNJg9PqYoynMbkbYoh1Kfu-33LWCoQItYbpFCmVKgqE-Ea76Iqimtmnu6_11y6EiTJT68JNf-rp1dC9R1kDoup4GVdf1Y0&oh=00_AQZUJ7cpSGz3V7Jr5KlJdmvmxbyPBWpcNoX_zeyv2mIquA&oe=6B3BDD4F",
+ "video_exp": "2027-01-04T17:56",
  "link_domain": "job.airastana.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1530729828941194.webp",
  "preview": "https://islamgalievaza.github.io/aura-ads-media/v/1530729828941194.mp4",
