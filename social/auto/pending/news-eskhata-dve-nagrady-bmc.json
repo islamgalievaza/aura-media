@@ -1,0 +1,40 @@
+{
+ "path": "content/novosti/bank-eskhata-business-marketing-club-reklamnaya-kampaniya-goda.json",
+ "content": {
+  "title": "Кампания «Банка Эсхата» об автокредитах стала рекламной кампанией года у маркетологов Таджикистана",
+  "dek": "Business Marketing Club отметил и детский проект банка «Эсхата Junior»: он победил в номинации «Социальный проект года».",
+  "rubric": "Фестивали",
+  "tags": [
+   "награды",
+   "банки",
+   "социальные проекты"
+  ],
+  "brands": [
+   "Eskhata Bank"
+  ],
+  "country": "Таджикистан",
+  "date": "2026-12-31",
+  "sources": [
+   "https://asiaplus.news/2026/12/31/bank-eshata-udostoen-dvuh-nagrad-business-marketing-club/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "bank-eskhata-business-marketing-club-reklamnaya-kampaniya-goda",
+   "content": {
+    "title": "Eskhata Bankning avtokredit haqidagi kampaniyasi Tojikiston marketologlari orasida yilning reklama kampaniyasi boʻldi",
+    "dek": "Business Marketing Club bankning «Eskhata Junior» bolalar loyihasini ham taqdirladi: u «Yilning ijtimoiy loyihasi» nominatsiyasida gʻolib boʻldi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "bank-eskhata-business-marketing-club-reklamnaya-kampaniya-goda",
+   "content": {
+    "title": "Bank Eskhata’s car loan campaign named advertising campaign of the year by Tajikistan’s marketers",
+    "dek": "Business Marketing Club also recognised the bank’s children’s project, Eskhata Junior, as social project of the year."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу, обложка — tools/make_covers.py, затем tools/images.py. Пост для канала уже лежит в social/tg/"
+}

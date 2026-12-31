@@ -1,0 +1,40 @@
+{
+ "path": "content/novosti/horeca-kazahstan-issledovanie-cci-kombo-tiktok-reels.json",
+ "content": {
+  "title": "67% гостей кафе в Казахстане не заметили комбо-предложения: что показало исследование CCI Kazakhstan",
+  "dek": "37% опрошенных за полгода сократили расходы на кафе и рестораны. Чаще всего место выбирают по совету друзей или просто проходя мимо.",
+  "rubric": "Рынок",
+  "tags": [
+   "HoReCa",
+   "исследование",
+   "поведение потребителей"
+  ],
+  "brands": [
+   "CCI Kazakhstan"
+  ],
+  "country": "Казахстан",
+  "date": "2026-12-31",
+  "sources": [
+   "https://er10.kz/read/analitika/kak-menyaetsya-rynok-horeca/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "horeca-kazahstan-issledovanie-cci-kombo-tiktok-reels",
+   "content": {
+    "title": "Qozogʻistonda kafe mehmonlarining 67 foizi kombo takliflarni payqamagan: CCI Kazakhstan tadqiqoti nimani koʻrsatdi",
+    "dek": "Soʻralganlarning 37 foizi yarim yilda kafe va restoranlarga xarajatini qisqartirgan. Joyni koʻpincha doʻstlar tavsiyasi bilan yoki shunchaki yonidan oʻtayotib tanlashadi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "horeca-kazahstan-issledovanie-cci-kombo-tiktok-reels",
+   "content": {
+    "title": "67% of café guests in Kazakhstan did not notice combo offers, CCI Kazakhstan study finds",
+    "dek": "37% of respondents cut spending on cafés and restaurants over six months. Venues are most often chosen on friends’ advice or simply when passing by."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу, обложка — tools/make_covers.py, затем tools/images.py. Пост для канала уже лежит в social/tg/"
+}

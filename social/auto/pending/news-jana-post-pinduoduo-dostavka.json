@@ -1,0 +1,41 @@
+{
+ "path": "content/novosti/jana-post-pinduoduo-besplatnaya-dostavka-spros-izvineniya.json",
+ "content": {
+  "title": "Jana Post извинилась за задержки: бесплатная доставка с Pinduoduo привела в несколько раз больше посылок, чем ждали",
+  "dek": "Служба доставки признала, что не была готова к спросу, и работает в Казахстане все новогодние праздники.",
+  "rubric": "Рынок",
+  "tags": [
+   "доставка",
+   "промоакции",
+   "маркетплейсы"
+  ],
+  "brands": [
+   "Jana Post",
+   "Pinduoduo"
+  ],
+  "country": "Казахстан",
+  "date": "2026-12-31",
+  "sources": [
+   "https://digitalbusiness.kz/2026-12-31/jana-post-dal-otvet-po-posilkam-kazahstantsev-na-noviy-god/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "jana-post-pinduoduo-besplatnaya-dostavka-spros-izvineniya",
+   "content": {
+    "title": "Jana Post kechikishlar uchun uzr soʻradi: Pinduoduoʼdan bepul yetkazib berish kutilganidan bir necha barobar koʻp joʻnatma keltirdi",
+    "dek": "Yetkazib berish xizmati talabga tayyor boʻlmaganini tan oldi va Qozogʻistonda butun yangi yil bayramlarida ishlaydi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "jana-post-pinduoduo-besplatnaya-dostavka-spros-izvineniya",
+   "content": {
+    "title": "Jana Post apologises for delays after free Pinduoduo delivery brought several times more parcels than forecast",
+    "dek": "The delivery service admitted it was not ready for the demand and is working through the New Year holidays in Kazakhstan."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу, обложка — tools/make_covers.py, затем tools/images.py. Пост для канала уже лежит в social/tg/"
+}

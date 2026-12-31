@@ -1,0 +1,40 @@
+{
+ "path": "content/novosti/kapitalbank-kotodomiki-tashkent-esg-proekt.json",
+ "content": {
+  "title": "Капиталбанк ставит в Ташкенте 20 домиков с обогревом для уличных кошек",
+  "dek": "Первые десять уже стоят, ещё десять появятся после праздников. На каждом — слоган инициативы банка.",
+  "rubric": "Кампании",
+  "tags": [
+   "социальный проект",
+   "банки",
+   "городская среда"
+  ],
+  "brands": [
+   "Kapitalbank"
+  ],
+  "country": "Узбекистан",
+  "date": "2026-12-31",
+  "sources": [
+   "https://uznews.uz/ru/news/115442"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "kapitalbank-kotodomiki-tashkent-esg-proekt",
+   "content": {
+    "title": "Kapitalbank Toshkentda koʻcha mushuklari uchun 20 ta isitiladigan uycha oʻrnatmoqda",
+    "dek": "Dastlabki oʻntasi oʻrnatildi, yana oʻntasi bayramlardan keyin paydo boʻladi. Har birida bank tashabbusining shiori yoziladi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "kapitalbank-kotodomiki-tashkent-esg-proekt",
+   "content": {
+    "title": "Kapitalbank installs 20 heated shelters for street cats in Tashkent",
+    "dek": "The first ten are in place and ten more will follow after the holidays. Each carries the slogan of the bank’s initiative."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу, обложка — tools/make_covers.py, затем tools/images.py. Пост для канала уже лежит в social/tg/"
+}
