@@ -1,0 +1,41 @@
+{
+ "path": "content/novosti/modi-franshiza-kazahstan-uzbekistan-2027.json",
+ "content": {
+  "title": "Сеть товаров для дома Modi собирается в 2027 году выйти в Казахстан и Узбекистан по франшизе",
+  "dek": "Российский ритейлер называет в планах и Грузию. О выходе в Казахстан сеть говорила ещё в планах на 2025 год.",
+  "rubric": "Рынок",
+  "tags": [
+   "ритейл",
+   "франшиза",
+   "выход на рынок"
+  ],
+  "brands": [
+   "Modi"
+  ],
+  "country": "Центральная Азия",
+  "date": "2026-12-31",
+  "sources": [
+   "https://adindex.ru/news/marketing/2026/12/30/352611.phtml",
+   "https://www.retail.ru/news/riteyler-modi-otkryl-pervyy-magazin-za-granitsey-18-iyunya-2025-265855/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "modi-franshiza-kazahstan-uzbekistan-2027",
+   "content": {
+    "title": "Uy uchun tovarlar tarmogʻi Modi 2027-yilda Qozogʻiston va Oʻzbekistonga franshiza orqali kirishni rejalashtirmoqda",
+    "dek": "Rossiya riteyleri rejalarida Gruziya ham bor. Qozogʻistonga chiqish haqida tarmoq 2025-yilgi rejalarida ham aytgan edi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "modi-franshiza-kazahstan-uzbekistan-2027",
+   "content": {
+    "title": "Homeware chain Modi plans to enter Kazakhstan and Uzbekistan through franchising in 2027",
+    "dek": "The Russian retailer’s plans also include Georgia. Kazakhstan was already part of the chain’s plans for 2025."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу, обложка — tools/make_covers.py, затем tools/images.py. Пост для канала уже лежит в social/tg/"
+}
