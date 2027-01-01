@@ -1,0 +1,32 @@
+{
+ "id": "1176051045182157",
+ "brand": "Kaspi.kz",
+ "page_id": "183379858402224",
+ "country": "Казахстан",
+ "instagram": "@kaspi.kz",
+ "first_seen": "2027-01-01",
+ "analysis": null,
+ "ads": [
+  "1176051045182157"
+ ],
+ "versions": 1,
+ "start": "2026-12-31",
+ "last_seen": "2027-01-01",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "carousel",
+ "catalog": true,
+ "body": "Зима открывает сезон желаний❄️\nВремя порадовать себя тем, что давно хотелось. Оформляйте покупки в рассрочку до 24 месяцев. А другие выгодные предложения ищите в Kaspi Магазине!",
+ "title": null,
+ "cta": "В магазин",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "l.kaspi.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1176051045182157.webp"
+}

@@ -16,22 +16,21 @@
  ],
  "versions": 6,
  "start": "2026-12-18",
- "last_seen": "2026-12-31",
+ "last_seen": "2027-01-01",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
-  "THREADS",
-  "WHATSAPP"
+  "THREADS"
  ],
  "format": "image",
  "catalog": false,
  "body": "Для первого заказа дарим 40 000 сумов — используйте промокод GO40",
  "title": "Скидки в приложении",
- "cta": "Установить",
+ "cta": "Заказать",
  "video_src": null,
  "video_exp": null,
- "link_domain": "itunes.apple.com",
+ "link_domain": "play.google.com",
  "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1139620398838763.webp"
 }

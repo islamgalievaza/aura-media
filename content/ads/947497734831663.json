@@ -11,15 +11,13 @@
   "4521906324737800",
   "4607797819457897"
  ],
- "versions": 3,
+ "versions": 1,
  "start": "2026-12-04",
- "last_seen": "2026-12-31",
+ "last_seen": "2027-01-01",
  "active": true,
  "platforms": [
-  "AUDIENCE_NETWORK",
   "FACEBOOK",
-  "INSTAGRAM",
-  "THREADS"
+  "INSTAGRAM"
  ],
  "format": "carousel",
  "catalog": false,

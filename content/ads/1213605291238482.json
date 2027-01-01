@@ -1,0 +1,32 @@
+{
+ "id": "1213605291238482",
+ "brand": "Kaspi.kz",
+ "page_id": "183379858402224",
+ "country": "Казахстан",
+ "instagram": "@kaspi.kz",
+ "first_seen": "2027-01-01",
+ "analysis": null,
+ "ads": [
+  "1213605291238482"
+ ],
+ "versions": 1,
+ "start": "2026-12-31",
+ "last_seen": "2027-01-01",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "carousel",
+ "catalog": true,
+ "body": "Уют или тепло? И то и другое!🏡\nВыбирайте стильную мебель для каждой комнаты! Всё нужное для кухни, гостиной, спальни и других пространств найдётся в Kaspi Магазине. Не упустите рассрочку до 24 месяцев и другие выгодные предложения!",
+ "title": null,
+ "cta": "В магазин",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "l.kaspi.kz",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1213605291238482.webp"
+}

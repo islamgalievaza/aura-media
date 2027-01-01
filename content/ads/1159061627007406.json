@@ -1,0 +1,32 @@
+{
+ "id": "1159061627007406",
+ "brand": "Paynet",
+ "page_id": "760110867188630",
+ "country": "Узбекистан",
+ "instagram": null,
+ "first_seen": "2027-01-01",
+ "analysis": null,
+ "ads": [
+  "1887382842154898"
+ ],
+ "versions": 1,
+ "start": "2026-12-25",
+ "last_seen": "2027-01-01",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM",
+  "THREADS",
+  "WHATSAPP"
+ ],
+ "format": "carousel",
+ "catalog": false,
+ "body": "Твой вишлист уже тянет на отдельную библиотеку. Перенеси хоть пару игр в настоящую 🎮 Пополняйся через Paynet.",
+ "title": "Пополнить с кешбэком",
+ "cta": "Установить",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "play.google.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/1159061627007406.webp"
+}

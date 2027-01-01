@@ -11,16 +11,15 @@
   "1936049587771458",
   "29731497269837230"
  ],
- "versions": 3,
+ "versions": 1,
  "start": "2026-12-15",
- "last_seen": "2026-12-31",
+ "last_seen": "2027-01-01",
  "active": true,
  "platforms": [
   "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
-  "THREADS",
-  "WHATSAPP"
+  "THREADS"
  ],
  "format": "carousel",
  "catalog": false,

@@ -1,0 +1,30 @@
+{
+ "id": "3130598643952163",
+ "brand": "Air Astana",
+ "page_id": "191284894244252",
+ "country": "Казахстан",
+ "instagram": "@airastana",
+ "first_seen": "2027-01-01",
+ "analysis": null,
+ "ads": [
+  "2933758150344028"
+ ],
+ "versions": 1,
+ "start": "2026-12-31",
+ "last_seen": "2027-01-01",
+ "active": true,
+ "platforms": [
+  "AUDIENCE_NETWORK",
+  "FACEBOOK",
+  "INSTAGRAM"
+ ],
+ "format": "image",
+ "catalog": false,
+ "body": "Алматы аркылуу каттамдарга 15% арзандатуу Арзандатуу бизнес жана эконом класстагы базалык тарифке колдонулат.\nОрундардын саны чектелүү.\nAir Astana сайтынан же тиркемесинен азыр эле брондоңуз",
+ "title": "Chat with us",
+ "cta": "Узнать больше",
+ "video_src": null,
+ "video_exp": null,
+ "link_domain": "airastana.com",
+ "poster": "https://islamgalievaza.github.io/aura-ads-media/p/3130598643952163.webp"
+}
