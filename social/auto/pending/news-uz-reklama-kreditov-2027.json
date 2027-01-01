@@ -1,0 +1,41 @@
+{
+ "path": "content/novosti/uzbekistan-reklama-kreditov-rassrochki-pravila-2027.json",
+ "content": {
+  "title": "Реклама кредитов в Узбекистане: с февраля 10% площади и времени займёт предупреждение о рисках",
+  "dek": "А с 1 января сервисы рассрочки работают по новым правилам: нужен реестр Центробанка, срок — не больше 12 месяцев.",
+  "rubric": "Рынок",
+  "tags": [
+   "закон о рекламе",
+   "банки",
+   "рассрочка"
+  ],
+  "brands": [],
+  "country": "Узбекистан",
+  "date": "2027-01-01",
+  "sources": [
+   "https://www.gazeta.uz/ru/2026/11/12/credit/",
+   "https://www.gazeta.uz/ru/2026/08/13/credits/",
+   "https://www.gazeta.uz/ru/2026/08/17/bnpl/",
+   "https://www.spot.uz/ru/2026/12/25/january-27"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "uzbekistan-reklama-kreditov-rassrochki-pravila-2027",
+   "content": {
+    "title": "Oʻzbekistonda kredit reklamasi: fevraldan maydon va vaqtning 10 foizini xavf haqidagi ogohlantirish egallaydi",
+    "dek": "1-yanvardan esa boʻlib toʻlash xizmatlari yangi qoidalar boʻyicha ishlaydi: Markaziy bank reyestri kerak, muddat — koʻpi bilan 12 oy."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "uzbekistan-reklama-kreditov-rassrochki-pravila-2027",
+   "content": {
+    "title": "Loan advertising in Uzbekistan: from February, risk warnings must fill 10% of space and airtime",
+    "dek": "And from 1 January, instalment services work under new rules: a Central Bank register and a maximum term of 12 months."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу, обложка — tools/make_covers.py, затем tools/images.py. Пост для канала уже лежит в social/tg/"
+}
