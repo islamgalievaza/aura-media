@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-31",
- "analysis": null,
+ "analysis": {
+  "ru": "Sulpak продаёт стиральные машины Samsung по-русски: «Больше времени для себя, меньше времени на стирку!» — бережная стирка, умные программы для разных тканей и современные технологии. Карусель ведёт на sulpak.kz. Наблюдение: тот же шаблон, что у объявлений про холодильники Samsung, — ритейлер ведёт серию по категориям одного бренда.",
+  "uz": "Sulpak Samsung kir yuvish mashinalarini rus tilida sotadi: «Oʻzingiz uchun koʻproq vaqt, kir yuvishga kamroq vaqt!» — ehtiyotkor yuvish, turli matolar uchun aqlli dasturlar va zamonaviy texnologiyalar. Karusel sulpak.kz’ga olib boradi. Kuzatuv: Samsung muzlatgichlari haqidagi eʼlonlar bilan bir xil shablon — riteyler bitta brendning toifalari boʻyicha seriya olib boradi.",
+  "en": "Sulpak sells Samsung washing machines in Russian: “More time for yourself, less time on laundry!” — gentle washing, smart programmes for different fabrics and modern technology. The carousel links to sulpak.kz. Observation: the same template as its Samsung refrigerator ads — the retailer runs a series across one brand’s categories."
+ },
  "ads": [
   "1184669234531119"
  ],

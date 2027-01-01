@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-31",
- "analysis": null,
+ "analysis": {
+  "ru": "TBC Bank Uzbekistan на узбекском обещает «справки за 2 минуты»: выписки и справки для бизнеса можно скачать в приложении TBC Biznes и сразу отправить партнёрам, без похода в банк и очереди. Формат — видео. Наблюдение: банк берёт одну конкретную боль предпринимателя и показывает, как приложение её снимает.",
+  "uz": "TBC Bank Uzbekistan oʻzbek tilida «Maʼlumotnomalar 2 daqiqada» vaʼda qiladi: biznes uchun koʻchirma va maʼlumotnomalarni TBC Biznes ilovasida yuklab olib, darhol hamkorlarga yuborish mumkin, bankka borish va navbatsiz. Format — video. Kuzatuv: bank tadbirkorning bitta aniq muammosini olib, ilova uni qanday hal qilishini koʻrsatadi.",
+  "en": "TBC Bank Uzbekistan promises in Uzbek “Certificates in 2 minutes”: business statements and certificates can be downloaded in the TBC Biznes app and shared with partners straight away, with no branch visit or queue. The format is video. Observation: the bank takes one specific pain point for entrepreneurs and shows how the app removes it."
+ },
  "ads": [
   "1070329456107821",
   "1163801789987980"

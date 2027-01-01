@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@uzum.market",
  "first_seen": "2026-12-31",
- "analysis": null,
+ "analysis": {
+  "ru": "Uzum Market зовёт установить приложение коротким текстом на узбекском: «Выгодные цены в Uzum Market» и заказ товаров с доставкой. Карусель с кнопкой «Установить» ведёт в Google Play. Похоже, это реклама на установки для новых пользователей, где главный аргумент — цена, а не конкретный товар.",
+  "uz": "Uzum Market qisqa oʻzbekcha matn bilan ilovani oʻrnatishga chaqiradi: «Uzum Marketda foydali narxlar» va tovarlarni yetkazib berish bilan buyurtma qilish. «Oʻrnatish» tugmali karusel Google Play’ga olib boradi. Koʻrinishidan, bu yangi foydalanuvchilar uchun oʻrnatishga qaratilgan reklama, asosiy dalil — aniq tovar emas, narx.",
+  "en": "Uzum Market invites people to install the app with a short Uzbek line: “Great prices on Uzum Market” and ordering goods with delivery. The carousel with an “Install” button leads to Google Play. It looks like an app-install ad for new users, where price rather than a specific product is the main argument."
+ },
  "ads": [
   "1027371309926216",
   "2207892253448771"

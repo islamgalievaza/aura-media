@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Paynet строит объявление на шутке-диалоге: «— Ака, можно на карту скину? — Скидывайте, улетаем!» — и «когда за спиной извергается вулкан, некогда искать наличные». Оффер — переводы без комиссии до 3 млн сумов и до 10% в подарок за первый платёж, ссылка в Google Play. Наблюдение: абсурдный юмор на узбекском делает обычный перевод запоминающимся.",
+  "uz": "Paynet eʼlonni hazil-dialogga quradi: «— Aka, kartaga tashlasam boʻladimi? — Tashlayvering, uchamiz!» — va «orqangizda vulqon otilayotgan boʻlsa, naqd pul qidirishga vaqt qayoqda?». Taklif — 3 mln soʻmgacha komissiyasiz oʻtkazmalar va birinchi toʻlov uchun 10% gacha sovgʻa, havola Google Play’ga. Kuzatuv: oʻzbek tilidagi absurd hazil oddiy oʻtkazmani esda qolarli qiladi.",
+  "en": "Paynet builds the ad on a comic exchange: “— Bro, can I send it to your card? — Go ahead, we’re taking off!” and “when a volcano is erupting behind you, there’s no time to look for cash.” The offer is commission-free transfers up to 3 million soums and up to 10% back on the first payment, linking to Google Play. Observation: absurd humour in Uzbek makes an ordinary transfer memorable."
+ },
  "ads": [
   "2245947299519225"
  ],

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Uzum Tezkor обращается к студентам Ташкента: «Студент? Зарабатывайте в свободное время!» — вело-, электровело-, скутер- и мотокурьером, с бесплатной формой, сумкой и обучением и бонусами за приглашённых друзей. Кнопка ведёт на анкету. Наблюдение: отдельная версия вакансии под молодую аудиторию без машины.",
+  "uz": "Uzum Tezkor Toshkent talabalariga murojaat qiladi: «Talabamisiz? Boʻsh vaqtingizda daromad toping!» — velokuryer, elektrovelokuryer, skuter va motokuryer boʻlib, bepul forma, sumka va oʻqitish hamda taklif qilingan doʻstlar uchun bonuslar bilan. Tugma anketaga olib boradi. Kuzatuv: mashinasi yoʻq yosh auditoriya uchun vakansiyaning alohida versiyasi.",
+  "en": "Uzum Tezkor addresses Tashkent students: “A student? Earn in your free time!” — as a bike, e-bike, scooter or motorbike courier, with a free uniform, bag and training, plus bonuses for referring friends. The button leads to a form. Observation: a separate version of the job ad for a young audience without a car."
+ },
  "ads": [
   "1074278955395040"
  ],

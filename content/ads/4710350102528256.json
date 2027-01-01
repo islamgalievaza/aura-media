@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-31",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline Kazakhstan на казахском предлагает выбрать подарок: «Станция, наушники или часы: что выберешь?» — устройство на выбор с тарифами «Starlink Отбасы x2» и «Starlink Премиум». Ссылка ведёт в shop.beeline.kz. Похоже, приём выбора вовлекает сильнее, чем один подарок, и рассчитан на тех, кто подключает дорогие тарифы.",
+  "uz": "Beeline Kazakhstan qozoq tilida sovgʻa tanlashni taklif qiladi: «Stansiya, quloqchin yoki soat: qaysi birini tanlaysan?» — «Starlink Otbası x2» va «Starlink Premium» tariflari bilan tanlovga koʻra qurilma. Havola shop.beeline.kz’ga olib boradi. Koʻrinishidan, tanlov usuli bitta sovgʻadan koʻra kuchliroq jalb qiladi va qimmat tariflarga ulanadiganlarga moʻljallangan.",
+  "en": "Beeline Kazakhstan asks in Kazakh, “A smart speaker, headphones or a watch: which will you choose?” — a device of your choice with the “Starlink Otbasy x2” and “Starlink Premium” plans. The link goes to shop.beeline.kz. It seems the element of choice engages more than a single gift and targets people signing up for premium plans."
+ },
  "ads": [
   "1063558883454974"
  ],

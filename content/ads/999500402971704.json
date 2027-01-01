@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-31",
- "analysis": null,
+ "analysis": {
+  "ru": "Paynet продвигает серию видео-опросов на улицах: «Продолжаем узнавать, насколько хорошо toshkentliklar знакомы с возможностями Paynet». Текст на узбекском и русском, кнопка ведёт в профиль Instagram, а не в приложение. Похоже, цель — набрать зрителей для рубрики с прохожими и через их ответы рассказать о функциях сервиса.",
+  "uz": "Paynet koʻchadagi video-soʻrovlar seriyasini targʻib qiladi: «Toshkentliklar Paynet imkoniyatlarini qanchalik yaxshi bilishlarini oʻrganishda davom etamiz!». Matn oʻzbek va rus tillarida, tugma ilovaga emas, Instagram profiliga olib boradi. Koʻrinishidan, maqsad — yoʻlovchilar ishtirokidagi rukn uchun tomoshabin yigʻish va ularning javoblari orqali servis funksiyalari haqida gapirish.",
+  "en": "Paynet is promoting a series of street vox-pop videos: “We keep finding out how well Tashkent residents know Paynet’s features.” The copy is in Uzbek and Russian, and the button leads to the Instagram profile rather than the app. It seems the goal is to build an audience for the passer-by series and explain the service’s features through people’s answers."
+ },
  "ads": [
   "1406572604762886"
  ],

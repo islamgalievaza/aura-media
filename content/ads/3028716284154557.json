@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-31",
- "analysis": null,
+ "analysis": {
+  "ru": "Yandex Go в Узбекистане зовёт «сплитовать подарки»: до 31 декабря через Yandex Split у партнёров — 0% первоначального взноса и 0% переплаты на 6 месяцев. В списке — гаджеты в Rebus, JoyBox и Radius, товары для сна в Askona и DAFNA, спорт в Push30 и чек-апы в de factum. Наблюдение: сервис оплаты частями продают через конкретные магазины и новогодний дедлайн.",
+  "uz": "Yandex Go Oʻzbekistonda «sovgʻalarni Split qilishga» chaqiradi: 31-dekabrgacha hamkorlarda Yandex Split orqali — 0% boshlangʻich toʻlov va 6 oy davomida 0% ortiqcha toʻlov. Roʻyxatda — Rebus, JoyBox va Radius’da gadjetlar, Askona va DAFNA’da uyqu mahsulotlari, Push30’da sport va de factum’da chek-aplar. Kuzatuv: qismlab toʻlash servisi aniq doʻkonlar va yangi yil muddati orqali sotiladi.",
+  "en": "Yandex Go in Uzbekistan invites people to “Split your gifts”: until 31 December, Yandex Split at partner stores offers 0% down payment and 0% overpayment over 6 months. The list includes gadgets at Rebus, JoyBox and Radius, sleep products at Askona and DAFNA, sport at Push30 and check-ups at de factum. Observation: the pay-later service is sold through specific stores and a New Year deadline."
+ },
  "ads": [
   "2093852567942184",
   "2977656239275055"

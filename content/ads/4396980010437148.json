@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@tele2kazakhstan",
  "first_seen": "2026-12-31",
- "analysis": null,
+ "analysis": {
+  "ru": "Tele2 Kazakhstan рекламирует домашний интернет со скидкой 50%: 2 995 тенге в месяц вместо 5 990 первые 3 месяца, 5G-роутер в аренду за 2 000 тенге в месяц или в покупку. Видео ведёт на tele2.kz, где можно оставить заявку с доставкой роутера. Наблюдение: упор на цену и простоту подключения без монтажа кабеля.",
+  "uz": "Tele2 Kazakhstan uy internetini 50% chegirma bilan reklama qiladi: birinchi 3 oy davomida 5 990 oʻrniga oyiga 2 995 tenge, 5G-router oyiga 2 000 tengega ijaraga yoki sotib olish uchun. Video tele2.kz’ga olib boradi, u yerda router yetkazib berish bilan ariza qoldirish mumkin. Kuzatuv: urgʻu narx va kabel oʻtkazmasdan oson ulanishga.",
+  "en": "Tele2 Kazakhstan advertises home internet at 50% off: 2,995 tenge a month instead of 5,990 for the first 3 months, with a 5G router to rent for 2,000 tenge a month or buy. The video links to tele2.kz, where you can apply and have the router delivered. Observation: the emphasis is on price and easy setup without cable installation."
+ },
  "ads": [
   "1713551803692392"
  ],

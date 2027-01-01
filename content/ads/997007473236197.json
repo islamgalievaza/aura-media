@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-31",
- "analysis": null,
+ "analysis": {
+  "ru": "Paynet рекламирует переводы без комиссии вопросом на узбекском: «Почему мы должны платить за то, чтобы поздравить своих?» — и обещанием «сколько отправили, столько и получат». Карусель с кнопкой «Установить» ведёт в Google Play. Наблюдение: расчёт на праздничные денежные подарки родным, приложение подают как способ не терять на комиссии.",
+  "uz": "Paynet komissiyasiz oʻtkazmalarni oʻzbek tilidagi savol bilan reklama qiladi: «Nega oʻzimiznikini tabriklash uchun pul toʻlashimiz kerak?» — va «qancha yuborsangiz, shuncha olasiz» vaʼdasi bilan. «Oʻrnatish» tugmali karusel Google Play’ga olib boradi. Kuzatuv: hisob yaqinlarga bayram pul sovgʻalariga, ilova komissiyada yoʻqotmaslik usuli sifatida taqdim etiladi.",
+  "en": "Paynet advertises commission-free transfers with a question in Uzbek: “Why should we pay to congratulate our own people?” and the promise “what you send is what they get.” The carousel with an “Install” button leads to Google Play. Observation: it targets holiday cash gifts to family, presenting the app as a way not to lose money on fees."
+ },
  "ads": [
   "3745834392251961"
  ],

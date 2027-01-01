@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@airastana",
  "first_seen": "2026-12-31",
- "analysis": null,
+ "analysis": {
+  "ru": "Air Astana поздравляет с Рождеством и Новым годом на казахском и русском: «желаем волшебных моментов с родными и близкими». Видео без кнопки и без ссылки — чистое поздравление. Наблюдение: имиджевое сообщение авиакомпании в праздник, без оффера.",
+  "uz": "Air Astana qozoq va rus tillarida Rojdestvo va Yangi yil bilan tabriklaydi: «yaqinlaringiz bilan sehrli lahzalar tilaymiz». Tugma va havolasiz video — sof tabrik. Kuzatuv: aviakompaniyaning bayramdagi taklifsiz imidj xabari.",
+  "en": "Air Astana wishes a Merry Christmas and Happy New Year in Kazakh and Russian: “wishing you magical moments with family and loved ones.” A video with no button or link — a pure greeting. Observation: an image message from the airline for the holiday, with no offer."
+ },
  "ads": [
   "2152172112100741"
  ],

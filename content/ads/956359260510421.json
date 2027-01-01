@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-08",
- "analysis": null,
+ "analysis": {
+  "ru": "TBC Bank Uzbekistan рекламирует сервис TBC Avto через жизненные сценарии: «Большая семья, поездки с друзьями, дорога навстречу новым планам — для всего этого нужна машина. А мы поможем купить её быстрее». Карусель с кнопкой «Сделать заказ» ведёт в Google Play. Наблюдение: банк продаёт не кредит, а сценарии жизни с машиной.",
+  "uz": "TBC Bank Uzbekistan TBC Avto servisini hayotiy ssenariylar orqali reklama qiladi: «Katta oila, doʻstlar bilan sayohatlar, yangi rejalar sari yoʻl — bularning barchasi uchun mashina kerak. Biz uni tezroq sotib olishga yordam beramiz». «Buyurtma berish» tugmali karusel Google Play’ga olib boradi. Kuzatuv: bank kreditni emas, mashina bilan hayot ssenariylarini sotadi.",
+  "en": "TBC Bank Uzbekistan advertises its TBC Avto service through life scenarios: “A big family, trips with friends, the road to new plans — all of this needs a car. We’ll help you buy it faster.” The carousel with an “Order” button leads to Google Play. Observation: the bank sells life with a car rather than a loan."
+ },
  "ads": [
   "1179489748452038",
   "1477861630480989",

@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-31",
- "analysis": null,
+ "analysis": {
+  "ru": "Sulpak продаёт холодильники Samsung текстом на казахском: «Свежесть продуктов начинается с правильного выбора», дальше три пункта — долгое хранение, энергосберегающее охлаждение и дизайн под любой интерьер. Карусель ведёт на sulpak.kz. Наблюдение: классическая товарная реклама ритейлера вместе с брендом техники, рассчитана на тех, кто обновляет кухню.",
+  "uz": "Sulpak Samsung muzlatgichlarini qozoq tilidagi matn bilan sotadi: «Mahsulotlar yangiligi toʻgʻri tanlovdan boshlanadi», keyin uchta band — uzoq saqlash, energiya tejovchi sovutish va har qanday interyerga mos dizayn. Karusel sulpak.kz’ga olib boradi. Kuzatuv: riteylerning texnika brendi bilan birgalikdagi klassik tovar reklamasi, oshxonasini yangilayotganlarga moʻljallangan.",
+  "en": "Sulpak sells Samsung refrigerators with Kazakh copy: “Fresh food starts with the right choice,” followed by three points — longer storage, energy-saving cooling and a design that suits any interior. The carousel links to sulpak.kz. Observation: a classic retailer-plus-brand product ad aimed at people updating their kitchen."
+ },
  "ads": [
   "1789985619316434"
  ],

@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2026-12-31",
- "analysis": null,
+ "analysis": {
+  "ru": "Magnum на казахском и русском объявляет: «Новая неделя — новые скидки!» — с 24 декабря по 6 января товары со скидкой до 60%. Карусель с кнопкой «В магазин» ведёт в приложение Magnum Club в Google Play. Наблюдение: сеть растягивает акцию на все праздники и через неё приводит покупателей в свою программу лояльности.",
+  "uz": "Magnum qozoq va rus tillarida eʼlon qiladi: «Yangi hafta — yangi chegirmalar!» — 24-dekabrdan 6-yanvargacha tovarlar 60% gacha chegirma bilan. «Doʻkonga» tugmali karusel Google Play’dagi Magnum Club ilovasiga olib boradi. Kuzatuv: tarmoq aksiyani butun bayramlarga choʻzadi va u orqali xaridorlarni sodiqlik dasturiga olib keladi.",
+  "en": "Magnum announces in Kazakh and Russian: “New week, new discounts!” — from 24 December to 6 January, products up to 60% off. The carousel with a “Shop” button leads to the Magnum Club app on Google Play. Observation: the chain stretches the promotion across the whole holiday period and uses it to bring shoppers into its loyalty programme."
+ },
  "ads": [
   "1143330685241362",
   "1647534040726650",

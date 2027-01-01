@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Узбекская версия той же кампании Payme для бизнеса: «Подключите payme go бесплатно и увеличьте продажи!» — приём оплаты по QR-коду клиента без дополнительного оборудования и расходов. Кнопка «Регистрация» ведёт на b2b-partner.payme.uz. Наблюдение: здесь акцент не на пробном месяце, а на отсутствии затрат на оборудование.",
+  "uz": "Payme’ning biznes uchun xuddi shu kampaniyasining oʻzbekcha versiyasi: «payme go’ni bepul ulang va savdoni oshiring!» — qoʻshimcha uskuna va xarajatlarsiz mijozning QR-kodi orqali toʻlov qabul qilish. «Roʻyxatdan oʻtish» tugmasi b2b-partner.payme.uz’ga olib boradi. Kuzatuv: bu yerda urgʻu sinov oyiga emas, uskunaga xarajat yoʻqligiga.",
+  "en": "The Uzbek version of the same Payme business campaign: “Connect payme go for free and grow your sales!” — accept payments by scanning the customer’s QR code with no extra equipment or costs. The “Register” button links to b2b-partner.payme.uz. Observation: here the emphasis is not on the trial month but on zero equipment costs."
+ },
  "ads": [
   "2057671538218366"
  ],

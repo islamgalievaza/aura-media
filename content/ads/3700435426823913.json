@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-31",
- "analysis": null,
+ "analysis": {
+  "ru": "alifshop.uz продаёт iPhone 17 Pro 256 ГБ («максимальные возможности», «скорость и идеальные кадры даже ночью») в рассрочку без первоначального взноса на 12 месяцев — от 1 988 000 сумов в месяц. Текст на узбекском, ссылка в Google Play. Наблюдение: смартфон подают через ежемесячный платёж, а не полную цену.",
+  "uz": "alifshop.uz iPhone 17 Pro 256 GB’ni («maksimal imkoniyatlar», «tezlik va mukammal kadrlar, hatto tunda ham») 12 oyga boshlangʻich toʻlovsiz muddatli toʻlovga sotadi — oyiga 1 988 000 soʻmdan. Matn oʻzbek tilida, havola Google Play’ga. Kuzatuv: smartfon toʻliq narx emas, oylik toʻlov orqali taqdim etiladi.",
+  "en": "alifshop.uz sells the iPhone 17 Pro 256 GB (“maximum capabilities”, “speed and perfect shots, even at night”) in 12-month instalments with no down payment — from 1,988,000 soums a month. The copy is in Uzbek and links to Google Play. Observation: the phone is presented through the monthly payment rather than the full price."
+ },
  "ads": [
   "1739151041253697"
  ],

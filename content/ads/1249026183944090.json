@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Uzum Tezkor на узбекском зовёт стать курьером и «начать зарабатывать до 15 миллионов сумов в месяц»: стабильный доход и свободный график. Видео с кнопкой «Подать заявку» ведёт на анкету. Наблюдение: короткая версия вакансии с одной крупной цифрой дохода в заголовке.",
+  "uz": "Uzum Tezkor oʻzbek tilida kuryer boʻlishga va «oyiga 15 million soʻmgacha daromad topishni boshlashga» chaqiradi: barqaror daromad va erkin grafik. «Ariza qoldirish» tugmali video anketaga olib boradi. Kuzatuv: sarlavhada bitta katta daromad raqami bilan vakansiyaning qisqa versiyasi.",
+  "en": "Uzum Tezkor invites people in Uzbek to become a courier and “start earning up to 15 million soums a month”: stable income and flexible hours. The video with an “Apply” button leads to a form. Observation: a short version of the job ad built around one big income figure."
+ },
  "ads": [
   "1255850230040417",
   "1330255815855088"

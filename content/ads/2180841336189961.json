@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@clickuz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Click рекламирует одну функцию суперприложения: «Быстрая оплата мобильной связи без комиссии в приложении Click». Карусель с кнопкой «Установить» ведёт в Google Play. Наблюдение: самая частая бытовая операция используется как повод скачать приложение.",
+  "uz": "Click super-ilovaning bitta funksiyasini reklama qiladi: «Click ilovasida mobil aloqa uchun komissiyasiz tez toʻlov». «Oʻrnatish» tugmali karusel Google Play’ga olib boradi. Kuzatuv: eng koʻp uchraydigan maishiy operatsiya ilovani yuklab olish uchun sabab sifatida ishlatiladi.",
+  "en": "Click advertises one feature of its super app: “Fast commission-free mobile top-up in the Click app.” The carousel with an “Install” button leads to Google Play. Observation: the most frequent everyday transaction is used as a reason to download the app."
+ },
  "ads": [
   "1413215990309596"
  ],

@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": "@hamkorbank.uz",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Hamkorbank объявляет о поддержке Apple Pay: «Теперь ваш iPhone — это ваша карта Hamkorbank», карту Visa можно добавить за несколько секунд. Текст объясняет, что такое Apple Pay, на примерах утреннего кофе и спонтанных покупок. Наблюдение: банк рассчитывает на владельцев iPhone, для которых бесконтактная оплата телефоном — новая возможность в Узбекистане.",
+  "uz": "Hamkorbank Apple Pay qoʻllab-quvvatlanishini eʼlon qiladi: «Endi iPhone’ingiz — bu sizning Hamkorbank kartangiz», Visa kartani bir necha soniyada qoʻshish mumkin. Matn Apple Pay nima ekanini ertalabki qahva va kutilmagan xaridlar misolida tushuntiradi. Kuzatuv: bank telefon bilan kontaktsiz toʻlov Oʻzbekistonda yangi imkoniyat boʻlgan iPhone egalariga moʻljal qiladi.",
+  "en": "Hamkorbank announces Apple Pay support: “Your iPhone is now your Hamkorbank card,” and a Visa card can be added in seconds. The copy explains what Apple Pay is through examples like morning coffee and spontaneous purchases. Observation: the bank targets iPhone owners for whom contactless phone payment is a new option in Uzbekistan."
+ },
  "ads": [
   "1307831118101219"
  ],

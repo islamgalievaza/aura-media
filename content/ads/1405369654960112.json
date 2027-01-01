@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Beeline KG на кыргызском рекламирует две акции в офисах продаж: «Колесо призов» — подарок за новую SIM-карту с тарифом от 330 сомов и расходом от 866 сомов, и «Красивый номер + подарок» — подарок на выбор за номер элитной категории. Видео ведёт на beeline.kg. Наблюдение: оператор приводит людей в офисы через игровую механику с конвертами.",
+  "uz": "Beeline KG qirgʻiz tilida savdo ofislaridagi ikki aksiyani reklama qiladi: «Sovgʻalar gʻildiragi» — 330 somdan tarif va 866 somdan sarf bilan yangi SIM-karta uchun sovgʻa, va «Chiroyli raqam + sovgʻa» — elita toifasidagi raqam uchun tanlovga koʻra sovgʻa. Video beeline.kg’ga olib boradi. Kuzatuv: operator konvertli oʻyin mexanikasi orqali odamlarni ofislarga olib keladi.",
+  "en": "Beeline KG advertises two in-store promotions in Kyrgyz: the “Prize Wheel” — a gift for a new SIM with a plan from 330 som and spending of at least 866 som — and “Beautiful number + gift”, a gift of choice for buying a premium number. The video links to beeline.kg. Observation: the operator drives people to its offices with a game mechanic built on envelopes."
+ },
  "ads": [
   "1752228939196071"
  ],

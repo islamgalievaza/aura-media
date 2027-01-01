@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-31",
- "analysis": null,
+ "analysis": {
+  "ru": "TBC Bank Uzbekistan продвигает приложение TBC Biznes: «Не подстраивайтесь под график работы банков» — статусы платежей и банковские документы онлайн в любое время. Формат — видео с заголовком «Экономьте время с TBC Biznes». Похоже, рассчитано на владельцев малого бизнеса и бухгалтеров, которым неудобно ездить в отделение.",
+  "uz": "TBC Bank Uzbekistan TBC Biznes ilovasini targʻib qiladi: «Banklar ish jadvaliga moslashmang» — toʻlov holatlari va bank hujjatlari istalgan vaqtda onlayn. Format — «TBC Biznes bilan vaqtni tejang» sarlavhali video. Koʻrinishidan, filialga borish noqulay boʻlgan kichik biznes egalari va buxgalterlarga moʻljallangan.",
+  "en": "TBC Bank Uzbekistan promotes the TBC Biznes app: “Don’t adjust to bank opening hours” — payment statuses and bank documents online at any time. The format is a video headlined “Save time with TBC Biznes.” It seems aimed at small business owners and accountants for whom visiting a branch is inconvenient."
+ },
  "ads": [
   "2601968896958305"
  ],
