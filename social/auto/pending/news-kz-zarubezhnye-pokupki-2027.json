@@ -1,0 +1,41 @@
+{
+ "path": "content/novosti/kazahstan-zarubezhnye-internet-pokupki-200-evro-pravila-2027.json",
+ "content": {
+  "title": "Казахстан: заказы из-за рубежа дороже 200 евро с 1 января оформляют по новым правилам",
+  "dek": "Правила касаются не только Temu и Pinduoduo, но и зарубежных интернет-магазинов брендов, например Adidas и Zara. Для покупок до 200 евро пошлины и НДС по-прежнему нет.",
+  "rubric": "Рынок",
+  "tags": [
+   "e-commerce",
+   "маркетплейсы",
+   "регулирование"
+  ],
+  "brands": [],
+  "country": "Казахстан",
+  "date": "2027-01-01",
+  "sources": [
+   "https://www.gov.kz/memleket/entities/kgd/press/news/details/1235669?lang=ru",
+   "https://kapital.kz/economic/157189/pokupki-kazahstancev-na-zarubezhnyh-sajtah-adidas-i-zara-podpadut-pod-novye-pravila.html",
+   "https://mybuh.kz/news/zarubezhnye-internet-pokupki-s-2027-goda-kakoy-limit-besposhlinnogo-vvoza/",
+   "https://inbusiness.kz/ru/last/s-1-yanvarya-2027-goda-v-eaes-izmenyatsya-pravila-zarubezhnyh-internet-pokupok"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "kazahstan-zarubezhnye-internet-pokupki-200-evro-pravila-2027",
+   "content": {
+    "title": "Qozogʻiston: xorijdan 200 yevrodan qimmat buyurtmalar 1-yanvardan yangi qoidalar boʻyicha rasmiylashtiriladi",
+    "dek": "Qoidalar nafaqat Temu va Pinduoduo, balki brendlarning xorijiy internet-doʻkonlariga, masalan, Adidas va Zaraga ham tegishli. 200 yevrogacha boʻlgan xaridlar uchun boj va QQS avvalgidek yoʻq."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "kazahstan-zarubezhnye-internet-pokupki-200-evro-pravila-2027",
+   "content": {
+    "title": "Kazakhstan: new rules apply from 1 January to orders from abroad worth over €200",
+    "dek": "The rules cover not only Temu and Pinduoduo but also brands' own foreign online stores, such as Adidas and Zara. Purchases of up to €200 remain free of duty and VAT."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу, обложка — tools/make_covers.py, затем tools/images.py. Пост для канала уже лежит в social/tg/"
+}
