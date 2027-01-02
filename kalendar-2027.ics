@@ -1,0 +1,331 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aura Media//Kalendar 2027//RU
+X-WR-CALNAME:Календарь маркетолога 2027
+BEGIN:VEVENT
+UID:aura-2027-0-2027-01-01@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Новый год
+DESCRIPTION:Работающие по пятидневке отдыхаю
+ т с 31 декабря по 3 января.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-1-2027-01-14@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:День защитников Родины
+DESCRIPTION:Рабочий день. Повод для подборок 
+ подарков мужчинам.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-2-2027-01-14@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Cannes Lions открывает приём работ
+DESCRIPTION:С этого дня агентства подают камп
+ ании на главный рекламный фестиваль ми
+ ра.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-3-2027-02-04@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270206
+SUMMARY:Tashkent Content Market
+DESCRIPTION:Первый в Ташкенте рынок контента:
+  продюсеры и покупатели фильмов и сериа
+ лов. Узэкспоцентр.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-4-2027-02-08@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270309
+SUMMARY:Начало Рамазана (дата предваритель
+ ная)
+DESCRIPTION:Меняется режим дня: ифтар вечером
+ \, сухур под утро. Время выхода рекламы и
+  тон стоит пересмотреть заранее.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-5-2027-02-14@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:День всех влюблённых
+DESCRIPTION:Рабочий день. Повод для цветов\, к
+ афе и подарков.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-6-2027-03-08@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Международный женский день
+DESCRIPTION:На следующий день ожидается Рама
+ зан хайит\, поэтому подарочные кампании
+  сольются.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-7-2027-03-09@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Рамазан хайит (дата предварительна
+ я)
+DESCRIPTION:Точную дату объявят за несколько 
+ дней.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-8-2027-03-13@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Tashkent Marketing Forum
+DESCRIPTION:Конференция маркетологов\, 50+ спи
+ керов\, награждение «Топ-50 маркетологов
+ ». AZIMUT Grand Hotel Tashkent\, билет 600 000 сум.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-9-2027-03-16@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270319
+SUMMARY:UzBuild 2027
+DESCRIPTION:Международная строительная выст
+ авка в Ташкенте.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-10-2027-03-21@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Навруз
+DESCRIPTION:Воскресенье\, поэтому отдыхаем и 
+ в понедельник\, 22 марта.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-11-2027-03-24@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270327
+SUMMARY:AgroWorld Uzbekistan 2027
+DESCRIPTION:Международная сельскохозяйствен
+ ная выставка в Ташкенте.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-12-2027-04-13@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270416
+SUMMARY:UzFood и O‘ZuPACK 2027
+DESCRIPTION:Продукты\, ингредиенты и упаковка
+ . Полезно брендам еды и дизайнерам упак
+ овки.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-13-2027-04-20@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270423
+SUMMARY:Beauty Uzbekistan 2027
+DESCRIPTION:Косметика и парфюмерия. В те же дн
+ и идёт медицинская выставка TIHE.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-14-2027-04-27@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270430
+SUMMARY:WoodTech & MebelExpo 2027
+DESCRIPTION:Мебель и интерьер\, Ташкент.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-15-2027-05-09@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:День памяти и почестей
+DESCRIPTION:Воскресенье\, поэтому отдыхаем и 
+ в понедельник\, 10 мая. Тон спокойный\, бе
+ з распродаж.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-16-2027-05-12@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270530
+SUMMARY:Кубок Азии U-17 в Узбекистане
+DESCRIPTION:Юношеский футбол\, Ташкент и друг
+ ие города\, 18 дней.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-17-2027-05-16@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Курбан хайит (дата предварительная)
+DESCRIPTION:Воскресенье\, выходной переносит
+ ся на 17 мая. Точную дату объявят за неск
+ олько дней.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-18-2027-05-18@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:TextileExpo Uzbekistan 2027
+DESCRIPTION:Текстиль и швейная отрасль\, Ташк
+ ент.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-19-2027-06-15@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270618
+SUMMARY:Tashkent International Investment Forum
+DESCRIPTION:Главный инвестиционный форум стр
+ аны. В 2026 году приехали почти 4000 иностра
+ нных делегатов.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-20-2027-06-21@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270626
+SUMMARY:Cannes Lions 2027
+DESCRIPTION:Каннские львы: главный мировой фе
+ стиваль рекламы. Канны\, Франция.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-21-2027-06-27@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:День работников печати и СМИ
+DESCRIPTION:Профессиональный праздник журна
+ листов и редакций.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-22-2027-06-30@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:День молодёжи
+DESCRIPTION:Рабочий день. Повод для кампаний 
+ с молодой аудиторией.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-23-2027-07-20@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270729
+SUMMARY:Чемпионат мира по фехтованию в Ташк
+ енте
+DESCRIPTION:9 дней соревнований.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-24-2027-08-15@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Сезон «Снова в школу» (дата предвар
+ ительная)
+DESCRIPTION:Форма\, канцелярия\, техника. Нача
+ ло сезона здесь условное: магазины объя
+ вляют скидки каждый в свой день.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-25-2027-09-01@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:День независимости
+DESCRIPTION:Главный государственный праздни
+ к.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-26-2027-09-17@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20271010
+SUMMARY:Чемпионат мира по футболу U-20
+DESCRIPTION:Узбекистан принимает турнир вмес
+ те с Азербайджаном.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-27-2027-10-01@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:День учителей и наставников
+DESCRIPTION:Цветы\, подарки\, благодарность.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-28-2027-10-03@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:Jolbors Festival (дата предварительная)
+DESCRIPTION:Фестиваль рекламы Центральной Аз
+ ии. В 2026 году прошёл 3–4 октября в Ташкен
+ те\, даты 2027 пока не объявлены.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-29-2027-10-09@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:TAF: Tashkent Advertising Festival (дата предварите
+ льная)
+DESCRIPTION:Конкурс и конференция о рекламе. 
+ В 2026 году прошёл 10 октября\, работы прин
+ имали с 4 июня по 2 сентября. Дата 2027 не о
+ бъявлена.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-30-2027-11-11@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271118
+SUMMARY:Распродажа 11.11 (дата предварительна
+ я)
+DESCRIPTION:Самая большая распродажа года на 
+ Uzum Market. В 2026 году шла с 11 по 17 ноября\, ски
+ дки обещали до 80%.
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-31-2027-11-26@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271130
+SUMMARY:Чёрная пятница (дата предварительн
+ ая)
+DESCRIPTION:Последняя пятница ноября. В 2026 го
+ ду Uzum Market провёл в эти дни «Щедрую пятни
+ цу» (27–30 ноября).
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-32-2027-12-08@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:День Конституции
+DESCRIPTION:
+END:VEVENT
+BEGIN:VEVENT
+UID:aura-2027-33-2027-12-16@auramedia.uz
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20280101
+SUMMARY:Новогодние скидки (дата предварите
+ льная)
+DESCRIPTION:В 2026 году новогодний каталог Korzinka
+  начался 16 декабря\, скидки в торговых ц
+ ентрах с 14–17 декабря.
+END:VEVENT
+END:VCALENDAR
