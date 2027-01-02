@@ -1,0 +1,42 @@
+{
+ "path": "content/novosti/listee-skolko-deneg-doma-kalkulyator-itogi.json",
+ "content": {
+  "title": "Listee предложила узбекистанцам посчитать, сколько денег лежит в шкафу: средняя оценка вещей — почти 3 млн сумов",
+  "dek": "Платформа объявлений запустила в декабре калькулятор «Сколько денег прячется у вас дома?» и поделилась промежуточными итогами.",
+  "rubric": "Кампании",
+  "tags": [
+   "спецпроект",
+   "ресейл",
+   "e-commerce"
+  ],
+  "brands": [
+   "Listee"
+  ],
+  "country": "Узбекистан",
+  "date": "2027-01-02",
+  "sources": [
+   "https://uz.kursiv.media/2027-01-02/listee_uz/",
+   "https://uz.kursiv.media/2026-12-22/listee_sales/",
+   "https://www.uzdaily.uz/ru/listee-vykhodit-na-rynok-uzbekistana-s-c2c-platformoi/"
+  ]
+ },
+ "translations": {
+  "uz": {
+   "path": "content/i18n/uz/novosti.json",
+   "key": "listee-skolko-deneg-doma-kalkulyator-itogi",
+   "content": {
+    "title": "Listee oʻzbekistonliklarga shkafda qancha pul yotganini hisoblashni taklif qildi: buyumlarning oʻrtacha bahosi — qariyb 3 mln soʻm",
+    "dek": "Eʼlonlar platformasi dekabrda «Uyingizda qancha pul yashiringan?» kalkulyatorini ishga tushirdi va oraliq natijalarni maʼlum qildi."
+   }
+  },
+  "en": {
+   "path": "content/i18n/en/novosti.json",
+   "key": "listee-skolko-deneg-doma-kalkulyator-itogi",
+   "content": {
+    "title": "Listee invites people in Uzbekistan to count the money in their wardrobes: items are valued at almost 3 million soums on average",
+    "dek": "The classifieds platform launched its “How much money is hiding in your home?” calculator in December and has shared interim results."
+   }
+  }
+ },
+ "note": "Новость рынка. После ОК: положить content, добавить переводы по ключу, обложка — tools/make_covers.py, затем tools/images.py. Пост для канала уже лежит в social/tg/ Автоколлаж страны сюда не подходит: в него попадает чужая реклама кредита (Davr Bank). Для сайта подобрать нейтральный кадр (не текстовую плашку) и прописать image вручную."
+}
