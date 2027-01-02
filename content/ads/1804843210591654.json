@@ -18,10 +18,9 @@
  ],
  "versions": 4,
  "start": "2026-12-22",
- "last_seen": "2027-01-01",
+ "last_seen": "2027-01-02",
  "active": true,
  "platforms": [
-  "AUDIENCE_NETWORK",
   "FACEBOOK",
   "INSTAGRAM",
   "MESSENGER",
