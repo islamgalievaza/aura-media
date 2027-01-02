@@ -5,7 +5,11 @@
  "country": "Кыргызстан",
  "instagram": "@optimabank.kg",
  "first_seen": "2027-01-01",
- "analysis": null,
+ "analysis": {
+  "ru": "Оптима Банк рекламирует получение переводов MoneyGram онлайн в приложении Optima24: мгновенное зачисление и «выгодные курсы конвертации», кнопка «Узнать больше» ведёт на optimabank.kg. Формат — видео с тем же текстом, что и карусель. Похоже, рассчитано на семьи в Кыргызстане, которые получают деньги из-за рубежа и не хотят идти в отделение.",
+  "uz": "Optima Bank Optima24 ilovasida MoneyGram oʻtkazmalarini onlayn qabul qilishni reklama qiladi: bir zumda hisobga tushish va «foydali konvertatsiya kurslari», «Batafsil» tugmasi optimabank.kg saytiga olib boradi. Format — karusel bilan bir xil matnli video. Koʻrinishidan, chet eldan pul oladigan va filialga borishni istamaydigan Qirgʻizistondagi oilalarga moʻljallangan.",
+  "en": "Optima Bank advertises receiving MoneyGram transfers online in the Optima24 app: instant crediting and “favourable conversion rates”, with a “Learn more” button leading to optimabank.kg. The format is a video with the same copy as the carousel. It seems aimed at families in Kyrgyzstan who receive money from abroad and would rather not visit a branch."
+ },
  "ads": [
   "1440906214530222"
  ],

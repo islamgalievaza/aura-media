@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2027-01-01",
- "analysis": null,
+ "analysis": {
+  "ru": "Yandex Go рекламирует акцию партнёра внутри приложения: «1+1 на сеты в Evos — в разделе Еда». Текст на узбекском, формат — видео, кнопка «Заказать» ведёт по ссылке yandex.go.link. Приём — использовать известный ресторанный бренд как повод открыть раздел доставки еды в суперприложении. Похоже, рассчитано на пользователей такси Yandex Go, которые ещё не заказывают через него еду.",
+  "uz": "Yandex Go ilova ichidagi hamkor aksiyasini reklama qiladi: «Evos’da setga 1+1 aksiyasi — Taomlar boʻlimida!». Matn oʻzbek tilida, format — video, «Buyurtma berish» tugmasi yandex.go.link havolasiga olib boradi. Usul — superilovadagi taom yetkazib berish boʻlimini ochish uchun mashhur restoran brendidan sabab sifatida foydalanish. Koʻrinishidan, Yandex Go taksisidan foydalanadigan, lekin u orqali hali taom buyurtma qilmaydiganlarga moʻljallangan.",
+  "en": "Yandex Go advertises a partner promotion inside the app: “1+1 on sets at Evos — in the Food section!”. The copy is in Uzbek, the format is video and the “Order” button leads to a yandex.go.link URL. The device is using a well-known restaurant brand as a reason to open the food delivery section of the super-app. It seems aimed at Yandex Go taxi users who don’t yet order food through it."
+ },
  "ads": [
   "1674857321044020"
  ],

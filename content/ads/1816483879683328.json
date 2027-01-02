@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "TBC Bank продвигает сервис TBC Avto: «большая семья, поездки с друзьями, дорога навстречу новым планам — для всего этого нужна машина, а мы поможем купить её быстрее». Кнопка «Сделать заказ» ведёт в Google Play. Формат — карусель на русском, кампания идёт с конца октября. Приём — эмоциональные жизненные сценарии вместо условий кредита. Похоже, рассчитано на семьи, которые планируют первую или новую машину.",
+  "uz": "TBC Bank TBC Avto xizmatini targʻib qiladi: «katta oila, doʻstlar bilan sayohatlar, yangi rejalar sari yoʻl — bularning hammasi uchun mashina kerak, biz esa uni tezroq sotib olishga yordam beramiz». «Buyurtma berish» tugmasi Google Playʼga olib boradi. Format — rus tilidagi karusel, kampaniya oktyabr oxiridan beri davom etmoqda. Usul — kredit shartlari oʻrniga hissiy hayotiy ssenariylar. Koʻrinishidan, birinchi yoki yangi mashinani rejalashtirayotgan oilalarga moʻljallangan.",
+  "en": "TBC Bank promotes its TBC Avto service: “A big family, trips with friends, the road to new plans — all of this needs a car, and we’ll help you buy it faster.” The “Order now” button leads to Google Play. The format is a Russian-language carousel; the campaign has run since late October. The device is emotional life scenarios instead of loan terms. It seems aimed at families planning a first or new car."
+ },
  "ads": [
   "1490273645769612",
   "1556117006355611",

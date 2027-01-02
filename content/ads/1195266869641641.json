@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2027-01-01",
- "analysis": null,
+ "analysis": {
+  "ru": "Korzinka публикует карусель «Горячие предложения недели»: любимые товары по сниженным ценам, «чтобы крупные покупки обходились дешевле», цены действуют до конца 6 января; отдельно оговорено, что в магазинах Korzinka Mahalla цены и ассортимент могут отличаться. Текст на узбекском и русском. Приём — каталог листаемых скидок с чётким сроком. Похоже, рассчитано на семьи, которые докупают продукты в праздничные дни.",
+  "uz": "Korzinka «Haftaning olov takliflari» karuselini eʼlon qiladi: sevimli mahsulotlar pasaytirilgan narxlarda, «katta xaridlar arzonroqqa tushishi uchun», narxlar 6-yanvar oxirigacha amal qiladi; Korzinka Mahalla doʻkonlarida narx va assortiment farq qilishi mumkinligi alohida aytilgan. Matn oʻzbek va rus tillarida. Usul — aniq muddatli varaqlanadigan chegirmalar katalogi. Koʻrinishidan, bayram kunlarida oziq-ovqat xarid qiladigan oilalarga moʻljallangan.",
+  "en": "Korzinka runs a “Hot deals of the week” carousel: favourite products at reduced prices “so big shops cost less”, valid until the end of 6 January; it notes separately that prices and range may differ in Korzinka Mahalla stores. The copy is in Uzbek and Russian. The device is a swipeable discount catalogue with a clear deadline. It seems aimed at families topping up groceries over the holidays."
+ },
  "ads": [
   "1195266869641641"
  ],

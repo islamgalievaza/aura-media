@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2027-01-01",
- "analysis": null,
+ "analysis": {
+  "ru": "ForteBank на казахском предлагает наличные в рассрочку на 3 месяца с Forte One: «Нужны наличные?», единовременная комиссия — 7%. Формат — видео, кнопка ведёт на join.forte.kz. Приём — короткий вопрос-боль и прямое указание стоимости услуги в самом объявлении. Похоже, рассчитано на казахскоязычных клиентов, которым нужны деньги на праздничные и январские траты.",
+  "uz": "ForteBank qozoq tilida Forte One bilan 3 oyga muddatli toʻlovga naqd pul taklif qiladi: «Naqd pul kerakmi?», bir martalik komissiya — 7%. Format — video, tugma join.forte.kz saytiga olib boradi. Usul — qisqa ogʻriqli savol va xizmat narxini eʼlonning oʻzida toʻgʻridan-toʻgʻri koʻrsatish. Koʻrinishidan, bayram va yanvar xarajatlari uchun pul kerak boʻlgan qozoqzabon mijozlarga moʻljallangan.",
+  "en": "In Kazakh, ForteBank offers cash in 3-month instalments with Forte One: “Need cash?”, with a one-off 7% fee. The format is a video; the button leads to join.forte.kz. The device is a short pain-point question and stating the cost of the service right in the ad. It seems aimed at Kazakh-speaking customers who need money for holiday and January spending."
+ },
  "ads": [
   "3007742406291141"
  ],

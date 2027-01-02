@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2027-01-01",
- "analysis": null,
+ "analysis": {
+  "ru": "Mobiuz продвигает «кнопку экстренной помощи» в своём приложении: в один клик можно вызвать экипаж охраны при МВД, геопозиция передаётся мгновенно, экипаж оперативно приезжает по Ташкенту. Версия на русском, карусель, кнопка «Подробнее» ведёт на mobi.uz. Приём — оператор связи предлагает не трафик, а чувство безопасности. Похоже, рассчитано на жителей столицы, в том числе семьи и тех, кто возвращается домой поздно.",
+  "uz": "Mobiuz oʻz ilovasidagi «favqulodda yordam tugmasi»ni targʻib qiladi: bir bosishda IIV Qoʻriqlash xizmati ekipajini chaqirish mumkin, geolokatsiya bir zumda uzatiladi, ekipaj Toshkent boʻylab tezkor yetib keladi. Rus tilidagi versiya, karusel, «Batafsil» tugmasi mobi.uz saytiga olib boradi. Usul — aloqa operatori trafik emas, xavfsizlik hissini taklif qiladi. Koʻrinishidan, poytaxt aholisi, jumladan oilalar va uyga kech qaytadiganlarga moʻljallangan.",
+  "en": "Mobiuz promotes an “emergency button” in its app: one tap calls a crew from the Interior Ministry’s security service, the location is sent instantly and the crew arrives quickly anywhere in Tashkent. Russian-language carousel; the “More” button leads to mobi.uz. The device is a mobile operator selling a sense of safety rather than data. It seems aimed at residents of the capital, including families and people who get home late."
+ },
  "ads": [
   "1540880111256625"
  ],

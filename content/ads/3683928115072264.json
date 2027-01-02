@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": "@chocolife.me",
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Chocolife предлагает входные билеты в центр отдыха Timatey со скидкой 25% в приложении: тёплые бассейны, бани и джакузи, детская площадка и кафе. Текст на казахском и русском начинается словами «лето подходит к концу, а отдых продолжается», формат — видео, кнопка ведёт на chocolife.me. Наблюдение: летний текст до сих пор крутится в активной кампании в январе. Похоже, рассчитано на семьи, которые ищут отдых выходного дня со скидкой.",
+  "uz": "Chocolife ilovada Timatey dam olish markaziga 25% chegirmali kirish chiptalarini taklif qiladi: iliq basseynlar, hammom va jakuzi, bolalar maydonchasi va oshxona. Qozoq va rus tilidagi matn «yoz tugashiga yaqin, dam olish esa davom etadi» soʻzlari bilan boshlanadi, format — video, tugma chocolife.me saytiga olib boradi. Kuzatuv: yozgi matn yanvarda ham faol kampaniyada aylanmoqda. Koʻrinishidan, chegirmali dam olish kuni hordigʻini izlayotgan oilalarga moʻljallangan.",
+  "en": "Chocolife offers entry tickets to the Timatey leisure centre at 25% off in its app: warm pools, saunas and jacuzzis, a kids’ area and a café. The Kazakh and Russian copy opens with “summer is coming to an end, but the fun goes on”; the format is video and the button leads to chocolife.me. Observation: the summer copy is still running in an active campaign in January. It seems aimed at families looking for a discounted weekend outing."
+ },
  "ads": [
   "1836567557473208"
  ],

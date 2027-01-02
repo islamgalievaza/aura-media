@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2027-01-01",
- "analysis": null,
+ "analysis": {
+  "ru": "ANORBANK подводит итоги года в видео «2026 год в цифрах»: 932 882 новых клиента, 63 480 детских карт и сумма выплаченных процентов по вкладам; к каждой цифре добавлено сравнение («заполнили бы целый стадион»). Текст на русском. Приём — отчёт в формате инфографики с бытовыми аналогиями, чтобы большие числа было легче представить. Похоже, рассчитано на действующих клиентов и тех, кто выбирает банк для вклада.",
+  "uz": "ANORBANK «2026-yil raqamlarda» videosida yil yakunlarini sarhisob qiladi: 932 882 nafar yangi mijoz, 63 480 ta bolalar kartasi va omonatlar boʻyicha toʻlangan foizlar summasi; har bir raqamga taqqoslash qoʻshilgan («butun bir stadionni toʻldirgan boʻlardi»). Matn rus tilida. Usul — katta raqamlarni tasavvur qilish osonroq boʻlishi uchun maishiy oʻxshatishli infografika formatidagi hisobot. Koʻrinishidan, amaldagi mijozlar va omonat uchun bank tanlayotganlarga moʻljallangan.",
+  "en": "ANORBANK sums up the year in a “2026 in numbers” video: 932,882 new customers, 63,480 children’s cards and the total interest paid on deposits, each figure paired with a comparison (“they would fill a whole stadium”). The copy is in Russian. The device is an infographic-style report with everyday analogies to make big numbers tangible. It seems aimed at existing customers and people choosing a bank for savings."
+ },
  "ads": [
   "1204055232076613"
  ],

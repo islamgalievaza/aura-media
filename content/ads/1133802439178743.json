@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2026-12-06",
- "analysis": null,
+ "analysis": {
+  "ru": "Payme продвигает для бизнеса онлайн-кассу payme go: оплату принимают, сканируя QR-код клиента, без дополнительного оборудования и расходов, подключение бесплатно. Кнопка «Регистрация» ведёт на b2b-partner.payme.uz. Версия на узбекском, карусель; приём — обещание «увеличить продажи» и отсутствие затрат на терминал. Похоже, рассчитано на малый бизнес и частных продавцов, которым нужна касса без лишних затрат.",
+  "uz": "Payme biznes uchun payme go onlayn-kassasini targʻib qiladi: toʻlov mijozning QR kodini skanerlash orqali qabul qilinadi, qoʻshimcha uskuna va xarajatlarsiz, ulanish bepul. «Roʻyxatdan oʻtish» tugmasi b2b-partner.payme.uz saytiga olib boradi. Oʻzbek tilidagi versiya, karusel; usul — «savdoni oshirish» vaʼdasi va terminal xarajatlarining yoʻqligi. Koʻrinishidan, ortiqcha xarajatsiz kassa kerak boʻlgan kichik biznes va xususiy sotuvchilarga moʻljallangan.",
+  "en": "Payme promotes payme go, an online till for businesses: payments are accepted by scanning the customer’s QR code, with no extra equipment or costs, and connection is free. The “Register” button leads to b2b-partner.payme.uz. Uzbek-language carousel; the device is a promise to “grow sales” and no spending on a terminal. It seems aimed at small businesses and independent sellers who need a till without extra costs."
+ },
  "ads": [
   "2165843841477341"
  ],

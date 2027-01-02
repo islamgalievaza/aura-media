@@ -5,7 +5,11 @@
  "country": "Узбекистан",
  "instagram": null,
  "first_seen": "2027-01-01",
- "analysis": null,
+ "analysis": {
+  "ru": "Узбекская версия итогового видео ANORBANK «2026-yil ANORBANK raqamlarida»: те же 932 882 новых клиента и 63 480 детских карт с сравнением со стадионом. Приём — банк говорит о росте через «нашу семью» клиентов и наглядные аналогии. Похоже, рассчитано на узбекоязычную аудиторию и работает на доверие к банку в начале года.",
+  "uz": "ANORBANK yakuniy videosining oʻzbekcha versiyasi — «2026-yil ANORBANK raqamlarida»: oʻsha 932 882 nafar yangi mijoz va stadion bilan taqqoslangan 63 480 ta bolalar kartasi. Usul — bank oʻsish haqida mijozlar «oilamiz» va koʻrgazmali oʻxshatishlar orqali gapiradi. Koʻrinishidan, oʻzbekzabon auditoriyaga moʻljallangan va yil boshida bankka ishonchni mustahkamlashga ishlaydi.",
+  "en": "The Uzbek version of ANORBANK’s year-end video, “2026-yil ANORBANK raqamlarida”: the same 932,882 new customers and 63,480 children’s cards compared to a stadium. The device is the bank talking about growth through “our family” of customers and vivid analogies. It seems aimed at an Uzbek-speaking audience and builds trust in the bank at the start of the year."
+ },
  "ads": [
   "2080248586026468"
  ],

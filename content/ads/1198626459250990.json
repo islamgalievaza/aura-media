@@ -5,7 +5,11 @@
  "country": "Казахстан",
  "instagram": null,
  "first_seen": "2027-01-01",
- "analysis": null,
+ "analysis": {
+  "ru": "ForteBank рекламирует рассрочку 0-0-6 по карте Forte One, которая «работает даже за рубежом»: «в путешествии хочется всё и сразу». Формат — видео на русском, кнопка «Узнать больше» ведёт на join.forte.kz. Приём — привязать рассрочку к поездкам и шопингу за границей, где клиенты обычно платят сразу. Похоже, рассчитано на путешественников из Казахстана, которые поедут отдыхать после праздников.",
+  "uz": "ForteBank Forte One kartasi boʻyicha «hatto chet elda ham ishlaydigan» 0-0-6 muddatli toʻlovni reklama qiladi: «sayohatda hamma narsani birdaniga xohlaysan». Format — rus tilidagi video, «Batafsil» tugmasi join.forte.kz saytiga olib boradi. Usul — muddatli toʻlovni mijozlar odatda darhol toʻlaydigan chet eldagi sayohat va shoppingga bogʻlash. Koʻrinishidan, bayramdan keyin dam olishga boradigan Qozogʻiston sayohatchilariga moʻljallangan.",
+  "en": "ForteBank advertises 0-0-6 instalments on the Forte One card that “work even abroad”: “when travelling you want everything at once”. The format is a Russian-language video; “Learn more” leads to join.forte.kz. The device is linking instalments to travel and shopping abroad, where customers usually pay up front. It seems aimed at Kazakhstani travellers heading off after the holidays."
+ },
  "ads": [
   "1198626459250990"
  ],
